@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-15T02:33:07.529Z",
+  "updateTime": "2026-11-16T02:45:42.357Z",
   "league": "ger.1",
   "season": "2026",
   "count": 18,
@@ -77,7 +77,11 @@
       "alternateColor": "#1a1a1a",
       "logo": "logos/132.png",
       "logoDark": "logos/132-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Talanta Sports Stadium",
+        "city": "Nairobi",
+        "country": "Kenya"
+      },
       "isActive": true,
       "record": {
         "wins": 6,
