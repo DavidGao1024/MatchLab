@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-19T04:05:26.812Z",
+  "updateTime": "2026-11-21T03:50:32.098Z",
   "league": "ita.1",
   "season": "2026",
   "count": 20,
@@ -18,9 +18,9 @@
       "logo": "logos/103.png",
       "logoDark": "logos/103-dark.png",
       "venue": {
-        "name": "Optus Stadium",
-        "city": "Perth",
-        "country": "Australia"
+        "name": "San Siro",
+        "city": "Milano",
+        "country": "Italy"
       },
       "isActive": true,
       "record": {
@@ -107,7 +107,11 @@
       "alternateColor": "#ffffff",
       "logo": "logos/107.png",
       "logoDark": "logos/107-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Renato Dall'Ara",
+        "city": "Bologna",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 5,
@@ -309,7 +313,11 @@
       "alternateColor": "#FFFFFF",
       "logo": "logos/111.png",
       "logoDark": "logos/111-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Allianz Stadium",
+        "city": "Torino",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 5,
@@ -336,8 +344,8 @@
       "logo": "logos/112.png",
       "logoDark": "logos/112-dark.png",
       "venue": {
-        "name": "Centro Sportivo Lazio",
-        "city": "Formello",
+        "name": "Olimpico",
+        "city": "Roma",
         "country": "Italy"
       },
       "isActive": true,
@@ -391,7 +399,11 @@
       "alternateColor": "#ffffff",
       "logo": "logos/4007.png",
       "logoDark": "logos/4007-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "U-Power Stadium",
+        "city": "Monza",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 2,
@@ -418,8 +430,8 @@
       "logo": "logos/114.png",
       "logoDark": "logos/114-dark.png",
       "venue": {
-        "name": "Stadio Teofilo Patini",
-        "city": "Castel di Sangro",
+        "name": "Stadio Diego Armando Maradona",
+        "city": "Napoli",
         "country": "Italy"
       },
       "isActive": true,
@@ -447,7 +459,11 @@
       "alternateColor": "#0056A0",
       "logo": "logos/115.png",
       "logoDark": "logos/115-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Ennio Tardini",
+        "city": "Parma",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 2,

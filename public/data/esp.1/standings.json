@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-11-19T04:32:02.424Z",
+  "updateTime": "2026-11-21T04:17:22.532Z",
   "league": "esp.1",
   "season": "2026",
-  "matchesCounted": 119,
+  "matchesCounted": 120,
   "count": 20,
   "standings": [
     {
@@ -88,13 +88,13 @@
       "rank": 7,
       "teamId": 93,
       "team": "Athletic Club",
-      "played": 11,
+      "played": 12,
       "won": 4,
       "drawn": 4,
-      "lost": 3,
+      "lost": 4,
       "goalsFor": 15,
-      "goalsAgainst": 11,
-      "goalDiff": 4,
+      "goalsAgainst": 12,
+      "goalDiff": 3,
       "points": 16
     },
     {
@@ -125,6 +125,19 @@
     },
     {
       "rank": 10,
+      "teamId": 88,
+      "team": "Espanyol",
+      "played": 13,
+      "won": 4,
+      "drawn": 3,
+      "lost": 6,
+      "goalsFor": 14,
+      "goalsAgainst": 14,
+      "goalDiff": 0,
+      "points": 15
+    },
+    {
+      "rank": 11,
       "teamId": 87,
       "team": "Racing Santander",
       "played": 12,
@@ -137,7 +150,7 @@
       "points": 14
     },
     {
-      "rank": 11,
+      "rank": 12,
       "teamId": 85,
       "team": "Celta Vigo",
       "played": 12,
@@ -150,7 +163,7 @@
       "points": 13
     },
     {
-      "rank": 12,
+      "rank": 13,
       "teamId": 96,
       "team": "Alavés",
       "played": 12,
@@ -161,19 +174,6 @@
       "goalsAgainst": 17,
       "goalDiff": -2,
       "points": 13
-    },
-    {
-      "rank": 13,
-      "teamId": 88,
-      "team": "Espanyol",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
-      "lost": 6,
-      "goalsFor": 13,
-      "goalsAgainst": 14,
-      "goalDiff": -1,
-      "points": 12
     },
     {
       "rank": 14,

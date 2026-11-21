@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-19T04:10:33.305Z",
+  "updateTime": "2026-11-21T03:55:42.246Z",
   "league": "ger.1",
   "season": "2026",
   "count": 18,
@@ -78,21 +78,21 @@
       "logo": "logos/132.png",
       "logoDark": "logos/132-dark.png",
       "venue": {
-        "name": "Kai Tak Sports Park",
-        "city": "Mongkok, Kowloon",
-        "country": "Hong Kong"
+        "name": "Allianz Arena",
+        "city": "München",
+        "country": "Germany"
       },
       "isActive": true,
       "record": {
         "wins": 6,
-        "draws": 3,
+        "draws": 4,
         "losses": 0,
-        "played": 9,
-        "points": 21,
+        "played": 10,
+        "points": 22,
         "goalDiff": 20,
-        "goalsFor": 29,
-        "goalsAgainst": 9,
-        "summary": "6-3-0"
+        "goalsFor": 30,
+        "goalsAgainst": 10,
+        "summary": "6-4-0"
       }
     },
     {
@@ -235,14 +235,14 @@
       "isActive": true,
       "record": {
         "wins": 2,
-        "draws": 3,
+        "draws": 4,
         "losses": 4,
-        "played": 9,
-        "points": 9,
+        "played": 10,
+        "points": 10,
         "goalDiff": -4,
-        "goalsFor": 10,
-        "goalsAgainst": 14,
-        "summary": "2-3-4"
+        "goalsFor": 11,
+        "goalsAgainst": 15,
+        "summary": "2-4-4"
       }
     },
     {
@@ -527,7 +527,11 @@
       "alternateColor": "#ffffff",
       "logo": "logos/137.png",
       "logoDark": "logos/137-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Weserstadion",
+        "city": "Bremen",
+        "country": "Germany"
+      },
       "isActive": true,
       "record": {
         "wins": 4,

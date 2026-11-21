@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-11-19T04:32:13.133Z",
+  "updateTime": "2026-11-21T04:17:32.136Z",
   "league": "fra.1",
   "season": "2026",
-  "matchesCounted": 90,
+  "matchesCounted": 91,
   "count": 18,
   "standings": [
     {
@@ -164,6 +164,19 @@
     },
     {
       "rank": 13,
+      "teamId": 170,
+      "team": "Troyes",
+      "played": 11,
+      "won": 3,
+      "drawn": 2,
+      "lost": 6,
+      "goalsFor": 10,
+      "goalsAgainst": 18,
+      "goalDiff": -8,
+      "points": 11
+    },
+    {
+      "rank": 14,
       "teamId": 180,
       "team": "Strasbourg",
       "played": 10,
@@ -176,7 +189,7 @@
       "points": 10
     },
     {
-      "rank": 14,
+      "rank": 15,
       "teamId": 172,
       "team": "AJ Auxerre",
       "played": 10,
@@ -189,7 +202,7 @@
       "points": 10
     },
     {
-      "rank": 15,
+      "rank": 16,
       "teamId": 2697,
       "team": "Le Mans",
       "played": 10,
@@ -202,7 +215,7 @@
       "points": 8
     },
     {
-      "rank": 16,
+      "rank": 17,
       "teamId": 7868,
       "team": "Angers",
       "played": 10,
@@ -215,29 +228,16 @@
       "points": 8
     },
     {
-      "rank": 17,
-      "teamId": 170,
-      "team": "Troyes",
-      "played": 10,
-      "won": 2,
-      "drawn": 2,
-      "lost": 6,
-      "goalsFor": 7,
-      "goalsAgainst": 17,
-      "goalDiff": -10,
-      "points": 8
-    },
-    {
       "rank": 18,
       "teamId": 3236,
       "team": "Le Havre AC",
-      "played": 10,
+      "played": 11,
       "won": 0,
       "drawn": 2,
-      "lost": 8,
-      "goalsFor": 9,
-      "goalsAgainst": 22,
-      "goalDiff": -13,
+      "lost": 9,
+      "goalsFor": 10,
+      "goalsAgainst": 25,
+      "goalDiff": -15,
       "points": 2
     }
   ]

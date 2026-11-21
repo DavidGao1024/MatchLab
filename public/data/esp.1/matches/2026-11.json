@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-11-19T04:32:00.288Z",
+  "updateTime": "2026-11-21T04:17:20.654Z",
   "league": "esp.1",
   "month": "2026-11",
   "count": 35,
@@ -399,9 +399,10 @@
       "eventId": "401882805",
       "date": "2026-11-20T20:00Z",
       "name": "Espanyol at Athletic Club",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "San Mamés",
       "home": {
         "id": 93,
@@ -416,8 +417,8 @@
         "name": "Espanyol",
         "abbreviation": "ESP",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-        "score": 0,
-        "winner": null
+        "score": 1,
+        "winner": true
       }
     },
     {

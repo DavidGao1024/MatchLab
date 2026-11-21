@@ -1,23 +1,23 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-11-19T04:32:09.498Z",
+  "updateTime": "2026-11-21T04:17:29.086Z",
   "league": "ger.1",
   "season": "2026",
-  "matchesCounted": 81,
+  "matchesCounted": 82,
   "count": 18,
   "standings": [
     {
       "rank": 1,
       "teamId": 132,
       "team": "Bayern Munich",
-      "played": 9,
+      "played": 10,
       "won": 6,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 0,
-      "goalsFor": 29,
-      "goalsAgainst": 9,
+      "goalsFor": 30,
+      "goalsAgainst": 10,
       "goalDiff": 20,
-      "points": 21
+      "points": 22
     },
     {
       "rank": 2,
@@ -177,6 +177,19 @@
     },
     {
       "rank": 14,
+      "teamId": 122,
+      "team": "FC Cologne",
+      "played": 10,
+      "won": 2,
+      "drawn": 4,
+      "lost": 4,
+      "goalsFor": 11,
+      "goalsAgainst": 15,
+      "goalDiff": -4,
+      "points": 10
+    },
+    {
+      "rank": 15,
       "teamId": 3841,
       "team": "FC Augsburg",
       "played": 9,
@@ -186,19 +199,6 @@
       "goalsFor": 20,
       "goalsAgainst": 20,
       "goalDiff": 0,
-      "points": 9
-    },
-    {
-      "rank": 15,
-      "teamId": 122,
-      "team": "FC Cologne",
-      "played": 9,
-      "won": 2,
-      "drawn": 3,
-      "lost": 4,
-      "goalsFor": 10,
-      "goalsAgainst": 14,
-      "goalDiff": -4,
       "points": 9
     },
     {

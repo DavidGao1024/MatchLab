@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-19T04:23:09.135Z",
+  "updateTime": "2026-11-21T04:08:24.433Z",
   "league": "uefa.champions",
   "season": "2026",
   "count": 36,
@@ -140,7 +140,7 @@
       "logo": "logos/1068.png",
       "logoDark": "logos/1068-dark.png",
       "venue": {
-        "name": "Cerro del Espino",
+        "name": "Riyadh Air Metropolitano",
         "city": "Madrid",
         "country": "Spain"
       },
@@ -201,9 +201,9 @@
       "logo": "logos/132.png",
       "logoDark": "logos/132-dark.png",
       "venue": {
-        "name": "Kai Tak Sports Park",
-        "city": "Mongkok, Kowloon",
-        "country": "Hong Kong"
+        "name": "Allianz Arena",
+        "city": "München",
+        "country": "Germany"
       },
       "isActive": true,
       "record": {
@@ -680,8 +680,8 @@
       "logo": "logos/114.png",
       "logoDark": "logos/114-dark.png",
       "venue": {
-        "name": "Stadio Teofilo Patini",
-        "city": "Castel di Sangro",
+        "name": "Stadio Diego Armando Maradona",
+        "city": "Napoli",
         "country": "Italy"
       },
       "isActive": true,
@@ -829,7 +829,11 @@
       "alternateColor": "#FEBE10",
       "logo": "logos/86.png",
       "logoDark": "logos/86-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Santiago Bernabéu",
+        "city": "Madrid",
+        "country": "Spain"
+      },
       "isActive": true,
       "record": {
         "wins": 4,
