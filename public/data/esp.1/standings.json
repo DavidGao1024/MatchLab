@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-11-21T04:17:22.532Z",
+  "updateTime": "2026-11-22T03:26:43.686Z",
   "league": "esp.1",
   "season": "2026",
-  "matchesCounted": 120,
+  "matchesCounted": 124,
   "count": 20,
   "standings": [
     {
@@ -23,14 +23,14 @@
       "rank": 2,
       "teamId": 86,
       "team": "Real Madrid",
-      "played": 12,
-      "won": 10,
+      "played": 13,
+      "won": 11,
       "drawn": 0,
       "lost": 2,
-      "goalsFor": 31,
-      "goalsAgainst": 10,
-      "goalDiff": 21,
-      "points": 30
+      "goalsFor": 33,
+      "goalsAgainst": 11,
+      "goalDiff": 22,
+      "points": 33
     },
     {
       "rank": 3,
@@ -49,14 +49,14 @@
       "rank": 4,
       "teamId": 244,
       "team": "Real Betis",
-      "played": 12,
+      "played": 13,
       "won": 8,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 2,
-      "goalsFor": 20,
-      "goalsAgainst": 15,
+      "goalsFor": 21,
+      "goalsAgainst": 16,
       "goalDiff": 5,
-      "points": 26
+      "points": 27
     },
     {
       "rank": 5,
@@ -75,14 +75,14 @@
       "rank": 6,
       "teamId": 243,
       "team": "Sevilla",
-      "played": 12,
+      "played": 13,
       "won": 5,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 4,
-      "goalsFor": 17,
-      "goalsAgainst": 19,
+      "goalsFor": 18,
+      "goalsAgainst": 20,
       "goalDiff": -2,
-      "points": 18
+      "points": 19
     },
     {
       "rank": 7,
@@ -99,6 +99,19 @@
     },
     {
       "rank": 8,
+      "teamId": 96,
+      "team": "Alavés",
+      "played": 13,
+      "won": 4,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 18,
+      "goalsAgainst": 18,
+      "goalDiff": 0,
+      "points": 16
+    },
+    {
+      "rank": 9,
       "teamId": 102,
       "team": "Villarreal",
       "played": 12,
@@ -108,19 +121,6 @@
       "goalsFor": 17,
       "goalsAgainst": 15,
       "goalDiff": 2,
-      "points": 15
-    },
-    {
-      "rank": 9,
-      "teamId": 90,
-      "team": "Deportivo",
-      "played": 12,
-      "won": 3,
-      "drawn": 6,
-      "lost": 3,
-      "goalsFor": 15,
-      "goalsAgainst": 14,
-      "goalDiff": 1,
       "points": 15
     },
     {
@@ -138,6 +138,19 @@
     },
     {
       "rank": 11,
+      "teamId": 90,
+      "team": "Deportivo",
+      "played": 13,
+      "won": 3,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 16,
+      "goalsAgainst": 17,
+      "goalDiff": -1,
+      "points": 15
+    },
+    {
+      "rank": 12,
       "teamId": 87,
       "team": "Racing Santander",
       "played": 12,
@@ -150,42 +163,29 @@
       "points": 14
     },
     {
-      "rank": 12,
+      "rank": 13,
       "teamId": 85,
       "team": "Celta Vigo",
-      "played": 12,
+      "played": 13,
       "won": 2,
       "drawn": 7,
-      "lost": 3,
-      "goalsFor": 10,
-      "goalsAgainst": 10,
-      "goalDiff": 0,
-      "points": 13
-    },
-    {
-      "rank": 13,
-      "teamId": 96,
-      "team": "Alavés",
-      "played": 12,
-      "won": 3,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 15,
-      "goalsAgainst": 17,
-      "goalDiff": -2,
+      "lost": 4,
+      "goalsFor": 11,
+      "goalsAgainst": 12,
+      "goalDiff": -1,
       "points": 13
     },
     {
       "rank": 14,
       "teamId": 101,
       "team": "Rayo Vallecano",
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 3,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 15,
-      "goalsAgainst": 21,
-      "goalDiff": -6,
+      "goalsAgainst": 22,
+      "goalDiff": -7,
       "points": 12
     },
     {
@@ -216,6 +216,19 @@
     },
     {
       "rank": 17,
+      "teamId": 94,
+      "team": "Valencia",
+      "played": 13,
+      "won": 3,
+      "drawn": 3,
+      "lost": 7,
+      "goalsFor": 9,
+      "goalsAgainst": 20,
+      "goalDiff": -11,
+      "points": 12
+    },
+    {
+      "rank": 18,
       "teamId": 1538,
       "team": "Levante",
       "played": 12,
@@ -228,7 +241,7 @@
       "points": 11
     },
     {
-      "rank": 18,
+      "rank": 19,
       "teamId": 3751,
       "team": "Elche",
       "played": 12,
@@ -239,19 +252,6 @@
       "goalsAgainst": 20,
       "goalDiff": -6,
       "points": 10
-    },
-    {
-      "rank": 19,
-      "teamId": 94,
-      "team": "Valencia",
-      "played": 12,
-      "won": 2,
-      "drawn": 3,
-      "lost": 7,
-      "goalsFor": 8,
-      "goalsAgainst": 20,
-      "goalDiff": -12,
-      "points": 9
     },
     {
       "rank": 20,

@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-21T04:08:24.433Z",
+  "updateTime": "2026-11-22T03:16:54.059Z",
   "league": "uefa.champions",
   "season": "2026",
   "count": 36,
@@ -441,7 +441,7 @@
       "logo": "logos/432.png",
       "logoDark": "logos/432-dark.png",
       "venue": {
-        "name": "RAMS Park",
+        "name": "Basaksehir Fatih Terim Stadium",
         "city": "Istanbul",
         "country": "Türkiye"
       },
@@ -470,7 +470,11 @@
       "alternateColor": "#000000",
       "logo": "logos/110.png",
       "logoDark": "logos/110-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "San Siro",
+        "city": "Milano",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 2,
