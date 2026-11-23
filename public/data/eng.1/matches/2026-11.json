@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-11-22T03:26:37.916Z",
+  "updateTime": "2026-11-23T04:06:49.408Z",
   "league": "eng.1",
   "month": "2026-11",
   "count": 32,
@@ -503,17 +503,18 @@
       "eventId": "401879234",
       "date": "2026-11-22T14:00Z",
       "name": "Brighton & Hove Albion at Hull City",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+6'",
+      "period": 2,
       "venue": "The MKM Stadium",
       "home": {
         "id": 306,
         "name": "Hull City",
         "abbreviation": "HUL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "score": 0,
-        "winner": null
+        "score": 2,
+        "winner": true
       },
       "away": {
         "id": 331,
@@ -528,17 +529,18 @@
       "eventId": "401878755",
       "date": "2026-11-22T16:30Z",
       "name": "Manchester United at Liverpool",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+3'",
+      "period": 2,
       "venue": "Anfield",
       "home": {
         "id": 364,
         "name": "Liverpool",
         "abbreviation": "LIV",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "score": 0,
-        "winner": null
+        "score": 4,
+        "winner": true
       },
       "away": {
         "id": 360,

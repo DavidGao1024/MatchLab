@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-22T02:56:56.071Z",
+  "updateTime": "2026-11-23T03:35:24.318Z",
   "league": "esp.1",
   "season": "2026",
-  "count": 641,
+  "count": 643,
   "players": [
     {
       "id": 231050,
@@ -25,7 +25,7 @@
       "position": "F",
       "age": 27,
       "goals": 13,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 10,
@@ -123,6 +123,19 @@
       "team": "Elche"
     },
     {
+      "id": 207236,
+      "name": "Lucas Boyé",
+      "teamId": 96,
+      "position": "F",
+      "age": 30,
+      "goals": 6,
+      "assists": 1,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 15,
+      "team": "Alavés"
+    },
+    {
       "id": 373542,
       "name": "Adrián Niño",
       "teamId": 99,
@@ -149,17 +162,17 @@
       "team": "Atlético Madrid"
     },
     {
-      "id": 207236,
-      "name": "Lucas Boyé",
-      "teamId": 96,
-      "position": "F",
-      "age": 30,
+      "id": 291281,
+      "name": "Jude Bellingham",
+      "teamId": 86,
+      "position": "M",
+      "age": 23,
       "goals": 5,
-      "assists": 0,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 15,
-      "team": "Alavés"
+      "assists": 3,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 5,
+      "team": "Real Madrid"
     },
     {
       "id": 122260,
@@ -225,19 +238,6 @@
       "flag": "flags/ar.png",
       "jersey": 20,
       "team": "Atlético Madrid"
-    },
-    {
-      "id": 291281,
-      "name": "Jude Bellingham",
-      "teamId": 86,
-      "position": "M",
-      "age": 23,
-      "goals": 4,
-      "assists": 3,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 5,
-      "team": "Real Madrid"
     },
     {
       "id": 306263,
@@ -318,6 +318,19 @@
       "team": "Real Madrid"
     },
     {
+      "id": 380286,
+      "name": "Carlos Espí",
+      "teamId": 86,
+      "position": "F",
+      "age": 21,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 19,
+      "team": "Real Madrid"
+    },
+    {
       "id": 217289,
       "name": "Gabriel Jesus",
       "teamId": 83,
@@ -363,7 +376,7 @@
       "position": "F",
       "age": 26,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 16,
@@ -420,6 +433,19 @@
       "flag": "flags/uy.png",
       "jersey": 10,
       "team": "Getafe"
+    },
+    {
+      "id": 138448,
+      "name": "Pablo Durán",
+      "teamId": 85,
+      "position": "F",
+      "age": 25,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 11,
+      "team": "Celta Vigo"
     },
     {
       "id": 255889,
@@ -552,19 +578,6 @@
       "team": "Málaga"
     },
     {
-      "id": 380286,
-      "name": "Carlos Espí",
-      "teamId": 86,
-      "position": "F",
-      "age": 21,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 19,
-      "team": "Real Madrid"
-    },
-    {
       "id": 336809,
       "name": "Cucho Hernández",
       "teamId": 244,
@@ -589,6 +602,19 @@
       "flag": "flags/tr.png",
       "jersey": 19,
       "team": "Getafe"
+    },
+    {
+      "id": 334163,
+      "name": "Enrique Salas",
+      "teamId": 243,
+      "position": "D",
+      "age": 24,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 4,
+      "team": "Sevilla"
     },
     {
       "id": 288900,
@@ -662,7 +688,7 @@
       "position": "M",
       "age": 34,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 22,
@@ -771,19 +797,6 @@
       "flag": "flags/ci.png",
       "jersey": 19,
       "team": "Villarreal"
-    },
-    {
-      "id": 138448,
-      "name": "Pablo Durán",
-      "teamId": 85,
-      "position": "F",
-      "age": 25,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 11,
-      "team": "Celta Vigo"
     },
     {
       "id": 276996,
@@ -942,6 +955,19 @@
       "team": "Racing Santander"
     },
     {
+      "id": 374621,
+      "name": "Ángel Pérez",
+      "teamId": 96,
+      "position": "D",
+      "age": 24,
+      "goals": 1,
+      "assists": 4,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 7,
+      "team": "Alavés"
+    },
+    {
       "id": 169438,
       "name": "Antonio Rüdiger",
       "teamId": 86,
@@ -953,6 +979,19 @@
       "flag": "flags/de.png",
       "jersey": 22,
       "team": "Real Madrid"
+    },
+    {
+      "id": 281558,
+      "name": "Antony",
+      "teamId": 244,
+      "position": "F",
+      "age": 26,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 7,
+      "team": "Real Betis"
     },
     {
       "id": 307487,
@@ -1111,6 +1150,19 @@
       "team": "Málaga"
     },
     {
+      "id": 300927,
+      "name": "Copete",
+      "teamId": 94,
+      "position": "D",
+      "age": 27,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 3,
+      "team": "Valencia"
+    },
+    {
       "id": 96970,
       "name": "Cristian Romero",
       "teamId": 1068,
@@ -1176,6 +1228,19 @@
       "team": "Valencia"
     },
     {
+      "id": 163068,
+      "name": "Denis Suárez",
+      "teamId": 96,
+      "position": "M",
+      "age": 32,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 4,
+      "team": "Alavés"
+    },
+    {
       "id": 331742,
       "name": "Diego Villares",
       "teamId": 90,
@@ -1213,19 +1278,6 @@
       "flag": "flags/es.png",
       "jersey": 11,
       "team": "Osasuna"
-    },
-    {
-      "id": 334163,
-      "name": "Enrique Salas",
-      "teamId": 243,
-      "position": "D",
-      "age": 24,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 4,
-      "team": "Sevilla"
     },
     {
       "id": 334794,
@@ -2957,19 +3009,6 @@
       "team": "Real Betis"
     },
     {
-      "id": 374621,
-      "name": "Ángel Pérez",
-      "teamId": 96,
-      "position": "D",
-      "age": 24,
-      "goals": 0,
-      "assists": 3,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 7,
-      "team": "Alavés"
-    },
-    {
       "id": 319783,
       "name": "Ángel Recio",
       "teamId": 99,
@@ -3002,7 +3041,7 @@
       "position": "M",
       "age": 26,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 8,
@@ -3020,19 +3059,6 @@
       "flag": "flags/es.png",
       "jersey": 1,
       "team": "Alavés"
-    },
-    {
-      "id": 281558,
-      "name": "Antony",
-      "teamId": 244,
-      "position": "F",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 7,
-      "team": "Real Betis"
     },
     {
       "id": 300333,
@@ -3412,19 +3438,6 @@
       "team": "Espanyol"
     },
     {
-      "id": 300927,
-      "name": "Copete",
-      "teamId": 94,
-      "position": "D",
-      "age": 27,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 3,
-      "team": "Valencia"
-    },
-    {
       "id": 304592,
       "name": "Couhaib Driouech",
       "teamId": 85,
@@ -3631,19 +3644,6 @@
       "flag": "flags/es.png",
       "jersey": 4,
       "team": "Real Madrid"
-    },
-    {
-      "id": 163068,
-      "name": "Denis Suárez",
-      "teamId": 96,
-      "position": "M",
-      "age": 32,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 4,
-      "team": "Alavés"
     },
     {
       "id": 213248,
@@ -4861,7 +4861,7 @@
       "position": "D",
       "age": 22,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Bolivia",
       "flag": "flags/bo.png",
       "jersey": 8,
@@ -5973,6 +5973,19 @@
       "team": "Levante"
     },
     {
+      "id": 5334099,
+      "name": "Marc Scuri Martí",
+      "teamId": 243,
+      "position": "F",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 46,
+      "team": "Sevilla"
+    },
+    {
       "id": 203112,
       "name": "Marcão",
       "teamId": 243,
@@ -6322,19 +6335,6 @@
       "flag": "flags/gn.png",
       "jersey": 4,
       "team": "Valencia"
-    },
-    {
-      "id": 213535,
-      "name": "Moussa Diarra",
-      "teamId": 99,
-      "position": "F",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Mali",
-      "flag": "flags/ml.png",
-      "jersey": 15,
-      "team": "Málaga"
     },
     {
       "id": 265996,
@@ -6702,7 +6702,7 @@
     },
     {
       "id": 361455,
-      "name": "Pedro Felipe",
+      "name": "Pedro Felipe ",
       "teamId": 87,
       "position": "D",
       "age": 22,
@@ -7377,6 +7377,19 @@
       "team": "Valencia"
     },
     {
+      "id": 5334100,
+      "name": "Tamiou Miguel Kpebane",
+      "teamId": 243,
+      "position": "D",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 45,
+      "team": "Sevilla"
+    },
+    {
       "id": 294039,
       "name": "Tani Oluwaseyi",
       "teamId": 102,
@@ -7591,7 +7604,7 @@
       "position": "F",
       "age": 22,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Sweden",
       "flag": "flags/se.png",
       "jersey": 19,
@@ -7830,6 +7843,19 @@
       "flag": "flags/es.png",
       "jersey": 32,
       "team": "Atlético Madrid"
+    },
+    {
+      "id": 5334164,
+      "name": "Bafode Gassama Gassama",
+      "teamId": 2922,
+      "position": "D",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 40,
+      "team": "Getafe"
     },
     {
       "id": 3115993,
@@ -8092,17 +8118,17 @@
       "team": "Levante"
     },
     {
-      "id": 5334099,
-      "name": "Marc Scuri Martí",
-      "teamId": 243,
-      "position": "F",
+      "id": 3139280,
+      "name": "Mady Macalou Soumano",
+      "teamId": 2922,
+      "position": "M",
       "age": null,
       "goals": null,
       "assists": null,
       "citizenship": null,
       "flag": null,
-      "jersey": 46,
-      "team": "Sevilla"
+      "jersey": 39,
+      "team": "Getafe"
     },
     {
       "id": 376424,
@@ -8114,7 +8140,7 @@
       "assists": null,
       "citizenship": "Spain",
       "flag": "flags/es.png",
-      "jersey": null,
+      "jersey": 40,
       "team": "Celta Vigo"
     },
     {
@@ -8142,6 +8168,19 @@
       "flag": null,
       "jersey": 37,
       "team": "Villarreal"
+    },
+    {
+      "id": 375796,
+      "name": "Óscar González",
+      "teamId": 99,
+      "position": "D",
+      "age": 22,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 26,
+      "team": "Málaga"
     },
     {
       "id": 174971,
@@ -8248,19 +8287,6 @@
       "team": "Villarreal"
     },
     {
-      "id": 5334100,
-      "name": "Tamiou Miguel Kpebane",
-      "teamId": 243,
-      "position": "D",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 45,
-      "team": "Sevilla"
-    },
-    {
       "id": 368331,
       "name": "Unai Egiluz",
       "teamId": 93,
@@ -8283,7 +8309,7 @@
       "assists": null,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
-      "jersey": null,
+      "jersey": 38,
       "team": "Celta Vigo"
     },
     {

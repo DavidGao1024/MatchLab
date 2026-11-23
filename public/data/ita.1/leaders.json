@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-12T03:45:19.598Z",
+  "updateTime": "2026-11-23T03:41:23.911Z",
   "league": "ita.1",
   "season": "2026",
   "categories": [
@@ -11,6 +11,15 @@
       "entries": [
         {
           "rank": 1,
+          "value": 12,
+          "displayValue": "Matches: 11, Goals: 12",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 2,
           "value": 9,
           "displayValue": "Matches: 10, Goals: 9",
           "athleteId": 384482,
@@ -19,22 +28,13 @@
           "teamName": "Monza"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 8,
           "displayValue": "Matches: 10, Goals: 8",
           "athleteId": 319265,
           "athleteName": "Antonio Raimondo",
           "teamId": 4057,
           "teamName": "Frosinone"
-        },
-        {
-          "rank": 3,
-          "value": 8,
-          "displayValue": "Matches: 10, Goals: 8",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
         },
         {
           "rank": 4,
@@ -48,6 +48,15 @@
         {
           "rank": 5,
           "value": 6,
+          "displayValue": "Matches: 11, Goals: 6",
+          "athleteId": 323113,
+          "athleteName": "Tijjani Noslin",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 6,
+          "value": 6,
           "displayValue": "Matches: 10, Goals: 6",
           "athleteId": 217331,
           "athleteName": "Marcus Thuram",
@@ -55,18 +64,9 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 6,
-          "value": 5,
-          "displayValue": "Matches: 11, Goals: 5",
-          "athleteId": 236038,
-          "athleteName": "Giacomo Calo",
-          "teamId": 4057,
-          "teamName": "Frosinone"
-        },
-        {
           "rank": 7,
           "value": 5,
-          "displayValue": "Matches: 11, Goals: 5",
+          "displayValue": "Matches: 12, Goals: 5",
           "athleteId": 262071,
           "athleteName": "Tasos Douvikas",
           "teamId": 2572,
@@ -75,14 +75,41 @@
         {
           "rank": 8,
           "value": 5,
-          "displayValue": "Matches: 11, Goals: 5",
+          "displayValue": "Matches: 12, Goals: 5",
+          "athleteId": 250850,
+          "athleteName": "Davide Frattesi",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 9,
+          "value": 5,
+          "displayValue": "Matches: 12, Goals: 5",
           "athleteId": 290545,
           "athleteName": "Daniel Maldini",
           "teamId": 2925,
           "teamName": "Cagliari"
         },
         {
-          "rank": 9,
+          "rank": 10,
+          "value": 5,
+          "displayValue": "Matches: 11, Goals: 5",
+          "athleteId": 236038,
+          "athleteName": "Giacomo Calo",
+          "teamId": 4057,
+          "teamName": "Frosinone"
+        },
+        {
+          "rank": 11,
+          "value": 5,
+          "displayValue": "Matches: 10, Goals: 5",
+          "athleteId": 387204,
+          "athleteName": "Rodrigo Mora",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 12,
           "value": 5,
           "displayValue": "Matches: 9, Goals: 5",
           "athleteId": 176203,
@@ -91,7 +118,7 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 10,
+          "rank": 13,
           "value": 5,
           "displayValue": "Matches: 9, Goals: 5",
           "athleteId": 359754,
@@ -100,36 +127,9 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 11,
-          "value": 4,
-          "displayValue": "Matches: 11, Goals: 4",
-          "athleteId": 376473,
-          "athleteName": "Franco Mastantuono",
-          "teamId": 109,
-          "teamName": "Fiorentina"
-        },
-        {
-          "rank": 12,
-          "value": 4,
-          "displayValue": "Matches: 11, Goals: 4",
-          "athleteId": 250850,
-          "athleteName": "Davide Frattesi",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 13,
-          "value": 4,
-          "displayValue": "Matches: 11, Goals: 4",
-          "athleteId": 312757,
-          "athleteName": "Mateo Pellegrino",
-          "teamId": 109,
-          "teamName": "Fiorentina"
-        },
-        {
           "rank": 14,
           "value": 4,
-          "displayValue": "Matches: 11, Goals: 4",
+          "displayValue": "Matches: 12, Goals: 4",
           "athleteId": 291550,
           "athleteName": "Gustav Isaksen",
           "teamId": 112,
@@ -138,7 +138,7 @@
         {
           "rank": 15,
           "value": 4,
-          "displayValue": "Matches: 11, Goals: 4",
+          "displayValue": "Matches: 12, Goals: 4",
           "athleteId": 134947,
           "athleteName": "Kevin De Bruyne",
           "teamId": 114,
@@ -147,6 +147,24 @@
         {
           "rank": 16,
           "value": 4,
+          "displayValue": "Matches: 11, Goals: 4",
+          "athleteId": 376473,
+          "athleteName": "Franco Mastantuono",
+          "teamId": 109,
+          "teamName": "Fiorentina"
+        },
+        {
+          "rank": 17,
+          "value": 4,
+          "displayValue": "Matches: 11, Goals: 4",
+          "athleteId": 312757,
+          "athleteName": "Mateo Pellegrino",
+          "teamId": 109,
+          "teamName": "Fiorentina"
+        },
+        {
+          "rank": 18,
+          "value": 4,
           "displayValue": "Matches: 10, Goals: 4",
           "athleteId": 275444,
           "athleteName": "Milutin Osmajic",
@@ -154,31 +172,13 @@
           "teamName": "Genoa"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "value": 4,
           "displayValue": "Matches: 10, Goals: 4",
-          "athleteId": 323113,
-          "athleteName": "Tijjani Noslin",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 18,
-          "value": 4,
-          "displayValue": "Matches: 9, Goals: 4",
           "athleteId": 213725,
           "athleteName": "Ché Adams",
           "teamId": 239,
           "teamName": "Torino"
-        },
-        {
-          "rank": 19,
-          "value": 4,
-          "displayValue": "Matches: 9, Goals: 4",
-          "athleteId": 387204,
-          "athleteName": "Rodrigo Mora",
-          "teamId": 104,
-          "teamName": "AS Roma"
         },
         {
           "rank": 20,
@@ -210,29 +210,29 @@
         {
           "rank": 23,
           "value": 3,
-          "displayValue": "Matches: 11, Goals: 3",
-          "athleteId": 258307,
-          "athleteName": "Bremer",
-          "teamId": 111,
-          "teamName": "Juventus"
+          "displayValue": "Matches: 12, Goals: 3",
+          "athleteId": 380318,
+          "athleteName": "Jacobo Ramón",
+          "teamId": 2572,
+          "teamName": "Como"
         },
         {
           "rank": 24,
           "value": 3,
-          "displayValue": "Matches: 11, Goals: 3",
-          "athleteId": 270817,
-          "athleteName": "Jurgen Ekkelenkamp",
-          "teamId": 118,
-          "teamName": "Udinese"
+          "displayValue": "Matches: 12, Goals: 3",
+          "athleteId": 323974,
+          "athleteName": "Matìas Soulè",
+          "teamId": 104,
+          "teamName": "AS Roma"
         },
         {
           "rank": 25,
           "value": 3,
-          "displayValue": "Matches: 11, Goals: 3",
-          "athleteId": 360714,
-          "athleteName": "Giorgi Kvernadze",
-          "teamId": 4057,
-          "teamName": "Frosinone"
+          "displayValue": "Matches: 12, Goals: 3",
+          "athleteId": 413818,
+          "athleteName": "Simone Lontani",
+          "teamId": 115,
+          "teamName": "Parma"
         }
       ]
     },
@@ -244,6 +244,15 @@
         {
           "rank": 1,
           "value": 5,
+          "displayValue": "Matches: 11, Assists: 5",
+          "athleteId": 332354,
+          "athleteName": "Wesley",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 2,
+          "value": 5,
           "displayValue": "Matches: 10, Assists: 5",
           "athleteId": 204669,
           "athleteName": "Mattia Zaccagni",
@@ -251,7 +260,7 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 5,
           "displayValue": "Matches: 10, Assists: 5",
           "athleteId": 261616,
@@ -260,7 +269,16 @@
           "teamName": "Bologna"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 4,
+          "displayValue": "Matches: 11, Assists: 4",
+          "athleteId": 297084,
+          "athleteName": "Yan Couto",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 5,
           "value": 4,
           "displayValue": "Matches: 11, Assists: 4",
           "athleteId": 360714,
@@ -269,7 +287,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "value": 4,
           "displayValue": "Matches: 11, Assists: 4",
           "athleteId": 238296,
@@ -278,7 +296,16 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 5,
+          "rank": 7,
+          "value": 4,
+          "displayValue": "Matches: 11, Assists: 4",
+          "athleteId": 323113,
+          "athleteName": "Tijjani Noslin",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 8,
           "value": 4,
           "displayValue": "Matches: 10, Assists: 4",
           "athleteId": 319167,
@@ -287,16 +314,7 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 6,
-          "value": 4,
-          "displayValue": "Matches: 10, Assists: 4",
-          "athleteId": 323113,
-          "athleteName": "Tijjani Noslin",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 7,
+          "rank": 9,
           "value": 4,
           "displayValue": "Matches: 9, Assists: 4",
           "athleteId": 356536,
@@ -305,7 +323,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 4,
           "displayValue": "Matches: 9, Assists: 4",
           "athleteId": 176203,
@@ -314,36 +332,18 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 9,
+          "rank": 11,
           "value": 4,
-          "displayValue": "Matches: 6, Assists: 4",
+          "displayValue": "Matches: 7, Assists: 4",
           "athleteId": 164839,
           "athleteName": "Paulo Dybala",
           "teamId": 104,
           "teamName": "AS Roma"
         },
         {
-          "rank": 10,
-          "value": 3,
-          "displayValue": "Matches: 11, Assists: 3",
-          "athleteId": 296319,
-          "athleteName": "Charles De Ketelaere",
-          "teamId": 105,
-          "teamName": "Atalanta"
-        },
-        {
-          "rank": 11,
-          "value": 3,
-          "displayValue": "Matches: 11, Assists: 3",
-          "athleteId": 287790,
-          "athleteName": "Nicolò Cambiaghi",
-          "teamId": 107,
-          "teamName": "Bologna"
-        },
-        {
           "rank": 12,
           "value": 3,
-          "displayValue": "Matches: 11, Assists: 3",
+          "displayValue": "Matches: 12, Assists: 3",
           "athleteId": 323974,
           "athleteName": "Matìas Soulè",
           "teamId": 104,
@@ -352,6 +352,42 @@
         {
           "rank": 13,
           "value": 3,
+          "displayValue": "Matches: 12, Assists: 3",
+          "athleteId": 188306,
+          "athleteName": "Matteo Politano",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 14,
+          "value": 3,
+          "displayValue": "Matches: 11, Assists: 3",
+          "athleteId": 337970,
+          "athleteName": "Nico Paz",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 15,
+          "value": 3,
+          "displayValue": "Matches: 11, Assists: 3",
+          "athleteId": 296319,
+          "athleteName": "Charles De Ketelaere",
+          "teamId": 105,
+          "teamName": "Atalanta"
+        },
+        {
+          "rank": 16,
+          "value": 3,
+          "displayValue": "Matches: 11, Assists: 3",
+          "athleteId": 287790,
+          "athleteName": "Nicolò Cambiaghi",
+          "teamId": 107,
+          "teamName": "Bologna"
+        },
+        {
+          "rank": 17,
+          "value": 3,
           "displayValue": "Matches: 11, Assists: 3",
           "athleteId": 288901,
           "athleteName": "Nuno Tavares",
@@ -359,43 +395,16 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 14,
-          "value": 3,
-          "displayValue": "Matches: 11, Assists: 3",
-          "athleteId": 188306,
-          "athleteName": "Matteo Politano",
-          "teamId": 114,
-          "teamName": "Napoli"
-        },
-        {
-          "rank": 15,
+          "rank": 18,
           "value": 3,
           "displayValue": "Matches: 10, Assists: 3",
-          "athleteId": 337970,
-          "athleteName": "Nico Paz",
-          "teamId": 2572,
-          "teamName": "Como"
-        },
-        {
-          "rank": 16,
-          "value": 3,
-          "displayValue": "Matches: 10, Assists: 3",
-          "athleteId": 332354,
-          "athleteName": "Wesley",
-          "teamId": 104,
-          "teamName": "AS Roma"
-        },
-        {
-          "rank": 17,
-          "value": 3,
-          "displayValue": "Matches: 9, Assists: 3",
           "athleteId": 364590,
           "athleteName": "Rafik Belghali",
           "teamId": 239,
           "teamName": "Torino"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "value": 3,
           "displayValue": "Matches: 9, Assists: 3",
           "athleteId": 288488,
@@ -404,7 +413,7 @@
           "teamName": "Atalanta"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "value": 3,
           "displayValue": "Matches: 7, Assists: 3",
           "athleteId": 340678,
@@ -413,58 +422,49 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
+          "displayValue": "Matches: 12, Assists: 2",
           "athleteId": 344844,
           "athleteName": "Danilo Veiga",
           "teamId": 113,
           "teamName": "Lecce"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
+          "displayValue": "Matches: 12, Assists: 2",
           "athleteId": 272745,
           "athleteName": "Michel Adopo",
           "teamId": 2925,
           "teamName": "Cagliari"
         },
         {
-          "rank": 22,
-          "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
-          "athleteId": 288896,
-          "athleteName": "Gonçalo Ramos",
-          "teamId": 103,
-          "teamName": "AC Milan"
-        },
-        {
           "rank": 23,
           "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
-          "athleteId": 346916,
-          "athleteName": "Antoine Hainaut",
-          "teamId": 17530,
-          "teamName": "Venezia"
+          "displayValue": "Matches: 12, Assists: 2",
+          "athleteId": 282228,
+          "athleteName": "Kenneth Taylor",
+          "teamId": 112,
+          "teamName": "Lazio"
         },
         {
           "rank": 24,
           "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
-          "athleteId": 252971,
-          "athleteName": "Randal Kolo Muani",
-          "teamId": 111,
-          "teamName": "Juventus"
+          "displayValue": "Matches: 12, Assists: 2",
+          "athleteId": 418819,
+          "athleteName": "Paul Mendy",
+          "teamId": 2925,
+          "teamName": "Cagliari"
         },
         {
           "rank": 25,
           "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
-          "athleteId": 360061,
-          "athleteName": "Cher Ndour",
-          "teamId": 109,
-          "teamName": "Fiorentina"
+          "displayValue": "Matches: 12, Assists: 2",
+          "athleteId": 291550,
+          "athleteName": "Gustav Isaksen",
+          "teamId": 112,
+          "teamName": "Lazio"
         }
       ]
     },
@@ -475,6 +475,15 @@
       "entries": [
         {
           "rank": 1,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 2,
           "value": 9,
           "displayValue": "9",
           "athleteId": 384482,
@@ -483,22 +492,13 @@
           "teamName": "Monza"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 8,
           "displayValue": "8",
           "athleteId": 319265,
           "athleteName": "Antonio Raimondo",
           "teamId": 4057,
           "teamName": "Frosinone"
-        },
-        {
-          "rank": 3,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
         },
         {
           "rank": 4,
@@ -513,19 +513,19 @@
           "rank": 5,
           "value": 6,
           "displayValue": "6",
+          "athleteId": 323113,
+          "athleteName": "Tijjani Noslin",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 6,
+          "value": 6,
+          "displayValue": "6",
           "athleteId": 217331,
           "athleteName": "Marcus Thuram",
           "teamId": 110,
           "teamName": "Internazionale"
-        },
-        {
-          "rank": 6,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 236038,
-          "athleteName": "Giacomo Calo",
-          "teamId": 4057,
-          "teamName": "Frosinone"
         },
         {
           "rank": 7,
@@ -540,13 +540,40 @@
           "rank": 8,
           "value": 5,
           "displayValue": "5",
+          "athleteId": 250850,
+          "athleteName": "Davide Frattesi",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 9,
+          "value": 5,
+          "displayValue": "5",
           "athleteId": 290545,
           "athleteName": "Daniel Maldini",
           "teamId": 2925,
           "teamName": "Cagliari"
         },
         {
-          "rank": 9,
+          "rank": 10,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 236038,
+          "athleteName": "Giacomo Calo",
+          "teamId": 4057,
+          "teamName": "Frosinone"
+        },
+        {
+          "rank": 11,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 387204,
+          "athleteName": "Rodrigo Mora",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 12,
           "value": 5,
           "displayValue": "5",
           "athleteId": 176203,
@@ -555,40 +582,13 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 10,
+          "rank": 13,
           "value": 5,
           "displayValue": "5",
           "athleteId": 359754,
           "athleteName": "Alphadjo Cissè",
           "teamId": 103,
           "teamName": "AC Milan"
-        },
-        {
-          "rank": 11,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 376473,
-          "athleteName": "Franco Mastantuono",
-          "teamId": 109,
-          "teamName": "Fiorentina"
-        },
-        {
-          "rank": 12,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 250850,
-          "athleteName": "Davide Frattesi",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 13,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 312757,
-          "athleteName": "Mateo Pellegrino",
-          "teamId": 109,
-          "teamName": "Fiorentina"
         },
         {
           "rank": 14,
@@ -612,37 +612,37 @@
           "rank": 16,
           "value": 4,
           "displayValue": "4",
+          "athleteId": 376473,
+          "athleteName": "Franco Mastantuono",
+          "teamId": 109,
+          "teamName": "Fiorentina"
+        },
+        {
+          "rank": 17,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 312757,
+          "athleteName": "Mateo Pellegrino",
+          "teamId": 109,
+          "teamName": "Fiorentina"
+        },
+        {
+          "rank": 18,
+          "value": 4,
+          "displayValue": "4",
           "athleteId": 275444,
           "athleteName": "Milutin Osmajic",
           "teamId": 3263,
           "teamName": "Genoa"
         },
         {
-          "rank": 17,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 323113,
-          "athleteName": "Tijjani Noslin",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 18,
+          "rank": 19,
           "value": 4,
           "displayValue": "4",
           "athleteId": 213725,
           "athleteName": "Ché Adams",
           "teamId": 239,
           "teamName": "Torino"
-        },
-        {
-          "rank": 19,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 387204,
-          "athleteName": "Rodrigo Mora",
-          "teamId": 104,
-          "teamName": "AS Roma"
         },
         {
           "rank": 20,
@@ -675,28 +675,28 @@
           "rank": 23,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 258307,
-          "athleteName": "Bremer",
-          "teamId": 111,
-          "teamName": "Juventus"
+          "athleteId": 380318,
+          "athleteName": "Jacobo Ramón",
+          "teamId": 2572,
+          "teamName": "Como"
         },
         {
           "rank": 24,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 270817,
-          "athleteName": "Jurgen Ekkelenkamp",
-          "teamId": 118,
-          "teamName": "Udinese"
+          "athleteId": 323974,
+          "athleteName": "Matìas Soulè",
+          "teamId": 104,
+          "teamName": "AS Roma"
         },
         {
           "rank": 25,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 360714,
-          "athleteName": "Giorgi Kvernadze",
-          "teamId": 4057,
-          "teamName": "Frosinone"
+          "athleteId": 413818,
+          "athleteName": "Simone Lontani",
+          "teamId": 115,
+          "teamName": "Parma"
         }
       ]
     },
@@ -709,13 +709,22 @@
           "rank": 1,
           "value": 5,
           "displayValue": "5",
+          "athleteId": 332354,
+          "athleteName": "Wesley",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 2,
+          "value": 5,
+          "displayValue": "5",
           "athleteId": 204669,
           "athleteName": "Mattia Zaccagni",
           "teamId": 112,
           "teamName": "Lazio"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 5,
           "displayValue": "5",
           "athleteId": 261616,
@@ -724,7 +733,16 @@
           "teamName": "Bologna"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 297084,
+          "athleteName": "Yan Couto",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 5,
           "value": 4,
           "displayValue": "4",
           "athleteId": 360714,
@@ -733,7 +751,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "value": 4,
           "displayValue": "4",
           "athleteId": 238296,
@@ -742,16 +760,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 5,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 319167,
-          "athleteName": "Andy Diouf",
-          "teamId": 110,
-          "teamName": "Internazionale"
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "value": 4,
           "displayValue": "4",
           "athleteId": 323113,
@@ -760,7 +769,16 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 319167,
+          "athleteName": "Andy Diouf",
+          "teamId": 110,
+          "teamName": "Internazionale"
+        },
+        {
+          "rank": 9,
           "value": 4,
           "displayValue": "4",
           "athleteId": 356536,
@@ -769,7 +787,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 4,
           "displayValue": "4",
           "athleteId": 176203,
@@ -778,31 +796,13 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 9,
+          "rank": 11,
           "value": 4,
           "displayValue": "4",
           "athleteId": 164839,
           "athleteName": "Paulo Dybala",
           "teamId": 104,
           "teamName": "AS Roma"
-        },
-        {
-          "rank": 10,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 296319,
-          "athleteName": "Charles De Ketelaere",
-          "teamId": 105,
-          "teamName": "Atalanta"
-        },
-        {
-          "rank": 11,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 287790,
-          "athleteName": "Nicolò Cambiaghi",
-          "teamId": 107,
-          "teamName": "Bologna"
         },
         {
           "rank": 12,
@@ -817,22 +817,13 @@
           "rank": 13,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 288901,
-          "athleteName": "Nuno Tavares",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 14,
-          "value": 3,
-          "displayValue": "3",
           "athleteId": 188306,
           "athleteName": "Matteo Politano",
           "teamId": 114,
           "teamName": "Napoli"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "value": 3,
           "displayValue": "3",
           "athleteId": 337970,
@@ -841,16 +832,34 @@
           "teamName": "Como"
         },
         {
+          "rank": 15,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 296319,
+          "athleteName": "Charles De Ketelaere",
+          "teamId": 105,
+          "teamName": "Atalanta"
+        },
+        {
           "rank": 16,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 332354,
-          "athleteName": "Wesley",
-          "teamId": 104,
-          "teamName": "AS Roma"
+          "athleteId": 287790,
+          "athleteName": "Nicolò Cambiaghi",
+          "teamId": 107,
+          "teamName": "Bologna"
         },
         {
           "rank": 17,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 288901,
+          "athleteName": "Nuno Tavares",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 18,
           "value": 3,
           "displayValue": "3",
           "athleteId": 364590,
@@ -859,7 +868,7 @@
           "teamName": "Torino"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "value": 3,
           "displayValue": "3",
           "athleteId": 288488,
@@ -868,7 +877,7 @@
           "teamName": "Atalanta"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "value": 3,
           "displayValue": "3",
           "athleteId": 340678,
@@ -877,7 +886,7 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "value": 2,
           "displayValue": "2",
           "athleteId": 344844,
@@ -886,7 +895,7 @@
           "teamName": "Lecce"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "value": 2,
           "displayValue": "2",
           "athleteId": 272745,
@@ -895,40 +904,31 @@
           "teamName": "Cagliari"
         },
         {
-          "rank": 22,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 288896,
-          "athleteName": "Gonçalo Ramos",
-          "teamId": 103,
-          "teamName": "AC Milan"
-        },
-        {
           "rank": 23,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 346916,
-          "athleteName": "Antoine Hainaut",
-          "teamId": 17530,
-          "teamName": "Venezia"
+          "athleteId": 282228,
+          "athleteName": "Kenneth Taylor",
+          "teamId": 112,
+          "teamName": "Lazio"
         },
         {
           "rank": 24,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 252971,
-          "athleteName": "Randal Kolo Muani",
-          "teamId": 111,
-          "teamName": "Juventus"
+          "athleteId": 418819,
+          "athleteName": "Paul Mendy",
+          "teamId": 2925,
+          "teamName": "Cagliari"
         },
         {
           "rank": 25,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 360061,
-          "athleteName": "Cher Ndour",
-          "teamId": 109,
-          "teamName": "Fiorentina"
+          "athleteId": 291550,
+          "athleteName": "Gustav Isaksen",
+          "teamId": 112,
+          "teamName": "Lazio"
         }
       ]
     },
@@ -939,8 +939,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 18,
-          "displayValue": "18",
+          "value": 22,
+          "displayValue": "22",
           "athleteId": 259481,
           "athleteName": "Donyell Malen",
           "teamId": 104,
@@ -950,13 +950,31 @@
           "rank": 2,
           "value": 15,
           "displayValue": "15",
+          "athleteId": 262071,
+          "athleteName": "Tasos Douvikas",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 3,
+          "value": 15,
+          "displayValue": "15",
           "athleteId": 258158,
           "athleteName": "Nikola Krstovic",
           "teamId": 105,
           "teamName": "Atalanta"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 323974,
+          "athleteName": "Matìas Soulè",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 5,
           "value": 14,
           "displayValue": "14",
           "athleteId": 288472,
@@ -965,7 +983,7 @@
           "teamName": "Venezia"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "value": 14,
           "displayValue": "14",
           "athleteId": 384482,
@@ -974,7 +992,7 @@
           "teamName": "Monza"
         },
         {
-          "rank": 5,
+          "rank": 7,
           "value": 14,
           "displayValue": "14",
           "athleteId": 217331,
@@ -983,7 +1001,7 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 6,
+          "rank": 8,
           "value": 13,
           "displayValue": "13",
           "athleteId": 236038,
@@ -992,7 +1010,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "value": 13,
           "displayValue": "13",
           "athleteId": 376473,
@@ -1001,25 +1019,16 @@
           "teamName": "Fiorentina"
         },
         {
-          "rank": 8,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 262071,
-          "athleteName": "Tasos Douvikas",
+          "rank": 10,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 337970,
+          "athleteName": "Nico Paz",
           "teamId": 2572,
           "teamName": "Como"
         },
         {
-          "rank": 9,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 323974,
-          "athleteName": "Matìas Soulè",
-          "teamId": 104,
-          "teamName": "AS Roma"
-        },
-        {
-          "rank": 10,
+          "rank": 11,
           "value": 12,
           "displayValue": "12",
           "athleteId": 180956,
@@ -1028,22 +1037,13 @@
           "teamName": "Bologna"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "value": 12,
           "displayValue": "12",
           "athleteId": 204669,
           "athleteName": "Mattia Zaccagni",
           "teamId": 112,
           "teamName": "Lazio"
-        },
-        {
-          "rank": 12,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 337970,
-          "athleteName": "Nico Paz",
-          "teamId": 2572,
-          "teamName": "Como"
         },
         {
           "rank": 13,
@@ -1058,13 +1058,31 @@
           "rank": 14,
           "value": 11,
           "displayValue": "11",
+          "athleteId": 309273,
+          "athleteName": "Rasmus Højlund",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 15,
+          "value": 11,
+          "displayValue": "11",
           "athleteId": 319265,
           "athleteName": "Antonio Raimondo",
           "teamId": 4057,
           "teamName": "Frosinone"
         },
         {
-          "rank": 15,
+          "rank": 16,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 255850,
+          "athleteName": "Scott McTominay",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 17,
           "value": 10,
           "displayValue": "10",
           "athleteId": 288896,
@@ -1073,7 +1091,7 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "value": 10,
           "displayValue": "10",
           "athleteId": 301980,
@@ -1082,7 +1100,7 @@
           "teamName": "Parma"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "value": 9,
           "displayValue": "9",
           "athleteId": 270817,
@@ -1091,7 +1109,7 @@
           "teamName": "Udinese"
         },
         {
-          "rank": 18,
+          "rank": 20,
           "value": 9,
           "displayValue": "9",
           "athleteId": 278210,
@@ -1100,7 +1118,16 @@
           "teamName": "Atalanta"
         },
         {
-          "rank": 19,
+          "rank": 21,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 323113,
+          "athleteName": "Tijjani Noslin",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 22,
           "value": 9,
           "displayValue": "9",
           "athleteId": 362674,
@@ -1109,16 +1136,7 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 20,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 309273,
-          "athleteName": "Rasmus Højlund",
-          "teamId": 114,
-          "teamName": "Napoli"
-        },
-        {
-          "rank": 21,
+          "rank": 23,
           "value": 9,
           "displayValue": "9",
           "athleteId": 173817,
@@ -1127,40 +1145,22 @@
           "teamName": "Sassuolo"
         },
         {
-          "rank": 22,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 272719,
-          "athleteName": "Armand Laurienté",
-          "teamId": 3997,
-          "teamName": "Sassuolo"
-        },
-        {
-          "rank": 23,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 391034,
-          "athleteName": "Kerim Alajbegovic",
-          "teamId": 111,
-          "teamName": "Juventus"
-        },
-        {
           "rank": 24,
           "value": 8,
           "displayValue": "8",
-          "athleteId": 355359,
-          "athleteName": "Jay Robinson",
-          "teamId": 4007,
-          "teamName": "Monza"
+          "athleteId": 250850,
+          "athleteName": "Davide Frattesi",
+          "teamId": 112,
+          "teamName": "Lazio"
         },
         {
           "rank": 25,
           "value": 8,
           "displayValue": "8",
-          "athleteId": 260300,
-          "athleteName": "Edon Zhegrova",
-          "teamId": 111,
-          "teamName": "Juventus"
+          "athleteId": 188306,
+          "athleteName": "Matteo Politano",
+          "teamId": 114,
+          "teamName": "Napoli"
         }
       ]
     },
@@ -1182,31 +1182,22 @@
           "rank": 2,
           "value": 4,
           "displayValue": "4",
+          "athleteId": 344844,
+          "athleteName": "Danilo Veiga",
+          "teamId": 113,
+          "teamName": "Lecce"
+        },
+        {
+          "rank": 3,
+          "value": 4,
+          "displayValue": "4",
           "athleteId": 366526,
           "athleteName": "Mariano Troilo",
           "teamId": 115,
           "teamName": "Parma"
         },
         {
-          "rank": 3,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 281736,
-          "athleteName": "Leo Østigard",
-          "teamId": 3263,
-          "teamName": "Genoa"
-        },
-        {
           "rank": 4,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 237055,
-          "athleteName": "Jesper Karlström",
-          "teamId": 118,
-          "teamName": "Udinese"
-        },
-        {
-          "rank": 5,
           "value": 4,
           "displayValue": "4",
           "athleteId": 186437,
@@ -1215,16 +1206,34 @@
           "teamName": "Cagliari"
         },
         {
-          "rank": 6,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 344844,
-          "athleteName": "Danilo Veiga",
+          "rank": 5,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 307391,
+          "athleteName": "Jamil Siebert",
           "teamId": 113,
           "teamName": "Lecce"
         },
         {
+          "rank": 6,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 281736,
+          "athleteName": "Leo Østigard",
+          "teamId": 3263,
+          "teamName": "Genoa"
+        },
+        {
           "rank": 7,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 237055,
+          "athleteName": "Jesper Karlström",
+          "teamId": 118,
+          "teamName": "Udinese"
+        },
+        {
+          "rank": 8,
           "value": 3,
           "displayValue": "3",
           "athleteId": 272694,
@@ -1233,22 +1242,13 @@
           "teamName": "Parma"
         },
         {
-          "rank": 8,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 309570,
-          "athleteName": "Koni De Winter",
-          "teamId": 103,
-          "teamName": "AC Milan"
-        },
-        {
           "rank": 9,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 278210,
-          "athleteName": "Éderson",
-          "teamId": 105,
-          "teamName": "Atalanta"
+          "athleteId": 332684,
+          "athleteName": "Zé Pedro",
+          "teamId": 2925,
+          "teamName": "Cagliari"
         },
         {
           "rank": 10,
@@ -1263,13 +1263,31 @@
           "rank": 11,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 332684,
-          "athleteName": "Zé Pedro",
-          "teamId": 2925,
-          "teamName": "Cagliari"
+          "athleteId": 309570,
+          "athleteName": "Koni De Winter",
+          "teamId": 103,
+          "teamName": "AC Milan"
         },
         {
           "rank": 12,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 297360,
+          "athleteName": "Rafa Marín",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 13,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 278210,
+          "athleteName": "Éderson",
+          "teamId": 105,
+          "teamName": "Atalanta"
+        },
+        {
+          "rank": 14,
           "value": 3,
           "displayValue": "3",
           "athleteId": 276636,
@@ -1278,31 +1296,13 @@
           "teamName": "Venezia"
         },
         {
-          "rank": 13,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 307391,
-          "athleteName": "Jamil Siebert",
-          "teamId": 113,
-          "teamName": "Lecce"
-        },
-        {
-          "rank": 14,
+          "rank": 15,
           "value": 3,
           "displayValue": "3",
           "athleteId": 290375,
           "athleteName": "Strahinja Pavlovic",
           "teamId": 103,
           "teamName": "AC Milan"
-        },
-        {
-          "rank": 15,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 297360,
-          "athleteName": "Rafa Marín",
-          "teamId": 114,
-          "teamName": "Napoli"
         },
         {
           "rank": 16,
@@ -1414,28 +1414,28 @@
           "rank": 2,
           "value": 1,
           "displayValue": "1",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 3,
+          "value": 1,
+          "displayValue": "1",
           "athleteId": 259975,
           "athleteName": "Johan Vásquez",
           "teamId": 3263,
           "teamName": "Genoa"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 1,
           "displayValue": "1",
           "athleteId": 367635,
           "athleteName": "Lorenzo Lucchesi",
           "teamId": 4007,
           "teamName": "Monza"
-        },
-        {
-          "rank": 4,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
         },
         {
           "rank": 5,
@@ -1504,67 +1504,13 @@
           "rank": 12,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 325056,
-          "athleteName": "Lorenzo Palmisani",
-          "teamId": 4057,
-          "teamName": "Frosinone"
-        },
-        {
-          "rank": 13,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 310216,
-          "athleteName": "Radu Dragusin",
-          "teamId": 109,
-          "teamName": "Fiorentina"
-        },
-        {
-          "rank": 14,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 295476,
-          "athleteName": "Maduka Okoye",
-          "teamId": 118,
-          "teamName": "Udinese"
-        },
-        {
-          "rank": 15,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 290129,
-          "athleteName": "Pierre Kalulu",
-          "teamId": 111,
-          "teamName": "Juventus"
-        },
-        {
-          "rank": 16,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 289560,
-          "athleteName": "Filip Stankovic",
-          "teamId": 17530,
-          "teamName": "Venezia"
-        },
-        {
-          "rank": 17,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 284804,
-          "athleteName": "Marco Carnesecchi",
-          "teamId": 105,
-          "teamName": "Atalanta"
-        },
-        {
-          "rank": 18,
-          "value": 0,
-          "displayValue": "0",
           "athleteId": 278987,
           "athleteName": "Elia Caprile",
           "teamId": 2925,
           "teamName": "Cagliari"
         },
         {
-          "rank": 19,
+          "rank": 13,
           "value": 0,
           "displayValue": "0",
           "athleteId": 272694,
@@ -1573,7 +1519,7 @@
           "teamName": "Parma"
         },
         {
-          "rank": 20,
+          "rank": 14,
           "value": 0,
           "displayValue": "0",
           "athleteId": 265140,
@@ -1582,49 +1528,103 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 21,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 258307,
-          "athleteName": "Bremer",
-          "teamId": 111,
-          "teamName": "Juventus"
-        },
-        {
-          "rank": 22,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 205653,
-          "athleteName": "Justin Bijlow",
-          "teamId": 3263,
-          "teamName": "Genoa"
-        },
-        {
-          "rank": 23,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 202429,
-          "athleteName": "Lewis Ferguson",
-          "teamId": 107,
-          "teamName": "Bologna"
-        },
-        {
-          "rank": 24,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 189026,
-          "athleteName": "Mike Maignan",
-          "teamId": 103,
-          "teamName": "AC Milan"
-        },
-        {
-          "rank": 25,
+          "rank": 15,
           "value": 0,
           "displayValue": "0",
           "athleteId": 177812,
           "athleteName": "Wladimiro Falcone",
           "teamId": 113,
           "teamName": "Lecce"
+        },
+        {
+          "rank": 16,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 366526,
+          "athleteName": "Mariano Troilo",
+          "teamId": 115,
+          "teamName": "Parma"
+        },
+        {
+          "rank": 17,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 316609,
+          "athleteName": "Mandela Keita",
+          "teamId": 115,
+          "teamName": "Parma"
+        },
+        {
+          "rank": 18,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 272745,
+          "athleteName": "Michel Adopo",
+          "teamId": 2925,
+          "teamName": "Cagliari"
+        },
+        {
+          "rank": 19,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 6729,
+          "athleteName": "Alessandro Romano",
+          "teamId": 2925,
+          "teamName": "Cagliari"
+        },
+        {
+          "rank": 20,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 274258,
+          "athleteName": "Saúl Coco",
+          "teamId": 239,
+          "teamName": "Torino"
+        },
+        {
+          "rank": 21,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 380318,
+          "athleteName": "Jacobo Ramón",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 22,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 261274,
+          "athleteName": "Emanuele Valeri",
+          "teamId": 115,
+          "teamName": "Parma"
+        },
+        {
+          "rank": 23,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 330041,
+          "athleteName": "Romano Floriani",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 24,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 332684,
+          "athleteName": "Zé Pedro",
+          "teamId": 2925,
+          "teamName": "Cagliari"
+        },
+        {
+          "rank": 25,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 282228,
+          "athleteName": "Kenneth Taylor",
+          "teamId": 112,
+          "teamName": "Lazio"
         }
       ]
     },
@@ -1646,19 +1646,19 @@
           "rank": 2,
           "value": 22,
           "displayValue": "22",
-          "athleteId": 288896,
-          "athleteName": "Gonçalo Ramos",
-          "teamId": 103,
-          "teamName": "AC Milan"
+          "athleteId": 418819,
+          "athleteName": "Paul Mendy",
+          "teamId": 2925,
+          "teamName": "Cagliari"
         },
         {
           "rank": 3,
           "value": 22,
           "displayValue": "22",
-          "athleteId": 418819,
-          "athleteName": "Paul Mendy",
-          "teamId": 2925,
-          "teamName": "Cagliari"
+          "athleteId": 288896,
+          "athleteName": "Gonçalo Ramos",
+          "teamId": 103,
+          "teamName": "AC Milan"
         },
         {
           "rank": 4,
@@ -1682,13 +1682,31 @@
           "rank": 6,
           "value": 18,
           "displayValue": "18",
+          "athleteId": 6729,
+          "athleteName": "Alessandro Romano",
+          "teamId": 2925,
+          "teamName": "Cagliari"
+        },
+        {
+          "rank": 7,
+          "value": 18,
+          "displayValue": "18",
+          "athleteId": 297360,
+          "athleteName": "Rafa Marín",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 8,
+          "value": 18,
+          "displayValue": "18",
           "athleteId": 252971,
           "athleteName": "Randal Kolo Muani",
           "teamId": 111,
           "teamName": "Juventus"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "value": 18,
           "displayValue": "18",
           "athleteId": 278210,
@@ -1697,7 +1715,7 @@
           "teamName": "Atalanta"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 17,
           "displayValue": "17",
           "athleteId": 276636,
@@ -1706,7 +1724,16 @@
           "teamName": "Venezia"
         },
         {
-          "rank": 9,
+          "rank": 11,
+          "value": 17,
+          "displayValue": "17",
+          "athleteId": 169213,
+          "athleteName": "Bryan Cristante",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 12,
           "value": 17,
           "displayValue": "17",
           "athleteId": 319265,
@@ -1715,7 +1742,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 10,
+          "rank": 13,
           "value": 17,
           "displayValue": "17",
           "athleteId": 346840,
@@ -1724,7 +1751,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 11,
+          "rank": 14,
           "value": 16,
           "displayValue": "16",
           "athleteId": 309570,
@@ -1733,16 +1760,7 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 12,
-          "value": 16,
-          "displayValue": "16",
-          "athleteId": 6729,
-          "athleteName": "Alessandro Romano",
-          "teamId": 2925,
-          "teamName": "Cagliari"
-        },
-        {
-          "rank": 13,
+          "rank": 15,
           "value": 16,
           "displayValue": "16",
           "athleteId": 367635,
@@ -1751,7 +1769,7 @@
           "teamName": "Monza"
         },
         {
-          "rank": 14,
+          "rank": 16,
           "value": 16,
           "displayValue": "16",
           "athleteId": 347009,
@@ -1760,16 +1778,43 @@
           "teamName": "Udinese"
         },
         {
-          "rank": 15,
+          "rank": 17,
           "value": 15,
           "displayValue": "15",
-          "athleteId": 297360,
-          "athleteName": "Rafa Marín",
-          "teamId": 114,
-          "teamName": "Napoli"
+          "athleteId": 344844,
+          "athleteName": "Danilo Veiga",
+          "teamId": 113,
+          "teamName": "Lecce"
         },
         {
-          "rank": 16,
+          "rank": 18,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 361506,
+          "athleteName": "Juan Rodríguez",
+          "teamId": 2925,
+          "teamName": "Cagliari"
+        },
+        {
+          "rank": 19,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 307391,
+          "athleteName": "Jamil Siebert",
+          "teamId": 113,
+          "teamName": "Lecce"
+        },
+        {
+          "rank": 20,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 334793,
+          "athleteName": "Oumar Ngom",
+          "teamId": 113,
+          "teamName": "Lecce"
+        },
+        {
+          "rank": 21,
           "value": 15,
           "displayValue": "15",
           "athleteId": 333311,
@@ -1778,7 +1823,7 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 17,
+          "rank": 22,
           "value": 15,
           "displayValue": "15",
           "athleteId": 217331,
@@ -1787,76 +1832,31 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 18,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 169213,
-          "athleteName": "Bryan Cristante",
-          "teamId": 104,
-          "teamName": "AS Roma"
-        },
-        {
-          "rank": 19,
+          "rank": 23,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 344844,
-          "athleteName": "Danilo Veiga",
-          "teamId": 113,
-          "teamName": "Lecce"
+          "athleteId": 330041,
+          "athleteName": "Romano Floriani",
+          "teamId": 112,
+          "teamName": "Lazio"
         },
         {
-          "rank": 20,
+          "rank": 24,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 287430,
+          "athleteName": "El Bilal Toure",
+          "teamId": 115,
+          "teamName": "Parma"
+        },
+        {
+          "rank": 25,
           "value": 14,
           "displayValue": "14",
           "athleteId": 258307,
           "athleteName": "Bremer",
           "teamId": 111,
           "teamName": "Juventus"
-        },
-        {
-          "rank": 21,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 361506,
-          "athleteName": "Juan Rodríguez",
-          "teamId": 2925,
-          "teamName": "Cagliari"
-        },
-        {
-          "rank": 22,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 334793,
-          "athleteName": "Oumar Ngom",
-          "teamId": 113,
-          "teamName": "Lecce"
-        },
-        {
-          "rank": 23,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 204441,
-          "athleteName": "Nicolò Barella",
-          "teamId": 110,
-          "teamName": "Internazionale"
-        },
-        {
-          "rank": 24,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 238407,
-          "athleteName": "Jens Odgaard",
-          "teamId": 107,
-          "teamName": "Bologna"
-        },
-        {
-          "rank": 25,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 333598,
-          "athleteName": "Giorgio Cittadini",
-          "teamId": 4057,
-          "teamName": "Frosinone"
         }
       ]
     },
@@ -1876,8 +1876,8 @@
         },
         {
           "rank": 2,
-          "value": 25,
-          "displayValue": "25",
+          "value": 28,
+          "displayValue": "28",
           "athleteId": 316609,
           "athleteName": "Mandela Keita",
           "teamId": 115,
@@ -1885,6 +1885,15 @@
         },
         {
           "rank": 3,
+          "value": 25,
+          "displayValue": "25",
+          "athleteId": 291550,
+          "athleteName": "Gustav Isaksen",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 4,
           "value": 23,
           "displayValue": "23",
           "athleteId": 236038,
@@ -1893,7 +1902,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 23,
           "displayValue": "23",
           "athleteId": 376473,
@@ -1902,16 +1911,16 @@
           "teamName": "Fiorentina"
         },
         {
-          "rank": 5,
-          "value": 23,
-          "displayValue": "23",
-          "athleteId": 291550,
-          "athleteName": "Gustav Isaksen",
-          "teamId": 112,
-          "teamName": "Lazio"
+          "rank": 6,
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 262071,
+          "athleteName": "Tasos Douvikas",
+          "teamId": 2572,
+          "teamName": "Como"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 20,
           "displayValue": "20",
           "athleteId": 272719,
@@ -1920,7 +1929,7 @@
           "teamName": "Sassuolo"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 19,
           "displayValue": "19",
           "athleteId": 288896,
@@ -1929,7 +1938,16 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "value": 19,
+          "displayValue": "19",
+          "athleteId": 403148,
+          "athleteName": "Alessio Cacciamani",
+          "teamId": 239,
+          "teamName": "Torino"
+        },
+        {
+          "rank": 10,
           "value": 19,
           "displayValue": "19",
           "athleteId": 261054,
@@ -1938,7 +1956,7 @@
           "teamName": "Genoa"
         },
         {
-          "rank": 9,
+          "rank": 11,
           "value": 19,
           "displayValue": "19",
           "athleteId": 204669,
@@ -1947,7 +1965,16 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 10,
+          "rank": 12,
+          "value": 18,
+          "displayValue": "18",
+          "athleteId": 189974,
+          "athleteName": "Giovanni Simeone",
+          "teamId": 239,
+          "teamName": "Torino"
+        },
+        {
+          "rank": 13,
           "value": 18,
           "displayValue": "18",
           "athleteId": 276636,
@@ -1956,16 +1983,16 @@
           "teamName": "Venezia"
         },
         {
-          "rank": 11,
-          "value": 18,
-          "displayValue": "18",
-          "athleteId": 262071,
-          "athleteName": "Tasos Douvikas",
-          "teamId": 2572,
-          "teamName": "Como"
+          "rank": 14,
+          "value": 17,
+          "displayValue": "17",
+          "athleteId": 344844,
+          "athleteName": "Danilo Veiga",
+          "teamId": 113,
+          "teamName": "Lecce"
         },
         {
-          "rank": 12,
+          "rank": 15,
           "value": 17,
           "displayValue": "17",
           "athleteId": 312757,
@@ -1974,7 +2001,7 @@
           "teamName": "Fiorentina"
         },
         {
-          "rank": 13,
+          "rank": 16,
           "value": 17,
           "displayValue": "17",
           "athleteId": 118279,
@@ -1983,16 +2010,7 @@
           "teamName": "Atalanta"
         },
         {
-          "rank": 14,
-          "value": 16,
-          "displayValue": "16",
-          "athleteId": 344844,
-          "athleteName": "Danilo Veiga",
-          "teamId": 113,
-          "teamName": "Lecce"
-        },
-        {
-          "rank": 15,
+          "rank": 17,
           "value": 16,
           "displayValue": "16",
           "athleteId": 320074,
@@ -2001,7 +2019,7 @@
           "teamName": "Juventus"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "value": 16,
           "displayValue": "16",
           "athleteId": 360714,
@@ -2010,7 +2028,7 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "value": 16,
           "displayValue": "16",
           "athleteId": 180956,
@@ -2019,7 +2037,7 @@
           "teamName": "Bologna"
         },
         {
-          "rank": 18,
+          "rank": 20,
           "value": 16,
           "displayValue": "16",
           "athleteId": 275444,
@@ -2028,16 +2046,16 @@
           "teamName": "Genoa"
         },
         {
-          "rank": 19,
-          "value": 16,
-          "displayValue": "16",
-          "athleteId": 403148,
-          "athleteName": "Alessio Cacciamani",
-          "teamId": 239,
-          "teamName": "Torino"
+          "rank": 21,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 282228,
+          "athleteName": "Kenneth Taylor",
+          "teamId": 112,
+          "teamName": "Lazio"
         },
         {
-          "rank": 20,
+          "rank": 22,
           "value": 15,
           "displayValue": "15",
           "athleteId": 250850,
@@ -2046,7 +2064,7 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 21,
+          "rank": 23,
           "value": 15,
           "displayValue": "15",
           "athleteId": 290545,
@@ -2055,7 +2073,7 @@
           "teamName": "Cagliari"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 15,
           "displayValue": "15",
           "athleteId": 315213,
@@ -2064,31 +2082,13 @@
           "teamName": "Frosinone"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "value": 15,
           "displayValue": "15",
-          "athleteId": 298349,
-          "athleteName": "Nick Woltemade",
-          "teamId": 111,
-          "teamName": "Juventus"
-        },
-        {
-          "rank": 24,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 202429,
-          "athleteName": "Lewis Ferguson",
-          "teamId": 107,
-          "teamName": "Bologna"
-        },
-        {
-          "rank": 25,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 278210,
-          "athleteName": "Éderson",
-          "teamId": 105,
-          "teamName": "Atalanta"
+          "athleteId": 223947,
+          "athleteName": "Lassana Coulibaly",
+          "teamId": 113,
+          "teamName": "Lecce"
         }
       ]
     },
@@ -2099,8 +2099,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 46,
-          "displayValue": "46",
+          "value": 48,
+          "displayValue": "48",
           "athleteId": 337970,
           "athleteName": "Nico Paz",
           "teamId": 2572,
@@ -2108,21 +2108,21 @@
         },
         {
           "rank": 2,
+          "value": 46,
+          "displayValue": "46",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 3,
           "value": 44,
           "displayValue": "44",
           "athleteId": 376473,
           "athleteName": "Franco Mastantuono",
           "teamId": 109,
           "teamName": "Fiorentina"
-        },
-        {
-          "rank": 3,
-          "value": 41,
-          "displayValue": "41",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
         },
         {
           "rank": 4,
@@ -2182,37 +2182,37 @@
           "rank": 10,
           "value": 30,
           "displayValue": "30",
-          "athleteId": 356536,
-          "athleteName": "Farès Ghedjemis",
-          "teamId": 4057,
-          "teamName": "Frosinone"
+          "athleteId": 262071,
+          "athleteName": "Tasos Douvikas",
+          "teamId": 2572,
+          "teamName": "Como"
         },
         {
           "rank": 11,
-          "value": 29,
-          "displayValue": "29",
-          "athleteId": 236038,
-          "athleteName": "Giacomo Calo",
-          "teamId": 4057,
-          "teamName": "Frosinone"
-        },
-        {
-          "rank": 12,
-          "value": 29,
-          "displayValue": "29",
+          "value": 30,
+          "displayValue": "30",
           "athleteId": 323974,
           "athleteName": "Matìas Soulè",
           "teamId": 104,
           "teamName": "AS Roma"
         },
         {
+          "rank": 12,
+          "value": 30,
+          "displayValue": "30",
+          "athleteId": 356536,
+          "athleteName": "Farès Ghedjemis",
+          "teamId": 4057,
+          "teamName": "Frosinone"
+        },
+        {
           "rank": 13,
-          "value": 28,
-          "displayValue": "28",
-          "athleteId": 262071,
-          "athleteName": "Tasos Douvikas",
-          "teamId": 2572,
-          "teamName": "Como"
+          "value": 29,
+          "displayValue": "29",
+          "athleteId": 236038,
+          "athleteName": "Giacomo Calo",
+          "teamId": 4057,
+          "teamName": "Frosinone"
         },
         {
           "rank": 14,
@@ -2261,6 +2261,15 @@
         },
         {
           "rank": 19,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 255850,
+          "athleteName": "Scott McTominay",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 20,
           "value": 26,
           "displayValue": "26",
           "athleteId": 288896,
@@ -2269,7 +2278,16 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 20,
+          "rank": 21,
+          "value": 25,
+          "displayValue": "25",
+          "athleteId": 309273,
+          "athleteName": "Rasmus Højlund",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 22,
           "value": 25,
           "displayValue": "25",
           "athleteId": 219713,
@@ -2278,7 +2296,7 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 21,
+          "rank": 23,
           "value": 23,
           "displayValue": "23",
           "athleteId": 189974,
@@ -2287,7 +2305,7 @@
           "teamName": "Torino"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 23,
           "displayValue": "23",
           "athleteId": 291550,
@@ -2296,27 +2314,9 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 23,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 320074,
-          "athleteName": "Douglas Luiz",
-          "teamId": 111,
-          "teamName": "Juventus"
-        },
-        {
-          "rank": 24,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 309273,
-          "athleteName": "Rasmus Højlund",
-          "teamId": 114,
-          "teamName": "Napoli"
-        },
-        {
           "rank": 25,
-          "value": 21,
-          "displayValue": "21",
+          "value": 23,
+          "displayValue": "23",
           "athleteId": 164839,
           "athleteName": "Paulo Dybala",
           "teamId": 104,
@@ -2331,21 +2331,21 @@
       "entries": [
         {
           "rank": 1,
+          "value": 863,
+          "displayValue": "863",
+          "athleteId": 380318,
+          "athleteName": "Jacobo Ramón",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 2,
           "value": 751,
           "displayValue": "751",
           "athleteId": 202429,
           "athleteName": "Lewis Ferguson",
           "teamId": 107,
           "teamName": "Bologna"
-        },
-        {
-          "rank": 2,
-          "value": 732,
-          "displayValue": "732",
-          "athleteId": 380318,
-          "athleteName": "Jacobo Ramón",
-          "teamId": 2572,
-          "teamName": "Como"
         },
         {
           "rank": 3,
@@ -2385,6 +2385,15 @@
         },
         {
           "rank": 7,
+          "value": 663,
+          "displayValue": "663",
+          "athleteId": 169213,
+          "athleteName": "Bryan Cristante",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 8,
           "value": 660,
           "displayValue": "660",
           "athleteId": 76762,
@@ -2393,7 +2402,16 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "value": 654,
+          "displayValue": "654",
+          "athleteId": 345323,
+          "athleteName": "Reda Belahyane",
+          "teamId": 112,
+          "teamName": "Lazio"
+        },
+        {
+          "rank": 10,
           "value": 639,
           "displayValue": "639",
           "athleteId": 214562,
@@ -2402,7 +2420,16 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 9,
+          "rank": 11,
+          "value": 628,
+          "displayValue": "628",
+          "athleteId": 274258,
+          "athleteName": "Saúl Coco",
+          "teamId": 239,
+          "teamName": "Torino"
+        },
+        {
+          "rank": 12,
           "value": 616,
           "displayValue": "616",
           "athleteId": 258307,
@@ -2411,7 +2438,7 @@
           "teamName": "Juventus"
         },
         {
-          "rank": 10,
+          "rank": 13,
           "value": 611,
           "displayValue": "611",
           "athleteId": 227697,
@@ -2420,36 +2447,9 @@
           "teamName": "Juventus"
         },
         {
-          "rank": 11,
-          "value": 586,
-          "displayValue": "586",
-          "athleteId": 169213,
-          "athleteName": "Bryan Cristante",
-          "teamId": 104,
-          "teamName": "AS Roma"
-        },
-        {
-          "rank": 12,
-          "value": 584,
-          "displayValue": "584",
-          "athleteId": 345323,
-          "athleteName": "Reda Belahyane",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 13,
-          "value": 581,
-          "displayValue": "581",
-          "athleteId": 274258,
-          "athleteName": "Saúl Coco",
-          "teamId": 239,
-          "teamName": "Torino"
-        },
-        {
           "rank": 14,
-          "value": 573,
-          "displayValue": "573",
+          "value": 606,
+          "displayValue": "606",
           "athleteId": 291285,
           "athleteName": "Lucas Da Cunha",
           "teamId": 2572,
@@ -2457,6 +2457,51 @@
         },
         {
           "rank": 15,
+          "value": 599,
+          "displayValue": "599",
+          "athleteId": 297084,
+          "athleteName": "Yan Couto",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 16,
+          "value": 591,
+          "displayValue": "591",
+          "athleteId": 264211,
+          "athleteName": "Luis Milla",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 17,
+          "value": 591,
+          "displayValue": "591",
+          "athleteId": 309241,
+          "athleteName": "Máximo Perrone",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 18,
+          "value": 587,
+          "displayValue": "587",
+          "athleteId": 205576,
+          "athleteName": "Amir Rrahmani",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 19,
+          "value": 571,
+          "displayValue": "571",
+          "athleteId": 222529,
+          "athleteName": "Mario Hermoso",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 20,
           "value": 570,
           "displayValue": "570",
           "athleteId": 309812,
@@ -2465,16 +2510,7 @@
           "teamName": "Atalanta"
         },
         {
-          "rank": 16,
-          "value": 559,
-          "displayValue": "559",
-          "athleteId": 264211,
-          "athleteName": "Luis Milla",
-          "teamId": 2572,
-          "teamName": "Como"
-        },
-        {
-          "rank": 17,
+          "rank": 21,
           "value": 559,
           "displayValue": "559",
           "athleteId": 333311,
@@ -2483,34 +2519,25 @@
           "teamName": "Lazio"
         },
         {
-          "rank": 18,
-          "value": 540,
-          "displayValue": "540",
-          "athleteId": 309241,
-          "athleteName": "Máximo Perrone",
-          "teamId": 2572,
-          "teamName": "Como"
-        },
-        {
-          "rank": 19,
-          "value": 540,
-          "displayValue": "540",
-          "athleteId": 205576,
-          "athleteName": "Amir Rrahmani",
+          "rank": 22,
+          "value": 544,
+          "displayValue": "544",
+          "athleteId": 297360,
+          "athleteName": "Rafa Marín",
           "teamId": 114,
           "teamName": "Napoli"
         },
         {
-          "rank": 20,
-          "value": 531,
-          "displayValue": "531",
-          "athleteId": 297084,
-          "athleteName": "Yan Couto",
-          "teamId": 2572,
-          "teamName": "Como"
+          "rank": 23,
+          "value": 528,
+          "displayValue": "528",
+          "athleteId": 366526,
+          "athleteName": "Mariano Troilo",
+          "teamId": 115,
+          "teamName": "Parma"
         },
         {
-          "rank": 21,
+          "rank": 24,
           "value": 527,
           "displayValue": "527",
           "athleteId": 324097,
@@ -2519,40 +2546,13 @@
           "teamName": "AC Milan"
         },
         {
-          "rank": 22,
-          "value": 515,
-          "displayValue": "515",
-          "athleteId": 204441,
-          "athleteName": "Nicolò Barella",
-          "teamId": 110,
-          "teamName": "Internazionale"
-        },
-        {
-          "rank": 23,
-          "value": 509,
-          "displayValue": "509",
-          "athleteId": 236038,
-          "athleteName": "Giacomo Calo",
-          "teamId": 4057,
-          "teamName": "Frosinone"
-        },
-        {
-          "rank": 24,
-          "value": 507,
-          "displayValue": "507",
-          "athleteId": 290129,
-          "athleteName": "Pierre Kalulu",
-          "teamId": 111,
-          "teamName": "Juventus"
-        },
-        {
           "rank": 25,
-          "value": 501,
-          "displayValue": "501",
-          "athleteId": 297360,
-          "athleteName": "Rafa Marín",
-          "teamId": 114,
-          "teamName": "Napoli"
+          "value": 526,
+          "displayValue": "526",
+          "athleteId": 175887,
+          "athleteName": "Marc-Oliver Kempf",
+          "teamId": 2572,
+          "teamName": "Como"
         }
       ]
     },
@@ -2563,8 +2563,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 48,
-          "displayValue": "48",
+          "value": 52,
+          "displayValue": "52",
           "athleteId": 278987,
           "athleteName": "Elia Caprile",
           "teamId": 2925,
@@ -2608,21 +2608,21 @@
         },
         {
           "rank": 6,
-          "value": 39,
-          "displayValue": "39",
-          "athleteId": 265140,
-          "athleteName": "Christos Mandas",
-          "teamId": 112,
-          "teamName": "Lazio"
-        },
-        {
-          "rank": 7,
-          "value": 39,
-          "displayValue": "39",
+          "value": 42,
+          "displayValue": "42",
           "athleteId": 177812,
           "athleteName": "Wladimiro Falcone",
           "teamId": 113,
           "teamName": "Lecce"
+        },
+        {
+          "rank": 7,
+          "value": 41,
+          "displayValue": "41",
+          "athleteId": 265140,
+          "athleteName": "Christos Mandas",
+          "teamId": 112,
+          "teamName": "Lazio"
         },
         {
           "rank": 8,
@@ -2662,6 +2662,15 @@
         },
         {
           "rank": 12,
+          "value": 34,
+          "displayValue": "34",
+          "athleteId": 252406,
+          "athleteName": "Lucas Perri",
+          "teamId": 239,
+          "teamName": "Torino"
+        },
+        {
+          "rank": 13,
           "value": 32,
           "displayValue": "32",
           "athleteId": 301377,
@@ -2670,7 +2679,7 @@
           "teamName": "Monza"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 29,
           "displayValue": "29",
           "athleteId": 290792,
@@ -2679,16 +2688,16 @@
           "teamName": "Parma"
         },
         {
-          "rank": 14,
-          "value": 25,
-          "displayValue": "25",
-          "athleteId": 252406,
-          "athleteName": "Lucas Perri",
-          "teamId": 239,
-          "teamName": "Torino"
+          "rank": 15,
+          "value": 22,
+          "displayValue": "22",
+          "athleteId": 366510,
+          "athleteName": "Giovanni Daffara",
+          "teamId": 115,
+          "teamName": "Parma"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "value": 21,
           "displayValue": "21",
           "athleteId": 206587,
@@ -2697,7 +2706,7 @@
           "teamName": "AS Roma"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "value": 20,
           "displayValue": "20",
           "athleteId": 179358,
@@ -2706,7 +2715,7 @@
           "teamName": "Bologna"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "value": 19,
           "displayValue": "19",
           "athleteId": 204082,
@@ -2715,7 +2724,7 @@
           "teamName": "Juventus"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "value": 19,
           "displayValue": "19",
           "athleteId": 240533,
@@ -2724,7 +2733,7 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "value": 18,
           "displayValue": "18",
           "athleteId": 209746,
@@ -2733,40 +2742,31 @@
           "teamName": "Napoli"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "value": 18,
           "displayValue": "18",
-          "athleteId": 366510,
-          "athleteName": "Giovanni Daffara",
-          "teamId": 115,
-          "teamName": "Parma"
+          "athleteId": 238798,
+          "athleteName": "Mile Svilar",
+          "teamId": 104,
+          "teamName": "AS Roma"
         },
         {
-          "rank": 21,
-          "value": 16,
-          "displayValue": "16",
+          "rank": 22,
+          "value": 17,
+          "displayValue": "17",
           "athleteId": 214740,
           "athleteName": "Jean Butez",
           "teamId": 2572,
           "teamName": "Como"
         },
         {
-          "rank": 22,
-          "value": 14,
-          "displayValue": "14",
+          "rank": 23,
+          "value": 16,
+          "displayValue": "16",
           "athleteId": 219531,
           "athleteName": "Vanja Milinkovic-Savic",
           "teamId": 114,
           "teamName": "Napoli"
-        },
-        {
-          "rank": 23,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 238798,
-          "athleteName": "Mile Svilar",
-          "teamId": 104,
-          "teamName": "AS Roma"
         },
         {
           "rank": 24,

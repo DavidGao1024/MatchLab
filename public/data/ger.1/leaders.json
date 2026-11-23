@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-22T03:07:21.129Z",
+  "updateTime": "2026-11-23T03:46:26.057Z",
   "league": "ger.1",
   "season": "2026",
   "categories": [
@@ -12,20 +12,20 @@
         {
           "rank": 1,
           "value": 9,
+          "displayValue": "Matches: 10, Goals: 9",
+          "athleteId": 212330,
+          "athleteName": "Patrik Schick",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 2,
+          "value": 9,
           "displayValue": "Matches: 9, Goals: 9",
           "athleteId": 170257,
           "athleteName": "Niclas Füllkrug",
           "teamId": 137,
           "teamName": "Werder Bremen"
-        },
-        {
-          "rank": 2,
-          "value": 8,
-          "displayValue": "Matches: 9, Goals: 8",
-          "athleteId": 212330,
-          "athleteName": "Patrik Schick",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
         },
         {
           "rank": 3,
@@ -39,16 +39,16 @@
         {
           "rank": 4,
           "value": 6,
-          "displayValue": "Matches: 9, Goals: 6",
-          "athleteId": 234376,
-          "athleteName": "Phillip Tietz",
-          "teamId": 2950,
-          "teamName": "Mainz"
+          "displayValue": "Matches: 10, Goals: 6",
+          "athleteId": 274887,
+          "athleteName": "Jonathan Burkardt",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
         },
         {
           "rank": 5,
           "value": 6,
-          "displayValue": "Matches: 9, Goals: 6",
+          "displayValue": "Matches: 10, Goals: 6",
           "athleteId": 359793,
           "athleteName": "Younes Ebnoutalib",
           "teamId": 125,
@@ -56,33 +56,69 @@
         },
         {
           "rank": 6,
-          "value": 5,
-          "displayValue": "Matches: 9, Goals: 5",
-          "athleteId": 274887,
-          "athleteName": "Jonathan Burkardt",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
+          "value": 6,
+          "displayValue": "Matches: 9, Goals: 6",
+          "athleteId": 234376,
+          "athleteName": "Phillip Tietz",
+          "teamId": 2950,
+          "teamName": "Mainz"
         },
         {
           "rank": 7,
+          "value": 6,
+          "displayValue": "Matches: 8, Goals: 6",
+          "athleteId": 324766,
+          "athleteName": "Rômulo",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 8,
           "value": 5,
-          "displayValue": "Matches: 9, Goals: 5",
+          "displayValue": "Matches: 10, Goals: 5",
+          "athleteId": 281122,
+          "athleteName": "Felix Nmecha",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
+        },
+        {
+          "rank": 9,
+          "value": 5,
+          "displayValue": "Matches: 10, Goals: 5",
+          "athleteId": 319368,
+          "athleteName": "Antonio Nusa",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 10,
+          "value": 5,
+          "displayValue": "Matches: 10, Goals: 5",
+          "athleteId": 310883,
+          "athleteName": "Igor Matanovic",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 11,
+          "value": 5,
+          "displayValue": "Matches: 10, Goals: 5",
           "athleteId": 269136,
           "athleteName": "Ermedin Demirovic",
           "teamId": 134,
           "teamName": "VfB Stuttgart"
         },
         {
-          "rank": 8,
+          "rank": 12,
           "value": 5,
-          "displayValue": "Matches: 8, Goals: 5",
+          "displayValue": "Matches: 9, Goals: 5",
           "athleteId": 303031,
           "athleteName": "Yuito Suzuki",
           "teamId": 126,
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 9,
+          "rank": 13,
           "value": 5,
           "displayValue": "Matches: 8, Goals: 5",
           "athleteId": 146804,
@@ -91,25 +127,16 @@
           "teamName": "FC Augsburg"
         },
         {
-          "rank": 10,
+          "rank": 14,
           "value": 5,
-          "displayValue": "Matches: 7, Goals: 5",
+          "displayValue": "Matches: 8, Goals: 5",
           "athleteId": 222176,
           "athleteName": "Christopher Nkunku",
           "teamId": 11420,
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 11,
-          "value": 5,
-          "displayValue": "Matches: 7, Goals: 5",
-          "athleteId": 324766,
-          "athleteName": "Rômulo",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 12,
+          "rank": 15,
           "value": 4,
           "displayValue": "Matches: 10, Goals: 4",
           "athleteId": 142200,
@@ -118,36 +145,9 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 13,
-          "value": 4,
-          "displayValue": "Matches: 9, Goals: 4",
-          "athleteId": 281122,
-          "athleteName": "Felix Nmecha",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 14,
-          "value": 4,
-          "displayValue": "Matches: 9, Goals: 4",
-          "athleteId": 319368,
-          "athleteName": "Antonio Nusa",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 15,
-          "value": 4,
-          "displayValue": "Matches: 9, Goals: 4",
-          "athleteId": 310883,
-          "athleteName": "Igor Matanovic",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
-        },
-        {
           "rank": 16,
           "value": 4,
-          "displayValue": "Matches: 9, Goals: 4",
+          "displayValue": "Matches: 10, Goals: 4",
           "athleteId": 358496,
           "athleteName": "Maurice Krattenmacher",
           "teamId": 10388,
@@ -166,22 +166,40 @@
           "rank": 18,
           "value": 3,
           "displayValue": "Matches: 10, Goals: 3",
-          "athleteId": 222793,
-          "athleteName": "Dayot Upamecano",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 19,
-          "value": 3,
-          "displayValue": "Matches: 9, Goals: 3",
           "athleteId": 214203,
           "athleteName": "Maximilian Eggestein",
           "teamId": 126,
           "teamName": "SC Freiburg"
         },
         {
+          "rank": 19,
+          "value": 3,
+          "displayValue": "Matches: 10, Goals: 3",
+          "athleteId": 222793,
+          "athleteName": "Dayot Upamecano",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
           "rank": 20,
+          "value": 3,
+          "displayValue": "Matches: 10, Goals: 3",
+          "athleteId": 272135,
+          "athleteName": "Joe Scally",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
+        },
+        {
+          "rank": 21,
+          "value": 3,
+          "displayValue": "Matches: 10, Goals: 3",
+          "athleteId": 366911,
+          "athleteName": "Tidiam Gomis",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 22,
           "value": 3,
           "displayValue": "Matches: 9, Goals: 3",
           "athleteId": 361212,
@@ -190,16 +208,7 @@
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 21,
-          "value": 3,
-          "displayValue": "Matches: 9, Goals: 3",
-          "athleteId": 272135,
-          "athleteName": "Joe Scally",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
-        },
-        {
-          "rank": 22,
+          "rank": 23,
           "value": 3,
           "displayValue": "Matches: 9, Goals: 3",
           "athleteId": 241297,
@@ -208,7 +217,7 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "value": 3,
           "displayValue": "Matches: 9, Goals: 3",
           "athleteId": 380795,
@@ -217,22 +226,13 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "value": 3,
           "displayValue": "Matches: 9, Goals: 3",
           "athleteId": 306928,
           "athleteName": "Robin Fellhauer",
           "teamId": 3841,
           "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 25,
-          "value": 3,
-          "displayValue": "Matches: 9, Goals: 3",
-          "athleteId": 366911,
-          "athleteName": "Tidiam Gomis",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
         }
       ]
     },
@@ -253,7 +253,7 @@
         {
           "rank": 2,
           "value": 7,
-          "displayValue": "Matches: 9, Assists: 7",
+          "displayValue": "Matches: 10, Assists: 7",
           "athleteId": 319368,
           "athleteName": "Antonio Nusa",
           "teamId": 11420,
@@ -279,15 +279,24 @@
         },
         {
           "rank": 5,
+          "value": 5,
+          "displayValue": "Matches: 8, Assists: 5",
+          "athleteId": 357683,
+          "athleteName": "Brajan Gruda",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 6,
           "value": 4,
-          "displayValue": "Matches: 9, Assists: 4",
+          "displayValue": "Matches: 10, Assists: 4",
           "athleteId": 290044,
           "athleteName": "Miguel Gutiérrez",
           "teamId": 131,
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 4,
           "displayValue": "Matches: 9, Assists: 4",
           "athleteId": 195027,
@@ -296,7 +305,7 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 4,
           "displayValue": "Matches: 8, Assists: 4",
           "athleteId": 297750,
@@ -305,16 +314,16 @@
           "teamName": "Hamburg SV"
         },
         {
-          "rank": 8,
-          "value": 4,
-          "displayValue": "Matches: 7, Assists: 4",
-          "athleteId": 357683,
-          "athleteName": "Brajan Gruda",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
+          "rank": 9,
+          "value": 3,
+          "displayValue": "Matches: 10, Assists: 3",
+          "athleteId": 170209,
+          "athleteName": "Matthias Ginter",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 3,
           "displayValue": "Matches: 10, Assists: 3",
           "athleteId": 286831,
@@ -323,16 +332,25 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "value": 3,
-          "displayValue": "Matches: 9, Assists: 3",
-          "athleteId": 170209,
-          "athleteName": "Matthias Ginter",
+          "displayValue": "Matches: 10, Assists: 3",
+          "athleteId": 346619,
+          "athleteName": "Derry Scherhant",
           "teamId": 126,
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 11,
+          "rank": 12,
+          "value": 3,
+          "displayValue": "Matches: 10, Assists: 3",
+          "athleteId": 366911,
+          "athleteName": "Tidiam Gomis",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 13,
           "value": 3,
           "displayValue": "Matches: 9, Assists: 3",
           "athleteId": 361212,
@@ -341,7 +359,7 @@
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 12,
+          "rank": 14,
           "value": 3,
           "displayValue": "Matches: 9, Assists: 3",
           "athleteId": 190161,
@@ -350,7 +368,7 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 13,
+          "rank": 15,
           "value": 3,
           "displayValue": "Matches: 9, Assists: 3",
           "athleteId": 241297,
@@ -359,16 +377,7 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 14,
-          "value": 3,
-          "displayValue": "Matches: 9, Assists: 3",
-          "athleteId": 346619,
-          "athleteName": "Derry Scherhant",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
-        },
-        {
-          "rank": 15,
+          "rank": 16,
           "value": 3,
           "displayValue": "Matches: 9, Assists: 3",
           "athleteId": 324660,
@@ -377,81 +386,72 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 16,
-          "value": 2,
-          "displayValue": "Matches: 10, Assists: 2",
-          "athleteId": 231173,
-          "athleteName": "Linton Maina",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
           "rank": 17,
-          "value": 2,
-          "displayValue": "Matches: 10, Assists: 2",
-          "athleteId": 120829,
-          "athleteName": "Nathaniel Brown",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
+          "value": 3,
+          "displayValue": "Matches: 8, Assists: 3",
+          "athleteId": 222176,
+          "athleteName": "Christopher Nkunku",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
         },
         {
           "rank": 18,
           "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
-          "athleteId": 399214,
-          "athleteName": "Hennes Behrens",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 19,
-          "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
+          "displayValue": "Matches: 10, Assists: 2",
           "athleteId": 367558,
           "athleteName": "Jordy Makengo",
           "teamId": 126,
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
+          "displayValue": "Matches: 10, Assists: 2",
           "athleteId": 310692,
           "athleteName": "Lukas Petkov",
           "teamId": 10388,
           "teamName": "SV Elversberg"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
+          "displayValue": "Matches: 10, Assists: 2",
           "athleteId": 219294,
           "athleteName": "Aleix García",
           "teamId": 131,
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
-          "athleteId": 357030,
-          "athleteName": "Kaishu Sano",
-          "teamId": 2950,
-          "teamName": "Mainz"
+          "displayValue": "Matches: 10, Assists: 2",
+          "athleteId": 272135,
+          "athleteName": "Joe Scally",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
+          "displayValue": "Matches: 10, Assists: 2",
           "athleteId": 212330,
           "athleteName": "Patrik Schick",
           "teamId": 131,
           "teamName": "Bayer Leverkusen"
         },
         {
+          "rank": 23,
+          "value": 2,
+          "displayValue": "Matches: 10, Assists: 2",
+          "athleteId": 361258,
+          "athleteName": "Afonso Moreira",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
           "rank": 24,
           "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
+          "displayValue": "Matches: 10, Assists: 2",
           "athleteId": 330233,
           "athleteName": "Ezechiel Banzuzi",
           "teamId": 11420,
@@ -460,11 +460,11 @@
         {
           "rank": 25,
           "value": 2,
-          "displayValue": "Matches: 9, Assists: 2",
-          "athleteId": 272135,
-          "athleteName": "Joe Scally",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
+          "displayValue": "Matches: 10, Assists: 2",
+          "athleteId": 231190,
+          "athleteName": "Niklas Beste",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
         }
       ]
     },
@@ -477,19 +477,19 @@
           "rank": 1,
           "value": 9,
           "displayValue": "9",
-          "athleteId": 170257,
-          "athleteName": "Niclas Füllkrug",
-          "teamId": 137,
-          "teamName": "Werder Bremen"
-        },
-        {
-          "rank": 2,
-          "value": 8,
-          "displayValue": "8",
           "athleteId": 212330,
           "athleteName": "Patrik Schick",
           "teamId": 131,
           "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 2,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 170257,
+          "athleteName": "Niclas Füllkrug",
+          "teamId": 137,
+          "teamName": "Werder Bremen"
         },
         {
           "rank": 3,
@@ -504,10 +504,10 @@
           "rank": 4,
           "value": 6,
           "displayValue": "6",
-          "athleteId": 234376,
-          "athleteName": "Phillip Tietz",
-          "teamId": 2950,
-          "teamName": "Mainz"
+          "athleteId": 274887,
+          "athleteName": "Jonathan Burkardt",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
         },
         {
           "rank": 5,
@@ -520,15 +520,51 @@
         },
         {
           "rank": 6,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 274887,
-          "athleteName": "Jonathan Burkardt",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
+          "value": 6,
+          "displayValue": "6",
+          "athleteId": 234376,
+          "athleteName": "Phillip Tietz",
+          "teamId": 2950,
+          "teamName": "Mainz"
         },
         {
           "rank": 7,
+          "value": 6,
+          "displayValue": "6",
+          "athleteId": 324766,
+          "athleteName": "Rômulo",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 8,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 281122,
+          "athleteName": "Felix Nmecha",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
+        },
+        {
+          "rank": 9,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 319368,
+          "athleteName": "Antonio Nusa",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 10,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 310883,
+          "athleteName": "Igor Matanovic",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 11,
           "value": 5,
           "displayValue": "5",
           "athleteId": 269136,
@@ -537,7 +573,7 @@
           "teamName": "VfB Stuttgart"
         },
         {
-          "rank": 8,
+          "rank": 12,
           "value": 5,
           "displayValue": "5",
           "athleteId": 303031,
@@ -546,7 +582,7 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 9,
+          "rank": 13,
           "value": 5,
           "displayValue": "5",
           "athleteId": 146804,
@@ -555,7 +591,7 @@
           "teamName": "FC Augsburg"
         },
         {
-          "rank": 10,
+          "rank": 14,
           "value": 5,
           "displayValue": "5",
           "athleteId": 222176,
@@ -564,49 +600,13 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 11,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 324766,
-          "athleteName": "Rômulo",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 12,
+          "rank": 15,
           "value": 4,
           "displayValue": "4",
           "athleteId": 142200,
           "athleteName": "Harry Kane",
           "teamId": 132,
           "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 13,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 281122,
-          "athleteName": "Felix Nmecha",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 14,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 319368,
-          "athleteName": "Antonio Nusa",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 15,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 310883,
-          "athleteName": "Igor Matanovic",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
         },
         {
           "rank": 16,
@@ -630,31 +630,22 @@
           "rank": 18,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 222793,
-          "athleteName": "Dayot Upamecano",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 19,
-          "value": 3,
-          "displayValue": "3",
           "athleteId": 214203,
           "athleteName": "Maximilian Eggestein",
           "teamId": 126,
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 361212,
-          "athleteName": "Ibrahim Maza",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
+          "athleteId": 222793,
+          "athleteName": "Dayot Upamecano",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "value": 3,
           "displayValue": "3",
           "athleteId": 272135,
@@ -663,7 +654,25 @@
           "teamName": "Borussia Mönchengladbach"
         },
         {
+          "rank": 21,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 366911,
+          "athleteName": "Tidiam Gomis",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
           "rank": 22,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 361212,
+          "athleteName": "Ibrahim Maza",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 23,
           "value": 3,
           "displayValue": "3",
           "athleteId": 241297,
@@ -672,7 +681,7 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "value": 3,
           "displayValue": "3",
           "athleteId": 380795,
@@ -681,22 +690,13 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "value": 3,
           "displayValue": "3",
           "athleteId": 306928,
           "athleteName": "Robin Fellhauer",
           "teamId": 3841,
           "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 25,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 366911,
-          "athleteName": "Tidiam Gomis",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
         }
       ]
     },
@@ -743,6 +743,15 @@
         },
         {
           "rank": 5,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 357683,
+          "athleteName": "Brajan Gruda",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 6,
           "value": 4,
           "displayValue": "4",
           "athleteId": 290044,
@@ -751,7 +760,7 @@
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 4,
           "displayValue": "4",
           "athleteId": 195027,
@@ -760,7 +769,7 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 4,
           "displayValue": "4",
           "athleteId": 297750,
@@ -769,25 +778,7 @@
           "teamName": "Hamburg SV"
         },
         {
-          "rank": 8,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 357683,
-          "athleteName": "Brajan Gruda",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
           "rank": 9,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 286831,
-          "athleteName": "Michael Olise",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 10,
           "value": 3,
           "displayValue": "3",
           "athleteId": 170209,
@@ -796,34 +787,16 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 361212,
-          "athleteName": "Ibrahim Maza",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
-        },
-        {
-          "rank": 12,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 190161,
-          "athleteName": "Joshua Kimmich",
+          "athleteId": 286831,
+          "athleteName": "Michael Olise",
           "teamId": 132,
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 13,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 241297,
-          "athleteName": "Anthony Caci",
-          "teamId": 2950,
-          "teamName": "Mainz"
-        },
-        {
-          "rank": 14,
+          "rank": 11,
           "value": 3,
           "displayValue": "3",
           "athleteId": 346619,
@@ -832,7 +805,43 @@
           "teamName": "SC Freiburg"
         },
         {
+          "rank": 12,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 366911,
+          "athleteName": "Tidiam Gomis",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 13,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 361212,
+          "athleteName": "Ibrahim Maza",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 14,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 190161,
+          "athleteName": "Joshua Kimmich",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
           "rank": 15,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 241297,
+          "athleteName": "Anthony Caci",
+          "teamId": 2950,
+          "teamName": "Mainz"
+        },
+        {
+          "rank": 16,
           "value": 3,
           "displayValue": "3",
           "athleteId": 324660,
@@ -841,34 +850,16 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 16,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 231173,
-          "athleteName": "Linton Maina",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
           "rank": 17,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 120829,
-          "athleteName": "Nathaniel Brown",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 222176,
+          "athleteName": "Christopher Nkunku",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
         },
         {
           "rank": 18,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 399214,
-          "athleteName": "Hennes Behrens",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 19,
           "value": 2,
           "displayValue": "2",
           "athleteId": 367558,
@@ -877,7 +868,7 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "value": 2,
           "displayValue": "2",
           "athleteId": 310692,
@@ -886,7 +877,7 @@
           "teamName": "SV Elversberg"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "value": 2,
           "displayValue": "2",
           "athleteId": 219294,
@@ -895,20 +886,29 @@
           "teamName": "Bayer Leverkusen"
         },
         {
+          "rank": 21,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 272135,
+          "athleteName": "Joe Scally",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
+        },
+        {
           "rank": 22,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 357030,
-          "athleteName": "Kaishu Sano",
-          "teamId": 2950,
-          "teamName": "Mainz"
+          "athleteId": 212330,
+          "athleteName": "Patrik Schick",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
         },
         {
           "rank": 23,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 212330,
-          "athleteName": "Patrik Schick",
+          "athleteId": 361258,
+          "athleteName": "Afonso Moreira",
           "teamId": 131,
           "teamName": "Bayer Leverkusen"
         },
@@ -925,10 +925,10 @@
           "rank": 25,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 272135,
-          "athleteName": "Joe Scally",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
+          "athleteId": 231190,
+          "athleteName": "Niklas Beste",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
         }
       ]
     },
@@ -957,8 +957,8 @@
         },
         {
           "rank": 3,
-          "value": 15,
-          "displayValue": "15",
+          "value": 17,
+          "displayValue": "17",
           "athleteId": 212330,
           "athleteName": "Patrik Schick",
           "teamId": 131,
@@ -966,8 +966,8 @@
         },
         {
           "rank": 4,
-          "value": 15,
-          "displayValue": "15",
+          "value": 16,
+          "displayValue": "16",
           "athleteId": 310883,
           "athleteName": "Igor Matanovic",
           "teamId": 126,
@@ -986,22 +986,49 @@
           "rank": 6,
           "value": 13,
           "displayValue": "13",
-          "athleteId": 234376,
-          "athleteName": "Phillip Tietz",
-          "teamId": 2950,
-          "teamName": "Mainz"
-        },
-        {
-          "rank": 7,
-          "value": 13,
-          "displayValue": "13",
           "athleteId": 269136,
           "athleteName": "Ermedin Demirovic",
           "teamId": 134,
           "teamName": "VfB Stuttgart"
         },
         {
+          "rank": 7,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 234376,
+          "athleteName": "Phillip Tietz",
+          "teamId": 2950,
+          "teamName": "Mainz"
+        },
+        {
           "rank": 8,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 359793,
+          "athleteName": "Younes Ebnoutalib",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 9,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 361258,
+          "athleteName": "Afonso Moreira",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 10,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 319368,
+          "athleteName": "Antonio Nusa",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 11,
           "value": 11,
           "displayValue": "11",
           "athleteId": 142200,
@@ -1010,16 +1037,16 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 9,
+          "rank": 12,
           "value": 11,
           "displayValue": "11",
-          "athleteId": 359793,
-          "athleteName": "Younes Ebnoutalib",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
+          "athleteId": 292169,
+          "athleteName": "Adam Hlozek",
+          "teamId": 7911,
+          "teamName": "TSG Hoffenheim"
         },
         {
-          "rank": 10,
+          "rank": 13,
           "value": 11,
           "displayValue": "11",
           "athleteId": 186381,
@@ -1028,7 +1055,34 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 11,
+          "rank": 14,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 324766,
+          "athleteName": "Rômulo",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 15,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 274887,
+          "athleteName": "Jonathan Burkardt",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 16,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 281122,
+          "athleteName": "Felix Nmecha",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
+        },
+        {
+          "rank": 17,
           "value": 10,
           "displayValue": "10",
           "athleteId": 195027,
@@ -1037,7 +1091,25 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 12,
+          "rank": 18,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 337306,
+          "athleteName": "Farès Chaïbi",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 19,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 222176,
+          "athleteName": "Christopher Nkunku",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 20,
           "value": 10,
           "displayValue": "10",
           "athleteId": 333400,
@@ -1046,7 +1118,7 @@
           "teamName": "FC Augsburg"
         },
         {
-          "rank": 13,
+          "rank": 21,
           "value": 9,
           "displayValue": "9",
           "athleteId": 310692,
@@ -1055,7 +1127,16 @@
           "teamName": "SV Elversberg"
         },
         {
-          "rank": 14,
+          "rank": 22,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 290166,
+          "athleteName": "Adil Aouchiche",
+          "teamId": 133,
+          "teamName": "Schalke 04"
+        },
+        {
+          "rank": 23,
           "value": 9,
           "displayValue": "9",
           "athleteId": 380795,
@@ -1064,25 +1145,7 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 15,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 319368,
-          "athleteName": "Antonio Nusa",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 16,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 292169,
-          "athleteName": "Adam Hlozek",
-          "teamId": 7911,
-          "teamName": "TSG Hoffenheim"
-        },
-        {
-          "rank": 17,
+          "rank": 24,
           "value": 9,
           "displayValue": "9",
           "athleteId": 304572,
@@ -1091,76 +1154,13 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 18,
+          "rank": 25,
           "value": 9,
           "displayValue": "9",
           "athleteId": 257390,
           "athleteName": "Luis Díaz",
           "teamId": 132,
           "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 19,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 333837,
-          "athleteName": "Anton Kade",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 20,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 120829,
-          "athleteName": "Nathaniel Brown",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 21,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 275797,
-          "athleteName": "Marius Bulter",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 22,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 274887,
-          "athleteName": "Jonathan Burkardt",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
-        },
-        {
-          "rank": 23,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 361258,
-          "athleteName": "Afonso Moreira",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
-        },
-        {
-          "rank": 24,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 281122,
-          "athleteName": "Felix Nmecha",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 25,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 366911,
-          "athleteName": "Tidiam Gomis",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
         }
       ]
     },
@@ -1173,13 +1173,22 @@
           "rank": 1,
           "value": 5,
           "displayValue": "5",
+          "athleteId": 314184,
+          "athleteName": "Zeno Van Den Bosch",
+          "teamId": 598,
+          "teamName": "1. FC Union Berlin"
+        },
+        {
+          "rank": 2,
+          "value": 5,
+          "displayValue": "5",
           "athleteId": 239574,
           "athleteName": "Phillipp Mwene",
           "teamId": 2950,
           "teamName": "Mainz"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 4,
           "displayValue": "4",
           "athleteId": 320882,
@@ -1188,7 +1197,16 @@
           "teamName": "Eintracht Frankfurt"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 274860,
+          "athleteName": "Wouter Burger",
+          "teamId": 7911,
+          "teamName": "TSG Hoffenheim"
+        },
+        {
+          "rank": 5,
           "value": 4,
           "displayValue": "4",
           "athleteId": 249663,
@@ -1197,16 +1215,16 @@
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 314184,
-          "athleteName": "Zeno Van Den Bosch",
-          "teamId": 598,
-          "teamName": "1. FC Union Berlin"
+          "athleteId": 206863,
+          "athleteName": "Kevin Diks",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
         },
         {
-          "rank": 5,
+          "rank": 7,
           "value": 3,
           "displayValue": "3",
           "athleteId": 357337,
@@ -1215,25 +1233,16 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 6,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 222793,
-          "athleteName": "Dayot Upamecano",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 7,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 283683,
-          "athleteName": "Tom Krauss",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
           "rank": 8,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 362590,
+          "athleteName": "Leon Avdullahu",
+          "teamId": 7911,
+          "teamName": "TSG Hoffenheim"
+        },
+        {
+          "rank": 9,
           "value": 3,
           "displayValue": "3",
           "athleteId": 340739,
@@ -1242,16 +1251,25 @@
           "teamName": "SV Elversberg"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 361212,
-          "athleteName": "Ibrahim Maza",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
+          "athleteId": 222793,
+          "athleteName": "Dayot Upamecano",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
         },
         {
-          "rank": 10,
+          "rank": 11,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 283683,
+          "athleteName": "Tom Krauss",
+          "teamId": 122,
+          "teamName": "FC Cologne"
+        },
+        {
+          "rank": 12,
           "value": 3,
           "displayValue": "3",
           "athleteId": 324820,
@@ -1260,7 +1278,16 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 11,
+          "rank": 13,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 364080,
+          "athleteName": "Ezequiel Fernández",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 14,
           "value": 3,
           "displayValue": "3",
           "athleteId": 170604,
@@ -1269,52 +1296,16 @@
           "teamName": "1. FC Union Berlin"
         },
         {
-          "rank": 12,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 274860,
-          "athleteName": "Wouter Burger",
-          "teamId": 7911,
-          "teamName": "TSG Hoffenheim"
-        },
-        {
-          "rank": 13,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 403528,
-          "athleteName": "Paul Okon-Engstler",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 14,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 169189,
-          "athleteName": "Konrad Laimer",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
           "rank": 15,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 206863,
-          "athleteName": "Kevin Diks",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
+          "athleteId": 361212,
+          "athleteName": "Ibrahim Maza",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
         },
         {
           "rank": 16,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 309840,
-          "athleteName": "Warmed Omari",
-          "teamId": 127,
-          "teamName": "Hamburg SV"
-        },
-        {
-          "rank": 17,
           "value": 3,
           "displayValue": "3",
           "athleteId": 271352,
@@ -1323,7 +1314,34 @@
           "teamName": "Borussia Mönchengladbach"
         },
         {
+          "rank": 17,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 403528,
+          "athleteName": "Paul Okon-Engstler",
+          "teamId": 122,
+          "teamName": "FC Cologne"
+        },
+        {
           "rank": 18,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 169189,
+          "athleteName": "Konrad Laimer",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
+          "rank": 19,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 309840,
+          "athleteName": "Warmed Omari",
+          "teamId": 127,
+          "teamName": "Hamburg SV"
+        },
+        {
+          "rank": 20,
           "value": 3,
           "displayValue": "3",
           "athleteId": 233499,
@@ -1332,40 +1350,22 @@
           "teamName": "1. FC Union Berlin"
         },
         {
-          "rank": 19,
+          "rank": 21,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 341707,
+          "athleteName": "Zento Uno",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
+        },
+        {
+          "rank": 22,
           "value": 3,
           "displayValue": "3",
           "athleteId": 415376,
           "athleteName": "Shafiq Nandja",
           "teamId": 127,
           "teamName": "Hamburg SV"
-        },
-        {
-          "rank": 20,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 231173,
-          "athleteName": "Linton Maina",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 21,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 286815,
-          "athleteName": "Ísak Jóhannesson",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 22,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 399214,
-          "athleteName": "Hennes Behrens",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
         },
         {
           "rank": 23,
@@ -1380,19 +1380,19 @@
           "rank": 24,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 297165,
-          "athleteName": "Chrislain Matsima",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
+          "athleteId": 214203,
+          "athleteName": "Maximilian Eggestein",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
         },
         {
           "rank": 25,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 257287,
-          "athleteName": "Edmond Tapsoba",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
+          "athleteId": 170209,
+          "athleteName": "Matthias Ginter",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
         }
       ]
     },
@@ -1405,10 +1405,10 @@
           "rank": 1,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 372788,
-          "athleteName": "Elias Baum",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
+          "athleteId": 266565,
+          "athleteName": "Ozan Kabak",
+          "teamId": 7911,
+          "teamName": "TSG Hoffenheim"
         },
         {
           "rank": 2,
@@ -1423,13 +1423,22 @@
           "rank": 3,
           "value": 1,
           "displayValue": "1",
+          "athleteId": 372788,
+          "athleteName": "Elias Baum",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 4,
+          "value": 1,
+          "displayValue": "1",
           "athleteId": 238906,
           "athleteName": "Stefan Posch",
           "teamId": 2950,
           "teamName": "Mainz"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 1,
           "displayValue": "1",
           "athleteId": 233499,
@@ -1438,7 +1447,7 @@
           "teamName": "1. FC Union Berlin"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 1,
           "displayValue": "1",
           "athleteId": 238033,
@@ -1447,7 +1456,7 @@
           "teamName": "Borussia Mönchengladbach"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 1,
           "displayValue": "1",
           "athleteId": 320939,
@@ -1456,25 +1465,7 @@
           "teamName": "TSG Hoffenheim"
         },
         {
-          "rank": 7,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 185906,
-          "athleteName": "Tim Kleindienst",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
-        },
-        {
           "rank": 8,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 370703,
-          "athleteName": "Juma Bah",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 9,
           "value": 1,
           "displayValue": "1",
           "athleteId": 218980,
@@ -1483,7 +1474,25 @@
           "teamName": "TSG Hoffenheim"
         },
         {
+          "rank": 9,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 185906,
+          "athleteName": "Tim Kleindienst",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
+        },
+        {
           "rank": 10,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 370703,
+          "athleteName": "Juma Bah",
+          "teamId": 3841,
+          "teamName": "FC Augsburg"
+        },
+        {
+          "rank": 11,
           "value": 1,
           "displayValue": "1",
           "athleteId": 253816,
@@ -1492,7 +1501,7 @@
           "teamName": "Schalke 04"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "value": 1,
           "displayValue": "1",
           "athleteId": 403833,
@@ -1501,106 +1510,7 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 12,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 357337,
-          "athleteName": "Jahmai Simpson-Pusey",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
           "rank": 13,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 205751,
-          "athleteName": "Marvin Schwäbe",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 14,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 222793,
-          "athleteName": "Dayot Upamecano",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 15,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 283683,
-          "athleteName": "Tom Krauss",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 16,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 286831,
-          "athleteName": "Michael Olise",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 17,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 142200,
-          "athleteName": "Harry Kane",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 18,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 231173,
-          "athleteName": "Linton Maina",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 19,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 120829,
-          "athleteName": "Nathaniel Brown",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 20,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 286815,
-          "athleteName": "Ísak Jóhannesson",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 21,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 275797,
-          "athleteName": "Marius Bulter",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 22,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 399214,
-          "athleteName": "Hennes Behrens",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 23,
           "value": 0,
           "displayValue": "0",
           "athleteId": 367558,
@@ -1609,7 +1519,16 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 24,
+          "rank": 14,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 357337,
+          "athleteName": "Jahmai Simpson-Pusey",
+          "teamId": 122,
+          "teamName": "FC Cologne"
+        },
+        {
+          "rank": 15,
           "value": 0,
           "displayValue": "0",
           "athleteId": 338852,
@@ -1618,13 +1537,94 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 25,
+          "rank": 16,
           "value": 0,
           "displayValue": "0",
           "athleteId": 338837,
           "athleteName": "Santiago Castaneda",
           "teamId": 3307,
           "teamName": "SC Paderborn 07"
+        },
+        {
+          "rank": 17,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 326499,
+          "athleteName": "Lukasz Poreba",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
+        },
+        {
+          "rank": 18,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 324021,
+          "athleteName": "Nicolas Kristof",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
+        },
+        {
+          "rank": 19,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 321064,
+          "athleteName": "Noah Atubolu",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 20,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 319415,
+          "athleteName": "Nahuel Nicolas Noll",
+          "teamId": 3307,
+          "teamName": "SC Paderborn 07"
+        },
+        {
+          "rank": 21,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 275805,
+          "athleteName": "Philipp Sander",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
+        },
+        {
+          "rank": 22,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 238544,
+          "athleteName": "Gregor Kobel",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
+        },
+        {
+          "rank": 23,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 214203,
+          "athleteName": "Maximilian Eggestein",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 24,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 205751,
+          "athleteName": "Marvin Schwäbe",
+          "teamId": 122,
+          "teamName": "FC Cologne"
+        },
+        {
+          "rank": 25,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 177821,
+          "athleteName": "Mark Flekken",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
         }
       ]
     },
@@ -1644,8 +1644,8 @@
         },
         {
           "rank": 2,
-          "value": 19,
-          "displayValue": "19",
+          "value": 22,
+          "displayValue": "22",
           "athleteId": 266565,
           "athleteName": "Ozan Kabak",
           "teamId": 7911,
@@ -1653,24 +1653,33 @@
         },
         {
           "rank": 3,
-          "value": 18,
-          "displayValue": "18",
-          "athleteId": 275805,
-          "athleteName": "Philipp Sander",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
-        },
-        {
-          "rank": 4,
-          "value": 18,
-          "displayValue": "18",
+          "value": 20,
+          "displayValue": "20",
           "athleteId": 330233,
           "athleteName": "Ezechiel Banzuzi",
           "teamId": 11420,
           "teamName": "RB Leipzig"
         },
         {
+          "rank": 4,
+          "value": 19,
+          "displayValue": "19",
+          "athleteId": 275805,
+          "athleteName": "Philipp Sander",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
+        },
+        {
           "rank": 5,
+          "value": 18,
+          "displayValue": "18",
+          "athleteId": 159152,
+          "athleteName": "Rani Khedira",
+          "teamId": 598,
+          "teamName": "1. FC Union Berlin"
+        },
+        {
+          "rank": 6,
           "value": 18,
           "displayValue": "18",
           "athleteId": 312389,
@@ -1679,7 +1688,7 @@
           "teamName": "SC Paderborn 07"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 17,
           "displayValue": "17",
           "athleteId": 375371,
@@ -1688,7 +1697,16 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 326499,
+          "athleteName": "Lukasz Poreba",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
+        },
+        {
+          "rank": 9,
           "value": 16,
           "displayValue": "16",
           "athleteId": 222793,
@@ -1697,7 +1715,7 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 16,
           "displayValue": "16",
           "athleteId": 234376,
@@ -1706,7 +1724,7 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 9,
+          "rank": 11,
           "value": 16,
           "displayValue": "16",
           "athleteId": 306928,
@@ -1715,16 +1733,16 @@
           "teamName": "FC Augsburg"
         },
         {
-          "rank": 10,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 326499,
-          "athleteName": "Lukasz Poreba",
-          "teamId": 10388,
-          "teamName": "SV Elversberg"
+          "rank": 12,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 341707,
+          "athleteName": "Zento Uno",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
         },
         {
-          "rank": 11,
+          "rank": 13,
           "value": 15,
           "displayValue": "15",
           "athleteId": 320882,
@@ -1733,7 +1751,7 @@
           "teamName": "Eintracht Frankfurt"
         },
         {
-          "rank": 12,
+          "rank": 14,
           "value": 15,
           "displayValue": "15",
           "athleteId": 364593,
@@ -1742,7 +1760,16 @@
           "teamName": "SC Paderborn 07"
         },
         {
-          "rank": 13,
+          "rank": 15,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 346619,
+          "athleteName": "Derry Scherhant",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 16,
           "value": 15,
           "displayValue": "15",
           "athleteId": 169189,
@@ -1751,25 +1778,52 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 14,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 159152,
-          "athleteName": "Rani Khedira",
-          "teamId": 598,
-          "teamName": "1. FC Union Berlin"
-        },
-        {
-          "rank": 15,
-          "value": 13,
-          "displayValue": "13",
+          "rank": 17,
+          "value": 14,
+          "displayValue": "14",
           "athleteId": 310692,
           "athleteName": "Lukas Petkov",
           "teamId": 10388,
           "teamName": "SV Elversberg"
         },
         {
-          "rank": 16,
+          "rank": 18,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 258909,
+          "athleteName": "Jeff Chabot",
+          "teamId": 134,
+          "teamName": "VfB Stuttgart"
+        },
+        {
+          "rank": 19,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 324820,
+          "athleteName": "Jobe Bellingham",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
+        },
+        {
+          "rank": 20,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 273300,
+          "athleteName": "Deniz Undav",
+          "teamId": 134,
+          "teamName": "VfB Stuttgart"
+        },
+        {
+          "rank": 21,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 314184,
+          "athleteName": "Zeno Van Den Bosch",
+          "teamId": 598,
+          "teamName": "1. FC Union Berlin"
+        },
+        {
+          "rank": 22,
           "value": 13,
           "displayValue": "13",
           "athleteId": 359370,
@@ -1778,16 +1832,7 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 17,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 346619,
-          "athleteName": "Derry Scherhant",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
-        },
-        {
-          "rank": 18,
+          "rank": 23,
           "value": 13,
           "displayValue": "13",
           "athleteId": 238906,
@@ -1796,16 +1841,7 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 19,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 341707,
-          "athleteName": "Zento Uno",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
-        },
-        {
-          "rank": 20,
+          "rank": 24,
           "value": 12,
           "displayValue": "12",
           "athleteId": 283683,
@@ -1814,49 +1850,13 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 21,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 232477,
-          "athleteName": "Marco Friedl",
-          "teamId": 137,
-          "teamName": "Werder Bremen"
-        },
-        {
-          "rank": 22,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 305853,
-          "athleteName": "Marco Grüll",
-          "teamId": 137,
-          "teamName": "Werder Bremen"
-        },
-        {
-          "rank": 23,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 249663,
-          "athleteName": "Facundo Medina",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
-        },
-        {
-          "rank": 24,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 258909,
-          "athleteName": "Jeff Chabot",
-          "teamId": 134,
-          "teamName": "VfB Stuttgart"
-        },
-        {
           "rank": 25,
           "value": 12,
           "displayValue": "12",
-          "athleteId": 241297,
-          "athleteName": "Anthony Caci",
-          "teamId": 2950,
-          "teamName": "Mainz"
+          "athleteId": 398004,
+          "athleteName": "David Mokwa",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
         }
       ]
     },
@@ -1867,8 +1867,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 28,
-          "displayValue": "28",
+          "value": 29,
+          "displayValue": "29",
           "athleteId": 358496,
           "athleteName": "Maurice Krattenmacher",
           "teamId": 10388,
@@ -1878,13 +1878,22 @@
           "rank": 2,
           "value": 19,
           "displayValue": "19",
+          "athleteId": 338837,
+          "athleteName": "Santiago Castaneda",
+          "teamId": 3307,
+          "teamName": "SC Paderborn 07"
+        },
+        {
+          "rank": 3,
+          "value": 19,
+          "displayValue": "19",
           "athleteId": 275797,
           "athleteName": "Marius Bulter",
           "teamId": 122,
           "teamName": "FC Cologne"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 18,
           "displayValue": "18",
           "athleteId": 286831,
@@ -1893,7 +1902,25 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "value": 18,
+          "displayValue": "18",
+          "athleteId": 364080,
+          "athleteName": "Ezequiel Fernández",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 6,
+          "value": 18,
+          "displayValue": "18",
+          "athleteId": 219627,
+          "athleteName": "Ritsu Doan",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 7,
           "value": 17,
           "displayValue": "17",
           "athleteId": 399214,
@@ -1902,16 +1929,7 @@
           "teamName": "FC Augsburg"
         },
         {
-          "rank": 5,
-          "value": 17,
-          "displayValue": "17",
-          "athleteId": 338837,
-          "athleteName": "Santiago Castaneda",
-          "teamId": 3307,
-          "teamName": "SC Paderborn 07"
-        },
-        {
-          "rank": 6,
+          "rank": 8,
           "value": 17,
           "displayValue": "17",
           "athleteId": 305853,
@@ -1920,7 +1938,7 @@
           "teamName": "Werder Bremen"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "value": 17,
           "displayValue": "17",
           "athleteId": 297565,
@@ -1929,7 +1947,34 @@
           "teamName": "Schalke 04"
         },
         {
-          "rank": 8,
+          "rank": 10,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 290166,
+          "athleteName": "Adil Aouchiche",
+          "teamId": 133,
+          "teamName": "Schalke 04"
+        },
+        {
+          "rank": 11,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 330233,
+          "athleteName": "Ezechiel Banzuzi",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 12,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 284702,
+          "athleteName": "András Schäfer",
+          "teamId": 598,
+          "teamName": "1. FC Union Berlin"
+        },
+        {
+          "rank": 13,
           "value": 16,
           "displayValue": "16",
           "athleteId": 361212,
@@ -1938,7 +1983,7 @@
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 9,
+          "rank": 14,
           "value": 16,
           "displayValue": "16",
           "athleteId": 345394,
@@ -1947,7 +1992,7 @@
           "teamName": "SC Paderborn 07"
         },
         {
-          "rank": 10,
+          "rank": 15,
           "value": 15,
           "displayValue": "15",
           "athleteId": 367558,
@@ -1956,16 +2001,34 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 11,
+          "rank": 16,
           "value": 15,
           "displayValue": "15",
-          "athleteId": 364080,
-          "athleteName": "Ezequiel Fernández",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
+          "athleteId": 190167,
+          "athleteName": "Maximilian Rohr",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
         },
         {
-          "rank": 12,
+          "rank": 17,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 323936,
+          "athleteName": "Gabriel Vidovic",
+          "teamId": 3307,
+          "teamName": "SC Paderborn 07"
+        },
+        {
+          "rank": 18,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 310883,
+          "athleteName": "Igor Matanovic",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 19,
           "value": 15,
           "displayValue": "15",
           "athleteId": 297750,
@@ -1974,7 +2037,7 @@
           "teamName": "Hamburg SV"
         },
         {
-          "rank": 13,
+          "rank": 20,
           "value": 14,
           "displayValue": "14",
           "athleteId": 170209,
@@ -1983,43 +2046,34 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 14,
+          "rank": 21,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 357030,
-          "athleteName": "Kaishu Sano",
-          "teamId": 2950,
-          "teamName": "Mainz"
+          "athleteId": 310692,
+          "athleteName": "Lukas Petkov",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
         },
         {
-          "rank": 15,
+          "rank": 22,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 330233,
-          "athleteName": "Ezechiel Banzuzi",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
+          "athleteId": 310709,
+          "athleteName": "Daniel Svensson",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 16,
+          "rank": 23,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 290166,
-          "athleteName": "Adil Aouchiche",
-          "teamId": 133,
-          "teamName": "Schalke 04"
+          "athleteId": 274887,
+          "athleteName": "Jonathan Burkardt",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
         },
         {
-          "rank": 17,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 323936,
-          "athleteName": "Gabriel Vidovic",
-          "teamId": 3307,
-          "teamName": "SC Paderborn 07"
-        },
-        {
-          "rank": 18,
+          "rank": 24,
           "value": 14,
           "displayValue": "14",
           "athleteId": 319368,
@@ -2028,67 +2082,13 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 19,
+          "rank": 25,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 219627,
-          "athleteName": "Ritsu Doan",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
-        },
-        {
-          "rank": 20,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 231173,
-          "athleteName": "Linton Maina",
-          "teamId": 122,
-          "teamName": "FC Cologne"
-        },
-        {
-          "rank": 21,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 190167,
-          "athleteName": "Maximilian Rohr",
-          "teamId": 10388,
-          "teamName": "SV Elversberg"
-        },
-        {
-          "rank": 22,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 310692,
-          "athleteName": "Lukas Petkov",
-          "teamId": 10388,
-          "teamName": "SV Elversberg"
-        },
-        {
-          "rank": 23,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 272135,
-          "athleteName": "Joe Scally",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
-        },
-        {
-          "rank": 24,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 361258,
-          "athleteName": "Afonso Moreira",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
-        },
-        {
-          "rank": 25,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 281122,
-          "athleteName": "Felix Nmecha",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
+          "athleteId": 357030,
+          "athleteName": "Kaishu Sano",
+          "teamId": 2950,
+          "teamName": "Mainz"
         }
       ]
     },
@@ -2117,8 +2117,8 @@
         },
         {
           "rank": 3,
-          "value": 35,
-          "displayValue": "35",
+          "value": 39,
+          "displayValue": "39",
           "athleteId": 212330,
           "athleteName": "Patrik Schick",
           "teamId": 131,
@@ -2128,13 +2128,22 @@
           "rank": 4,
           "value": 34,
           "displayValue": "34",
+          "athleteId": 310883,
+          "athleteName": "Igor Matanovic",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 5,
+          "value": 34,
+          "displayValue": "34",
           "athleteId": 380795,
           "athleteName": "Said El Mala",
           "teamId": 122,
           "teamName": "FC Cologne"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 33,
           "displayValue": "33",
           "athleteId": 170257,
@@ -2143,7 +2152,7 @@
           "teamName": "Werder Bremen"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 31,
           "displayValue": "31",
           "athleteId": 234376,
@@ -2152,16 +2161,16 @@
           "teamName": "Mainz"
         },
         {
-          "rank": 7,
-          "value": 30,
-          "displayValue": "30",
-          "athleteId": 310883,
-          "athleteName": "Igor Matanovic",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
+          "rank": 8,
+          "value": 29,
+          "displayValue": "29",
+          "athleteId": 366911,
+          "athleteName": "Tidiam Gomis",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 28,
           "displayValue": "28",
           "athleteId": 361212,
@@ -2170,7 +2179,61 @@
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 9,
+          "rank": 10,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 290166,
+          "athleteName": "Adil Aouchiche",
+          "teamId": 133,
+          "teamName": "Schalke 04"
+        },
+        {
+          "rank": 11,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 274887,
+          "athleteName": "Jonathan Burkardt",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 12,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 359793,
+          "athleteName": "Younes Ebnoutalib",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 13,
+          "value": 26,
+          "displayValue": "26",
+          "athleteId": 292169,
+          "athleteName": "Adam Hlozek",
+          "teamId": 7911,
+          "teamName": "TSG Hoffenheim"
+        },
+        {
+          "rank": 14,
+          "value": 26,
+          "displayValue": "26",
+          "athleteId": 331057,
+          "athleteName": "Fisnik Asllani",
+          "teamId": 7911,
+          "teamName": "TSG Hoffenheim"
+        },
+        {
+          "rank": 15,
+          "value": 25,
+          "displayValue": "25",
+          "athleteId": 269136,
+          "athleteName": "Ermedin Demirovic",
+          "teamId": 134,
+          "teamName": "VfB Stuttgart"
+        },
+        {
+          "rank": 16,
           "value": 25,
           "displayValue": "25",
           "athleteId": 186381,
@@ -2179,52 +2242,34 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 10,
+          "rank": 17,
           "value": 24,
           "displayValue": "24",
-          "athleteId": 269136,
-          "athleteName": "Ermedin Demirovic",
-          "teamId": 134,
-          "teamName": "VfB Stuttgart"
+          "athleteId": 361258,
+          "athleteName": "Afonso Moreira",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 11,
+          "rank": 18,
           "value": 24,
           "displayValue": "24",
-          "athleteId": 366911,
-          "athleteName": "Tidiam Gomis",
+          "athleteId": 319368,
+          "athleteName": "Antonio Nusa",
           "teamId": 11420,
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 12,
+          "rank": 19,
           "value": 23,
           "displayValue": "23",
-          "athleteId": 292169,
-          "athleteName": "Adam Hlozek",
-          "teamId": 7911,
-          "teamName": "TSG Hoffenheim"
+          "athleteId": 290639,
+          "athleteName": "Maximilian Beier",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 13,
-          "value": 23,
-          "displayValue": "23",
-          "athleteId": 331057,
-          "athleteName": "Fisnik Asllani",
-          "teamId": 7911,
-          "teamName": "TSG Hoffenheim"
-        },
-        {
-          "rank": 14,
-          "value": 22,
-          "displayValue": "22",
-          "athleteId": 359793,
-          "athleteName": "Younes Ebnoutalib",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
-        },
-        {
-          "rank": 15,
+          "rank": 20,
           "value": 22,
           "displayValue": "22",
           "athleteId": 146804,
@@ -2233,7 +2278,7 @@
           "teamName": "FC Augsburg"
         },
         {
-          "rank": 16,
+          "rank": 21,
           "value": 22,
           "displayValue": "22",
           "athleteId": 304572,
@@ -2242,25 +2287,7 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 17,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 305853,
-          "athleteName": "Marco Grüll",
-          "teamId": 137,
-          "teamName": "Werder Bremen"
-        },
-        {
-          "rank": 18,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 195027,
-          "athleteName": "Sheraldo Becker",
-          "teamId": 2950,
-          "teamName": "Mainz"
-        },
-        {
-          "rank": 19,
+          "rank": 22,
           "value": 21,
           "displayValue": "21",
           "athleteId": 346619,
@@ -2269,58 +2296,31 @@
           "teamName": "SC Freiburg"
         },
         {
-          "rank": 20,
+          "rank": 23,
           "value": 21,
           "displayValue": "21",
-          "athleteId": 274887,
-          "athleteName": "Jonathan Burkardt",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
-        },
-        {
-          "rank": 21,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 290639,
-          "athleteName": "Maximilian Beier",
+          "athleteId": 281122,
+          "athleteName": "Felix Nmecha",
           "teamId": 124,
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 22,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 290166,
-          "athleteName": "Adil Aouchiche",
-          "teamId": 133,
-          "teamName": "Schalke 04"
-        },
-        {
-          "rank": 23,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 361258,
-          "athleteName": "Afonso Moreira",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
-        },
-        {
           "rank": 24,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 333400,
-          "athleteName": "Arijon Ibrahimovic",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 305853,
+          "athleteName": "Marco Grüll",
+          "teamId": 137,
+          "teamName": "Werder Bremen"
         },
         {
           "rank": 25,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 333837,
-          "athleteName": "Anton Kade",
-          "teamId": 3841,
-          "teamName": "FC Augsburg"
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 195027,
+          "athleteName": "Sheraldo Becker",
+          "teamId": 2950,
+          "teamName": "Mainz"
         }
       ]
     },
@@ -2331,6 +2331,15 @@
       "entries": [
         {
           "rank": 1,
+          "value": 848,
+          "displayValue": "848",
+          "athleteId": 219294,
+          "athleteName": "Aleix García",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 2,
           "value": 791,
           "displayValue": "791",
           "athleteId": 190161,
@@ -2339,7 +2348,7 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 791,
           "displayValue": "791",
           "athleteId": 359370,
@@ -2348,16 +2357,16 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 3,
-          "value": 742,
-          "displayValue": "742",
-          "athleteId": 219294,
-          "athleteName": "Aleix García",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
+          "rank": 4,
+          "value": 675,
+          "displayValue": "675",
+          "athleteId": 162162,
+          "athleteName": "Willi Orbán",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 656,
           "displayValue": "656",
           "athleteId": 222793,
@@ -2366,18 +2375,9 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 5,
-          "value": 616,
-          "displayValue": "616",
-          "athleteId": 162162,
-          "athleteName": "Willi Orbán",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
           "rank": 6,
-          "value": 588,
-          "displayValue": "588",
+          "value": 619,
+          "displayValue": "619",
           "athleteId": 220714,
           "athleteName": "Waldemar Anton",
           "teamId": 124,
@@ -2385,6 +2385,24 @@
         },
         {
           "rank": 7,
+          "value": 611,
+          "displayValue": "611",
+          "athleteId": 257287,
+          "athleteName": "Edmond Tapsoba",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 8,
+          "value": 586,
+          "displayValue": "586",
+          "athleteId": 170209,
+          "athleteName": "Matthias Ginter",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 9,
           "value": 583,
           "displayValue": "583",
           "athleteId": 232477,
@@ -2393,7 +2411,43 @@
           "teamName": "Werder Bremen"
         },
         {
-          "rank": 8,
+          "rank": 10,
+          "value": 582,
+          "displayValue": "582",
+          "athleteId": 190167,
+          "athleteName": "Maximilian Rohr",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
+        },
+        {
+          "rank": 11,
+          "value": 567,
+          "displayValue": "567",
+          "athleteId": 219316,
+          "athleteName": "Philipp Lienhart",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
+        },
+        {
+          "rank": 12,
+          "value": 567,
+          "displayValue": "567",
+          "athleteId": 249548,
+          "athleteName": "David Raum",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 13,
+          "value": 554,
+          "displayValue": "554",
+          "athleteId": 364892,
+          "athleteName": "Mattes Hansen",
+          "teamId": 3307,
+          "teamName": "SC Paderborn 07"
+        },
+        {
+          "rank": 14,
           "value": 553,
           "displayValue": "553",
           "athleteId": 357337,
@@ -2402,7 +2456,16 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 9,
+          "rank": 15,
+          "value": 553,
+          "displayValue": "553",
+          "athleteId": 362590,
+          "athleteName": "Leon Avdullahu",
+          "teamId": 7911,
+          "teamName": "TSG Hoffenheim"
+        },
+        {
+          "rank": 16,
           "value": 547,
           "displayValue": "547",
           "athleteId": 249663,
@@ -2411,43 +2474,25 @@
           "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 10,
-          "value": 542,
-          "displayValue": "542",
-          "athleteId": 170209,
-          "athleteName": "Matthias Ginter",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
+          "rank": 17,
+          "value": 537,
+          "displayValue": "537",
+          "athleteId": 286828,
+          "athleteName": "Nico Schlotterbeck",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 11,
-          "value": 524,
-          "displayValue": "524",
-          "athleteId": 219316,
-          "athleteName": "Philipp Lienhart",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
-        },
-        {
-          "rank": 12,
-          "value": 520,
-          "displayValue": "520",
-          "athleteId": 257287,
-          "athleteName": "Edmond Tapsoba",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
-        },
-        {
-          "rank": 13,
-          "value": 501,
-          "displayValue": "501",
-          "athleteId": 364892,
-          "athleteName": "Mattes Hansen",
+          "rank": 18,
+          "value": 517,
+          "displayValue": "517",
+          "athleteId": 371806,
+          "athleteName": "Tjark Scheller",
           "teamId": 3307,
           "teamName": "SC Paderborn 07"
         },
         {
-          "rank": 14,
+          "rank": 19,
           "value": 501,
           "displayValue": "501",
           "athleteId": 275844,
@@ -2456,52 +2501,43 @@
           "teamName": "Werder Bremen"
         },
         {
-          "rank": 15,
-          "value": 500,
-          "displayValue": "500",
-          "athleteId": 190167,
-          "athleteName": "Maximilian Rohr",
-          "teamId": 10388,
-          "teamName": "SV Elversberg"
+          "rank": 20,
+          "value": 498,
+          "displayValue": "498",
+          "athleteId": 290044,
+          "athleteName": "Miguel Gutiérrez",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
         },
         {
-          "rank": 16,
-          "value": 493,
-          "displayValue": "493",
-          "athleteId": 362590,
-          "athleteName": "Leon Avdullahu",
-          "teamId": 7911,
-          "teamName": "TSG Hoffenheim"
-        },
-        {
-          "rank": 17,
-          "value": 483,
-          "displayValue": "483",
-          "athleteId": 249548,
-          "athleteName": "David Raum",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 18,
-          "value": 481,
-          "displayValue": "481",
-          "athleteId": 371806,
-          "athleteName": "Tjark Scheller",
-          "teamId": 3307,
-          "teamName": "SC Paderborn 07"
-        },
-        {
-          "rank": 19,
-          "value": 471,
-          "displayValue": "471",
+          "rank": 21,
+          "value": 492,
+          "displayValue": "492",
           "athleteId": 371500,
           "athleteName": "Kouakou Gadou",
           "teamId": 124,
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 20,
+          "rank": 22,
+          "value": 471,
+          "displayValue": "471",
+          "athleteId": 341826,
+          "athleteName": "Lukas Finn Pinckert",
+          "teamId": 10388,
+          "teamName": "SV Elversberg"
+        },
+        {
+          "rank": 23,
+          "value": 465,
+          "displayValue": "465",
+          "athleteId": 319100,
+          "athleteName": "Castello Lukeba",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 24,
           "value": 460,
           "displayValue": "460",
           "athleteId": 222477,
@@ -2510,49 +2546,13 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 21,
+          "rank": 25,
           "value": 457,
           "displayValue": "457",
           "athleteId": 286831,
           "athleteName": "Michael Olise",
           "teamId": 132,
           "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 22,
-          "value": 456,
-          "displayValue": "456",
-          "athleteId": 286828,
-          "athleteName": "Nico Schlotterbeck",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 23,
-          "value": 445,
-          "displayValue": "445",
-          "athleteId": 290232,
-          "athleteName": "Angelo Stiller",
-          "teamId": 134,
-          "teamName": "VfB Stuttgart"
-        },
-        {
-          "rank": 24,
-          "value": 441,
-          "displayValue": "441",
-          "athleteId": 188052,
-          "athleteName": "Jonathan Tah",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 25,
-          "value": 419,
-          "displayValue": "419",
-          "athleteId": 290044,
-          "athleteName": "Miguel Gutiérrez",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
         }
       ]
     },
@@ -2563,8 +2563,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 46,
-          "displayValue": "46",
+          "value": 49,
+          "displayValue": "49",
           "athleteId": 165764,
           "athleteName": "Loris Karius",
           "teamId": 133,
@@ -2572,8 +2572,8 @@
         },
         {
           "rank": 2,
-          "value": 43,
-          "displayValue": "43",
+          "value": 49,
+          "displayValue": "49",
           "athleteId": 277377,
           "athleteName": "Maarten Vandevoordt",
           "teamId": 11420,
@@ -2581,6 +2581,33 @@
         },
         {
           "rank": 3,
+          "value": 41,
+          "displayValue": "41",
+          "athleteId": 321064,
+          "athleteName": "Noah Atubolu",
+          "teamId": 125,
+          "teamName": "Eintracht Frankfurt"
+        },
+        {
+          "rank": 4,
+          "value": 40,
+          "displayValue": "40",
+          "athleteId": 319415,
+          "athleteName": "Nahuel Nicolas Noll",
+          "teamId": 3307,
+          "teamName": "SC Paderborn 07"
+        },
+        {
+          "rank": 5,
+          "value": 40,
+          "displayValue": "40",
+          "athleteId": 165424,
+          "athleteName": "Frederik Ronnow",
+          "teamId": 598,
+          "teamName": "1. FC Union Berlin"
+        },
+        {
+          "rank": 6,
           "value": 38,
           "displayValue": "38",
           "athleteId": 180162,
@@ -2589,16 +2616,7 @@
           "teamName": "Hamburg SV"
         },
         {
-          "rank": 4,
-          "value": 36,
-          "displayValue": "36",
-          "athleteId": 321064,
-          "athleteName": "Noah Atubolu",
-          "teamId": 125,
-          "teamName": "Eintracht Frankfurt"
-        },
-        {
-          "rank": 5,
+          "rank": 7,
           "value": 36,
           "displayValue": "36",
           "athleteId": 238536,
@@ -2607,7 +2625,7 @@
           "teamName": "Borussia Mönchengladbach"
         },
         {
-          "rank": 6,
+          "rank": 8,
           "value": 35,
           "displayValue": "35",
           "athleteId": 205751,
@@ -2616,31 +2634,13 @@
           "teamName": "FC Cologne"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "value": 35,
           "displayValue": "35",
           "athleteId": 228507,
           "athleteName": "Finn Dahmen",
           "teamId": 3841,
           "teamName": "FC Augsburg"
-        },
-        {
-          "rank": 8,
-          "value": 35,
-          "displayValue": "35",
-          "athleteId": 165424,
-          "athleteName": "Frederik Ronnow",
-          "teamId": 598,
-          "teamName": "1. FC Union Berlin"
-        },
-        {
-          "rank": 9,
-          "value": 33,
-          "displayValue": "33",
-          "athleteId": 319415,
-          "athleteName": "Nahuel Nicolas Noll",
-          "teamId": 3307,
-          "teamName": "SC Paderborn 07"
         },
         {
           "rank": 10,
@@ -2653,6 +2653,15 @@
         },
         {
           "rank": 11,
+          "value": 28,
+          "displayValue": "28",
+          "athleteId": 238544,
+          "athleteName": "Gregor Kobel",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
+        },
+        {
+          "rank": 12,
           "value": 26,
           "displayValue": "26",
           "athleteId": 324021,
@@ -2661,49 +2670,40 @@
           "teamName": "SV Elversberg"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "value": 26,
           "displayValue": "26",
-          "athleteId": 238544,
-          "athleteName": "Gregor Kobel",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 13,
-          "value": 22,
-          "displayValue": "22",
-          "athleteId": 177821,
-          "athleteName": "Mark Flekken",
-          "teamId": 131,
-          "teamName": "Bayer Leverkusen"
-        },
-        {
-          "rank": 14,
-          "value": 21,
-          "displayValue": "21",
           "athleteId": 138213,
           "athleteName": "Oliver Baumann",
           "teamId": 7911,
           "teamName": "TSG Hoffenheim"
         },
         {
-          "rank": 15,
-          "value": 19,
-          "displayValue": "19",
-          "athleteId": 338852,
-          "athleteName": "Mio Backhaus",
-          "teamId": 126,
-          "teamName": "SC Freiburg"
-        },
-        {
-          "rank": 16,
-          "value": 19,
-          "displayValue": "19",
+          "rank": 14,
+          "value": 26,
+          "displayValue": "26",
           "athleteId": 362585,
           "athleteName": "Dennis Seimen",
           "teamId": 134,
           "teamName": "VfB Stuttgart"
+        },
+        {
+          "rank": 15,
+          "value": 23,
+          "displayValue": "23",
+          "athleteId": 177821,
+          "athleteName": "Mark Flekken",
+          "teamId": 131,
+          "teamName": "Bayer Leverkusen"
+        },
+        {
+          "rank": 16,
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 338852,
+          "athleteName": "Mio Backhaus",
+          "teamId": 126,
+          "teamName": "SC Freiburg"
         },
         {
           "rank": 17,
@@ -2734,21 +2734,21 @@
         },
         {
           "rank": 20,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 149297,
+          "athleteName": "Daniel Batz",
+          "teamId": 268,
+          "teamName": "Borussia Mönchengladbach"
+        },
+        {
+          "rank": 21,
           "value": 10,
           "displayValue": "10",
           "athleteId": 206114,
           "athleteName": "Robin Zentner",
           "teamId": 2950,
           "teamName": "Mainz"
-        },
-        {
-          "rank": 21,
-          "value": 10,
-          "displayValue": "10",
-          "athleteId": 149297,
-          "athleteName": "Daniel Batz",
-          "teamId": 268,
-          "teamName": "Borussia Mönchengladbach"
         },
         {
           "rank": 22,
