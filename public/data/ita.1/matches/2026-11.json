@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-11-23T04:06:57.108Z",
+  "updateTime": "2026-11-26T05:14:24.146Z",
   "league": "ita.1",
   "month": "2026-11",
   "count": 37,
@@ -685,17 +685,18 @@
       "eventId": "401875009",
       "date": "2026-11-23T19:45Z",
       "name": "Fiorentina at Monza",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+3'",
+      "period": 2,
       "venue": "U-Power Stadium",
       "home": {
         "id": 4007,
         "name": "Monza",
         "abbreviation": "MON",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-        "score": 0,
-        "winner": null
+        "score": 3,
+        "winner": true
       },
       "away": {
         "id": 109,

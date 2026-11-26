@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-23T03:46:25.705Z",
+  "updateTime": "2026-11-26T04:56:56.585Z",
   "league": "ger.1",
   "season": "2026",
-  "count": 542,
+  "count": 543,
   "players": [
     {
       "id": 170257,
@@ -11,8 +11,8 @@
       "teamId": 137,
       "position": "F",
       "age": 33,
-      "goals": 9,
-      "assists": 0,
+      "goals": 10,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 10,
@@ -30,6 +30,19 @@
       "flag": "flags/cz.png",
       "jersey": 14,
       "team": "Bayer Leverkusen"
+    },
+    {
+      "id": 146804,
+      "name": "Michael Gregoritsch",
+      "teamId": 3841,
+      "position": "F",
+      "age": 32,
+      "goals": 7,
+      "assists": 0,
+      "citizenship": "Austria",
+      "flag": "flags/at.png",
+      "jersey": 11,
+      "team": "FC Augsburg"
     },
     {
       "id": 274887,
@@ -162,19 +175,6 @@
       "team": "SC Freiburg"
     },
     {
-      "id": 146804,
-      "name": "Michael Gregoritsch",
-      "teamId": 3841,
-      "position": "F",
-      "age": 32,
-      "goals": 5,
-      "assists": 0,
-      "citizenship": "Austria",
-      "flag": "flags/at.png",
-      "jersey": 11,
-      "team": "FC Augsburg"
-    },
-    {
       "id": 303031,
       "name": "Yuito Suzuki",
       "teamId": 126,
@@ -270,7 +270,7 @@
       "name": "Ibrahim Maza",
       "teamId": 131,
       "position": "M",
-      "age": 20,
+      "age": 21,
       "goals": 3,
       "assists": 3,
       "citizenship": "Algeria",
@@ -695,6 +695,19 @@
       "team": "VfB Stuttgart"
     },
     {
+      "id": 340639,
+      "name": "Justin Njinmah",
+      "teamId": 137,
+      "position": "F",
+      "age": 26,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 11,
+      "team": "Werder Bremen"
+    },
+    {
       "id": 402841,
       "name": "Lennart Karl",
       "teamId": 132,
@@ -714,7 +727,7 @@
       "position": "M",
       "age": 26,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Netherlands",
       "flag": "flags/nl.png",
       "jersey": 15,
@@ -784,6 +797,19 @@
       "flag": "flags/de.png",
       "jersey": 11,
       "team": "Bayern Munich"
+    },
+    {
+      "id": 300961,
+      "name": "Ransford-Yeboah Königsdörffer",
+      "teamId": 2950,
+      "position": "F",
+      "age": 25,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Ghana",
+      "flag": "flags/gh.png",
+      "jersey": 11,
+      "team": "Mainz"
     },
     {
       "id": 307364,
@@ -1104,7 +1130,7 @@
       "position": "D",
       "age": 33,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 21,
@@ -1345,6 +1371,19 @@
       "team": "Bayern Munich"
     },
     {
+      "id": 370703,
+      "name": "Juma Bah",
+      "teamId": 3841,
+      "position": "D",
+      "age": 20,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Sierra Leone",
+      "flag": "flags/sl.png",
+      "jersey": 35,
+      "team": "FC Augsburg"
+    },
+    {
       "id": 305957,
       "name": "Junior Adamu",
       "teamId": 133,
@@ -1486,6 +1525,19 @@
       "flag": "flags/de.png",
       "jersey": 19,
       "team": "FC Cologne"
+    },
+    {
+      "id": 232477,
+      "name": "Marco Friedl",
+      "teamId": 137,
+      "position": "D",
+      "age": 28,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Austria",
+      "flag": "flags/at.png",
+      "jersey": 32,
+      "team": "Werder Bremen"
     },
     {
       "id": 275797,
@@ -1707,19 +1759,6 @@
       "flag": "flags/de.png",
       "jersey": 9,
       "team": "FC Cologne"
-    },
-    {
-      "id": 300961,
-      "name": "Ransford-Yeboah Königsdörffer",
-      "teamId": 2950,
-      "position": "F",
-      "age": 25,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Ghana",
-      "flag": "flags/gh.png",
-      "jersey": 11,
-      "team": "Mainz"
     },
     {
       "id": 251639,
@@ -3568,19 +3607,6 @@
       "team": "Borussia Dortmund"
     },
     {
-      "id": 370703,
-      "name": "Juma Bah",
-      "teamId": 3841,
-      "position": "D",
-      "age": 20,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Sierra Leone",
-      "flag": "flags/sl.png",
-      "jersey": 35,
-      "team": "FC Augsburg"
-    },
-    {
       "id": 287645,
       "name": "Junior Dina Ebimbe",
       "teamId": 133,
@@ -3592,19 +3618,6 @@
       "flag": "flags/cm.png",
       "jersey": 29,
       "team": "Schalke 04"
-    },
-    {
-      "id": 340639,
-      "name": "Justin Njinmah",
-      "teamId": 137,
-      "position": "F",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 11,
-      "team": "Werder Bremen"
     },
     {
       "id": 3099575,
@@ -4361,19 +4374,6 @@
       "team": "Borussia Dortmund"
     },
     {
-      "id": 232477,
-      "name": "Marco Friedl",
-      "teamId": 137,
-      "position": "D",
-      "age": 28,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Austria",
-      "flag": "flags/at.png",
-      "jersey": 32,
-      "team": "Werder Bremen"
-    },
-    {
       "id": 322098,
       "name": "Marin Ljubicic",
       "teamId": 598,
@@ -4398,6 +4398,19 @@
       "flag": "flags/de.png",
       "jersey": 27,
       "team": "Eintracht Frankfurt"
+    },
+    {
+      "id": 307725,
+      "name": "Mario Vuskovic",
+      "teamId": 127,
+      "position": "D",
+      "age": 25,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Croatia",
+      "flag": "flags/hr.png",
+      "jersey": 44,
+      "team": "Hamburg SV"
     },
     {
       "id": 238129,
@@ -4729,7 +4742,7 @@
       "name": "Moussa Sylla",
       "teamId": 133,
       "position": "F",
-      "age": 26,
+      "age": 27,
       "goals": 0,
       "assists": 0,
       "citizenship": "Mali",
@@ -5184,7 +5197,7 @@
       "name": "Otávio",
       "teamId": 125,
       "position": "D",
-      "age": 20,
+      "age": 21,
       "goals": 0,
       "assists": 0,
       "citizenship": "Brazil",
@@ -5802,6 +5815,19 @@
       "flag": "flags/de.png",
       "jersey": 28,
       "team": "SV Elversberg"
+    },
+    {
+      "id": 309634,
+      "name": "Tim Breithaupt",
+      "teamId": 3841,
+      "position": "M",
+      "age": 24,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 18,
+      "team": "FC Augsburg"
     },
     {
       "id": 185906,
@@ -6662,19 +6688,6 @@
       "team": "SC Paderborn 07"
     },
     {
-      "id": 307725,
-      "name": "Mario Vuskovic",
-      "teamId": 127,
-      "position": "D",
-      "age": 25,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Croatia",
-      "flag": "flags/hr.png",
-      "jersey": 44,
-      "team": "Hamburg SV"
-    },
-    {
       "id": 162111,
       "name": "Markus Kolke",
       "teamId": 137,
@@ -6948,19 +6961,6 @@
       "team": "FC Augsburg"
     },
     {
-      "id": 309634,
-      "name": "Tim Breithaupt",
-      "teamId": 3841,
-      "position": "M",
-      "age": 24,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 18,
-      "team": "FC Augsburg"
-    },
-    {
       "id": 238520,
       "name": "Timo Hübers",
       "teamId": 122,
@@ -7011,6 +7011,19 @@
       "flag": "flags/de.png",
       "jersey": 48,
       "team": "FC Augsburg"
+    },
+    {
+      "id": 5334375,
+      "name": "Toni Stefan Langsteiner",
+      "teamId": 11420,
+      "position": "M",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 31,
+      "team": "RB Leipzig"
     },
     {
       "id": 3111131,

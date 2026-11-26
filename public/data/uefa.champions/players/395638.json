@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-05T03:37:41.857Z",
+  "updateTime": "2026-11-26T05:12:09.956Z",
   "league": "uefa.champions",
   "season": "2026",
   "id": 395638,
@@ -32,7 +32,7 @@
       "recoveries": 1
     },
     "general": {
-      "appearances": 3,
+      "appearances": 4,
       "avgRatingFromCorrespondent": 0,
       "avgRatingFromDataFeed": 0,
       "avgRatingFromEditor": 0,
@@ -40,17 +40,17 @@
       "dnp": 0,
       "draws": 0,
       "foulsCommitted": 1,
-      "foulsSuffered": 0,
+      "foulsSuffered": 1,
       "goalDifference": -5,
       "handBalls": 0,
       "losses": 0,
       "lostCorners": 0,
-      "minutes": 94,
+      "minutes": 99,
       "ownGoals": 0,
       "passPct": 0.75,
       "redCards": 0,
       "starts": 1,
-      "subIns": 2,
+      "subIns": 3,
       "subOuts": 1,
       "suspensions": 0,
       "timeEnded": 0,
@@ -60,10 +60,10 @@
       "wonCorners": 0,
       "yellowCards": 0,
       "duelsLost": 9,
-      "duelsWon": 3,
-      "duels": 12,
+      "duelsWon": 4,
+      "duels": 13,
       "secondYellow": 0,
-      "touches": 40
+      "touches": 41
     },
     "goalKeeping": {
       "cleanSheet": 0,
@@ -89,7 +89,7 @@
       "accurateLongBalls": 1,
       "accuratePasses": 15,
       "accurateThroughBalls": 0,
-      "attemptsInBox": 23,
+      "attemptsInBox": 24,
       "attemptsOutBox": 8,
       "crossPct": 0.333,
       "freeKickGoals": 0,
@@ -130,7 +130,7 @@
       "totalThroughBalls": 0,
       "bigChanceCreated": 0,
       "bigChanceMissed": 1,
-      "progressiveCarries": 5,
+      "progressiveCarries": 6,
       "touchesInOppBox": 2
     }
   }

@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-23T03:30:02.828Z",
+  "updateTime": "2026-11-26T04:42:49.390Z",
   "league": "esp.1",
   "season": "2026",
   "id": 323702,
@@ -22,16 +22,16 @@
       "blockedShots": 1,
       "effectiveClearance": 0,
       "effectiveTackles": 4,
-      "inneffectiveTackles": 0,
+      "inneffectiveTackles": 1,
       "interceptions": 2,
-      "tacklePct": 1,
+      "tacklePct": 0.8,
       "totalClearance": 0,
-      "totalTackles": 4,
-      "tacklesLost": 0,
-      "recoveries": 9
+      "totalTackles": 5,
+      "tacklesLost": 1,
+      "recoveries": 11
     },
     "general": {
-      "appearances": 5,
+      "appearances": 6,
       "avgRatingFromCorrespondent": 0,
       "avgRatingFromDataFeed": 0,
       "avgRatingFromEditor": 0,
@@ -44,12 +44,12 @@
       "handBalls": 0,
       "losses": 0,
       "lostCorners": 0,
-      "minutes": 161,
+      "minutes": 162,
       "ownGoals": 0,
-      "passPct": 0.957,
+      "passPct": 0.959,
       "redCards": 0,
       "starts": 2,
-      "subIns": 3,
+      "subIns": 4,
       "subOuts": 2,
       "suspensions": 0,
       "timeEnded": 0,
@@ -59,10 +59,10 @@
       "wonCorners": 0,
       "yellowCards": 0,
       "duelsLost": 12,
-      "duelsWon": 12,
-      "duels": 24,
+      "duelsWon": 13,
+      "duels": 25,
       "secondYellow": 0,
-      "touches": 169
+      "touches": 175
     },
     "goalKeeping": {
       "cleanSheet": 0,
@@ -86,7 +86,7 @@
     "offensive": {
       "accurateCrosses": 0,
       "accurateLongBalls": 4,
-      "accuratePasses": 135,
+      "accuratePasses": 140,
       "accurateThroughBalls": 0,
       "attemptsInBox": 5,
       "attemptsOutBox": 2,
@@ -124,12 +124,12 @@
       "totalCrosses": 1,
       "totalGoals": 0,
       "totalLongBalls": 5,
-      "totalPasses": 141,
+      "totalPasses": 146,
       "totalShots": 2,
       "totalThroughBalls": 0,
       "bigChanceCreated": 0,
       "bigChanceMissed": 0,
-      "progressiveCarries": 7,
+      "progressiveCarries": 8,
       "touchesInOppBox": 4
     }
   }

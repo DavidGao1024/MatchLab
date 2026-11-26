@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-23T03:35:24.318Z",
+  "updateTime": "2026-11-26T04:47:25.578Z",
   "league": "esp.1",
   "season": "2026",
-  "count": 643,
+  "count": 644,
   "players": [
     {
       "id": 231050,
@@ -32,25 +32,12 @@
       "team": "Real Madrid"
     },
     {
-      "id": 362150,
-      "name": "Lamine Yamal",
-      "teamId": 83,
-      "position": "F",
-      "age": 19,
-      "goals": 10,
-      "assists": 8,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 10,
-      "team": "Barcelona"
-    },
-    {
       "id": 390389,
       "name": "Yassir Zabiri",
       "teamId": 87,
       "position": "F",
       "age": 21,
-      "goals": 9,
+      "goals": 11,
       "assists": 0,
       "citizenship": "Morocco",
       "flag": "flags/ma.png",
@@ -58,12 +45,25 @@
       "team": "Racing Santander"
     },
     {
+      "id": 362150,
+      "name": "Lamine Yamal",
+      "teamId": 83,
+      "position": "F",
+      "age": 19,
+      "goals": 10,
+      "assists": 9,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 10,
+      "team": "Barcelona"
+    },
+    {
       "id": 207288,
       "name": "Ante Budimir",
       "teamId": 97,
       "position": "F",
       "age": 35,
-      "goals": 8,
+      "goals": 9,
       "assists": 0,
       "citizenship": "Croatia",
       "flag": "flags/hr.png",
@@ -76,7 +76,7 @@
       "teamId": 83,
       "position": "M",
       "age": 23,
-      "goals": 7,
+      "goals": 8,
       "assists": 5,
       "citizenship": "Spain",
       "flag": "flags/es.png",
@@ -108,6 +108,19 @@
       "flag": "flags/es.png",
       "jersey": 10,
       "team": "Rayo Vallecano"
+    },
+    {
+      "id": 297373,
+      "name": "Álex Baena",
+      "teamId": 1068,
+      "position": "M",
+      "age": 25,
+      "goals": 6,
+      "assists": 3,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 10,
+      "team": "Atlético Madrid"
     },
     {
       "id": 301684,
@@ -149,16 +162,16 @@
       "team": "Málaga"
     },
     {
-      "id": 297373,
-      "name": "Álex Baena",
+      "id": 166396,
+      "name": "Alejandro Grimaldo",
       "teamId": 1068,
-      "position": "M",
-      "age": 25,
+      "position": "D",
+      "age": 31,
       "goals": 5,
-      "assists": 3,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
-      "jersey": 10,
+      "jersey": 22,
       "team": "Atlético Madrid"
     },
     {
@@ -199,19 +212,6 @@
       "flag": "flags/es.png",
       "jersey": 7,
       "team": "Levante"
-    },
-    {
-      "id": 166396,
-      "name": "Alejandro Grimaldo",
-      "teamId": 1068,
-      "position": "D",
-      "age": 31,
-      "goals": 4,
-      "assists": 2,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 22,
-      "team": "Atlético Madrid"
     },
     {
       "id": 209579,
@@ -357,6 +357,19 @@
       "team": "Villarreal"
     },
     {
+      "id": 213141,
+      "name": "Gonçalo Guedes",
+      "teamId": 89,
+      "position": "F",
+      "age": 29,
+      "goals": 3,
+      "assists": 1,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 11,
+      "team": "Real Sociedad"
+    },
+    {
       "id": 214412,
       "name": "Iñaki Williams",
       "teamId": 93,
@@ -433,6 +446,19 @@
       "flag": "flags/uy.png",
       "jersey": 10,
       "team": "Getafe"
+    },
+    {
+      "id": 229018,
+      "name": "Mikel Oyarzabal",
+      "teamId": 89,
+      "position": "F",
+      "age": 29,
+      "goals": 3,
+      "assists": 2,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 10,
+      "team": "Real Sociedad"
     },
     {
       "id": 138448,
@@ -519,7 +545,7 @@
       "position": "M",
       "age": 23,
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 10,
@@ -589,6 +615,19 @@
       "flag": "flags/co.png",
       "jersey": 9,
       "team": "Real Betis"
+    },
+    {
+      "id": 362752,
+      "name": "Dani Requena",
+      "teamId": 1538,
+      "position": "M",
+      "age": 22,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 6,
+      "team": "Levante"
     },
     {
       "id": 218122,
@@ -662,24 +701,11 @@
       "position": "F",
       "age": 24,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 11,
       "team": "Elche"
-    },
-    {
-      "id": 213141,
-      "name": "Gonçalo Guedes",
-      "teamId": 89,
-      "position": "F",
-      "age": 29,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 11,
-      "team": "Real Sociedad"
     },
     {
       "id": 143564,
@@ -760,19 +786,6 @@
       "team": "Sevilla"
     },
     {
-      "id": 229018,
-      "name": "Mikel Oyarzabal",
-      "teamId": 89,
-      "position": "F",
-      "age": 29,
-      "goals": 2,
-      "assists": 2,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 10,
-      "team": "Real Sociedad"
-    },
-    {
       "id": 312146,
       "name": "Nico Williams",
       "teamId": 93,
@@ -810,6 +823,32 @@
       "flag": "flags/es.png",
       "jersey": 23,
       "team": "Athletic Club"
+    },
+    {
+      "id": 125383,
+      "name": "Sergio Canales",
+      "teamId": 87,
+      "position": "M",
+      "age": 35,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 20,
+      "team": "Racing Santander"
+    },
+    {
+      "id": 284769,
+      "name": "Tajon Buchanan",
+      "teamId": 102,
+      "position": "F",
+      "age": 27,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Canada",
+      "flag": "flags/ca.png",
+      "jersey": 17,
+      "team": "Villarreal"
     },
     {
       "id": 211770,
@@ -1202,19 +1241,6 @@
       "team": "Valencia"
     },
     {
-      "id": 362752,
-      "name": "Dani Requena",
-      "teamId": 1538,
-      "position": "M",
-      "age": 22,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 6,
-      "team": "Levante"
-    },
-    {
       "id": 377768,
       "name": "David Otorbi",
       "teamId": 94,
@@ -1358,6 +1384,19 @@
       "team": "Real Madrid"
     },
     {
+      "id": 312015,
+      "name": "Gerard Martín",
+      "teamId": 83,
+      "position": "D",
+      "age": 24,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 18,
+      "team": "Barcelona"
+    },
+    {
       "id": 324811,
       "name": "Hugo González",
       "teamId": 85,
@@ -1416,7 +1455,7 @@
       "position": "F",
       "age": 21,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 19,
@@ -1514,13 +1553,26 @@
       "team": "Real Sociedad"
     },
     {
+      "id": 290802,
+      "name": "Johnny Cardoso",
+      "teamId": 1068,
+      "position": "M",
+      "age": 25,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "USA",
+      "flag": "flags/us.png",
+      "jersey": 5,
+      "team": "Atlético Madrid"
+    },
+    {
       "id": 317784,
       "name": "Jon Ander Olasagasti",
       "teamId": 1538,
       "position": "M",
       "age": 26,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 8,
@@ -1598,7 +1650,7 @@
       "position": "F",
       "age": 26,
       "goals": 1,
-      "assists": 2,
+      "assists": 4,
       "citizenship": "Argentina",
       "flag": "flags/ar.png",
       "jersey": 19,
@@ -1869,9 +1921,9 @@
       "name": "Pedri",
       "teamId": 83,
       "position": "M",
-      "age": 23,
+      "age": 24,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 8,
@@ -1969,30 +2021,17 @@
       "team": "Barcelona"
     },
     {
-      "id": 125383,
-      "name": "Sergio Canales",
-      "teamId": 87,
-      "position": "M",
-      "age": 35,
+      "id": 323286,
+      "name": "Roy Revivo",
+      "teamId": 3751,
+      "position": "D",
+      "age": 23,
       "goals": 1,
-      "assists": 1,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 20,
-      "team": "Racing Santander"
-    },
-    {
-      "id": 284769,
-      "name": "Tajon Buchanan",
-      "teamId": 102,
-      "position": "F",
-      "age": 27,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Canada",
-      "flag": "flags/ca.png",
-      "jersey": 17,
-      "team": "Villarreal"
+      "assists": 2,
+      "citizenship": "Israel",
+      "flag": "flags/il.png",
+      "jersey": 3,
+      "team": "Elche"
     },
     {
       "id": 256587,
@@ -2006,6 +2045,19 @@
       "flag": "flags/jp.png",
       "jersey": 14,
       "team": "Real Sociedad"
+    },
+    {
+      "id": 294039,
+      "name": "Tani Oluwaseyi",
+      "teamId": 102,
+      "position": "F",
+      "age": 26,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Canada",
+      "flag": "flags/ca.png",
+      "jersey": 21,
+      "team": "Villarreal"
     },
     {
       "id": 190291,
@@ -3204,6 +3256,19 @@
       "team": "Athletic Club"
     },
     {
+      "id": 5334164,
+      "name": "Bafode Gassama Gassama",
+      "teamId": 2922,
+      "position": "D",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 40,
+      "team": "Getafe"
+    },
+    {
       "id": 267530,
       "name": "Bambo Diaby",
       "teamId": 3751,
@@ -3384,6 +3449,19 @@
       "flag": "flags/es.png",
       "jersey": 3,
       "team": "Málaga"
+    },
+    {
+      "id": 3101339,
+      "name": "César Bonafé Ceita",
+      "teamId": 102,
+      "position": "D",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 32,
+      "team": "Villarreal"
     },
     {
       "id": 330552,
@@ -3696,6 +3774,19 @@
       "flag": "flags/es.png",
       "jersey": 3,
       "team": "Real Betis"
+    },
+    {
+      "id": 350947,
+      "name": "Diego Murillo",
+      "teamId": 99,
+      "position": "D",
+      "age": 25,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 16,
+      "team": "Málaga"
     },
     {
       "id": 193943,
@@ -4085,19 +4176,6 @@
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 6,
-      "team": "Barcelona"
-    },
-    {
-      "id": 312015,
-      "name": "Gerard Martín",
-      "teamId": 83,
-      "position": "D",
-      "age": 24,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 18,
       "team": "Barcelona"
     },
     {
@@ -5089,19 +5167,6 @@
       "team": "Athletic Club"
     },
     {
-      "id": 290802,
-      "name": "Johnny Cardoso",
-      "teamId": 1068,
-      "position": "M",
-      "age": 25,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "USA",
-      "flag": "flags/us.png",
-      "jersey": 5,
-      "team": "Atlético Madrid"
-    },
-    {
       "id": 318063,
       "name": "Jon Aramburu",
       "teamId": 89,
@@ -5121,7 +5186,7 @@
       "position": "M",
       "age": 24,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 4,
@@ -5223,11 +5288,11 @@
       "name": "Jorge Cabello",
       "teamId": 1538,
       "position": "D",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
       "jersey": 14,
       "team": "Levante"
     },
@@ -5248,12 +5313,12 @@
       "id": 184757,
       "name": "Jorge Castillo",
       "teamId": 1068,
-      "position": "M",
+      "position": "D",
       "age": 20,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
+      "citizenship": "Uruguay",
+      "flag": "flags/uy.png",
       "jersey": 46,
       "team": "Atlético Madrid"
     },
@@ -5802,6 +5867,19 @@
       "flag": "flags/es.png",
       "jersey": 34,
       "team": "Real Sociedad"
+    },
+    {
+      "id": 3139280,
+      "name": "Mady Macalou Soumano",
+      "teamId": 2922,
+      "position": "M",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 39,
+      "team": "Getafe"
     },
     {
       "id": 5334016,
@@ -6519,6 +6597,19 @@
       "team": "Levante"
     },
     {
+      "id": 375796,
+      "name": "Óscar González",
+      "teamId": 99,
+      "position": "D",
+      "age": 22,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 26,
+      "team": "Málaga"
+    },
+    {
       "id": 396387,
       "name": "Óscar López",
       "teamId": 2922,
@@ -7039,19 +7130,6 @@
       "team": "Atlético Madrid"
     },
     {
-      "id": 323286,
-      "name": "Roy Revivo",
-      "teamId": 3751,
-      "position": "D",
-      "age": 23,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "Israel",
-      "flag": "flags/il.png",
-      "jersey": 3,
-      "team": "Elche"
-    },
-    {
       "id": 375566,
       "name": "Rubén",
       "teamId": 90,
@@ -7292,7 +7370,7 @@
       "position": "F",
       "age": 26,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 17,
@@ -7315,8 +7393,8 @@
       "id": 268751,
       "name": "Sergio Lozano",
       "teamId": 101,
-      "position": "M",
-      "age": 27,
+      "position": "D",
+      "age": 20,
       "goals": 0,
       "assists": 0,
       "citizenship": "Spain",
@@ -7390,28 +7468,15 @@
       "team": "Sevilla"
     },
     {
-      "id": 294039,
-      "name": "Tani Oluwaseyi",
-      "teamId": 102,
-      "position": "F",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Canada",
-      "flag": "flags/ca.png",
-      "jersey": 21,
-      "team": "Villarreal"
-    },
-    {
       "id": 339195,
       "name": "Thiago Fernández",
       "teamId": 1538,
       "position": "F",
-      "age": 22,
+      "age": 19,
       "goals": 0,
       "assists": 1,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
+      "citizenship": "Uruguay",
+      "flag": "flags/uy.png",
       "jersey": 24,
       "team": "Levante"
     },
@@ -7539,7 +7604,7 @@
       "position": "D",
       "age": 30,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 19,
@@ -7845,19 +7910,6 @@
       "team": "Atlético Madrid"
     },
     {
-      "id": 5334164,
-      "name": "Bafode Gassama Gassama",
-      "teamId": 2922,
-      "position": "D",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 40,
-      "team": "Getafe"
-    },
-    {
       "id": 3115993,
       "name": "Borja Alonso Cabrera",
       "teamId": 244,
@@ -7869,19 +7921,6 @@
       "flag": null,
       "jersey": null,
       "team": "Real Betis"
-    },
-    {
-      "id": 3101339,
-      "name": "César Bonafé Ceita",
-      "teamId": 102,
-      "position": "D",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 32,
-      "team": "Villarreal"
     },
     {
       "id": 386256,
@@ -7923,24 +7962,11 @@
       "team": "Valencia"
     },
     {
-      "id": 350947,
-      "name": "Diego Murillo",
-      "teamId": 99,
-      "position": "D",
-      "age": 25,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 16,
-      "team": "Málaga"
-    },
-    {
       "id": 135422,
       "name": "Enrique García",
       "teamId": 88,
       "position": "F",
-      "age": 36,
+      "age": 37,
       "goals": null,
       "assists": null,
       "citizenship": "Spain",
@@ -8118,19 +8144,6 @@
       "team": "Levante"
     },
     {
-      "id": 3139280,
-      "name": "Mady Macalou Soumano",
-      "teamId": 2922,
-      "position": "M",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 39,
-      "team": "Getafe"
-    },
-    {
       "id": 376424,
       "name": "Marcos González",
       "teamId": 85,
@@ -8170,17 +8183,17 @@
       "team": "Villarreal"
     },
     {
-      "id": 375796,
-      "name": "Óscar González",
-      "teamId": 99,
-      "position": "D",
-      "age": 22,
+      "id": 403585,
+      "name": "Òscar Gistau",
+      "teamId": 83,
+      "position": "F",
+      "age": 18,
       "goals": null,
       "assists": null,
       "citizenship": "Spain",
       "flag": "flags/es.png",
-      "jersey": 26,
-      "team": "Málaga"
+      "jersey": null,
+      "team": "Barcelona"
     },
     {
       "id": 174971,

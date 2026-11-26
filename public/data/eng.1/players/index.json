@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-23T03:29:28.871Z",
+  "updateTime": "2026-11-26T04:42:20.301Z",
   "league": "eng.1",
   "season": "2026",
-  "count": 604,
+  "count": 606,
   "players": [
     {
       "id": 253989,
@@ -162,6 +162,19 @@
       "team": "Leeds United"
     },
     {
+      "id": 284490,
+      "name": "Keane Lewis-Potter",
+      "teamId": 337,
+      "position": "F",
+      "age": 25,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 23,
+      "team": "Brentford"
+    },
+    {
       "id": 270641,
       "name": "Noah Okafor",
       "teamId": 357,
@@ -173,6 +186,19 @@
       "flag": "flags/ch.png",
       "jersey": 19,
       "team": "Leeds United"
+    },
+    {
+      "id": 193010,
+      "name": "Oliver McBurnie",
+      "teamId": 306,
+      "position": "F",
+      "age": 30,
+      "goals": 4,
+      "assists": 2,
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
+      "jersey": 9,
+      "team": "Hull City"
     },
     {
       "id": 132659,
@@ -363,7 +389,7 @@
       "position": "F",
       "age": 24,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Algeria",
       "flag": "flags/dz.png",
       "jersey": 10,
@@ -381,6 +407,32 @@
       "flag": "flags/pt.png",
       "jersey": 7,
       "team": "Chelsea"
+    },
+    {
+      "id": 397545,
+      "name": "Víctor Muñoz",
+      "teamId": 364,
+      "position": "F",
+      "age": 23,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 23,
+      "team": "Liverpool"
+    },
+    {
+      "id": 225564,
+      "name": "Vitaly Janelt",
+      "teamId": 337,
+      "position": "M",
+      "age": 28,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 27,
+      "team": "Brentford"
     },
     {
       "id": 304242,
@@ -487,6 +539,19 @@
       "team": "Tottenham Hotspur"
     },
     {
+      "id": 257206,
+      "name": "Dominik Szoboszlai",
+      "teamId": 364,
+      "position": "M",
+      "age": 26,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "Hungary",
+      "flag": "flags/hu.png",
+      "jersey": 8,
+      "team": "Liverpool"
+    },
+    {
       "id": 322654,
       "name": "Emersonn",
       "teamId": 373,
@@ -498,6 +563,32 @@
       "flag": "flags/br.png",
       "jersey": 19,
       "team": "Ipswich Town"
+    },
+    {
+      "id": 231049,
+      "name": "Fábio Carvalho",
+      "teamId": 337,
+      "position": "M",
+      "age": 24,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 14,
+      "team": "Brentford"
+    },
+    {
+      "id": 303748,
+      "name": "Florian Wirtz",
+      "teamId": 364,
+      "position": "M",
+      "age": 23,
+      "goals": 2,
+      "assists": 4,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 7,
+      "team": "Liverpool"
     },
     {
       "id": 301894,
@@ -656,19 +747,6 @@
       "team": "AFC Bournemouth"
     },
     {
-      "id": 284490,
-      "name": "Keane Lewis-Potter",
-      "teamId": 337,
-      "position": "F",
-      "age": 25,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 23,
-      "team": "Brentford"
-    },
-    {
       "id": 283086,
       "name": "Leif Davis",
       "teamId": 373,
@@ -721,19 +799,6 @@
       "team": "Arsenal"
     },
     {
-      "id": 193010,
-      "name": "Oliver McBurnie",
-      "teamId": 306,
-      "position": "F",
-      "age": 30,
-      "goals": 2,
-      "assists": 2,
-      "citizenship": "Scotland",
-      "flag": "flags/gb-sct.png",
-      "jersey": 9,
-      "team": "Hull City"
-    },
-    {
       "id": 301525,
       "name": "Rodrigo Muniz",
       "teamId": 370,
@@ -784,32 +849,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 3,
       "team": "Crystal Palace"
-    },
-    {
-      "id": 397545,
-      "name": "Víctor Muñoz",
-      "teamId": 364,
-      "position": "F",
-      "age": 23,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 23,
-      "team": "Liverpool"
-    },
-    {
-      "id": 225564,
-      "name": "Vitaly Janelt",
-      "teamId": 337,
-      "position": "M",
-      "age": 28,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 27,
-      "team": "Brentford"
     },
     {
       "id": 297370,
@@ -1137,19 +1176,6 @@
       "team": "Ipswich Town"
     },
     {
-      "id": 257206,
-      "name": "Dominik Szoboszlai",
-      "teamId": 364,
-      "position": "M",
-      "age": 26,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "Hungary",
-      "flag": "flags/hu.png",
-      "jersey": 8,
-      "team": "Liverpool"
-    },
-    {
       "id": 251400,
       "name": "Eberechi Eze",
       "teamId": 359,
@@ -1254,19 +1280,6 @@
       "team": "Arsenal"
     },
     {
-      "id": 231049,
-      "name": "Fábio Carvalho",
-      "teamId": 337,
-      "position": "M",
-      "age": 24,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 14,
-      "team": "Brentford"
-    },
-    {
       "id": 256607,
       "name": "Florentino",
       "teamId": 373,
@@ -1278,19 +1291,6 @@
       "flag": "flags/pt.png",
       "jersey": 12,
       "team": "Ipswich Town"
-    },
-    {
-      "id": 303748,
-      "name": "Florian Wirtz",
-      "teamId": 364,
-      "position": "M",
-      "age": 23,
-      "goals": 1,
-      "assists": 3,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 7,
-      "team": "Liverpool"
     },
     {
       "id": 236322,
@@ -1364,7 +1364,7 @@
       "position": "F",
       "age": 26,
       "goals": 1,
-      "assists": 2,
+      "assists": 4,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 19,
@@ -1401,7 +1401,7 @@
       "name": "James Maddison",
       "teamId": 367,
       "position": "M",
-      "age": 29,
+      "age": 30,
       "goals": 1,
       "assists": 0,
       "citizenship": "England",
@@ -1798,6 +1798,19 @@
       "flag": "flags/it.png",
       "jersey": 33,
       "team": "Arsenal"
+    },
+    {
+      "id": 379588,
+      "name": "Rio Ngumoha",
+      "teamId": 364,
+      "position": "F",
+      "age": 18,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 73,
+      "team": "Liverpool"
     },
     {
       "id": 308217,
@@ -2427,7 +2440,7 @@
       "id": 169619,
       "name": "Ben Wilson",
       "teamId": 388,
-      "position": "G",
+      "position": "M",
       "age": 34,
       "goals": 0,
       "assists": 0,
@@ -2493,7 +2506,7 @@
       "name": "Boubacar Kamara",
       "teamId": 362,
       "position": "M",
-      "age": 26,
+      "age": 27,
       "goals": 0,
       "assists": 1,
       "citizenship": "France",
@@ -2508,7 +2521,7 @@
       "position": "F",
       "age": 24,
       "goals": 0,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 29,
@@ -2649,7 +2662,7 @@
       "name": "Caoimhín Kelleher",
       "teamId": 337,
       "position": "G",
-      "age": 27,
+      "age": 28,
       "goals": 0,
       "assists": 0,
       "citizenship": "Republic of Ireland",
@@ -4692,7 +4705,7 @@
       "position": "M",
       "age": 23,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 29,
@@ -5017,7 +5030,7 @@
       "position": "M",
       "age": 30,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Denmark",
       "flag": "flags/dk.png",
       "jersey": 8,
@@ -5882,19 +5895,6 @@
       "team": "Manchester City"
     },
     {
-      "id": 379588,
-      "name": "Rio Ngumoha",
-      "teamId": 364,
-      "position": "F",
-      "age": 18,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 73,
-      "team": "Liverpool"
-    },
-    {
       "id": 301449,
       "name": "Robin Roefs",
       "teamId": 366,
@@ -6322,6 +6322,19 @@
       "flag": "flags/gb-sct.png",
       "jersey": 10,
       "team": "Fulham"
+    },
+    {
+      "id": 42250,
+      "name": "Tom Heaton",
+      "teamId": 360,
+      "position": "G",
+      "age": 40,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 22,
+      "team": "Manchester United"
     },
     {
       "id": 148515,
@@ -7094,7 +7107,7 @@
       "id": 380082,
       "name": "Giovanni Leoni",
       "teamId": 364,
-      "position": "G",
+      "position": "D",
       "age": 19,
       "goals": null,
       "assists": null,
@@ -7180,6 +7193,19 @@
       "flag": "flags/de.png",
       "jersey": 28,
       "team": "Hull City"
+    },
+    {
+      "id": 390095,
+      "name": "Jack Porter",
+      "teamId": 359,
+      "position": "G",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 55,
+      "team": "Arsenal"
     },
     {
       "id": 139744,
@@ -7284,6 +7310,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 10,
       "team": "Brentford"
+    },
+    {
+      "id": 400750,
+      "name": "Josh Ogunnaike",
+      "teamId": 359,
+      "position": "D",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": null,
+      "team": "Arsenal"
     },
     {
       "id": 395890,
@@ -7726,19 +7765,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 45,
       "team": "Arsenal"
-    },
-    {
-      "id": 42250,
-      "name": "Tom Heaton",
-      "teamId": 360,
-      "position": "G",
-      "age": 40,
-      "goals": null,
-      "assists": null,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 22,
-      "team": "Manchester United"
     },
     {
       "id": 248761,

@@ -1,10 +1,23 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-23T04:06:46.344Z",
+  "updateTime": "2026-11-26T05:14:15.960Z",
   "league": "uefa.champions",
   "season": "2026",
-  "count": 1190,
+  "count": 1199,
   "players": [
+    {
+      "id": 231388,
+      "name": "Kylian Mbappé",
+      "teamId": 86,
+      "position": "F",
+      "age": 27,
+      "goals": 6,
+      "assists": 2,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 10,
+      "team": "Real Madrid"
+    },
     {
       "id": 262071,
       "name": "Tasos Douvikas",
@@ -110,19 +123,6 @@
       "team": "Bayern Munich"
     },
     {
-      "id": 231388,
-      "name": "Kylian Mbappé",
-      "teamId": 86,
-      "position": "F",
-      "age": 27,
-      "goals": 4,
-      "assists": 1,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 10,
-      "team": "Real Madrid"
-    },
-    {
       "id": 272722,
       "name": "Luis Suárez",
       "teamId": 2250,
@@ -175,6 +175,19 @@
       "team": "Liverpool"
     },
     {
+      "id": 319368,
+      "name": "Antonio Nusa",
+      "teamId": 11420,
+      "position": "M",
+      "age": 21,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Norway",
+      "flag": "flags/no.png",
+      "jersey": 7,
+      "team": "RB Leipzig"
+    },
+    {
       "id": 328238,
       "name": "Bradley Barcola",
       "teamId": 364,
@@ -188,6 +201,19 @@
       "team": "Liverpool"
     },
     {
+      "id": 336809,
+      "name": "Cucho Hernández",
+      "teamId": 244,
+      "position": "F",
+      "age": 27,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Colombia",
+      "flag": "flags/co.png",
+      "jersey": 9,
+      "team": "Real Betis"
+    },
+    {
       "id": 336388,
       "name": "Désiré Doué",
       "teamId": 160,
@@ -199,6 +225,19 @@
       "flag": "flags/fr.png",
       "jersey": 14,
       "team": "Paris Saint-Germain"
+    },
+    {
+      "id": 235818,
+      "name": "Federico Valverde",
+      "teamId": 86,
+      "position": "M",
+      "age": 28,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Uruguay",
+      "flag": "flags/uy.png",
+      "jersey": 8,
+      "team": "Real Madrid"
     },
     {
       "id": 265869,
@@ -448,19 +487,6 @@
       "team": "Viking FK"
     },
     {
-      "id": 235818,
-      "name": "Federico Valverde",
-      "teamId": 86,
-      "position": "M",
-      "age": 28,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Uruguay",
-      "flag": "flags/uy.png",
-      "jersey": 8,
-      "team": "Real Madrid"
-    },
-    {
       "id": 258894,
       "name": "Florian Flecker",
       "teamId": 4411,
@@ -519,7 +545,7 @@
       "position": "M",
       "age": 34,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 22,
@@ -537,6 +563,19 @@
       "flag": "flags/it.png",
       "jersey": 77,
       "team": "Sporting CP"
+    },
+    {
+      "id": 291281,
+      "name": "Jude Bellingham",
+      "teamId": 86,
+      "position": "M",
+      "age": 23,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 5,
+      "team": "Real Madrid"
     },
     {
       "id": 274913,
@@ -597,7 +636,7 @@
       "position": "M",
       "age": 23,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Croatia",
       "flag": "flags/hr.png",
       "jersey": 20,
@@ -641,6 +680,19 @@
       "flag": "flags/dk.png",
       "jersey": 20,
       "team": "Viking FK"
+    },
+    {
+      "id": 298008,
+      "name": "Rayan Cherki",
+      "teamId": 382,
+      "position": "M",
+      "age": 23,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 10,
+      "team": "Manchester City"
     },
     {
       "id": 273480,
@@ -745,6 +797,19 @@
       "flag": "flags/ca.png",
       "jersey": 21,
       "team": "Villarreal"
+    },
+    {
+      "id": 258906,
+      "name": "Viktor Gyökeres",
+      "teamId": 359,
+      "position": "F",
+      "age": 28,
+      "goals": 2,
+      "assists": 2,
+      "citizenship": "Sweden",
+      "flag": "flags/se.png",
+      "jersey": 14,
+      "team": "Arsenal"
     },
     {
       "id": 288897,
@@ -955,19 +1020,6 @@
       "team": "Barcelona"
     },
     {
-      "id": 319368,
-      "name": "Antonio Nusa",
-      "teamId": 11420,
-      "position": "M",
-      "age": 21,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Norway",
-      "flag": "flags/no.png",
-      "jersey": 7,
-      "team": "RB Leipzig"
-    },
-    {
       "id": 169438,
       "name": "Antonio Rüdiger",
       "teamId": 86,
@@ -987,7 +1039,7 @@
       "position": "M",
       "age": 21,
       "goals": 1,
-      "assists": 2,
+      "assists": 4,
       "citizenship": "Türkiye",
       "flag": "flags/tr.png",
       "jersey": 15,
@@ -1005,6 +1057,19 @@
       "flag": "flags/jp.png",
       "jersey": 18,
       "team": "Lille"
+    },
+    {
+      "id": 373927,
+      "name": "Ayyoub Bouaddi",
+      "teamId": 382,
+      "position": "M",
+      "age": 19,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Morocco",
+      "flag": "flags/ma.png",
+      "jersey": 32,
+      "team": "Manchester City"
     },
     {
       "id": 289155,
@@ -1098,19 +1163,6 @@
       "team": "LASK Linz"
     },
     {
-      "id": 336809,
-      "name": "Cucho Hernández",
-      "teamId": 244,
-      "position": "F",
-      "age": 27,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Colombia",
-      "flag": "flags/co.png",
-      "jersey": 9,
-      "team": "Real Betis"
-    },
-    {
       "id": 403981,
       "name": "David Boly",
       "teamId": 160,
@@ -1124,6 +1176,19 @@
       "team": "Paris Saint-Germain"
     },
     {
+      "id": 249548,
+      "name": "David Raum",
+      "teamId": 11420,
+      "position": "D",
+      "age": 28,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 22,
+      "team": "RB Leipzig"
+    },
+    {
       "id": 238262,
       "name": "Declan Rice",
       "teamId": 359,
@@ -1135,6 +1200,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 41,
       "team": "Arsenal"
+    },
+    {
+      "id": 350513,
+      "name": "Deniz Gül",
+      "teamId": 432,
+      "position": "F",
+      "age": 22,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": 21,
+      "team": "Galatasaray"
     },
     {
       "id": 273300,
@@ -1384,6 +1462,19 @@
       "team": "Club Brugge"
     },
     {
+      "id": 103485,
+      "name": "Ivan Perisic",
+      "teamId": 148,
+      "position": "F",
+      "age": 37,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Croatia",
+      "flag": "flags/hr.png",
+      "jersey": 5,
+      "team": "PSV Eindhoven"
+    },
+    {
       "id": 380318,
       "name": "Jacobo Ramón",
       "teamId": 2572,
@@ -1564,19 +1655,6 @@
       "flag": null,
       "jersey": 20,
       "team": "Sabah FK"
-    },
-    {
-      "id": 291281,
-      "name": "Jude Bellingham",
-      "teamId": 86,
-      "position": "M",
-      "age": 23,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 5,
-      "team": "Real Madrid"
     },
     {
       "id": 277206,
@@ -1761,6 +1839,19 @@
       "team": "Bayern Munich"
     },
     {
+      "id": 264211,
+      "name": "Luis Milla",
+      "teamId": 2572,
+      "position": "M",
+      "age": 32,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 6,
+      "team": "Como"
+    },
+    {
       "id": 294618,
       "name": "Lukás Provod",
       "teamId": 494,
@@ -1891,6 +1982,19 @@
       "team": "Napoli"
     },
     {
+      "id": 233199,
+      "name": "Matthieu Udol",
+      "teamId": 175,
+      "position": "D",
+      "age": 30,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 14,
+      "team": "Lens"
+    },
+    {
       "id": 387723,
       "name": "Mattia Liberali",
       "teamId": 2572,
@@ -1902,6 +2006,19 @@
       "flag": "flags/it.png",
       "jersey": 30,
       "team": "Como"
+    },
+    {
+      "id": 290639,
+      "name": "Maximilian Beier",
+      "teamId": 124,
+      "position": "F",
+      "age": 24,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 14,
+      "team": "Borussia Dortmund"
     },
     {
       "id": 309241,
@@ -1943,13 +2060,26 @@
       "team": "AS Roma"
     },
     {
+      "id": 255344,
+      "name": "Noa Lang",
+      "teamId": 114,
+      "position": "F",
+      "age": 27,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 70,
+      "team": "Napoli"
+    },
+    {
       "id": 293236,
       "name": "Noni Madueke",
       "teamId": 359,
       "position": "F",
       "age": 24,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 20,
@@ -2047,17 +2177,17 @@
       "team": "Internazionale"
     },
     {
-      "id": 298008,
-      "name": "Rayan Cherki",
-      "teamId": 382,
-      "position": "M",
+      "id": 309273,
+      "name": "Rasmus Højlund",
+      "teamId": 114,
+      "position": "F",
       "age": 23,
       "goals": 1,
       "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 10,
-      "team": "Manchester City"
+      "citizenship": "Denmark",
+      "flag": "flags/dk.png",
+      "jersey": 19,
+      "team": "Napoli"
     },
     {
       "id": 239738,
@@ -2294,17 +2424,17 @@
       "team": "Galatasaray"
     },
     {
-      "id": 258906,
-      "name": "Viktor Gyökeres",
-      "teamId": 359,
+      "id": 252107,
+      "name": "Vinícius Júnior",
+      "teamId": 86,
       "position": "F",
-      "age": 28,
+      "age": 26,
       "goals": 1,
-      "assists": 2,
-      "citizenship": "Sweden",
-      "flag": "flags/se.png",
-      "jersey": 14,
-      "team": "Arsenal"
+      "assists": 0,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 7,
+      "team": "Real Madrid"
     },
     {
       "id": 307928,
@@ -2461,6 +2591,19 @@
       "flag": "flags/ma.png",
       "jersey": 2,
       "team": "Paris Saint-Germain"
+    },
+    {
+      "id": 312584,
+      "name": "Adam Griger",
+      "teamId": 521,
+      "position": "F",
+      "age": 22,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Slovakia",
+      "flag": "flags/sk.png",
+      "jersey": 30,
+      "team": "Slovan Bratislava"
     },
     {
       "id": 3143886,
@@ -3116,12 +3259,12 @@
       "id": 189775,
       "name": "Andrés Andrade",
       "teamId": 4411,
-      "position": "D",
-      "age": 28,
+      "position": "M",
+      "age": 37,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Panama",
-      "flag": null,
+      "citizenship": "Colombia",
+      "flag": "flags/co.png",
       "jersey": 16,
       "team": "LASK Linz"
     },
@@ -3197,7 +3340,7 @@
       "position": "D",
       "age": 22,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 12,
@@ -3425,19 +3568,6 @@
       "team": "Villarreal"
     },
     {
-      "id": 373927,
-      "name": "Ayyoub Bouaddi",
-      "teamId": 382,
-      "position": "M",
-      "age": 19,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Morocco",
-      "flag": "flags/ma.png",
-      "jersey": 32,
-      "team": "Manchester City"
-    },
-    {
       "id": 409016,
       "name": "Bara Sapoko Ndiaye",
       "teamId": 132,
@@ -3590,7 +3720,7 @@
       "assists": 0,
       "citizenship": null,
       "flag": null,
-      "jersey": 76,
+      "jersey": 73,
       "team": "Galatasaray"
     },
     {
@@ -3626,7 +3756,7 @@
       "position": "M",
       "age": 25,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Scotland",
       "flag": "flags/gb-sct.png",
       "jersey": 6,
@@ -3650,7 +3780,7 @@
       "name": "Boubacar Kamara",
       "teamId": 362,
       "position": "M",
-      "age": 26,
+      "age": 27,
       "goals": 0,
       "assists": 1,
       "citizenship": "France",
@@ -3665,7 +3795,7 @@
       "position": "M",
       "age": 27,
       "goals": 0,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Morocco",
       "flag": "flags/ma.png",
       "jersey": 21,
@@ -3951,7 +4081,7 @@
       "position": "F",
       "age": 29,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 28,
@@ -4047,6 +4177,19 @@
       "flag": null,
       "jersey": 70,
       "team": "Slovan Bratislava"
+    },
+    {
+      "id": 5334374,
+      "name": "Cristian Mazzara",
+      "teamId": 2572,
+      "position": "F",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 57,
+      "team": "Como"
     },
     {
       "id": 96970,
@@ -4151,6 +4294,19 @@
       "flag": "flags/ly.png",
       "jersey": 23,
       "team": "LASK Linz"
+    },
+    {
+      "id": 3107817,
+      "name": "Daniel Gramblička",
+      "teamId": 521,
+      "position": "G",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 31,
+      "team": "Slovan Bratislava"
     },
     {
       "id": 368593,
@@ -4296,19 +4452,6 @@
       "team": "Bayern Munich"
     },
     {
-      "id": 249548,
-      "name": "David Raum",
-      "teamId": 11420,
-      "position": "D",
-      "age": 28,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 22,
-      "team": "RB Leipzig"
-    },
-    {
       "id": 196176,
       "name": "David Raya",
       "teamId": 359,
@@ -4320,6 +4463,19 @@
       "flag": "flags/es.png",
       "jersey": 1,
       "team": "Arsenal"
+    },
+    {
+      "id": 413630,
+      "name": "David Spinelli",
+      "teamId": 114,
+      "position": "G",
+      "age": 18,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 41,
+      "team": "Napoli"
     },
     {
       "id": 290116,
@@ -4374,19 +4530,6 @@
       "team": "Real Madrid"
     },
     {
-      "id": 350513,
-      "name": "Deniz Gül",
-      "teamId": 432,
-      "position": "F",
-      "age": 22,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Türkiye",
-      "flag": "flags/tr.png",
-      "jersey": 21,
-      "team": "Galatasaray"
-    },
-    {
       "id": 245805,
       "name": "Dennis Man",
       "teamId": 148,
@@ -4424,6 +4567,19 @@
       "flag": "flags/nl.png",
       "jersey": 24,
       "team": "Real Madrid"
+    },
+    {
+      "id": 238490,
+      "name": "Dereck Kutesa",
+      "teamId": 887,
+      "position": "M",
+      "age": 28,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Switzerland",
+      "flag": "flags/ch.png",
+      "jersey": 7,
+      "team": "AEK Athens"
     },
     {
       "id": 325550,
@@ -5427,6 +5583,19 @@
       "team": "Manchester City"
     },
     {
+      "id": 240911,
+      "name": "Gijs Smal",
+      "teamId": 142,
+      "position": "D",
+      "age": 29,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 5,
+      "team": "Feyenoord Rotterdam"
+    },
+    {
       "id": 274742,
       "name": "Giorgi Mamardashvili",
       "teamId": 364,
@@ -5457,7 +5626,7 @@
       "name": "Giovane",
       "teamId": 114,
       "position": "F",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 0,
       "citizenship": "Brazil",
@@ -5849,7 +6018,7 @@
       "position": "F",
       "age": 26,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Senegal",
       "flag": "flags/sn.png",
       "jersey": 7,
@@ -5947,6 +6116,19 @@
       "team": "Bodo/Glimt"
     },
     {
+      "id": 359286,
+      "name": "Isak Sjong",
+      "teamId": 2980,
+      "position": "G",
+      "age": 19,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Norway",
+      "flag": "flags/no.png",
+      "jersey": 45,
+      "team": "Bodo/Glimt"
+    },
+    {
       "id": 382970,
       "name": "Isaque",
       "teamId": 493,
@@ -6025,19 +6207,6 @@
       "team": "Sabah FK"
     },
     {
-      "id": 103485,
-      "name": "Ivan Perisic",
-      "teamId": 148,
-      "position": "F",
-      "age": 37,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Croatia",
-      "flag": "flags/hr.png",
-      "jersey": 5,
-      "team": "PSV Eindhoven"
-    },
-    {
       "id": 181836,
       "name": "Ivan Provedel",
       "teamId": 110,
@@ -6088,6 +6257,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 38,
       "team": "Manchester United"
+    },
+    {
+      "id": 390095,
+      "name": "Jack Porter",
+      "teamId": 359,
+      "position": "G",
+      "age": 18,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 55,
+      "team": "Arsenal"
     },
     {
       "id": 380299,
@@ -6304,7 +6486,7 @@
       "position": "F",
       "age": 24,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Belgium",
       "flag": "flags/be.png",
       "jersey": 11,
@@ -6601,7 +6783,7 @@
       "name": "Jonathan Gradit",
       "teamId": 175,
       "position": "D",
-      "age": 33,
+      "age": 34,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -6626,12 +6808,12 @@
       "id": 184757,
       "name": "Jorge Castillo",
       "teamId": 1068,
-      "position": "M",
+      "position": "D",
       "age": 20,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
+      "citizenship": "Uruguay",
+      "flag": "flags/uy.png",
       "jersey": 46,
       "team": "Atlético Madrid"
     },
@@ -7253,7 +7435,7 @@
       "position": "D",
       "age": 19,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 22,
@@ -7328,8 +7510,8 @@
       "id": 268019,
       "name": "Lassina Traoré",
       "teamId": 493,
-      "position": "D",
-      "age": 19,
+      "position": "F",
+      "age": 25,
       "goals": 0,
       "assists": 0,
       "citizenship": "Burkina Faso",
@@ -7461,11 +7643,24 @@
       "position": "D",
       "age": 33,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 37,
       "team": "Napoli"
+    },
+    {
+      "id": 5334373,
+      "name": "Leopold Joursky",
+      "teamId": 175,
+      "position": "M",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 34,
+      "team": "Lens"
     },
     {
       "id": 202641,
@@ -7641,7 +7836,7 @@
       "name": "Lucas Beraldo",
       "teamId": 160,
       "position": "D",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 0,
       "citizenship": "Brazil",
@@ -7752,19 +7947,6 @@
       "flag": "flags/br.png",
       "jersey": 11,
       "team": "Internazionale"
-    },
-    {
-      "id": 264211,
-      "name": "Luis Milla",
-      "teamId": 2572,
-      "position": "M",
-      "age": 32,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 6,
-      "team": "Como"
     },
     {
       "id": 307648,
@@ -8404,19 +8586,6 @@
       "team": "Aston Villa"
     },
     {
-      "id": 233199,
-      "name": "Matthieu Udol",
-      "teamId": 175,
-      "position": "D",
-      "age": 30,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 14,
-      "team": "Lens"
-    },
-    {
       "id": 239349,
       "name": "Matthijs de Ligt",
       "teamId": 360,
@@ -8586,17 +8755,17 @@
       "team": "RB Leipzig"
     },
     {
-      "id": 290639,
-      "name": "Maximilian Beier",
-      "teamId": 124,
-      "position": "F",
-      "age": 24,
+      "id": 381464,
+      "name": "Maximilian Marko",
+      "teamId": 521,
+      "position": "M",
+      "age": 21,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 14,
-      "team": "Borussia Dortmund"
+      "citizenship": "Slovakia",
+      "flag": "flags/sk.png",
+      "jersey": 23,
+      "team": "Slovan Bratislava"
     },
     {
       "id": 216225,
@@ -9019,7 +9188,7 @@
       "name": "Nabil Bentaleb",
       "teamId": 166,
       "position": "M",
-      "age": 31,
+      "age": 32,
       "goals": 0,
       "assists": 0,
       "citizenship": "Algeria",
@@ -9405,19 +9574,6 @@
       "team": "Villarreal"
     },
     {
-      "id": 255344,
-      "name": "Noa Lang",
-      "teamId": 114,
-      "position": "F",
-      "age": 27,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 70,
-      "team": "Napoli"
-    },
-    {
       "id": 386885,
       "name": "Noah Fernandez",
       "teamId": 148,
@@ -9734,7 +9890,7 @@
       "name": "Patrick Berg",
       "teamId": 2980,
       "position": "M",
-      "age": 28,
+      "age": 29,
       "goals": 0,
       "assists": 0,
       "citizenship": "Norway",
@@ -9838,7 +9994,7 @@
       "name": "Pedri",
       "teamId": 83,
       "position": "M",
-      "age": 23,
+      "age": 24,
       "goals": 0,
       "assists": 1,
       "citizenship": "Spain",
@@ -9994,7 +10150,7 @@
       "name": "Prosper Obah",
       "teamId": 493,
       "position": "M",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 0,
       "citizenship": "Nigeria",
@@ -10118,19 +10274,6 @@
       "flag": "flags/dz.png",
       "jersey": 5,
       "team": "Borussia Dortmund"
-    },
-    {
-      "id": 309273,
-      "name": "Rasmus Højlund",
-      "teamId": 114,
-      "position": "F",
-      "age": 23,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Denmark",
-      "flag": "flags/dk.png",
-      "jersey": 19,
-      "team": "Napoli"
     },
     {
       "id": 342959,
@@ -10653,6 +10796,19 @@
       "team": "Napoli"
     },
     {
+      "id": 224042,
+      "name": "Sam Lammers",
+      "teamId": 148,
+      "position": "F",
+      "age": 29,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 29,
+      "team": "PSV Eindhoven"
+    },
+    {
       "id": 329465,
       "name": "Samba Coulibaly",
       "teamId": 570,
@@ -10995,7 +11151,7 @@
       "name": "Stanislav Lobotka",
       "teamId": 114,
       "position": "M",
-      "age": 31,
+      "age": 32,
       "goals": 0,
       "assists": 0,
       "citizenship": "Slovakia",
@@ -11446,6 +11602,19 @@
       "team": "Slavia Prague"
     },
     {
+      "id": 5334375,
+      "name": "Toni Stefan Langsteiner",
+      "teamId": 11420,
+      "position": "M",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 8,
+      "team": "RB Leipzig"
+    },
+    {
       "id": 406125,
       "name": "Toumani Diakité",
       "teamId": 494,
@@ -11730,19 +11899,6 @@
       "flag": "flags/dk.png",
       "jersey": 2,
       "team": "Bodo/Glimt"
-    },
-    {
-      "id": 252107,
-      "name": "Vinícius Júnior",
-      "teamId": 86,
-      "position": "F",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 7,
-      "team": "Real Madrid"
     },
     {
       "id": 157892,
@@ -12171,19 +12327,6 @@
       "citizenship": null,
       "flag": null,
       "jersey": null,
-      "team": "Slovan Bratislava"
-    },
-    {
-      "id": 312584,
-      "name": "Adam Griger",
-      "teamId": 521,
-      "position": "F",
-      "age": 22,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Slovakia",
-      "flag": "flags/sk.png",
-      "jersey": 30,
       "team": "Slovan Bratislava"
     },
     {
@@ -12651,7 +12794,7 @@
       "assists": null,
       "citizenship": null,
       "flag": null,
-      "jersey": 36,
+      "jersey": 32,
       "team": "Villarreal"
     },
     {
@@ -12824,19 +12967,6 @@
       "team": "VfB Stuttgart"
     },
     {
-      "id": 413630,
-      "name": "David Spinelli",
-      "teamId": 114,
-      "position": "G",
-      "age": 18,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 41,
-      "team": "Napoli"
-    },
-    {
       "id": 420713,
       "name": "Denys Smetana",
       "teamId": 493,
@@ -12861,19 +12991,6 @@
       "flag": "flags/ua.png",
       "jersey": 48,
       "team": "Shakhtar Donetsk"
-    },
-    {
-      "id": 238490,
-      "name": "Dereck Kutesa",
-      "teamId": 887,
-      "position": "M",
-      "age": 28,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Switzerland",
-      "flag": "flags/ch.png",
-      "jersey": 7,
-      "team": "AEK Athens"
     },
     {
       "id": 3129530,
@@ -13253,23 +13370,10 @@
       "team": "Borussia Dortmund"
     },
     {
-      "id": 240911,
-      "name": "Gijs Smal",
-      "teamId": 142,
-      "position": "D",
-      "age": 29,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 5,
-      "team": "Feyenoord Rotterdam"
-    },
-    {
       "id": 380082,
       "name": "Giovanni Leoni",
       "teamId": 364,
-      "position": "G",
+      "position": "D",
       "age": 19,
       "goals": null,
       "assists": null,
@@ -13472,19 +13576,6 @@
       "flag": "flags/ua.png",
       "jersey": 39,
       "team": "Real Madrid"
-    },
-    {
-      "id": 359286,
-      "name": "Isak Sjong",
-      "teamId": 2980,
-      "position": "G",
-      "age": 19,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Norway",
-      "flag": "flags/no.png",
-      "jersey": 45,
-      "team": "Bodo/Glimt"
     },
     {
       "id": 371605,
@@ -13877,6 +13968,19 @@
       "team": "Barcelona"
     },
     {
+      "id": 400750,
+      "name": "Josh Ogunnaike",
+      "teamId": 359,
+      "position": "D",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": null,
+      "team": "Arsenal"
+    },
+    {
       "id": 406372,
       "name": "Joyeux Masanka Bungi",
       "teamId": 134,
@@ -14069,6 +14173,19 @@
       "citizenship": "Croatia",
       "flag": "flags/hr.png",
       "jersey": 51,
+      "team": "Internazionale"
+    },
+    {
+      "id": 409052,
+      "name": "Leonardo Bovo",
+      "teamId": 110,
+      "position": "M",
+      "age": 21,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 44,
       "team": "Internazionale"
     },
     {
@@ -14647,7 +14764,7 @@
       "id": 213535,
       "name": "Moussa Diarra",
       "teamId": 175,
-      "position": "F",
+      "position": "D",
       "age": 26,
       "goals": null,
       "assists": null,
@@ -14785,6 +14902,19 @@
       "flag": "flags/cz.png",
       "jersey": 1,
       "team": "Slavia Prague"
+    },
+    {
+      "id": 403585,
+      "name": "Òscar Gistau",
+      "teamId": 83,
+      "position": "F",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 42,
+      "team": "Barcelona"
     },
     {
       "id": 409310,
@@ -15006,19 +15136,6 @@
       "flag": "flags/es.png",
       "jersey": 25,
       "team": "Atlético Madrid"
-    },
-    {
-      "id": 224042,
-      "name": "Sam Lammers",
-      "teamId": 148,
-      "position": "F",
-      "age": 29,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 29,
-      "team": "PSV Eindhoven"
     },
     {
       "id": 413839,
