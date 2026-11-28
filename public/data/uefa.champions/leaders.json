@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-26T05:14:16.182Z",
+  "updateTime": "2026-11-28T05:08:56.223Z",
   "league": "uefa.champions",
   "season": "2026",
   "categories": [
@@ -22,13 +22,40 @@
           "rank": 2,
           "value": 6,
           "displayValue": "Matches: 5, Goals: 6",
+          "athleteId": 272722,
+          "athleteName": "Luis Suárez",
+          "teamId": 2250,
+          "teamName": "Sporting CP"
+        },
+        {
+          "rank": 3,
+          "value": 6,
+          "displayValue": "Matches: 5, Goals: 6",
           "athleteId": 262071,
           "athleteName": "Tasos Douvikas",
           "teamId": 2572,
           "teamName": "Como"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 5,
+          "displayValue": "Matches: 5, Goals: 5",
+          "athleteId": 335201,
+          "athleteName": "Nicolo Tresoldi",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 5,
+          "value": 5,
+          "displayValue": "Matches: 5, Goals: 5",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 6,
           "value": 5,
           "displayValue": "Matches: 4, Goals: 5",
           "athleteId": 253989,
@@ -37,16 +64,25 @@
           "teamName": "Manchester City"
         },
         {
-          "rank": 4,
-          "value": 5,
-          "displayValue": "Matches: 4, Goals: 5",
-          "athleteId": 335201,
-          "athleteName": "Nicolo Tresoldi",
-          "teamId": 570,
-          "teamName": "Club Brugge"
+          "rank": 7,
+          "value": 4,
+          "displayValue": "Matches: 5, Goals: 4",
+          "athleteId": 214596,
+          "athleteName": "Fabián Ruiz",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 5,
+          "rank": 8,
+          "value": 4,
+          "displayValue": "Matches: 5, Goals: 4",
+          "athleteId": 124091,
+          "athleteName": "Bruno Fernandes",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
+          "rank": 9,
           "value": 4,
           "displayValue": "Matches: 5, Goals: 4",
           "athleteId": 355113,
@@ -55,7 +91,7 @@
           "teamName": "Galatasaray"
         },
         {
-          "rank": 6,
+          "rank": 10,
           "value": 4,
           "displayValue": "Matches: 5, Goals: 4",
           "athleteId": 186381,
@@ -64,45 +100,9 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 7,
-          "value": 4,
-          "displayValue": "Matches: 4, Goals: 4",
-          "athleteId": 142200,
-          "athleteName": "Harry Kane",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 8,
-          "value": 4,
-          "displayValue": "Matches: 4, Goals: 4",
-          "athleteId": 214596,
-          "athleteName": "Fabián Ruiz",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 9,
-          "value": 4,
-          "displayValue": "Matches: 4, Goals: 4",
-          "athleteId": 272722,
-          "athleteName": "Luis Suárez",
-          "teamId": 2250,
-          "teamName": "Sporting CP"
-        },
-        {
-          "rank": 10,
-          "value": 4,
-          "displayValue": "Matches: 4, Goals: 4",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
-        },
-        {
           "rank": 11,
           "value": 4,
-          "displayValue": "Matches: 4, Goals: 4",
+          "displayValue": "Matches: 5, Goals: 4",
           "athleteId": 269136,
           "athleteName": "Ermedin Demirovic",
           "teamId": 134,
@@ -111,14 +111,32 @@
         {
           "rank": 12,
           "value": 4,
-          "displayValue": "Matches: 3, Goals: 4",
+          "displayValue": "Matches: 4, Goals: 4",
+          "athleteId": 142200,
+          "athleteName": "Harry Kane",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
+          "rank": 13,
+          "value": 4,
+          "displayValue": "Matches: 4, Goals: 4",
           "athleteId": 231050,
           "athleteName": "Raphinha",
           "teamId": 83,
           "teamName": "Barcelona"
         },
         {
-          "rank": 13,
+          "rank": 14,
+          "value": 4,
+          "displayValue": "Matches: 4, Goals: 4",
+          "athleteId": 229744,
+          "athleteName": "Ousmane Dembélé",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 15,
           "value": 3,
           "displayValue": "Matches: 5, Goals: 3",
           "athleteId": 319368,
@@ -127,7 +145,7 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 14,
+          "rank": 16,
           "value": 3,
           "displayValue": "Matches: 5, Goals: 3",
           "athleteId": 337970,
@@ -136,7 +154,7 @@
           "teamName": "Como"
         },
         {
-          "rank": 15,
+          "rank": 17,
           "value": 3,
           "displayValue": "Matches: 5, Goals: 3",
           "athleteId": 308524,
@@ -145,7 +163,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "value": 3,
           "displayValue": "Matches: 5, Goals: 3",
           "athleteId": 235818,
@@ -154,7 +172,43 @@
           "teamName": "Real Madrid"
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "value": 3,
+          "displayValue": "Matches: 5, Goals: 3",
+          "athleteId": 268782,
+          "athleteName": "Anthony Gordon",
+          "teamId": 83,
+          "teamName": "Barcelona"
+        },
+        {
+          "rank": 20,
+          "value": 3,
+          "displayValue": "Matches: 5, Goals: 3",
+          "athleteId": 328238,
+          "athleteName": "Bradley Barcola",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 21,
+          "value": 3,
+          "displayValue": "Matches: 5, Goals: 3",
+          "athleteId": 249299,
+          "athleteName": "Alexis Mac Allister",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 22,
+          "value": 3,
+          "displayValue": "Matches: 5, Goals: 3",
+          "athleteId": 265869,
+          "athleteName": "Ferran Torres",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 23,
           "value": 3,
           "displayValue": "Matches: 5, Goals: 3",
           "athleteId": 152469,
@@ -163,7 +217,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 18,
+          "rank": 24,
           "value": 3,
           "displayValue": "Matches: 4, Goals: 3",
           "athleteId": 362150,
@@ -172,67 +226,13 @@
           "teamName": "Barcelona"
         },
         {
-          "rank": 19,
+          "rank": 25,
           "value": 3,
           "displayValue": "Matches: 4, Goals: 3",
           "athleteId": 255850,
           "athleteName": "Scott McTominay",
           "teamId": 114,
           "teamName": "Napoli"
-        },
-        {
-          "rank": 20,
-          "value": 3,
-          "displayValue": "Matches: 4, Goals: 3",
-          "athleteId": 249299,
-          "athleteName": "Alexis Mac Allister",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 21,
-          "value": 3,
-          "displayValue": "Matches: 4, Goals: 3",
-          "athleteId": 328238,
-          "athleteName": "Bradley Barcola",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 22,
-          "value": 3,
-          "displayValue": "Matches: 4, Goals: 3",
-          "athleteId": 259902,
-          "athleteName": "Matheus Cunha",
-          "teamId": 360,
-          "teamName": "Manchester United"
-        },
-        {
-          "rank": 23,
-          "value": 3,
-          "displayValue": "Matches: 4, Goals: 3",
-          "athleteId": 265869,
-          "athleteName": "Ferran Torres",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 24,
-          "value": 3,
-          "displayValue": "Matches: 3, Goals: 3",
-          "athleteId": 250787,
-          "athleteName": "Phil Foden",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 25,
-          "value": 3,
-          "displayValue": "Matches: 3, Goals: 3",
-          "athleteId": 336388,
-          "athleteName": "Désiré Doué",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
         }
       ]
     },
@@ -281,13 +281,49 @@
           "rank": 5,
           "value": 3,
           "displayValue": "Matches: 5, Assists: 3",
+          "athleteId": 164279,
+          "athleteName": "Zlatko Tripic",
+          "teamId": 510,
+          "teamName": "Viking FK"
+        },
+        {
+          "rank": 6,
+          "value": 3,
+          "displayValue": "Matches: 5, Assists: 3",
+          "athleteId": 323974,
+          "athleteName": "Matìas Soulè",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 7,
+          "value": 3,
+          "displayValue": "Matches: 5, Assists: 3",
+          "athleteId": 329690,
+          "athleteName": "Maghnes Akliouche",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 8,
+          "value": 3,
+          "displayValue": "Matches: 5, Assists: 3",
+          "athleteId": 379588,
+          "athleteName": "Rio Ngumoha",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 9,
+          "value": 3,
+          "displayValue": "Matches: 5, Assists: 3",
           "athleteId": 222176,
           "athleteName": "Christopher Nkunku",
           "teamId": 11420,
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 6,
+          "rank": 10,
           "value": 3,
           "displayValue": "Matches: 4, Assists: 3",
           "athleteId": 365165,
@@ -296,7 +332,7 @@
           "teamName": "LASK Linz"
         },
         {
-          "rank": 7,
+          "rank": 11,
           "value": 3,
           "displayValue": "Matches: 4, Assists: 3",
           "athleteId": 142200,
@@ -305,16 +341,7 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 8,
-          "value": 3,
-          "displayValue": "Matches: 4, Assists: 3",
-          "athleteId": 164279,
-          "athleteName": "Zlatko Tripic",
-          "teamId": 510,
-          "teamName": "Viking FK"
-        },
-        {
-          "rank": 9,
+          "rank": 12,
           "value": 3,
           "displayValue": "Matches: 4, Assists: 3",
           "athleteId": 226177,
@@ -323,16 +350,16 @@
           "teamName": "Liverpool"
         },
         {
-          "rank": 10,
+          "rank": 13,
           "value": 3,
           "displayValue": "Matches: 4, Assists: 3",
-          "athleteId": 329690,
-          "athleteName": "Maghnes Akliouche",
+          "athleteId": 229744,
+          "athleteName": "Ousmane Dembélé",
           "teamId": 160,
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 11,
+          "rank": 14,
           "value": 3,
           "displayValue": "Matches: 4, Assists: 3",
           "athleteId": 268641,
@@ -341,16 +368,16 @@
           "teamName": "Manchester City"
         },
         {
-          "rank": 12,
+          "rank": 15,
           "value": 3,
-          "displayValue": "Matches: 3, Assists: 3",
-          "athleteId": 229744,
-          "athleteName": "Ousmane Dembélé",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
+          "displayValue": "Matches: 4, Assists: 3",
+          "athleteId": 192133,
+          "athleteName": "Ayoze Pérez",
+          "teamId": 102,
+          "teamName": "Villarreal"
         },
         {
-          "rank": 13,
+          "rank": 16,
           "value": 2,
           "displayValue": "Matches: 5, Assists: 2",
           "athleteId": 380318,
@@ -359,7 +386,16 @@
           "teamName": "Como"
         },
         {
-          "rank": 14,
+          "rank": 17,
+          "value": 2,
+          "displayValue": "Matches: 5, Assists: 2",
+          "athleteId": 363068,
+          "athleteName": "Joaquin Seys",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 18,
           "value": 2,
           "displayValue": "Matches: 5, Assists: 2",
           "athleteId": 231388,
@@ -368,7 +404,16 @@
           "teamName": "Real Madrid"
         },
         {
-          "rank": 15,
+          "rank": 19,
+          "value": 2,
+          "displayValue": "Matches: 5, Assists: 2",
+          "athleteId": 78836,
+          "athleteName": "Carlos Forbs",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 20,
           "value": 2,
           "displayValue": "Matches: 5, Assists: 2",
           "athleteId": 208353,
@@ -377,7 +422,25 @@
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 16,
+          "rank": 21,
+          "value": 2,
+          "displayValue": "Matches: 5, Assists: 2",
+          "athleteId": 176399,
+          "athleteName": "João Cancelo",
+          "teamId": 83,
+          "teamName": "Barcelona"
+        },
+        {
+          "rank": 22,
+          "value": 2,
+          "displayValue": "Matches: 5, Assists: 2",
+          "athleteId": 273300,
+          "athleteName": "Deniz Undav",
+          "teamId": 134,
+          "teamName": "VfB Stuttgart"
+        },
+        {
+          "rank": 23,
           "value": 2,
           "displayValue": "Matches: 5, Assists: 2",
           "athleteId": 293236,
@@ -386,85 +449,22 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 17,
+          "rank": 24,
+          "value": 2,
+          "displayValue": "Matches: 5, Assists: 2",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 25,
           "value": 2,
           "displayValue": "Matches: 5, Assists: 2",
           "athleteId": 258906,
           "athleteName": "Viktor Gyökeres",
           "teamId": 359,
           "teamName": "Arsenal"
-        },
-        {
-          "rank": 18,
-          "value": 2,
-          "displayValue": "Matches: 5, Assists: 2",
-          "athleteId": 311475,
-          "athleteName": "Martin Baturina",
-          "teamId": 2572,
-          "teamName": "Como"
-        },
-        {
-          "rank": 19,
-          "value": 2,
-          "displayValue": "Matches: 5, Assists: 2",
-          "athleteId": 143564,
-          "athleteName": "Isco",
-          "teamId": 244,
-          "teamName": "Real Betis"
-        },
-        {
-          "rank": 20,
-          "value": 2,
-          "displayValue": "Matches: 5, Assists: 2",
-          "athleteId": 291629,
-          "athleteName": "Fábio Silva",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 21,
-          "value": 2,
-          "displayValue": "Matches: 5, Assists: 2",
-          "athleteId": 402479,
-          "athleteName": "Yan Diomande",
-          "teamId": 86,
-          "teamName": "Real Madrid"
-        },
-        {
-          "rank": 22,
-          "value": 2,
-          "displayValue": "Matches: 4, Assists: 2",
-          "athleteId": 363068,
-          "athleteName": "Joaquin Seys",
-          "teamId": 570,
-          "teamName": "Club Brugge"
-        },
-        {
-          "rank": 23,
-          "value": 2,
-          "displayValue": "Matches: 4, Assists: 2",
-          "athleteId": 251100,
-          "athleteName": "Pau Torres",
-          "teamId": 362,
-          "teamName": "Aston Villa"
-        },
-        {
-          "rank": 24,
-          "value": 2,
-          "displayValue": "Matches: 4, Assists: 2",
-          "athleteId": 176399,
-          "athleteName": "João Cancelo",
-          "teamId": 83,
-          "teamName": "Barcelona"
-        },
-        {
-          "rank": 25,
-          "value": 2,
-          "displayValue": "Matches: 4, Assists: 2",
-          "athleteId": 273300,
-          "athleteName": "Deniz Undav",
-          "teamId": 134,
-          "teamName": "VfB Stuttgart"
         }
       ]
     },
@@ -486,19 +486,19 @@
           "rank": 2,
           "value": 6,
           "displayValue": "6",
+          "athleteId": 272722,
+          "athleteName": "Luis Suárez",
+          "teamId": 2250,
+          "teamName": "Sporting CP"
+        },
+        {
+          "rank": 3,
+          "value": 6,
+          "displayValue": "6",
           "athleteId": 262071,
           "athleteName": "Tasos Douvikas",
           "teamId": 2572,
           "teamName": "Como"
-        },
-        {
-          "rank": 3,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 253989,
-          "athleteName": "Erling Haaland",
-          "teamId": 382,
-          "teamName": "Manchester City"
         },
         {
           "rank": 4,
@@ -511,33 +511,24 @@
         },
         {
           "rank": 5,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 355113,
-          "athleteName": "Alexey Batrakov",
-          "teamId": 432,
-          "teamName": "Galatasaray"
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
         },
         {
           "rank": 6,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 186381,
-          "athleteName": "Serhou Guirassy",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 253989,
+          "athleteName": "Erling Haaland",
+          "teamId": 382,
+          "teamName": "Manchester City"
         },
         {
           "rank": 7,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 142200,
-          "athleteName": "Harry Kane",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 8,
           "value": 4,
           "displayValue": "4",
           "athleteId": 214596,
@@ -546,22 +537,31 @@
           "teamName": "Paris Saint-Germain"
         },
         {
+          "rank": 8,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 124091,
+          "athleteName": "Bruno Fernandes",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
           "rank": 9,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 272722,
-          "athleteName": "Luis Suárez",
-          "teamId": 2250,
-          "teamName": "Sporting CP"
+          "athleteId": 355113,
+          "athleteName": "Alexey Batrakov",
+          "teamId": 432,
+          "teamName": "Galatasaray"
         },
         {
           "rank": 10,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
+          "athleteId": 186381,
+          "athleteName": "Serhou Guirassy",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
         },
         {
           "rank": 11,
@@ -576,13 +576,31 @@
           "rank": 12,
           "value": 4,
           "displayValue": "4",
+          "athleteId": 142200,
+          "athleteName": "Harry Kane",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
+          "rank": 13,
+          "value": 4,
+          "displayValue": "4",
           "athleteId": 231050,
           "athleteName": "Raphinha",
           "teamId": 83,
           "teamName": "Barcelona"
         },
         {
-          "rank": 13,
+          "rank": 14,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 229744,
+          "athleteName": "Ousmane Dembélé",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 15,
           "value": 3,
           "displayValue": "3",
           "athleteId": 319368,
@@ -591,7 +609,7 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 14,
+          "rank": 16,
           "value": 3,
           "displayValue": "3",
           "athleteId": 337970,
@@ -600,7 +618,7 @@
           "teamName": "Como"
         },
         {
-          "rank": 15,
+          "rank": 17,
           "value": 3,
           "displayValue": "3",
           "athleteId": 308524,
@@ -609,7 +627,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "value": 3,
           "displayValue": "3",
           "athleteId": 235818,
@@ -618,43 +636,16 @@
           "teamName": "Real Madrid"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 152469,
-          "athleteName": "Ross Barkley",
-          "teamId": 362,
-          "teamName": "Aston Villa"
-        },
-        {
-          "rank": 18,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 362150,
-          "athleteName": "Lamine Yamal",
+          "athleteId": 268782,
+          "athleteName": "Anthony Gordon",
           "teamId": 83,
           "teamName": "Barcelona"
         },
         {
-          "rank": 19,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 255850,
-          "athleteName": "Scott McTominay",
-          "teamId": 114,
-          "teamName": "Napoli"
-        },
-        {
           "rank": 20,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 249299,
-          "athleteName": "Alexis Mac Allister",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 21,
           "value": 3,
           "displayValue": "3",
           "athleteId": 328238,
@@ -663,16 +654,16 @@
           "teamName": "Liverpool"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 259902,
-          "athleteName": "Matheus Cunha",
-          "teamId": 360,
-          "teamName": "Manchester United"
+          "athleteId": 249299,
+          "athleteName": "Alexis Mac Allister",
+          "teamId": 364,
+          "teamName": "Liverpool"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "value": 3,
           "displayValue": "3",
           "athleteId": 265869,
@@ -681,22 +672,31 @@
           "teamName": "Paris Saint-Germain"
         },
         {
+          "rank": 23,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 152469,
+          "athleteName": "Ross Barkley",
+          "teamId": 362,
+          "teamName": "Aston Villa"
+        },
+        {
           "rank": 24,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 250787,
-          "athleteName": "Phil Foden",
-          "teamId": 382,
-          "teamName": "Manchester City"
+          "athleteId": 362150,
+          "athleteName": "Lamine Yamal",
+          "teamId": 83,
+          "teamName": "Barcelona"
         },
         {
           "rank": 25,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 336388,
-          "athleteName": "Désiré Doué",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
+          "athleteId": 255850,
+          "athleteName": "Scott McTominay",
+          "teamId": 114,
+          "teamName": "Napoli"
         }
       ]
     },
@@ -745,49 +745,22 @@
           "rank": 5,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 222176,
-          "athleteName": "Christopher Nkunku",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 6,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 365165,
-          "athleteName": "Yvan Dibango",
-          "teamId": 4411,
-          "teamName": "LASK Linz"
-        },
-        {
-          "rank": 7,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 142200,
-          "athleteName": "Harry Kane",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 8,
-          "value": 3,
-          "displayValue": "3",
           "athleteId": 164279,
           "athleteName": "Zlatko Tripic",
           "teamId": 510,
           "teamName": "Viking FK"
         },
         {
-          "rank": 9,
+          "rank": 6,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 226177,
-          "athleteName": "Kostas Tsimikas",
-          "teamId": 364,
-          "teamName": "Liverpool"
+          "athleteId": 323974,
+          "athleteName": "Matìas Soulè",
+          "teamId": 104,
+          "teamName": "AS Roma"
         },
         {
-          "rank": 10,
+          "rank": 7,
           "value": 3,
           "displayValue": "3",
           "athleteId": 329690,
@@ -796,16 +769,52 @@
           "teamName": "Paris Saint-Germain"
         },
         {
+          "rank": 8,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 379588,
+          "athleteName": "Rio Ngumoha",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 9,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 222176,
+          "athleteName": "Christopher Nkunku",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
+          "rank": 10,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 365165,
+          "athleteName": "Yvan Dibango",
+          "teamId": 4411,
+          "teamName": "LASK Linz"
+        },
+        {
           "rank": 11,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 268641,
-          "athleteName": "Iliman Ndiaye",
-          "teamId": 382,
-          "teamName": "Manchester City"
+          "athleteId": 142200,
+          "athleteName": "Harry Kane",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
         },
         {
           "rank": 12,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 226177,
+          "athleteName": "Kostas Tsimikas",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 13,
           "value": 3,
           "displayValue": "3",
           "athleteId": 229744,
@@ -814,7 +823,25 @@
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 13,
+          "rank": 14,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 268641,
+          "athleteName": "Iliman Ndiaye",
+          "teamId": 382,
+          "teamName": "Manchester City"
+        },
+        {
+          "rank": 15,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 192133,
+          "athleteName": "Ayoze Pérez",
+          "teamId": 102,
+          "teamName": "Villarreal"
+        },
+        {
+          "rank": 16,
           "value": 2,
           "displayValue": "2",
           "athleteId": 380318,
@@ -823,79 +850,7 @@
           "teamName": "Como"
         },
         {
-          "rank": 14,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 231388,
-          "athleteName": "Kylian Mbappé",
-          "teamId": 86,
-          "teamName": "Real Madrid"
-        },
-        {
-          "rank": 15,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 208353,
-          "athleteName": "Sondre Brunstad Fet",
-          "teamId": 2980,
-          "teamName": "Bodo/Glimt"
-        },
-        {
-          "rank": 16,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 293236,
-          "athleteName": "Noni Madueke",
-          "teamId": 359,
-          "teamName": "Arsenal"
-        },
-        {
           "rank": 17,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 258906,
-          "athleteName": "Viktor Gyökeres",
-          "teamId": 359,
-          "teamName": "Arsenal"
-        },
-        {
-          "rank": 18,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 311475,
-          "athleteName": "Martin Baturina",
-          "teamId": 2572,
-          "teamName": "Como"
-        },
-        {
-          "rank": 19,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 143564,
-          "athleteName": "Isco",
-          "teamId": 244,
-          "teamName": "Real Betis"
-        },
-        {
-          "rank": 20,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 291629,
-          "athleteName": "Fábio Silva",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 21,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 402479,
-          "athleteName": "Yan Diomande",
-          "teamId": 86,
-          "teamName": "Real Madrid"
-        },
-        {
-          "rank": 22,
           "value": 2,
           "displayValue": "2",
           "athleteId": 363068,
@@ -904,16 +859,34 @@
           "teamName": "Club Brugge"
         },
         {
-          "rank": 23,
+          "rank": 18,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 251100,
-          "athleteName": "Pau Torres",
-          "teamId": 362,
-          "teamName": "Aston Villa"
+          "athleteId": 231388,
+          "athleteName": "Kylian Mbappé",
+          "teamId": 86,
+          "teamName": "Real Madrid"
         },
         {
-          "rank": 24,
+          "rank": 19,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 78836,
+          "athleteName": "Carlos Forbs",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 20,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 208353,
+          "athleteName": "Sondre Brunstad Fet",
+          "teamId": 2980,
+          "teamName": "Bodo/Glimt"
+        },
+        {
+          "rank": 21,
           "value": 2,
           "displayValue": "2",
           "athleteId": 176399,
@@ -922,13 +895,40 @@
           "teamName": "Barcelona"
         },
         {
-          "rank": 25,
+          "rank": 22,
           "value": 2,
           "displayValue": "2",
           "athleteId": 273300,
           "athleteName": "Deniz Undav",
           "teamId": 134,
           "teamName": "VfB Stuttgart"
+        },
+        {
+          "rank": 23,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 293236,
+          "athleteName": "Noni Madueke",
+          "teamId": 359,
+          "teamName": "Arsenal"
+        },
+        {
+          "rank": 24,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 25,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 258906,
+          "athleteName": "Viktor Gyökeres",
+          "teamId": 359,
+          "teamName": "Arsenal"
         }
       ]
     },
@@ -957,6 +957,33 @@
         },
         {
           "rank": 3,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 272722,
+          "athleteName": "Luis Suárez",
+          "teamId": 2250,
+          "teamName": "Sporting CP"
+        },
+        {
+          "rank": 4,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 335201,
+          "athleteName": "Nicolo Tresoldi",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 5,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 6,
           "value": 8,
           "displayValue": "8",
           "athleteId": 341711,
@@ -965,7 +992,7 @@
           "teamName": "Feyenoord Rotterdam"
         },
         {
-          "rank": 4,
+          "rank": 7,
           "value": 8,
           "displayValue": "8",
           "athleteId": 319368,
@@ -974,7 +1001,7 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 5,
+          "rank": 8,
           "value": 8,
           "displayValue": "8",
           "athleteId": 337970,
@@ -983,7 +1010,7 @@
           "teamName": "Como"
         },
         {
-          "rank": 6,
+          "rank": 9,
           "value": 8,
           "displayValue": "8",
           "athleteId": 308524,
@@ -992,61 +1019,16 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 7,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 335201,
-          "athleteName": "Nicolo Tresoldi",
-          "teamId": 570,
-          "teamName": "Club Brugge"
-        },
-        {
-          "rank": 8,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
-        },
-        {
-          "rank": 9,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 156898,
-          "athleteName": "Florian Thauvin",
-          "teamId": 175,
-          "teamName": "Lens"
-        },
-        {
           "rank": 10,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 262071,
-          "athleteName": "Tasos Douvikas",
-          "teamId": 2572,
-          "teamName": "Como"
+          "value": 8,
+          "displayValue": "8",
+          "athleteId": 268782,
+          "athleteName": "Anthony Gordon",
+          "teamId": 83,
+          "teamName": "Barcelona"
         },
         {
           "rank": 11,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 186381,
-          "athleteName": "Serhou Guirassy",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 12,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 142200,
-          "athleteName": "Harry Kane",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 13,
           "value": 7,
           "displayValue": "7",
           "athleteId": 214596,
@@ -1055,16 +1037,25 @@
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 14,
+          "rank": 12,
           "value": 7,
           "displayValue": "7",
-          "athleteId": 272722,
-          "athleteName": "Luis Suárez",
-          "teamId": 2250,
-          "teamName": "Sporting CP"
+          "athleteId": 156898,
+          "athleteName": "Florian Thauvin",
+          "teamId": 175,
+          "teamName": "Lens"
         },
         {
-          "rank": 15,
+          "rank": 13,
+          "value": 7,
+          "displayValue": "7",
+          "athleteId": 262071,
+          "athleteName": "Tasos Douvikas",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 14,
           "value": 7,
           "displayValue": "7",
           "athleteId": 328238,
@@ -1073,7 +1064,25 @@
           "teamName": "Liverpool"
         },
         {
+          "rank": 15,
+          "value": 7,
+          "displayValue": "7",
+          "athleteId": 186381,
+          "athleteName": "Serhou Guirassy",
+          "teamId": 124,
+          "teamName": "Borussia Dortmund"
+        },
+        {
           "rank": 16,
+          "value": 7,
+          "displayValue": "7",
+          "athleteId": 142200,
+          "athleteName": "Harry Kane",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
+          "rank": 17,
           "value": 7,
           "displayValue": "7",
           "athleteId": 259902,
@@ -1082,7 +1091,16 @@
           "teamName": "Manchester United"
         },
         {
-          "rank": 17,
+          "rank": 18,
+          "value": 7,
+          "displayValue": "7",
+          "athleteId": 229744,
+          "athleteName": "Ousmane Dembélé",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 19,
           "value": 7,
           "displayValue": "7",
           "athleteId": 336388,
@@ -1091,7 +1109,16 @@
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 18,
+          "rank": 20,
+          "value": 7,
+          "displayValue": "7",
+          "athleteId": 219713,
+          "athleteName": "Lautaro Martínez",
+          "teamId": 110,
+          "teamName": "Internazionale"
+        },
+        {
+          "rank": 21,
           "value": 6,
           "displayValue": "6",
           "athleteId": 266291,
@@ -1100,7 +1127,7 @@
           "teamName": "PSV Eindhoven"
         },
         {
-          "rank": 19,
+          "rank": 22,
           "value": 6,
           "displayValue": "6",
           "athleteId": 258963,
@@ -1109,58 +1136,31 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 20,
+          "rank": 23,
+          "value": 6,
+          "displayValue": "6",
+          "athleteId": 124091,
+          "athleteName": "Bruno Fernandes",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
+          "rank": 24,
+          "value": 6,
+          "displayValue": "6",
+          "athleteId": 276221,
+          "athleteName": "Mason Greenwood",
+          "teamId": 436,
+          "teamName": "Fenerbahce"
+        },
+        {
+          "rank": 25,
           "value": 6,
           "displayValue": "6",
           "athleteId": 298008,
           "athleteName": "Rayan Cherki",
           "teamId": 382,
           "teamName": "Manchester City"
-        },
-        {
-          "rank": 21,
-          "value": 6,
-          "displayValue": "6",
-          "athleteId": 291629,
-          "athleteName": "Fábio Silva",
-          "teamId": 124,
-          "teamName": "Borussia Dortmund"
-        },
-        {
-          "rank": 22,
-          "value": 6,
-          "displayValue": "6",
-          "athleteId": 362150,
-          "athleteName": "Lamine Yamal",
-          "teamId": 83,
-          "teamName": "Barcelona"
-        },
-        {
-          "rank": 23,
-          "value": 6,
-          "displayValue": "6",
-          "athleteId": 300912,
-          "athleteName": "Abde Ezzalzouli",
-          "teamId": 244,
-          "teamName": "Real Betis"
-        },
-        {
-          "rank": 24,
-          "value": 6,
-          "displayValue": "6",
-          "athleteId": 265869,
-          "athleteName": "Ferran Torres",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 25,
-          "value": 6,
-          "displayValue": "6",
-          "athleteId": 219713,
-          "athleteName": "Lautaro Martínez",
-          "teamId": 110,
-          "teamName": "Internazionale"
         }
       ]
     },
@@ -1182,13 +1182,49 @@
           "rank": 2,
           "value": 3,
           "displayValue": "3",
+          "athleteId": 260848,
+          "athleteName": "Ivan Lepinjica",
+          "teamId": 21922,
+          "teamName": "Sabah FK"
+        },
+        {
+          "rank": 3,
+          "value": 3,
+          "displayValue": "3",
           "athleteId": 314851,
           "athleteName": "Marlon Gomes",
           "teamId": 493,
           "teamName": "Shakhtar Donetsk"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 305629,
+          "athleteName": "Ismail Yüksek",
+          "teamId": 436,
+          "teamName": "Fenerbahce"
+        },
+        {
+          "rank": 5,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 289072,
+          "athleteName": "Sergi Cardona",
+          "teamId": 102,
+          "teamName": "Villarreal"
+        },
+        {
+          "rank": 6,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 214562,
+          "athleteName": "Manuel Akanji",
+          "teamId": 110,
+          "teamName": "Internazionale"
+        },
+        {
+          "rank": 7,
           "value": 3,
           "displayValue": "3",
           "athleteId": 170785,
@@ -1197,151 +1233,7 @@
           "teamName": "Internazionale"
         },
         {
-          "rank": 4,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 266291,
-          "athleteName": "Sergiño Dest",
-          "teamId": 148,
-          "teamName": "PSV Eindhoven"
-        },
-        {
-          "rank": 5,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 233199,
-          "athleteName": "Matthieu Udol",
-          "teamId": 175,
-          "teamName": "Lens"
-        },
-        {
-          "rank": 6,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 223776,
-          "athleteName": "Pablo Rosario",
-          "teamId": 437,
-          "teamName": "FC Porto"
-        },
-        {
-          "rank": 7,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 268796,
-          "athleteName": "Ismail Jakobs",
-          "teamId": 432,
-          "teamName": "Galatasaray"
-        },
-        {
           "rank": 8,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 231859,
-          "athleteName": "Ezri Konsa",
-          "teamId": 359,
-          "teamName": "Arsenal"
-        },
-        {
-          "rank": 9,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 162843,
-          "athleteName": "John McGinn",
-          "teamId": 362,
-          "teamName": "Aston Villa"
-        },
-        {
-          "rank": 10,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 337970,
-          "athleteName": "Nico Paz",
-          "teamId": 2572,
-          "teamName": "Como"
-        },
-        {
-          "rank": 11,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 323807,
-          "athleteName": "Neil El Aynaoui",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 12,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 308524,
-          "athleteName": "Nicolas Jackson",
-          "teamId": 362,
-          "teamName": "Aston Villa"
-        },
-        {
-          "rank": 13,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 237549,
-          "athleteName": "Lovro Majer",
-          "teamId": 887,
-          "teamName": "AEK Athens"
-        },
-        {
-          "rank": 14,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 245918,
-          "athleteName": "Armando Obispo",
-          "teamId": 148,
-          "teamName": "PSV Eindhoven"
-        },
-        {
-          "rank": 15,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 276260,
-          "athleteName": "Charles Vanhoutte",
-          "teamId": 142,
-          "teamName": "Feyenoord Rotterdam"
-        },
-        {
-          "rank": 16,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 239738,
-          "athleteName": "Razvan Marin",
-          "teamId": 887,
-          "teamName": "AEK Athens"
-        },
-        {
-          "rank": 17,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 301524,
-          "athleteName": "João Gomes",
-          "teamId": 362,
-          "teamName": "Aston Villa"
-        },
-        {
-          "rank": 18,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 176145,
-          "athleteName": "Cristian Martínez",
-          "teamId": 521,
-          "teamName": "Slovan Bratislava"
-        },
-        {
-          "rank": 19,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 288481,
-          "athleteName": "Michal Skoras",
-          "teamId": 175,
-          "teamName": "Lens"
-        },
-        {
-          "rank": 20,
           "value": 2,
           "displayValue": "2",
           "athleteId": 320982,
@@ -1350,16 +1242,88 @@
           "teamName": "Fenerbahce"
         },
         {
-          "rank": 21,
+          "rank": 9,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 260848,
-          "athleteName": "Ivan Lepinjica",
-          "teamId": 21922,
-          "teamName": "Sabah FK"
+          "athleteId": 313078,
+          "athleteName": "Pedrinho",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
         },
         {
-          "rank": 22,
+          "rank": 10,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 286826,
+          "athleteName": "Gianni Stensness",
+          "teamId": 510,
+          "teamName": "Viking FK"
+        },
+        {
+          "rank": 11,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 276070,
+          "athleteName": "Valeriy Bondar",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
+        },
+        {
+          "rank": 12,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 266291,
+          "athleteName": "Sergiño Dest",
+          "teamId": 148,
+          "teamName": "PSV Eindhoven"
+        },
+        {
+          "rank": 13,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 233199,
+          "athleteName": "Matthieu Udol",
+          "teamId": 175,
+          "teamName": "Lens"
+        },
+        {
+          "rank": 14,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 223776,
+          "athleteName": "Pablo Rosario",
+          "teamId": 437,
+          "teamName": "FC Porto"
+        },
+        {
+          "rank": 15,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 268796,
+          "athleteName": "Ismail Jakobs",
+          "teamId": 432,
+          "teamName": "Galatasaray"
+        },
+        {
+          "rank": 16,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 169189,
+          "athleteName": "Konrad Laimer",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
+          "rank": 17,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 231859,
+          "athleteName": "Ezri Konsa",
+          "teamId": 359,
+          "teamName": "Arsenal"
+        },
+        {
+          "rank": 18,
           "value": 2,
           "displayValue": "2",
           "athleteId": 204778,
@@ -1368,22 +1332,58 @@
           "teamName": "Sabah FK"
         },
         {
+          "rank": 19,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 162843,
+          "athleteName": "John McGinn",
+          "teamId": 362,
+          "teamName": "Aston Villa"
+        },
+        {
+          "rank": 20,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 332354,
+          "athleteName": "Wesley",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 21,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 337970,
+          "athleteName": "Nico Paz",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 22,
+          "value": 2,
+          "displayValue": "2",
+          "athleteId": 323807,
+          "athleteName": "Neil El Aynaoui",
+          "teamId": 11420,
+          "teamName": "RB Leipzig"
+        },
+        {
           "rank": 23,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 301526,
-          "athleteName": "Natan",
-          "teamId": 244,
-          "teamName": "Real Betis"
+          "athleteId": 308524,
+          "athleteName": "Nicolas Jackson",
+          "teamId": 362,
+          "teamName": "Aston Villa"
         },
         {
           "rank": 24,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 299910,
-          "athleteName": "Josko Gvardiol",
-          "teamId": 382,
-          "teamName": "Manchester City"
+          "athleteId": 237549,
+          "athleteName": "Lovro Majer",
+          "teamId": 887,
+          "teamName": "AEK Athens"
         },
         {
           "rank": 25,
@@ -1405,13 +1405,22 @@
           "rank": 1,
           "value": 1,
           "displayValue": "1",
+          "athleteId": 193297,
+          "athleteName": "Youri Tielemans",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
+          "rank": 2,
+          "value": 1,
+          "displayValue": "1",
           "athleteId": 269732,
           "athleteName": "Odin Bjørtuft",
           "teamId": 2980,
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 1,
           "displayValue": "1",
           "athleteId": 332563,
@@ -1420,34 +1429,7 @@
           "teamName": "Sabah FK"
         },
         {
-          "rank": 3,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 297360,
-          "athleteName": "Rafa Marín",
-          "teamId": 114,
-          "teamName": "Napoli"
-        },
-        {
           "rank": 4,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 260026,
-          "athleteName": "Aboubakary Koita",
-          "teamId": 887,
-          "teamName": "AEK Athens"
-        },
-        {
-          "rank": 5,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 259902,
-          "athleteName": "Matheus Cunha",
-          "teamId": 360,
-          "teamName": "Manchester United"
-        },
-        {
-          "rank": 6,
           "value": 1,
           "displayValue": "1",
           "athleteId": 340206,
@@ -1456,13 +1438,31 @@
           "teamName": "Manchester United"
         },
         {
+          "rank": 5,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 297360,
+          "athleteName": "Rafa Marín",
+          "teamId": 114,
+          "teamName": "Napoli"
+        },
+        {
+          "rank": 6,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 260026,
+          "athleteName": "Aboubakary Koita",
+          "teamId": 887,
+          "teamName": "AEK Athens"
+        },
+        {
           "rank": 7,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 286831,
-          "athleteName": "Michael Olise",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
+          "athleteId": 303281,
+          "athleteName": "Henrik Falchener",
+          "teamId": 510,
+          "teamName": "Viking FK"
         },
         {
           "rank": 8,
@@ -1477,22 +1477,31 @@
           "rank": 9,
           "value": 1,
           "displayValue": "1",
+          "athleteId": 259902,
+          "athleteName": "Matheus Cunha",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
+          "rank": 10,
+          "value": 1,
+          "displayValue": "1",
           "athleteId": 274911,
           "athleteName": "Morten Hjulmand",
           "teamId": 1068,
           "teamName": "Atlético Madrid"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 352303,
-          "athleteName": "Mikulás Konecny",
-          "teamId": 494,
-          "teamName": "Slavia Prague"
+          "athleteId": 286831,
+          "athleteName": "Michael Olise",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "value": 1,
           "displayValue": "1",
           "athleteId": 355971,
@@ -1501,7 +1510,16 @@
           "teamName": "Lille"
         },
         {
-          "rank": 12,
+          "rank": 13,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 352303,
+          "athleteName": "Mikulás Konecny",
+          "teamId": 494,
+          "teamName": "Slavia Prague"
+        },
+        {
+          "rank": 14,
           "value": 0,
           "displayValue": "0",
           "athleteId": 380318,
@@ -1510,7 +1528,7 @@
           "teamName": "Como"
         },
         {
-          "rank": 13,
+          "rank": 15,
           "value": 0,
           "displayValue": "0",
           "athleteId": 365021,
@@ -1519,7 +1537,7 @@
           "teamName": "Feyenoord Rotterdam"
         },
         {
-          "rank": 14,
+          "rank": 16,
           "value": 0,
           "displayValue": "0",
           "athleteId": 344517,
@@ -1528,7 +1546,7 @@
           "teamName": "Lens"
         },
         {
-          "rank": 15,
+          "rank": 17,
           "value": 0,
           "displayValue": "0",
           "athleteId": 338948,
@@ -1537,7 +1555,16 @@
           "teamName": "LASK Linz"
         },
         {
-          "rank": 16,
+          "rank": 18,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 337011,
+          "athleteName": "Renato Veiga",
+          "teamId": 102,
+          "teamName": "Villarreal"
+        },
+        {
+          "rank": 19,
           "value": 0,
           "displayValue": "0",
           "athleteId": 333755,
@@ -1546,7 +1573,7 @@
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 17,
+          "rank": 20,
           "value": 0,
           "displayValue": "0",
           "athleteId": 332573,
@@ -1555,7 +1582,16 @@
           "teamName": "Feyenoord Rotterdam"
         },
         {
-          "rank": 18,
+          "rank": 21,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 331426,
+          "athleteName": "Sergi Altimira",
+          "teamId": 2250,
+          "teamName": "Sporting CP"
+        },
+        {
+          "rank": 22,
           "value": 0,
           "displayValue": "0",
           "athleteId": 324593,
@@ -1564,67 +1600,31 @@
           "teamName": "AEK Athens"
         },
         {
-          "rank": 19,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 304965,
-          "athleteName": "Jakub Kiwior",
-          "teamId": 437,
-          "teamName": "FC Porto"
-        },
-        {
-          "rank": 20,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 302487,
-          "athleteName": "Lazaros Rota",
-          "teamId": 887,
-          "teamName": "AEK Athens"
-        },
-        {
-          "rank": 21,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 285427,
-          "athleteName": "Stavros Pilios",
-          "teamId": 887,
-          "teamName": "AEK Athens"
-        },
-        {
-          "rank": 22,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 283892,
-          "athleteName": "Álvaro Valles",
-          "teamId": 244,
-          "teamName": "Real Betis"
-        },
-        {
           "rank": 23,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 277377,
-          "athleteName": "Maarten Vandevoordt",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
+          "athleteId": 320982,
+          "athleteName": "Archie Brown",
+          "teamId": 436,
+          "teamName": "Fenerbahce"
         },
         {
           "rank": 24,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 277313,
-          "athleteName": "Matej Kovár",
-          "teamId": 148,
-          "teamName": "PSV Eindhoven"
+          "athleteId": 318577,
+          "athleteName": "Nathan Ngoy",
+          "teamId": 166,
+          "teamName": "Lille"
         },
         {
           "rank": 25,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 266291,
-          "athleteName": "Sergiño Dest",
-          "teamId": 148,
-          "teamName": "PSV Eindhoven"
+          "athleteId": 318098,
+          "athleteName": "Santiago Mouriño",
+          "teamId": 102,
+          "teamName": "Villarreal"
         }
       ]
     },
@@ -1635,12 +1635,12 @@
       "entries": [
         {
           "rank": 1,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 337970,
-          "athleteName": "Nico Paz",
-          "teamId": 2572,
-          "teamName": "Como"
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 212597,
+          "athleteName": "Gianluca Mancini",
+          "teamId": 104,
+          "teamName": "AS Roma"
         },
         {
           "rank": 2,
@@ -1653,6 +1653,24 @@
         },
         {
           "rank": 3,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 337970,
+          "athleteName": "Nico Paz",
+          "teamId": 2572,
+          "teamName": "Como"
+        },
+        {
+          "rank": 4,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 272722,
+          "athleteName": "Luis Suárez",
+          "teamId": 2250,
+          "teamName": "Sporting CP"
+        },
+        {
+          "rank": 5,
           "value": 12,
           "displayValue": "12",
           "athleteId": 285150,
@@ -1661,7 +1679,25 @@
           "teamName": "Real Madrid"
         },
         {
-          "rank": 4,
+          "rank": 6,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 287025,
+          "athleteName": "Maxi Araújo",
+          "teamId": 2250,
+          "teamName": "Sporting CP"
+        },
+        {
+          "rank": 7,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 220165,
+          "athleteName": "Ange N'Guessan",
+          "teamId": 494,
+          "teamName": "Slavia Prague"
+        },
+        {
+          "rank": 8,
           "value": 10,
           "displayValue": "10",
           "athleteId": 302487,
@@ -1670,7 +1706,7 @@
           "teamName": "AEK Athens"
         },
         {
-          "rank": 5,
+          "rank": 9,
           "value": 10,
           "displayValue": "10",
           "athleteId": 236322,
@@ -1679,7 +1715,7 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 6,
+          "rank": 10,
           "value": 10,
           "displayValue": "10",
           "athleteId": 258963,
@@ -1688,16 +1724,16 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 7,
+          "rank": 11,
           "value": 10,
           "displayValue": "10",
-          "athleteId": 273480,
-          "athleteName": "Robert Ljubicic",
-          "teamId": 4411,
-          "teamName": "LASK Linz"
+          "athleteId": 169189,
+          "athleteName": "Konrad Laimer",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
         },
         {
-          "rank": 8,
+          "rank": 12,
           "value": 10,
           "displayValue": "10",
           "athleteId": 314851,
@@ -1706,7 +1742,16 @@
           "teamName": "Shakhtar Donetsk"
         },
         {
-          "rank": 9,
+          "rank": 13,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 273480,
+          "athleteName": "Robert Ljubicic",
+          "teamId": 4411,
+          "teamName": "LASK Linz"
+        },
+        {
+          "rank": 14,
           "value": 9,
           "displayValue": "9",
           "athleteId": 212973,
@@ -1715,7 +1760,7 @@
           "teamName": "Galatasaray"
         },
         {
-          "rank": 10,
+          "rank": 15,
           "value": 9,
           "displayValue": "9",
           "athleteId": 276260,
@@ -1724,7 +1769,7 @@
           "teamName": "Feyenoord Rotterdam"
         },
         {
-          "rank": 11,
+          "rank": 16,
           "value": 9,
           "displayValue": "9",
           "athleteId": 301524,
@@ -1733,7 +1778,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 12,
+          "rank": 17,
           "value": 9,
           "displayValue": "9",
           "athleteId": 222176,
@@ -1742,43 +1787,34 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 13,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 212597,
-          "athleteName": "Gianluca Mancini",
-          "teamId": 104,
-          "teamName": "AS Roma"
-        },
-        {
-          "rank": 14,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 220165,
-          "athleteName": "Ange N'Guessan",
-          "teamId": 494,
-          "teamName": "Slavia Prague"
-        },
-        {
-          "rank": 15,
+          "rank": 18,
           "value": 8,
           "displayValue": "8",
-          "athleteId": 162843,
-          "athleteName": "John McGinn",
-          "teamId": 362,
-          "teamName": "Aston Villa"
+          "athleteId": 260848,
+          "athleteName": "Ivan Lepinjica",
+          "teamId": 21922,
+          "teamName": "Sabah FK"
         },
         {
-          "rank": 16,
+          "rank": 19,
           "value": 8,
           "displayValue": "8",
-          "athleteId": 287025,
-          "athleteName": "Maxi Araújo",
-          "teamId": 2250,
-          "teamName": "Sporting CP"
+          "athleteId": 310325,
+          "athleteName": "Freddie Potts",
+          "teamId": 570,
+          "teamName": "Club Brugge"
         },
         {
-          "rank": 17,
+          "rank": 20,
+          "value": 8,
+          "displayValue": "8",
+          "athleteId": 359420,
+          "athleteName": "Alisson Santana",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
+        },
+        {
+          "rank": 21,
           "value": 8,
           "displayValue": "8",
           "athleteId": 3098601,
@@ -1787,76 +1823,40 @@
           "teamName": "Slavia Prague"
         },
         {
-          "rank": 18,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 272722,
-          "athleteName": "Luis Suárez",
-          "teamId": 2250,
-          "teamName": "Sporting CP"
-        },
-        {
-          "rank": 19,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 259902,
-          "athleteName": "Matheus Cunha",
-          "teamId": 360,
-          "teamName": "Manchester United"
-        },
-        {
-          "rank": 20,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 359912,
-          "athleteName": "Facundo Bernal",
-          "teamId": 244,
-          "teamName": "Real Betis"
-        },
-        {
-          "rank": 21,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 260346,
-          "athleteName": "César Blackman",
-          "teamId": 521,
-          "teamName": "Slovan Bratislava"
-        },
-        {
           "rank": 22,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 223776,
-          "athleteName": "Pablo Rosario",
-          "teamId": 437,
-          "teamName": "FC Porto"
+          "value": 8,
+          "displayValue": "8",
+          "athleteId": 162843,
+          "athleteName": "John McGinn",
+          "teamId": 362,
+          "teamName": "Aston Villa"
         },
         {
           "rank": 23,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 162162,
-          "athleteName": "Willi Orbán",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
+          "value": 8,
+          "displayValue": "8",
+          "athleteId": 332354,
+          "athleteName": "Wesley",
+          "teamId": 104,
+          "teamName": "AS Roma"
         },
         {
           "rank": 24,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 134947,
-          "athleteName": "Kevin De Bruyne",
-          "teamId": 114,
-          "teamName": "Napoli"
+          "value": 8,
+          "displayValue": "8",
+          "athleteId": 217331,
+          "athleteName": "Marcus Thuram",
+          "teamId": 110,
+          "teamName": "Internazionale"
         },
         {
           "rank": 25,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 208353,
-          "athleteName": "Sondre Brunstad Fet",
-          "teamId": 2980,
-          "teamName": "Bodo/Glimt"
+          "value": 8,
+          "displayValue": "8",
+          "athleteId": 242593,
+          "athleteName": "Evan Ndicka",
+          "teamId": 104,
+          "teamName": "AS Roma"
         }
       ]
     },
@@ -1867,6 +1867,15 @@
       "entries": [
         {
           "rank": 1,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 204778,
+          "athleteName": "Akim Zedadka",
+          "teamId": 21922,
+          "teamName": "Sabah FK"
+        },
+        {
+          "rank": 2,
           "value": 14,
           "displayValue": "14",
           "athleteId": 291281,
@@ -1875,7 +1884,7 @@
           "teamName": "Real Madrid"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 14,
           "displayValue": "14",
           "athleteId": 311475,
@@ -1884,7 +1893,52 @@
           "teamName": "Como"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 335201,
+          "athleteName": "Nicolo Tresoldi",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 5,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 3098601,
+          "athleteName": "Emmanuel Dennis Ayaosi",
+          "teamId": 494,
+          "teamName": "Slavia Prague"
+        },
+        {
+          "rank": 6,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 290591,
+          "athleteName": "Nuno Mendes",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 7,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 318779,
+          "athleteName": "Hákon Haraldsson",
+          "teamId": 166,
+          "teamName": "Lille"
+        },
+        {
+          "rank": 8,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 164279,
+          "athleteName": "Zlatko Tripic",
+          "teamId": 510,
+          "teamName": "Viking FK"
+        },
+        {
+          "rank": 9,
           "value": 12,
           "displayValue": "12",
           "athleteId": 337970,
@@ -1893,16 +1947,25 @@
           "teamName": "Como"
         },
         {
-          "rank": 4,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 204778,
-          "athleteName": "Akim Zedadka",
-          "teamId": 21922,
-          "teamName": "Sabah FK"
+          "rank": 10,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 255889,
+          "athleteName": "Pape Gueye",
+          "teamId": 102,
+          "teamName": "Villarreal"
         },
         {
-          "rank": 5,
+          "rank": 11,
+          "value": 11,
+          "displayValue": "11",
+          "athleteId": 359420,
+          "athleteName": "Alisson Santana",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
+        },
+        {
+          "rank": 12,
           "value": 11,
           "displayValue": "11",
           "athleteId": 303740,
@@ -1911,7 +1974,7 @@
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 6,
+          "rank": 13,
           "value": 11,
           "displayValue": "11",
           "athleteId": 285450,
@@ -1920,7 +1983,7 @@
           "teamName": "Manchester City"
         },
         {
-          "rank": 7,
+          "rank": 14,
           "value": 11,
           "displayValue": "11",
           "athleteId": 307381,
@@ -1929,16 +1992,7 @@
           "teamName": "FC Porto"
         },
         {
-          "rank": 8,
-          "value": 11,
-          "displayValue": "11",
-          "athleteId": 318779,
-          "athleteName": "Hákon Haraldsson",
-          "teamId": 166,
-          "teamName": "Lille"
-        },
-        {
-          "rank": 9,
+          "rank": 15,
           "value": 11,
           "displayValue": "11",
           "athleteId": 300912,
@@ -1947,7 +2001,43 @@
           "teamName": "Real Betis"
         },
         {
-          "rank": 10,
+          "rank": 16,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 320982,
+          "athleteName": "Archie Brown",
+          "teamId": 436,
+          "teamName": "Fenerbahce"
+        },
+        {
+          "rank": 17,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 307928,
+          "athleteName": "Vinícius Tobias",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
+        },
+        {
+          "rank": 18,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 276221,
+          "athleteName": "Mason Greenwood",
+          "teamId": 436,
+          "teamName": "Fenerbahce"
+        },
+        {
+          "rank": 19,
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 379588,
+          "athleteName": "Rio Ngumoha",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 20,
           "value": 10,
           "displayValue": "10",
           "athleteId": 251400,
@@ -1956,7 +2046,7 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 11,
+          "rank": 21,
           "value": 10,
           "displayValue": "10",
           "athleteId": 362150,
@@ -1965,25 +2055,7 @@
           "teamName": "Barcelona"
         },
         {
-          "rank": 12,
-          "value": 10,
-          "displayValue": "10",
-          "athleteId": 164279,
-          "athleteName": "Zlatko Tripic",
-          "teamId": 510,
-          "teamName": "Viking FK"
-        },
-        {
-          "rank": 13,
-          "value": 10,
-          "displayValue": "10",
-          "athleteId": 3098601,
-          "athleteName": "Emmanuel Dennis Ayaosi",
-          "teamId": 494,
-          "teamName": "Slavia Prague"
-        },
-        {
-          "rank": 14,
+          "rank": 22,
           "value": 10,
           "displayValue": "10",
           "athleteId": 361432,
@@ -1992,7 +2064,7 @@
           "teamName": "Shakhtar Donetsk"
         },
         {
-          "rank": 15,
+          "rank": 23,
           "value": 10,
           "displayValue": "10",
           "athleteId": 286831,
@@ -2001,7 +2073,7 @@
           "teamName": "Bayern Munich"
         },
         {
-          "rank": 16,
+          "rank": 24,
           "value": 9,
           "displayValue": "9",
           "athleteId": 302487,
@@ -2010,85 +2082,13 @@
           "teamName": "AEK Athens"
         },
         {
-          "rank": 17,
+          "rank": 25,
           "value": 9,
           "displayValue": "9",
-          "athleteId": 134947,
-          "athleteName": "Kevin De Bruyne",
-          "teamId": 114,
-          "teamName": "Napoli"
-        },
-        {
-          "rank": 18,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 313354,
-          "athleteName": "Oussama Targhaline",
-          "teamId": 142,
-          "teamName": "Feyenoord Rotterdam"
-        },
-        {
-          "rank": 19,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 357683,
-          "athleteName": "Brajan Gruda",
-          "teamId": 11420,
-          "teamName": "RB Leipzig"
-        },
-        {
-          "rank": 20,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 320982,
-          "athleteName": "Archie Brown",
-          "teamId": 436,
-          "teamName": "Fenerbahce"
-        },
-        {
-          "rank": 21,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 359420,
-          "athleteName": "Alisson Santana",
-          "teamId": 493,
-          "teamName": "Shakhtar Donetsk"
-        },
-        {
-          "rank": 22,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 335201,
-          "athleteName": "Nicolo Tresoldi",
+          "athleteId": 310325,
+          "athleteName": "Freddie Potts",
           "teamId": 570,
           "teamName": "Club Brugge"
-        },
-        {
-          "rank": 23,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 260026,
-          "athleteName": "Aboubakary Koita",
-          "teamId": 887,
-          "teamName": "AEK Athens"
-        },
-        {
-          "rank": 24,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 379588,
-          "athleteName": "Rio Ngumoha",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 25,
-          "value": 8,
-          "displayValue": "8",
-          "athleteId": 266291,
-          "athleteName": "Sergiño Dest",
-          "teamId": 148,
-          "teamName": "PSV Eindhoven"
         }
       ]
     },
@@ -2128,13 +2128,22 @@
           "rank": 4,
           "value": 19,
           "displayValue": "19",
+          "athleteId": 335201,
+          "athleteName": "Nicolo Tresoldi",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 5,
+          "value": 19,
+          "displayValue": "19",
           "athleteId": 362150,
           "athleteName": "Lamine Yamal",
           "teamId": 83,
           "teamName": "Barcelona"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 19,
           "displayValue": "19",
           "athleteId": 300912,
@@ -2143,7 +2152,25 @@
           "teamName": "Real Betis"
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "value": 19,
+          "displayValue": "19",
+          "athleteId": 219713,
+          "athleteName": "Lautaro Martínez",
+          "teamId": 110,
+          "teamName": "Internazionale"
+        },
+        {
+          "rank": 8,
+          "value": 18,
+          "displayValue": "18",
+          "athleteId": 272722,
+          "athleteName": "Luis Suárez",
+          "teamId": 2250,
+          "teamName": "Sporting CP"
+        },
+        {
+          "rank": 9,
           "value": 18,
           "displayValue": "18",
           "athleteId": 253989,
@@ -2152,7 +2179,7 @@
           "teamName": "Manchester City"
         },
         {
-          "rank": 7,
+          "rank": 10,
           "value": 17,
           "displayValue": "17",
           "athleteId": 341711,
@@ -2161,7 +2188,16 @@
           "teamName": "Feyenoord Rotterdam"
         },
         {
-          "rank": 8,
+          "rank": 11,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 214596,
+          "athleteName": "Fabián Ruiz",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 12,
           "value": 16,
           "displayValue": "16",
           "athleteId": 319368,
@@ -2170,7 +2206,16 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 9,
+          "rank": 13,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 259481,
+          "athleteName": "Donyell Malen",
+          "teamId": 104,
+          "teamName": "AS Roma"
+        },
+        {
+          "rank": 14,
           "value": 16,
           "displayValue": "16",
           "athleteId": 186381,
@@ -2179,16 +2224,7 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 10,
-          "value": 16,
-          "displayValue": "16",
-          "athleteId": 219713,
-          "athleteName": "Lautaro Martínez",
-          "teamId": 110,
-          "teamName": "Internazionale"
-        },
-        {
-          "rank": 11,
+          "rank": 15,
           "value": 15,
           "displayValue": "15",
           "athleteId": 298008,
@@ -2197,16 +2233,7 @@
           "teamName": "Manchester City"
         },
         {
-          "rank": 12,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 272722,
-          "athleteName": "Luis Suárez",
-          "teamId": 2250,
-          "teamName": "Sporting CP"
-        },
-        {
-          "rank": 13,
+          "rank": 16,
           "value": 15,
           "displayValue": "15",
           "athleteId": 255850,
@@ -2215,16 +2242,34 @@
           "teamName": "Napoli"
         },
         {
-          "rank": 14,
+          "rank": 17,
           "value": 15,
           "displayValue": "15",
-          "athleteId": 259481,
-          "athleteName": "Donyell Malen",
-          "teamId": 104,
-          "teamName": "AS Roma"
+          "athleteId": 229744,
+          "athleteName": "Ousmane Dembélé",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 15,
+          "rank": 18,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 124091,
+          "athleteName": "Bruno Fernandes",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
+          "rank": 19,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 276221,
+          "athleteName": "Mason Greenwood",
+          "teamId": 436,
+          "teamName": "Fenerbahce"
+        },
+        {
+          "rank": 20,
           "value": 14,
           "displayValue": "14",
           "athleteId": 308524,
@@ -2233,7 +2278,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 16,
+          "rank": 21,
           "value": 14,
           "displayValue": "14",
           "athleteId": 281558,
@@ -2242,7 +2287,7 @@
           "teamName": "Real Betis"
         },
         {
-          "rank": 17,
+          "rank": 22,
           "value": 14,
           "displayValue": "14",
           "athleteId": 156898,
@@ -2251,76 +2296,31 @@
           "teamName": "Lens"
         },
         {
-          "rank": 18,
+          "rank": 23,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 214596,
-          "athleteName": "Fabián Ruiz",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
+          "athleteId": 268782,
+          "athleteName": "Anthony Gordon",
+          "teamId": 83,
+          "teamName": "Barcelona"
         },
         {
-          "rank": 19,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 335201,
-          "athleteName": "Nicolo Tresoldi",
-          "teamId": 570,
-          "teamName": "Club Brugge"
+          "rank": 24,
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 164279,
+          "athleteName": "Zlatko Tripic",
+          "teamId": 510,
+          "teamName": "Viking FK"
         },
         {
-          "rank": 20,
+          "rank": 25,
           "value": 13,
           "displayValue": "13",
           "athleteId": 291281,
           "athleteName": "Jude Bellingham",
           "teamId": 86,
           "teamName": "Real Madrid"
-        },
-        {
-          "rank": 21,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 266291,
-          "athleteName": "Sergiño Dest",
-          "teamId": 148,
-          "teamName": "PSV Eindhoven"
-        },
-        {
-          "rank": 22,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 233199,
-          "athleteName": "Matthieu Udol",
-          "teamId": 175,
-          "teamName": "Lens"
-        },
-        {
-          "rank": 23,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 252107,
-          "athleteName": "Vinícius Júnior",
-          "teamId": 86,
-          "teamName": "Real Madrid"
-        },
-        {
-          "rank": 24,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 287279,
-          "athleteName": "Sven Mijnans",
-          "teamId": 148,
-          "teamName": "PSV Eindhoven"
-        },
-        {
-          "rank": 25,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 251400,
-          "athleteName": "Eberechi Eze",
-          "teamId": 359,
-          "teamName": "Arsenal"
         }
       ]
     },
@@ -2331,6 +2331,15 @@
       "entries": [
         {
           "rank": 1,
+          "value": 387,
+          "displayValue": "387",
+          "athleteId": 288897,
+          "athleteName": "Vitinha",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 2,
           "value": 385,
           "displayValue": "385",
           "athleteId": 269732,
@@ -2339,7 +2348,7 @@
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 378,
           "displayValue": "378",
           "athleteId": 238262,
@@ -2348,7 +2357,7 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 365,
           "displayValue": "365",
           "athleteId": 380318,
@@ -2357,7 +2366,43 @@
           "teamName": "Como"
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "value": 365,
+          "displayValue": "365",
+          "athleteId": 190161,
+          "athleteName": "Joshua Kimmich",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
+          "rank": 6,
+          "value": 358,
+          "displayValue": "358",
+          "athleteId": 214596,
+          "athleteName": "Fabián Ruiz",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 7,
+          "value": 356,
+          "displayValue": "356",
+          "athleteId": 226181,
+          "athleteName": "Mykola Matviyenko",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
+        },
+        {
+          "rank": 8,
+          "value": 334,
+          "displayValue": "334",
+          "athleteId": 222793,
+          "athleteName": "Dayot Upamecano",
+          "teamId": 132,
+          "teamName": "Bayern Munich"
+        },
+        {
+          "rank": 9,
           "value": 330,
           "displayValue": "330",
           "athleteId": 309241,
@@ -2366,7 +2411,7 @@
           "teamName": "Como"
         },
         {
-          "rank": 5,
+          "rank": 10,
           "value": 318,
           "displayValue": "318",
           "athleteId": 368992,
@@ -2375,7 +2420,34 @@
           "teamName": "Barcelona"
         },
         {
-          "rank": 6,
+          "rank": 11,
+          "value": 315,
+          "displayValue": "315",
+          "athleteId": 193849,
+          "athleteName": "Hans Vanaken",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 12,
+          "value": 309,
+          "displayValue": "309",
+          "athleteId": 191222,
+          "athleteName": "Brandon Mechele",
+          "teamId": 570,
+          "teamName": "Club Brugge"
+        },
+        {
+          "rank": 13,
+          "value": 308,
+          "displayValue": "308",
+          "athleteId": 356075,
+          "athleteName": "Trey Nyoni",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 14,
           "value": 304,
           "displayValue": "304",
           "athleteId": 238088,
@@ -2384,7 +2456,7 @@
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 7,
+          "rank": 15,
           "value": 299,
           "displayValue": "299",
           "athleteId": 332573,
@@ -2393,7 +2465,7 @@
           "teamName": "Feyenoord Rotterdam"
         },
         {
-          "rank": 8,
+          "rank": 16,
           "value": 298,
           "displayValue": "298",
           "athleteId": 264828,
@@ -2402,16 +2474,7 @@
           "teamName": "PSV Eindhoven"
         },
         {
-          "rank": 9,
-          "value": 297,
-          "displayValue": "297",
-          "athleteId": 288897,
-          "athleteName": "Vitinha",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 10,
+          "rank": 17,
           "value": 294,
           "displayValue": "294",
           "athleteId": 236322,
@@ -2420,7 +2483,16 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 11,
+          "rank": 18,
+          "value": 294,
+          "displayValue": "294",
+          "athleteId": 240233,
+          "athleteName": "Achraf Hakimi",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 19,
           "value": 292,
           "displayValue": "292",
           "athleteId": 304965,
@@ -2429,7 +2501,7 @@
           "teamName": "FC Porto"
         },
         {
-          "rank": 12,
+          "rank": 20,
           "value": 292,
           "displayValue": "292",
           "athleteId": 238472,
@@ -2438,7 +2510,7 @@
           "teamName": "Manchester City"
         },
         {
-          "rank": 13,
+          "rank": 21,
           "value": 291,
           "displayValue": "291",
           "athleteId": 333755,
@@ -2447,7 +2519,16 @@
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 14,
+          "rank": 22,
+          "value": 288,
+          "displayValue": "288",
+          "athleteId": 276070,
+          "athleteName": "Valeriy Bondar",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
+        },
+        {
+          "rank": 23,
           "value": 288,
           "displayValue": "288",
           "athleteId": 231859,
@@ -2456,16 +2537,7 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 15,
-          "value": 288,
-          "displayValue": "288",
-          "athleteId": 214596,
-          "athleteName": "Fabián Ruiz",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 16,
+          "rank": 24,
           "value": 286,
           "displayValue": "286",
           "athleteId": 240912,
@@ -2474,85 +2546,13 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 17,
-          "value": 284,
-          "displayValue": "284",
-          "athleteId": 298008,
-          "athleteName": "Rayan Cherki",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 18,
-          "value": 280,
-          "displayValue": "280",
-          "athleteId": 205576,
-          "athleteName": "Amir Rrahmani",
-          "teamId": 114,
-          "teamName": "Napoli"
-        },
-        {
-          "rank": 19,
-          "value": 275,
-          "displayValue": "275",
-          "athleteId": 265907,
-          "athleteName": "Marc Guéhi",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 20,
-          "value": 274,
-          "displayValue": "274",
-          "athleteId": 285450,
-          "athleteName": "Enzo Fernández",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 21,
-          "value": 272,
-          "displayValue": "272",
-          "athleteId": 264211,
-          "athleteName": "Luis Milla",
-          "teamId": 2572,
-          "teamName": "Como"
-        },
-        {
-          "rank": 22,
-          "value": 267,
-          "displayValue": "267",
-          "athleteId": 303785,
-          "athleteName": "Matheus Nunes",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 23,
-          "value": 267,
-          "displayValue": "267",
-          "athleteId": 190161,
-          "athleteName": "Joshua Kimmich",
-          "teamId": 132,
-          "teamName": "Bayern Munich"
-        },
-        {
-          "rank": 24,
-          "value": 264,
-          "displayValue": "264",
-          "athleteId": 226181,
-          "athleteName": "Mykola Matviyenko",
-          "teamId": 493,
-          "teamName": "Shakhtar Donetsk"
-        },
-        {
           "rank": 25,
-          "value": 263,
-          "displayValue": "263",
-          "athleteId": 231828,
-          "athleteName": "Rodri",
-          "teamId": 83,
-          "teamName": "Barcelona"
+          "value": 285,
+          "displayValue": "285",
+          "athleteId": 318577,
+          "athleteName": "Nathan Ngoy",
+          "teamId": 166,
+          "teamName": "Lille"
         }
       ]
     },
@@ -2563,15 +2563,24 @@
       "entries": [
         {
           "rank": 1,
-          "value": 27,
-          "displayValue": "27",
+          "value": 30,
+          "displayValue": "30",
+          "athleteId": 189045,
+          "athleteName": "Stas Pokatilov",
+          "teamId": 21922,
+          "teamName": "Sabah FK"
+        },
+        {
+          "rank": 2,
+          "value": 28,
+          "displayValue": "28",
           "athleteId": 93197,
           "athleteName": "Yann Sommer",
           "teamId": 570,
           "teamName": "Club Brugge"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 25,
           "displayValue": "25",
           "athleteId": 238903,
@@ -2580,7 +2589,7 @@
           "teamName": "FC Porto"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 24,
           "displayValue": "24",
           "athleteId": 275486,
@@ -2589,16 +2598,16 @@
           "teamName": "Slovan Bratislava"
         },
         {
-          "rank": 4,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 189045,
-          "athleteName": "Stas Pokatilov",
-          "teamId": 21922,
-          "teamName": "Sabah FK"
+          "rank": 5,
+          "value": 19,
+          "displayValue": "19",
+          "athleteId": 257267,
+          "athleteName": "Berke Özer",
+          "teamId": 166,
+          "teamName": "Lille"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 19,
           "displayValue": "19",
           "athleteId": 134283,
@@ -2607,7 +2616,7 @@
           "teamName": "Real Madrid"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 19,
           "displayValue": "19",
           "athleteId": 335870,
@@ -2616,7 +2625,7 @@
           "teamName": "Feyenoord Rotterdam"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "value": 18,
           "displayValue": "18",
           "athleteId": 277377,
@@ -2625,7 +2634,7 @@
           "teamName": "RB Leipzig"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 17,
           "displayValue": "17",
           "athleteId": 265958,
@@ -2634,7 +2643,16 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 9,
+          "rank": 10,
+          "value": 17,
+          "displayValue": "17",
+          "athleteId": 240533,
+          "athleteName": "Josep Martínez",
+          "teamId": 110,
+          "teamName": "Internazionale"
+        },
+        {
+          "rank": 11,
           "value": 17,
           "displayValue": "17",
           "athleteId": 222922,
@@ -2643,7 +2661,25 @@
           "teamName": "Galatasaray"
         },
         {
-          "rank": 10,
+          "rank": 12,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 297362,
+          "athleteName": "Joan García",
+          "teamId": 83,
+          "teamName": "Barcelona"
+        },
+        {
+          "rank": 13,
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 248699,
+          "athleteName": "Matvei Safonov",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 14,
           "value": 16,
           "displayValue": "16",
           "athleteId": 238544,
@@ -2652,7 +2688,7 @@
           "teamName": "Borussia Dortmund"
         },
         {
-          "rank": 11,
+          "rank": 15,
           "value": 16,
           "displayValue": "16",
           "athleteId": 217655,
@@ -2661,16 +2697,7 @@
           "teamName": "Bodo/Glimt"
         },
         {
-          "rank": 12,
-          "value": 16,
-          "displayValue": "16",
-          "athleteId": 240533,
-          "athleteName": "Josep Martínez",
-          "teamId": 110,
-          "teamName": "Internazionale"
-        },
-        {
-          "rank": 13,
+          "rank": 16,
           "value": 16,
           "displayValue": "16",
           "athleteId": 149479,
@@ -2679,7 +2706,7 @@
           "teamName": "Viking FK"
         },
         {
-          "rank": 14,
+          "rank": 17,
           "value": 15,
           "displayValue": "15",
           "athleteId": 277313,
@@ -2688,7 +2715,25 @@
           "teamName": "PSV Eindhoven"
         },
         {
-          "rank": 15,
+          "rank": 18,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 176948,
+          "athleteName": "Ederson",
+          "teamId": 436,
+          "teamName": "Fenerbahce"
+        },
+        {
+          "rank": 19,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 149622,
+          "athleteName": "Jan Oblak",
+          "teamId": 1068,
+          "teamName": "Atlético Madrid"
+        },
+        {
+          "rank": 20,
           "value": 14,
           "displayValue": "14",
           "athleteId": 344517,
@@ -2697,34 +2742,25 @@
           "teamName": "Lens"
         },
         {
-          "rank": 16,
+          "rank": 21,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 297362,
-          "athleteName": "Joan García",
-          "teamId": 83,
-          "teamName": "Barcelona"
+          "athleteId": 196876,
+          "athleteName": "Alisson Becker",
+          "teamId": 364,
+          "teamName": "Liverpool"
         },
         {
-          "rank": 17,
+          "rank": 22,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 248699,
-          "athleteName": "Matvei Safonov",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
+          "athleteId": 291407,
+          "athleteName": "Jakub Markovic",
+          "teamId": 494,
+          "teamName": "Slavia Prague"
         },
         {
-          "rank": 18,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 149622,
-          "athleteName": "Jan Oblak",
-          "teamId": 1068,
-          "teamName": "Atlético Madrid"
-        },
-        {
-          "rank": 19,
+          "rank": 23,
           "value": 14,
           "displayValue": "14",
           "athleteId": 119620,
@@ -2733,7 +2769,7 @@
           "teamName": "Villarreal"
         },
         {
-          "rank": 20,
+          "rank": 24,
           "value": 13,
           "displayValue": "13",
           "athleteId": 217092,
@@ -2742,49 +2778,13 @@
           "teamName": "Manchester City"
         },
         {
-          "rank": 21,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 176948,
-          "athleteName": "Ederson",
-          "teamId": 436,
-          "teamName": "Fenerbahce"
-        },
-        {
-          "rank": 22,
+          "rank": 25,
           "value": 12,
           "displayValue": "12",
-          "athleteId": 257267,
-          "athleteName": "Berke Özer",
-          "teamId": 166,
-          "teamName": "Lille"
-        },
-        {
-          "rank": 23,
-          "value": 11,
-          "displayValue": "11",
-          "athleteId": 283892,
-          "athleteName": "Álvaro Valles",
-          "teamId": 244,
-          "teamName": "Real Betis"
-        },
-        {
-          "rank": 24,
-          "value": 11,
-          "displayValue": "11",
-          "athleteId": 175264,
-          "athleteName": "Alberto Brignoli",
-          "teamId": 887,
-          "teamName": "AEK Athens"
-        },
-        {
-          "rank": 25,
-          "value": 10,
-          "displayValue": "10",
-          "athleteId": 352661,
-          "athleteName": "Lukas Jungwirth",
-          "teamId": 4411,
-          "teamName": "LASK Linz"
+          "athleteId": 276081,
+          "athleteName": "Dmytro Riznyk",
+          "teamId": 493,
+          "teamName": "Shakhtar Donetsk"
         }
       ]
     }

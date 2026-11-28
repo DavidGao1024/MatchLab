@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-11-26T05:14:27.101Z",
+  "updateTime": "2026-11-28T05:09:08.690Z",
   "league": "ger.1",
   "month": "2026-11",
   "count": 29,
@@ -529,16 +529,17 @@
       "eventId": "401884720",
       "date": "2026-11-27T19:30Z",
       "name": "Borussia Mönchengladbach at Werder Bremen",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+6'",
+      "period": 2,
       "venue": "Weserstadion",
       "home": {
         "id": 137,
         "name": "Werder Bremen",
         "abbreviation": "SVW",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-        "score": 0,
+        "score": 3,
         "winner": null
       },
       "away": {
@@ -546,7 +547,7 @@
         "name": "Borussia Mönchengladbach",
         "abbreviation": "BMG",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-        "score": 0,
+        "score": 3,
         "winner": null
       }
     },

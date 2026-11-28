@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-11-26T05:14:21.092Z",
+  "updateTime": "2026-11-28T05:09:01.807Z",
   "league": "esp.1",
   "month": "2026-11",
   "count": 35,
@@ -659,16 +659,17 @@
       "eventId": "401882791",
       "date": "2026-11-27T20:00Z",
       "name": "Racing Santander at Levante",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+7'",
+      "period": 2,
       "venue": "Estadi Ciutat de València",
       "home": {
         "id": 1538,
         "name": "Levante",
         "abbreviation": "LEV",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-        "score": 0,
+        "score": 1,
         "winner": null
       },
       "away": {
@@ -676,8 +677,8 @@
         "name": "Racing Santander",
         "abbreviation": "RAC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-        "score": 0,
-        "winner": null
+        "score": 3,
+        "winner": true
       }
     },
     {
