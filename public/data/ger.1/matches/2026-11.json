@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-11-28T05:09:08.690Z",
+  "updateTime": "2026-11-29T04:02:15.911Z",
   "league": "ger.1",
   "month": "2026-11",
   "count": 29,
@@ -555,17 +555,18 @@
       "eventId": "401884721",
       "date": "2026-11-28T14:30Z",
       "name": "SV Elversberg at FC Cologne",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+2'",
+      "period": 2,
       "venue": "RheinEnergieStadion",
       "home": {
         "id": 122,
         "name": "FC Cologne",
         "abbreviation": "KOE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-        "score": 0,
-        "winner": null
+        "score": 5,
+        "winner": true
       },
       "away": {
         "id": 10388,
@@ -580,9 +581,10 @@
       "eventId": "401884722",
       "date": "2026-11-28T14:30Z",
       "name": "Bayern Munich at Hamburg SV",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "Volksparkstadion",
       "home": {
         "id": 127,
@@ -605,24 +607,25 @@
       "eventId": "401884723",
       "date": "2026-11-28T14:30Z",
       "name": "1. FC Union Berlin at Mainz",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "MEWA ARENA",
       "home": {
         "id": 2950,
         "name": "Mainz",
         "abbreviation": "M05",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-        "score": 0,
-        "winner": null
+        "score": 2,
+        "winner": true
       },
       "away": {
         "id": 598,
         "name": "1. FC Union Berlin",
         "abbreviation": "FCU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-        "score": 0,
+        "score": 1,
         "winner": null
       }
     },
@@ -630,24 +633,25 @@
       "eventId": "401884719",
       "date": "2026-11-28T14:30Z",
       "name": "Schalke 04 at SC Paderborn 07",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+7'",
+      "period": 2,
       "venue": "Home Deluxe Arena",
       "home": {
         "id": 3307,
         "name": "SC Paderborn 07",
         "abbreviation": "SCP",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-        "score": 0,
-        "winner": null
+        "score": 8,
+        "winner": true
       },
       "away": {
         "id": 133,
         "name": "Schalke 04",
         "abbreviation": "S04",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-        "score": 0,
+        "score": 1,
         "winner": null
       }
     },
@@ -655,16 +659,17 @@
       "eventId": "401884726",
       "date": "2026-11-28T17:30Z",
       "name": "Eintracht Frankfurt at VfB Stuttgart",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "MHPArena",
       "home": {
         "id": 134,
         "name": "VfB Stuttgart",
         "abbreviation": "VFB",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-        "score": 0,
+        "score": 2,
         "winner": null
       },
       "away": {
@@ -672,7 +677,7 @@
         "name": "Eintracht Frankfurt",
         "abbreviation": "SGE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-        "score": 0,
+        "score": 2,
         "winner": null
       }
     },

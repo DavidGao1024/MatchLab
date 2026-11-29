@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-28T04:37:54.676Z",
+  "updateTime": "2026-11-29T03:34:41.394Z",
   "league": "esp.1",
   "season": "2026",
   "count": 646,
@@ -37,7 +37,7 @@
       "teamId": 87,
       "position": "F",
       "age": 21,
-      "goals": 11,
+      "goals": 12,
       "assists": 0,
       "citizenship": "Morocco",
       "flag": "flags/ma.png",
@@ -240,6 +240,19 @@
       "team": "Atlético Madrid"
     },
     {
+      "id": 311054,
+      "name": "Iván Romero",
+      "teamId": 1538,
+      "position": "F",
+      "age": 25,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 9,
+      "team": "Levante"
+    },
+    {
       "id": 306263,
       "name": "Luka Sucic",
       "teamId": 89,
@@ -396,19 +409,6 @@
       "team": "Sevilla"
     },
     {
-      "id": 311054,
-      "name": "Iván Romero",
-      "teamId": 1538,
-      "position": "F",
-      "age": 25,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 9,
-      "team": "Levante"
-    },
-    {
       "id": 273499,
       "name": "Jonathan David",
       "teamId": 1068,
@@ -472,6 +472,19 @@
       "flag": "flags/es.png",
       "jersey": 11,
       "team": "Celta Vigo"
+    },
+    {
+      "id": 399278,
+      "name": "Pablo García",
+      "teamId": 87,
+      "position": "F",
+      "age": 20,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 15,
+      "team": "Racing Santander"
     },
     {
       "id": 255889,
@@ -1878,19 +1891,6 @@
       "team": "Real Betis"
     },
     {
-      "id": 399278,
-      "name": "Pablo García",
-      "teamId": 87,
-      "position": "F",
-      "age": 20,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 15,
-      "team": "Racing Santander"
-    },
-    {
       "id": 106326,
       "name": "Pablo Ibáñez",
       "teamId": 96,
@@ -2911,7 +2911,7 @@
       "position": "M",
       "age": 26,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 8,
@@ -4757,7 +4757,7 @@
       "position": "F",
       "age": 28,
       "goals": 0,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 10,
@@ -5313,12 +5313,12 @@
       "id": 184757,
       "name": "Jorge Castillo",
       "teamId": 1068,
-      "position": "D",
+      "position": "M",
       "age": 20,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Uruguay",
-      "flag": "flags/uy.png",
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
       "jersey": 46,
       "team": "Atlético Madrid"
     },
@@ -5368,7 +5368,7 @@
       "position": "D",
       "age": 19,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 17,
@@ -6590,7 +6590,7 @@
       "position": "M",
       "age": 28,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 20,
@@ -8179,7 +8179,7 @@
       "assists": null,
       "citizenship": null,
       "flag": null,
-      "jersey": null,
+      "jersey": 29,
       "team": "Getafe"
     },
     {

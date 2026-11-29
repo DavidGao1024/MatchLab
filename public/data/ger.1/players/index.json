@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-28T04:48:46.846Z",
+  "updateTime": "2026-11-29T03:44:19.368Z",
   "league": "ger.1",
   "season": "2026",
-  "count": 543,
+  "count": 545,
   "players": [
     {
       "id": 170257,
@@ -11,7 +11,7 @@
       "teamId": 137,
       "position": "F",
       "age": 33,
-      "goals": 10,
+      "goals": 11,
       "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
@@ -186,6 +186,19 @@
       "flag": "flags/jp.png",
       "jersey": 14,
       "team": "SC Freiburg"
+    },
+    {
+      "id": 312112,
+      "name": "Eren Dinkci",
+      "teamId": 137,
+      "position": "F",
+      "age": 24,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": 18,
+      "team": "Werder Bremen"
     },
     {
       "id": 142200,
@@ -578,19 +591,6 @@
       "team": "SC Freiburg"
     },
     {
-      "id": 312112,
-      "name": "Eren Dinkci",
-      "teamId": 137,
-      "position": "F",
-      "age": 24,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "Türkiye",
-      "flag": "flags/tr.png",
-      "jersey": 18,
-      "team": "Werder Bremen"
-    },
-    {
       "id": 330233,
       "name": "Ezechiel Banzuzi",
       "teamId": 11420,
@@ -641,6 +641,19 @@
       "flag": "flags/de.png",
       "jersey": 43,
       "team": "SV Elversberg"
+    },
+    {
+      "id": 196029,
+      "name": "Franck Honorat",
+      "teamId": 268,
+      "position": "M",
+      "age": 30,
+      "goals": 2,
+      "assists": 2,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 9,
+      "team": "Borussia Mönchengladbach"
     },
     {
       "id": 330239,
@@ -948,7 +961,7 @@
       "position": "M",
       "age": 17,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 36,
@@ -1421,6 +1434,19 @@
       "flag": "flags/tr.png",
       "jersey": 19,
       "team": "Schalke 04"
+    },
+    {
+      "id": 206863,
+      "name": "Kevin Diks",
+      "teamId": 268,
+      "position": "D",
+      "age": 30,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Indonesia",
+      "flag": "flags/id.png",
+      "jersey": 4,
+      "team": "Borussia Mönchengladbach"
     },
     {
       "id": 169189,
@@ -2298,7 +2324,7 @@
       "name": "Bilal Nadir",
       "teamId": 127,
       "position": "M",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 0,
       "citizenship": "Morocco",
@@ -2844,7 +2870,7 @@
       "name": "Farès Chaïbi",
       "teamId": 125,
       "position": "M",
-      "age": 23,
+      "age": 24,
       "goals": 0,
       "assists": 1,
       "citizenship": "Algeria",
@@ -2968,19 +2994,6 @@
       "flag": "flags/de.png",
       "jersey": 21,
       "team": "SC Freiburg"
-    },
-    {
-      "id": 196029,
-      "name": "Franck Honorat",
-      "teamId": 268,
-      "position": "M",
-      "age": 30,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 9,
-      "team": "Borussia Mönchengladbach"
     },
     {
       "id": 165424,
@@ -3750,19 +3763,6 @@
       "team": "Werder Bremen"
     },
     {
-      "id": 206863,
-      "name": "Kevin Diks",
-      "teamId": 268,
-      "position": "D",
-      "age": 30,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Indonesia",
-      "flag": "flags/id.png",
-      "jersey": 4,
-      "team": "Borussia Mönchengladbach"
-    },
-    {
       "id": 149276,
       "name": "Kevin Müller",
       "teamId": 133,
@@ -4105,7 +4105,7 @@
       "name": "Luca Philipp",
       "teamId": 7911,
       "position": "G",
-      "age": 25,
+      "age": 26,
       "goals": 0,
       "assists": 0,
       "citizenship": "Germany",
@@ -6174,7 +6174,7 @@
       "position": "M",
       "age": 23,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Japan",
       "flag": "flags/jp.png",
       "jersey": 47,
@@ -6231,6 +6231,19 @@
       "flag": "flags/de.png",
       "jersey": 3,
       "team": "1. FC Union Berlin"
+    },
+    {
+      "id": 422013,
+      "name": "Bastian Assomo",
+      "teamId": 132,
+      "position": "F",
+      "age": 16,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 33,
+      "team": "Bayern Munich"
     },
     {
       "id": 397120,
@@ -6439,6 +6452,19 @@
       "flag": null,
       "jersey": 42,
       "team": "Borussia Dortmund"
+    },
+    {
+      "id": 3145295,
+      "name": "Jannes Von Diczelski",
+      "teamId": 127,
+      "position": "F",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 47,
+      "team": "Hamburg SV"
     },
     {
       "id": 372027,

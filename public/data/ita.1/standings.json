@@ -1,26 +1,39 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-11-28T05:09:07.340Z",
+  "updateTime": "2026-11-29T04:02:14.471Z",
   "league": "ita.1",
   "season": "2026",
-  "matchesCounted": 121,
+  "matchesCounted": 124,
   "count": 20,
   "standings": [
     {
       "rank": 1,
       "teamId": 112,
       "team": "Lazio",
-      "played": 12,
-      "won": 10,
+      "played": 13,
+      "won": 11,
       "drawn": 2,
       "lost": 0,
-      "goalsFor": 28,
-      "goalsAgainst": 9,
+      "goalsFor": 30,
+      "goalsAgainst": 10,
+      "goalDiff": 20,
+      "points": 35
+    },
+    {
+      "rank": 2,
+      "teamId": 110,
+      "team": "Internazionale",
+      "played": 13,
+      "won": 10,
+      "drawn": 2,
+      "lost": 1,
+      "goalsFor": 36,
+      "goalsAgainst": 17,
       "goalDiff": 19,
       "points": 32
     },
     {
-      "rank": 2,
+      "rank": 3,
       "teamId": 104,
       "team": "AS Roma",
       "played": 12,
@@ -31,19 +44,6 @@
       "goalsAgainst": 11,
       "goalDiff": 25,
       "points": 30
-    },
-    {
-      "rank": 3,
-      "teamId": 110,
-      "team": "Internazionale",
-      "played": 12,
-      "won": 9,
-      "drawn": 2,
-      "lost": 1,
-      "goalsFor": 32,
-      "goalsAgainst": 17,
-      "goalDiff": 15,
-      "points": 29
     },
     {
       "rank": 4,
@@ -73,6 +73,19 @@
     },
     {
       "rank": 6,
+      "teamId": 4057,
+      "team": "Frosinone",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "goalsFor": 28,
+      "goalsAgainst": 20,
+      "goalDiff": 8,
+      "points": 23
+    },
+    {
+      "rank": 7,
       "teamId": 111,
       "team": "Juventus",
       "played": 12,
@@ -83,19 +96,6 @@
       "goalsAgainst": 12,
       "goalDiff": 7,
       "points": 21
-    },
-    {
-      "rank": 7,
-      "teamId": 4057,
-      "team": "Frosinone",
-      "played": 12,
-      "won": 6,
-      "drawn": 2,
-      "lost": 4,
-      "goalsFor": 25,
-      "goalsAgainst": 20,
-      "goalDiff": 5,
-      "points": 20
     },
     {
       "rank": 8,
@@ -127,13 +127,13 @@
       "rank": 10,
       "teamId": 3263,
       "team": "Genoa",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "drawn": 1,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 13,
-      "goalsAgainst": 16,
-      "goalDiff": -3,
+      "goalsAgainst": 20,
+      "goalDiff": -7,
       "points": 16
     },
     {
@@ -166,13 +166,13 @@
       "rank": 13,
       "teamId": 239,
       "team": "Torino",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "drawn": 2,
-      "lost": 6,
-      "goalsFor": 15,
-      "goalsAgainst": 18,
-      "goalDiff": -3,
+      "lost": 7,
+      "goalsFor": 16,
+      "goalsAgainst": 20,
+      "goalDiff": -4,
       "points": 14
     },
     {
@@ -216,19 +216,6 @@
     },
     {
       "rank": 17,
-      "teamId": 115,
-      "team": "Parma",
-      "played": 12,
-      "won": 2,
-      "drawn": 2,
-      "lost": 8,
-      "goalsFor": 10,
-      "goalsAgainst": 22,
-      "goalDiff": -12,
-      "points": 8
-    },
-    {
-      "rank": 18,
       "teamId": 3997,
       "team": "Sassuolo",
       "played": 12,
@@ -237,6 +224,19 @@
       "lost": 8,
       "goalsFor": 16,
       "goalsAgainst": 31,
+      "goalDiff": -15,
+      "points": 8
+    },
+    {
+      "rank": 18,
+      "teamId": 115,
+      "team": "Parma",
+      "played": 13,
+      "won": 2,
+      "drawn": 2,
+      "lost": 9,
+      "goalsFor": 10,
+      "goalsAgainst": 25,
       "goalDiff": -15,
       "points": 8
     },

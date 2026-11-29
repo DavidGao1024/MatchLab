@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-28T04:32:10.611Z",
+  "updateTime": "2026-11-29T03:29:31.068Z",
   "league": "eng.1",
   "season": "2026",
   "count": 608,
@@ -266,6 +266,19 @@
       "team": "Chelsea"
     },
     {
+      "id": 304871,
+      "name": "Emmanuel Emegha",
+      "teamId": 363,
+      "position": "F",
+      "age": 23,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 22,
+      "team": "Chelsea"
+    },
+    {
       "id": 288340,
       "name": "Enzo Le Fée",
       "teamId": 366,
@@ -396,13 +409,26 @@
       "team": "Hull City"
     },
     {
+      "id": 243396,
+      "name": "Morgan Gibbs-White",
+      "teamId": 393,
+      "position": "M",
+      "age": 26,
+      "goals": 3,
+      "assists": 3,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 10,
+      "team": "Nottingham Forest"
+    },
+    {
       "id": 256115,
       "name": "Pedro Neto",
       "teamId": 363,
       "position": "F",
       "age": 26,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 7,
@@ -589,6 +615,19 @@
       "flag": "flags/de.png",
       "jersey": 7,
       "team": "Liverpool"
+    },
+    {
+      "id": 287869,
+      "name": "Igor Jesus",
+      "teamId": 393,
+      "position": "F",
+      "age": 25,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 11,
+      "team": "Nottingham Forest"
     },
     {
       "id": 301894,
@@ -1241,19 +1280,6 @@
       "team": "Aston Villa"
     },
     {
-      "id": 304871,
-      "name": "Emmanuel Emegha",
-      "teamId": 363,
-      "position": "F",
-      "age": 23,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 22,
-      "team": "Chelsea"
-    },
-    {
       "id": 285450,
       "name": "Enzo Fernández",
       "teamId": 382,
@@ -1317,19 +1343,6 @@
       "flag": "flags/es.png",
       "jersey": 7,
       "team": "Fulham"
-    },
-    {
-      "id": 287869,
-      "name": "Igor Jesus",
-      "teamId": 393,
-      "position": "F",
-      "age": 25,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 11,
-      "team": "Nottingham Forest"
     },
     {
       "id": 172836,
@@ -1668,19 +1681,6 @@
       "flag": "flags/fr.png",
       "jersey": 50,
       "team": "Hull City"
-    },
-    {
-      "id": 243396,
-      "name": "Morgan Gibbs-White",
-      "teamId": 393,
-      "position": "M",
-      "age": 26,
-      "goals": 1,
-      "assists": 3,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 10,
-      "team": "Nottingham Forest"
     },
     {
       "id": 291638,
@@ -2935,11 +2935,11 @@
       "name": "Daniel Muñoz",
       "teamId": 393,
       "position": "D",
-      "age": 30,
+      "age": 20,
       "goals": 0,
-      "assists": 1,
-      "citizenship": "Colombia",
-      "flag": "flags/co.png",
+      "assists": 2,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
       "jersey": 27,
       "team": "Nottingham Forest"
     },
@@ -3091,7 +3091,7 @@
       "name": "Destiny Udogie",
       "teamId": 367,
       "position": "D",
-      "age": 23,
+      "age": 24,
       "goals": 0,
       "assists": 0,
       "citizenship": "Italy",
@@ -6629,7 +6629,7 @@
       "position": "M",
       "age": 29,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Austria",
       "flag": "flags/at.png",
       "jersey": 21,
@@ -7029,12 +7029,12 @@
       "id": 289645,
       "name": "Evan Ferguson",
       "teamId": 331,
-      "position": "F",
+      "position": "M",
       "age": 22,
       "goals": null,
       "assists": null,
-      "citizenship": "Republic of Ireland",
-      "flag": "flags/ie.png",
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
       "jersey": 28,
       "team": "Brighton & Hove Albion"
     },
@@ -7888,7 +7888,7 @@
       "name": "Wilson Odobert",
       "teamId": 367,
       "position": "F",
-      "age": 21,
+      "age": 22,
       "goals": null,
       "assists": null,
       "citizenship": "France",
