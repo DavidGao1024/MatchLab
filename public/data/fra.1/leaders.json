@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-29T03:48:35.411Z",
+  "updateTime": "2026-11-30T04:16:32.063Z",
   "league": "fra.1",
   "season": "2026",
   "categories": [
@@ -20,6 +20,15 @@
         },
         {
           "rank": 2,
+          "value": 9,
+          "displayValue": "Matches: 11, Goals: 9",
+          "athleteId": 311118,
+          "athleteName": "Elye Wahi",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 3,
           "value": 8,
           "displayValue": "Matches: 11, Goals: 8",
           "athleteId": 259743,
@@ -28,7 +37,7 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 7,
           "displayValue": "Matches: 8, Goals: 7",
           "athleteId": 323850,
@@ -37,16 +46,16 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 6,
-          "displayValue": "Matches: 10, Goals: 6",
-          "athleteId": 311118,
-          "athleteName": "Elye Wahi",
-          "teamId": 2502,
-          "teamName": "Nice"
+          "displayValue": "Matches: 12, Goals: 6",
+          "athleteId": 268720,
+          "athleteName": "Louis Mafouta",
+          "teamId": 2697,
+          "teamName": "Le Mans"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6,
           "displayValue": "Matches: 9, Goals: 6",
           "athleteId": 293347,
@@ -55,7 +64,7 @@
           "teamName": "AJ Auxerre"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6,
           "displayValue": "Matches: 9, Goals: 6",
           "athleteId": 282381,
@@ -64,7 +73,16 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "value": 6,
+          "displayValue": "Matches: 7, Goals: 6",
+          "athleteId": 308246,
+          "athleteName": "Abdallah Sima",
+          "teamId": 175,
+          "teamName": "Lens"
+        },
+        {
+          "rank": 9,
           "value": 5,
           "displayValue": "Matches: 12, Goals: 5",
           "athleteId": 192015,
@@ -73,36 +91,18 @@
           "teamName": "Brest"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 5,
-          "displayValue": "Matches: 11, Goals: 5",
+          "displayValue": "Matches: 12, Goals: 5",
           "athleteId": 156898,
           "athleteName": "Florian Thauvin",
           "teamId": 175,
           "teamName": "Lens"
         },
         {
-          "rank": 9,
-          "value": 5,
-          "displayValue": "Matches: 11, Goals: 5",
-          "athleteId": 268720,
-          "athleteName": "Louis Mafouta",
-          "teamId": 2697,
-          "teamName": "Le Mans"
-        },
-        {
-          "rank": 10,
-          "value": 5,
-          "displayValue": "Matches: 11, Goals: 5",
-          "athleteId": 265869,
-          "athleteName": "Ferran Torres",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
           "rank": 11,
           "value": 5,
-          "displayValue": "Matches: 11, Goals: 5",
+          "displayValue": "Matches: 12, Goals: 5",
           "athleteId": 243514,
           "athleteName": "Josh Maja",
           "teamId": 3236,
@@ -111,6 +111,15 @@
         {
           "rank": 12,
           "value": 5,
+          "displayValue": "Matches: 12, Goals: 5",
+          "athleteId": 265869,
+          "athleteName": "Ferran Torres",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 13,
+          "value": 5,
           "displayValue": "Matches: 9, Goals: 5",
           "athleteId": 306664,
           "athleteName": "Casper Tengstedt",
@@ -118,16 +127,16 @@
           "teamName": "Toulouse"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 4,
-          "displayValue": "Matches: 11, Goals: 4",
+          "displayValue": "Matches: 12, Goals: 4",
           "athleteId": 379012,
           "athleteName": "Gessime Yassine",
           "teamId": 180,
           "teamName": "Strasbourg"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 4,
           "displayValue": "Matches: 11, Goals: 4",
           "athleteId": 330412,
@@ -136,7 +145,16 @@
           "teamName": "Brest"
         },
         {
-          "rank": 15,
+          "rank": 16,
+          "value": 4,
+          "displayValue": "Matches: 10, Goals: 4",
+          "athleteId": 301262,
+          "athleteName": "Amine El Ouazzani",
+          "teamId": 7868,
+          "teamName": "Angers"
+        },
+        {
+          "rank": 17,
           "value": 4,
           "displayValue": "Matches: 9, Goals: 4",
           "athleteId": 365789,
@@ -145,7 +163,7 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "value": 4,
           "displayValue": "Matches: 9, Goals: 4",
           "athleteId": 333310,
@@ -154,7 +172,7 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "value": 4,
           "displayValue": "Matches: 9, Goals: 4",
           "athleteId": 243844,
@@ -163,7 +181,25 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 18,
+          "rank": 20,
+          "value": 4,
+          "displayValue": "Matches: 6, Goals: 4",
+          "athleteId": 379088,
+          "athleteName": "Senny Mayulu",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 21,
+          "value": 3,
+          "displayValue": "Matches: 12, Goals: 3",
+          "athleteId": 232089,
+          "athleteName": "Jonathan Clauss",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 22,
           "value": 3,
           "displayValue": "Matches: 12, Goals: 3",
           "athleteId": 223122,
@@ -172,7 +208,16 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 19,
+          "rank": 23,
+          "value": 3,
+          "displayValue": "Matches: 12, Goals: 3",
+          "athleteId": 270173,
+          "athleteName": "Antoine Mille",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 24,
           "value": 3,
           "displayValue": "Matches: 11, Goals: 3",
           "athleteId": 362777,
@@ -181,56 +226,11 @@
           "teamName": "Toulouse"
         },
         {
-          "rank": 20,
-          "value": 3,
-          "displayValue": "Matches: 11, Goals: 3",
-          "athleteId": 232089,
-          "athleteName": "Jonathan Clauss",
-          "teamId": 2502,
-          "teamName": "Nice"
-        },
-        {
-          "rank": 21,
-          "value": 3,
-          "displayValue": "Matches: 11, Goals: 3",
-          "athleteId": 270173,
-          "athleteName": "Antoine Mille",
-          "teamId": 170,
-          "teamName": "Troyes"
-        },
-        {
-          "rank": 22,
+          "rank": 25,
           "value": 3,
           "displayValue": "Matches: 11, Goals: 3",
           "athleteId": 238917,
           "athleteName": "Amine Harit",
-          "teamId": 176,
-          "teamName": "Marseille"
-        },
-        {
-          "rank": 23,
-          "value": 3,
-          "displayValue": "Matches: 11, Goals: 3",
-          "athleteId": 277525,
-          "athleteName": "Himad Abdelli",
-          "teamId": 176,
-          "teamName": "Marseille"
-        },
-        {
-          "rank": 24,
-          "value": 3,
-          "displayValue": "Matches: 11, Goals: 3",
-          "athleteId": 297121,
-          "athleteName": "Jacen Russell-Rowe",
-          "teamId": 179,
-          "teamName": "Toulouse"
-        },
-        {
-          "rank": 25,
-          "value": 3,
-          "displayValue": "Matches: 10, Goals: 3",
-          "athleteId": 289114,
-          "athleteName": "Igor Paixão",
           "teamId": 176,
           "teamName": "Marseille"
         }
@@ -243,8 +243,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 7,
-          "displayValue": "Matches: 11, Assists: 7",
+          "value": 8,
+          "displayValue": "Matches: 12, Assists: 8",
           "athleteId": 156898,
           "athleteName": "Florian Thauvin",
           "teamId": 175,
@@ -271,6 +271,24 @@
         {
           "rank": 4,
           "value": 4,
+          "displayValue": "Matches: 12, Assists: 4",
+          "athleteId": 232089,
+          "athleteName": "Jonathan Clauss",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 5,
+          "value": 4,
+          "displayValue": "Matches: 12, Assists: 4",
+          "athleteId": 379012,
+          "athleteName": "Gessime Yassine",
+          "teamId": 180,
+          "teamName": "Strasbourg"
+        },
+        {
+          "rank": 6,
+          "value": 4,
           "displayValue": "Matches: 11, Assists: 4",
           "athleteId": 259743,
           "athleteName": "Amine Gouiri",
@@ -278,7 +296,7 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 5,
+          "rank": 7,
           "value": 3,
           "displayValue": "Matches: 12, Assists: 3",
           "athleteId": 334359,
@@ -287,7 +305,34 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 6,
+          "rank": 8,
+          "value": 3,
+          "displayValue": "Matches: 12, Assists: 3",
+          "athleteId": 239905,
+          "athleteName": "Gauthier Hein",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 9,
+          "value": 3,
+          "displayValue": "Matches: 12, Assists: 3",
+          "athleteId": 298511,
+          "athleteName": "Kandet Diawara",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 10,
+          "value": 3,
+          "displayValue": "Matches: 12, Assists: 3",
+          "athleteId": 276995,
+          "athleteName": "Sofiane Diop",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 11,
           "value": 3,
           "displayValue": "Matches: 11, Assists: 3",
           "athleteId": 370758,
@@ -296,25 +341,7 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 7,
-          "value": 3,
-          "displayValue": "Matches: 11, Assists: 3",
-          "athleteId": 232089,
-          "athleteName": "Jonathan Clauss",
-          "teamId": 2502,
-          "teamName": "Nice"
-        },
-        {
-          "rank": 8,
-          "value": 3,
-          "displayValue": "Matches: 11, Assists: 3",
-          "athleteId": 379012,
-          "athleteName": "Gessime Yassine",
-          "teamId": 180,
-          "teamName": "Strasbourg"
-        },
-        {
-          "rank": 9,
+          "rank": 12,
           "value": 3,
           "displayValue": "Matches: 11, Assists: 3",
           "athleteId": 330412,
@@ -323,7 +350,7 @@
           "teamName": "Brest"
         },
         {
-          "rank": 10,
+          "rank": 13,
           "value": 3,
           "displayValue": "Matches: 11, Assists: 3",
           "athleteId": 192060,
@@ -332,7 +359,7 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 11,
+          "rank": 14,
           "value": 3,
           "displayValue": "Matches: 11, Assists: 3",
           "athleteId": 268591,
@@ -341,25 +368,16 @@
           "teamName": "AJ Auxerre"
         },
         {
-          "rank": 12,
+          "rank": 15,
           "value": 3,
           "displayValue": "Matches: 11, Assists: 3",
-          "athleteId": 239905,
-          "athleteName": "Gauthier Hein",
-          "teamId": 2502,
-          "teamName": "Nice"
+          "athleteId": 353363,
+          "athleteName": "Mika Godts",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 13,
-          "value": 3,
-          "displayValue": "Matches: 11, Assists: 3",
-          "athleteId": 276995,
-          "athleteName": "Sofiane Diop",
-          "teamId": 2502,
-          "teamName": "Nice"
-        },
-        {
-          "rank": 14,
+          "rank": 16,
           "value": 3,
           "displayValue": "Matches: 10, Assists: 3",
           "athleteId": 195501,
@@ -368,7 +386,25 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 15,
+          "rank": 17,
+          "value": 3,
+          "displayValue": "Matches: 10, Assists: 3",
+          "athleteId": 315384,
+          "athleteName": "Mohamed Amoura",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 18,
+          "value": 3,
+          "displayValue": "Matches: 10, Assists: 3",
+          "athleteId": 240233,
+          "athleteName": "Achraf Hakimi",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 19,
           "value": 3,
           "displayValue": "Matches: 9, Assists: 3",
           "athleteId": 159051,
@@ -377,25 +413,16 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 16,
+          "rank": 20,
           "value": 3,
           "displayValue": "Matches: 9, Assists: 3",
-          "athleteId": 240233,
-          "athleteName": "Achraf Hakimi",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 17,
-          "value": 3,
-          "displayValue": "Matches: 8, Assists: 3",
           "athleteId": 303787,
           "athleteName": "Sebastian Nanasi",
           "teamId": 180,
           "teamName": "Strasbourg"
         },
         {
-          "rank": 18,
+          "rank": 21,
           "value": 3,
           "displayValue": "Matches: 7, Assists: 3",
           "athleteId": 305545,
@@ -404,16 +431,16 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 19,
+          "rank": 22,
           "value": 3,
-          "displayValue": "Matches: 6, Assists: 3",
+          "displayValue": "Matches: 7, Assists: 3",
           "athleteId": 229744,
           "athleteName": "Ousmane Dembélé",
           "teamId": 160,
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 20,
+          "rank": 23,
           "value": 3,
           "displayValue": "Matches: 5, Assists: 3",
           "athleteId": 364754,
@@ -422,47 +449,20 @@
           "teamName": "Lorient"
         },
         {
-          "rank": 21,
-          "value": 2,
-          "displayValue": "Matches: 12, Assists: 2",
-          "athleteId": 291850,
-          "athleteName": "Joris Chotard",
-          "teamId": 6997,
-          "teamName": "Brest"
-        },
-        {
-          "rank": 22,
-          "value": 2,
-          "displayValue": "Matches: 12, Assists: 2",
-          "athleteId": 223122,
-          "athleteName": "Maxime López",
-          "teamId": 6851,
-          "teamName": "Paris FC"
-        },
-        {
-          "rank": 23,
-          "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
-          "athleteId": 381626,
-          "athleteName": "Arsène Kouassi",
-          "teamId": 273,
-          "teamName": "Lorient"
-        },
-        {
           "rank": 24,
           "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
-          "athleteId": 310640,
-          "athleteName": "Vanderson",
-          "teamId": 174,
-          "teamName": "AS Monaco"
+          "displayValue": "Matches: 12, Assists: 2",
+          "athleteId": 196234,
+          "athleteName": "Branco van den Boomen",
+          "teamId": 7868,
+          "teamName": "Angers"
         },
         {
           "rank": 25,
           "value": 2,
-          "displayValue": "Matches: 11, Assists: 2",
-          "athleteId": 250377,
-          "athleteName": "Hugo Magnetti",
+          "displayValue": "Matches: 12, Assists: 2",
+          "athleteId": 291850,
+          "athleteName": "Joris Chotard",
           "teamId": 6997,
           "teamName": "Brest"
         }
@@ -484,6 +484,15 @@
         },
         {
           "rank": 2,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 311118,
+          "athleteName": "Elye Wahi",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 3,
           "value": 8,
           "displayValue": "8",
           "athleteId": 259743,
@@ -492,7 +501,7 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 7,
           "displayValue": "7",
           "athleteId": 323850,
@@ -501,16 +510,16 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 6,
           "displayValue": "6",
-          "athleteId": 311118,
-          "athleteName": "Elye Wahi",
-          "teamId": 2502,
-          "teamName": "Nice"
+          "athleteId": 268720,
+          "athleteName": "Louis Mafouta",
+          "teamId": 2697,
+          "teamName": "Le Mans"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 6,
           "displayValue": "6",
           "athleteId": 293347,
@@ -519,7 +528,7 @@
           "teamName": "AJ Auxerre"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 6,
           "displayValue": "6",
           "athleteId": 282381,
@@ -528,7 +537,16 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "value": 6,
+          "displayValue": "6",
+          "athleteId": 308246,
+          "athleteName": "Abdallah Sima",
+          "teamId": 175,
+          "teamName": "Lens"
+        },
+        {
+          "rank": 9,
           "value": 5,
           "displayValue": "5",
           "athleteId": 192015,
@@ -537,31 +555,13 @@
           "teamName": "Brest"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 5,
           "displayValue": "5",
           "athleteId": 156898,
           "athleteName": "Florian Thauvin",
           "teamId": 175,
           "teamName": "Lens"
-        },
-        {
-          "rank": 9,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 268720,
-          "athleteName": "Louis Mafouta",
-          "teamId": 2697,
-          "teamName": "Le Mans"
-        },
-        {
-          "rank": 10,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 265869,
-          "athleteName": "Ferran Torres",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
         },
         {
           "rank": 11,
@@ -576,13 +576,22 @@
           "rank": 12,
           "value": 5,
           "displayValue": "5",
+          "athleteId": 265869,
+          "athleteName": "Ferran Torres",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 13,
+          "value": 5,
+          "displayValue": "5",
           "athleteId": 306664,
           "athleteName": "Casper Tengstedt",
           "teamId": 179,
           "teamName": "Toulouse"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 4,
           "displayValue": "4",
           "athleteId": 379012,
@@ -591,7 +600,7 @@
           "teamName": "Strasbourg"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 4,
           "displayValue": "4",
           "athleteId": 330412,
@@ -600,7 +609,16 @@
           "teamName": "Brest"
         },
         {
-          "rank": 15,
+          "rank": 16,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 301262,
+          "athleteName": "Amine El Ouazzani",
+          "teamId": 7868,
+          "teamName": "Angers"
+        },
+        {
+          "rank": 17,
           "value": 4,
           "displayValue": "4",
           "athleteId": 365789,
@@ -609,7 +627,7 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "value": 4,
           "displayValue": "4",
           "athleteId": 333310,
@@ -618,7 +636,7 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "value": 4,
           "displayValue": "4",
           "athleteId": 243844,
@@ -627,25 +645,16 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 18,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 223122,
-          "athleteName": "Maxime López",
-          "teamId": 6851,
-          "teamName": "Paris FC"
-        },
-        {
-          "rank": 19,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 362777,
-          "athleteName": "Thomas Jørgensen",
-          "teamId": 179,
-          "teamName": "Toulouse"
-        },
-        {
           "rank": 20,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 379088,
+          "athleteName": "Senny Mayulu",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 21,
           "value": 3,
           "displayValue": "3",
           "athleteId": 232089,
@@ -654,7 +663,16 @@
           "teamName": "Nice"
         },
         {
-          "rank": 21,
+          "rank": 22,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 223122,
+          "athleteName": "Maxime López",
+          "teamId": 6851,
+          "teamName": "Paris FC"
+        },
+        {
+          "rank": 23,
           "value": 3,
           "displayValue": "3",
           "athleteId": 270173,
@@ -663,29 +681,11 @@
           "teamName": "Troyes"
         },
         {
-          "rank": 22,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 238917,
-          "athleteName": "Amine Harit",
-          "teamId": 176,
-          "teamName": "Marseille"
-        },
-        {
-          "rank": 23,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 277525,
-          "athleteName": "Himad Abdelli",
-          "teamId": 176,
-          "teamName": "Marseille"
-        },
-        {
           "rank": 24,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 297121,
-          "athleteName": "Jacen Russell-Rowe",
+          "athleteId": 362777,
+          "athleteName": "Thomas Jørgensen",
           "teamId": 179,
           "teamName": "Toulouse"
         },
@@ -693,8 +693,8 @@
           "rank": 25,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 289114,
-          "athleteName": "Igor Paixão",
+          "athleteId": 238917,
+          "athleteName": "Amine Harit",
           "teamId": 176,
           "teamName": "Marseille"
         }
@@ -707,8 +707,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 7,
-          "displayValue": "7",
+          "value": 8,
+          "displayValue": "8",
           "athleteId": 156898,
           "athleteName": "Florian Thauvin",
           "teamId": 175,
@@ -736,13 +736,31 @@
           "rank": 4,
           "value": 4,
           "displayValue": "4",
+          "athleteId": 232089,
+          "athleteName": "Jonathan Clauss",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 5,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 379012,
+          "athleteName": "Gessime Yassine",
+          "teamId": 180,
+          "teamName": "Strasbourg"
+        },
+        {
+          "rank": 6,
+          "value": 4,
+          "displayValue": "4",
           "athleteId": 259743,
           "athleteName": "Amine Gouiri",
           "teamId": 176,
           "teamName": "Marseille"
         },
         {
-          "rank": 5,
+          "rank": 7,
           "value": 3,
           "displayValue": "3",
           "athleteId": 334359,
@@ -751,61 +769,7 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 6,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 370758,
-          "athleteName": "Zachary Athekame",
-          "teamId": 167,
-          "teamName": "Lyon"
-        },
-        {
-          "rank": 7,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 232089,
-          "athleteName": "Jonathan Clauss",
-          "teamId": 2502,
-          "teamName": "Nice"
-        },
-        {
           "rank": 8,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 379012,
-          "athleteName": "Gessime Yassine",
-          "teamId": 180,
-          "teamName": "Strasbourg"
-        },
-        {
-          "rank": 9,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 330412,
-          "athleteName": "Kamory Doumbia",
-          "teamId": 6997,
-          "teamName": "Brest"
-        },
-        {
-          "rank": 10,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 192060,
-          "athleteName": "Corentin Tolisso",
-          "teamId": 167,
-          "teamName": "Lyon"
-        },
-        {
-          "rank": 11,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 268591,
-          "athleteName": "Romain Faivre",
-          "teamId": 172,
-          "teamName": "AJ Auxerre"
-        },
-        {
-          "rank": 12,
           "value": 3,
           "displayValue": "3",
           "athleteId": 239905,
@@ -814,7 +778,16 @@
           "teamName": "Nice"
         },
         {
-          "rank": 13,
+          "rank": 9,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 298511,
+          "athleteName": "Kandet Diawara",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 10,
           "value": 3,
           "displayValue": "3",
           "athleteId": 276995,
@@ -823,7 +796,52 @@
           "teamName": "Nice"
         },
         {
+          "rank": 11,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 370758,
+          "athleteName": "Zachary Athekame",
+          "teamId": 167,
+          "teamName": "Lyon"
+        },
+        {
+          "rank": 12,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 330412,
+          "athleteName": "Kamory Doumbia",
+          "teamId": 6997,
+          "teamName": "Brest"
+        },
+        {
+          "rank": 13,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 192060,
+          "athleteName": "Corentin Tolisso",
+          "teamId": 167,
+          "teamName": "Lyon"
+        },
+        {
           "rank": 14,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 268591,
+          "athleteName": "Romain Faivre",
+          "teamId": 172,
+          "teamName": "AJ Auxerre"
+        },
+        {
+          "rank": 15,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 353363,
+          "athleteName": "Mika Godts",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 16,
           "value": 3,
           "displayValue": "3",
           "athleteId": 195501,
@@ -832,16 +850,16 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 15,
+          "rank": 17,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 159051,
-          "athleteName": "Emerson",
-          "teamId": 176,
-          "teamName": "Marseille"
+          "athleteId": 315384,
+          "athleteName": "Mohamed Amoura",
+          "teamId": 2502,
+          "teamName": "Nice"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "value": 3,
           "displayValue": "3",
           "athleteId": 240233,
@@ -850,7 +868,16 @@
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 159051,
+          "athleteName": "Emerson",
+          "teamId": 176,
+          "teamName": "Marseille"
+        },
+        {
+          "rank": 20,
           "value": 3,
           "displayValue": "3",
           "athleteId": 303787,
@@ -859,7 +886,7 @@
           "teamName": "Strasbourg"
         },
         {
-          "rank": 18,
+          "rank": 21,
           "value": 3,
           "displayValue": "3",
           "athleteId": 305545,
@@ -868,7 +895,7 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 19,
+          "rank": 22,
           "value": 3,
           "displayValue": "3",
           "athleteId": 229744,
@@ -877,7 +904,7 @@
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 20,
+          "rank": 23,
           "value": 3,
           "displayValue": "3",
           "athleteId": 364754,
@@ -886,47 +913,20 @@
           "teamName": "Lorient"
         },
         {
-          "rank": 21,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 291850,
-          "athleteName": "Joris Chotard",
-          "teamId": 6997,
-          "teamName": "Brest"
-        },
-        {
-          "rank": 22,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 223122,
-          "athleteName": "Maxime López",
-          "teamId": 6851,
-          "teamName": "Paris FC"
-        },
-        {
-          "rank": 23,
-          "value": 2,
-          "displayValue": "2",
-          "athleteId": 381626,
-          "athleteName": "Arsène Kouassi",
-          "teamId": 273,
-          "teamName": "Lorient"
-        },
-        {
           "rank": 24,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 310640,
-          "athleteName": "Vanderson",
-          "teamId": 174,
-          "teamName": "AS Monaco"
+          "athleteId": 196234,
+          "athleteName": "Branco van den Boomen",
+          "teamId": 7868,
+          "teamName": "Angers"
         },
         {
           "rank": 25,
           "value": 2,
           "displayValue": "2",
-          "athleteId": 250377,
-          "athleteName": "Hugo Magnetti",
+          "athleteId": 291850,
+          "athleteName": "Joris Chotard",
           "teamId": 6997,
           "teamName": "Brest"
         }
@@ -959,24 +959,24 @@
           "rank": 3,
           "value": 16,
           "displayValue": "16",
+          "athleteId": 311118,
+          "athleteName": "Elye Wahi",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 4,
+          "value": 16,
+          "displayValue": "16",
           "athleteId": 323850,
           "athleteName": "Esteban Lepaul",
           "teamId": 169,
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 4,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 365783,
-          "athleteName": "Pathé Mboup",
-          "teamId": 6997,
-          "teamName": "Brest"
-        },
-        {
           "rank": 5,
-          "value": 14,
-          "displayValue": "14",
+          "value": 15,
+          "displayValue": "15",
           "athleteId": 156898,
           "athleteName": "Florian Thauvin",
           "teamId": 175,
@@ -986,13 +986,22 @@
           "rank": 6,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 259743,
-          "athleteName": "Amine Gouiri",
-          "teamId": 176,
-          "teamName": "Marseille"
+          "athleteId": 268720,
+          "athleteName": "Louis Mafouta",
+          "teamId": 2697,
+          "teamName": "Le Mans"
         },
         {
           "rank": 7,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 365783,
+          "athleteName": "Pathé Mboup",
+          "teamId": 6997,
+          "teamName": "Brest"
+        },
+        {
+          "rank": 8,
           "value": 14,
           "displayValue": "14",
           "athleteId": 231366,
@@ -1001,7 +1010,16 @@
           "teamName": "Le Havre AC"
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 259743,
+          "athleteName": "Amine Gouiri",
+          "teamId": 176,
+          "teamName": "Marseille"
+        },
+        {
+          "rank": 10,
           "value": 13,
           "displayValue": "13",
           "athleteId": 192015,
@@ -1010,27 +1028,9 @@
           "teamName": "Brest"
         },
         {
-          "rank": 9,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 268720,
-          "athleteName": "Louis Mafouta",
-          "teamId": 2697,
-          "teamName": "Le Mans"
-        },
-        {
-          "rank": 10,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 297121,
-          "athleteName": "Jacen Russell-Rowe",
-          "teamId": 179,
-          "teamName": "Toulouse"
-        },
-        {
           "rank": 11,
-          "value": 12,
-          "displayValue": "12",
+          "value": 13,
+          "displayValue": "13",
           "athleteId": 243514,
           "athleteName": "Josh Maja",
           "teamId": 3236,
@@ -1038,12 +1038,12 @@
         },
         {
           "rank": 12,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 311118,
-          "athleteName": "Elye Wahi",
-          "teamId": 2502,
-          "teamName": "Nice"
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 297121,
+          "athleteName": "Jacen Russell-Rowe",
+          "teamId": 179,
+          "teamName": "Toulouse"
         },
         {
           "rank": 13,
@@ -1110,15 +1110,24 @@
         },
         {
           "rank": 20,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 192060,
-          "athleteName": "Corentin Tolisso",
-          "teamId": 167,
-          "teamName": "Lyon"
+          "value": 10,
+          "displayValue": "10",
+          "athleteId": 229744,
+          "athleteName": "Ousmane Dembélé",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
         },
         {
           "rank": 21,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 232089,
+          "athleteName": "Jonathan Clauss",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 22,
           "value": 9,
           "displayValue": "9",
           "athleteId": 176406,
@@ -1127,7 +1136,16 @@
           "teamName": "Troyes"
         },
         {
-          "rank": 22,
+          "rank": 23,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 192060,
+          "athleteName": "Corentin Tolisso",
+          "teamId": 167,
+          "teamName": "Lyon"
+        },
+        {
+          "rank": 24,
           "value": 9,
           "displayValue": "9",
           "athleteId": 289114,
@@ -1136,31 +1154,13 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "value": 9,
           "displayValue": "9",
           "athleteId": 341333,
           "athleteName": "Luca Koleosho",
           "teamId": 6851,
           "teamName": "Paris FC"
-        },
-        {
-          "rank": 24,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 336388,
-          "athleteName": "Désiré Doué",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 25,
-          "value": 9,
-          "displayValue": "9",
-          "athleteId": 365789,
-          "athleteName": "Paris Brunner",
-          "teamId": 174,
-          "teamName": "AS Monaco"
         }
       ]
     },
@@ -1245,19 +1245,19 @@
           "rank": 9,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 363538,
-          "athleteName": "Niko Sigur",
-          "teamId": 179,
-          "teamName": "Toulouse"
+          "athleteId": 287606,
+          "athleteName": "Alexandre Lauray",
+          "teamId": 2697,
+          "teamName": "Le Mans"
         },
         {
           "rank": 10,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 287606,
-          "athleteName": "Alexandre Lauray",
-          "teamId": 2697,
-          "teamName": "Le Mans"
+          "athleteId": 363538,
+          "athleteName": "Niko Sigur",
+          "teamId": 179,
+          "teamName": "Toulouse"
         },
         {
           "rank": 11,
@@ -1272,31 +1272,13 @@
           "rank": 12,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 221527,
-          "athleteName": "Pierre Lees-Melou",
-          "teamId": 6851,
-          "teamName": "Paris FC"
+          "athleteId": 315215,
+          "athleteName": "Noah Cadiou",
+          "teamId": 273,
+          "teamName": "Lorient"
         },
         {
           "rank": 13,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 271244,
-          "athleteName": "Cristian Cásseres Jr.",
-          "teamId": 179,
-          "teamName": "Toulouse"
-        },
-        {
-          "rank": 14,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 38721,
-          "athleteName": "Lamine Camara",
-          "teamId": 174,
-          "teamName": "AS Monaco"
-        },
-        {
-          "rank": 15,
           "value": 3,
           "displayValue": "3",
           "athleteId": 196234,
@@ -1305,16 +1287,16 @@
           "teamName": "Angers"
         },
         {
-          "rank": 16,
+          "rank": 14,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 315215,
-          "athleteName": "Noah Cadiou",
-          "teamId": 273,
-          "teamName": "Lorient"
+          "athleteId": 221527,
+          "athleteName": "Pierre Lees-Melou",
+          "teamId": 6851,
+          "teamName": "Paris FC"
         },
         {
-          "rank": 17,
+          "rank": 15,
           "value": 3,
           "displayValue": "3",
           "athleteId": 255192,
@@ -1323,25 +1305,7 @@
           "teamName": "Nice"
         },
         {
-          "rank": 18,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 310640,
-          "athleteName": "Vanderson",
-          "teamId": 174,
-          "teamName": "AS Monaco"
-        },
-        {
-          "rank": 19,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 316559,
-          "athleteName": "Názinho",
-          "teamId": 174,
-          "teamName": "AS Monaco"
-        },
-        {
-          "rank": 20,
+          "rank": 16,
           "value": 3,
           "displayValue": "3",
           "athleteId": 270173,
@@ -1350,16 +1314,7 @@
           "teamName": "Troyes"
         },
         {
-          "rank": 21,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 323722,
-          "athleteName": "Kévin Danois",
-          "teamId": 172,
-          "teamName": "AJ Auxerre"
-        },
-        {
-          "rank": 22,
+          "rank": 17,
           "value": 3,
           "displayValue": "3",
           "athleteId": 250853,
@@ -1368,16 +1323,7 @@
           "teamName": "Lille"
         },
         {
-          "rank": 23,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 173266,
-          "athleteName": "Adrien Thomasson",
-          "teamId": 169,
-          "teamName": "Stade Rennais"
-        },
-        {
-          "rank": 24,
+          "rank": 18,
           "value": 3,
           "displayValue": "3",
           "athleteId": 353378,
@@ -1386,13 +1332,67 @@
           "teamName": "Strasbourg"
         },
         {
-          "rank": 25,
+          "rank": 19,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 276995,
+          "athleteName": "Sofiane Diop",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 20,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 271244,
+          "athleteName": "Cristian Cásseres Jr.",
+          "teamId": 179,
+          "teamName": "Toulouse"
+        },
+        {
+          "rank": 21,
           "value": 3,
           "displayValue": "3",
           "athleteId": 246847,
           "athleteName": "Ahmed Touba",
           "teamId": 3236,
           "teamName": "Le Havre AC"
+        },
+        {
+          "rank": 22,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 38721,
+          "athleteName": "Lamine Camara",
+          "teamId": 174,
+          "teamName": "AS Monaco"
+        },
+        {
+          "rank": 23,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 310640,
+          "athleteName": "Vanderson",
+          "teamId": 174,
+          "teamName": "AS Monaco"
+        },
+        {
+          "rank": 24,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 316559,
+          "athleteName": "Názinho",
+          "teamId": 174,
+          "teamName": "AS Monaco"
+        },
+        {
+          "rank": 25,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 236957,
+          "athleteName": "Mohamed Abdelmoneim",
+          "teamId": 2502,
+          "teamName": "Nice"
         }
       ]
     },
@@ -1405,22 +1405,13 @@
           "rank": 1,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 173266,
-          "athleteName": "Adrien Thomasson",
-          "teamId": 169,
-          "teamName": "Stade Rennais"
+          "athleteId": 231366,
+          "athleteName": "Mbwana Samatta",
+          "teamId": 3236,
+          "teamName": "Le Havre AC"
         },
         {
           "rank": 2,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 266027,
-          "athleteName": "Timothy Weah",
-          "teamId": 176,
-          "teamName": "Marseille"
-        },
-        {
-          "rank": 3,
           "value": 1,
           "displayValue": "1",
           "athleteId": 233199,
@@ -1429,7 +1420,7 @@
           "teamName": "Lens"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "value": 1,
           "displayValue": "1",
           "athleteId": 340583,
@@ -1438,13 +1429,22 @@
           "teamName": "Le Havre AC"
         },
         {
+          "rank": 4,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 173266,
+          "athleteName": "Adrien Thomasson",
+          "teamId": 169,
+          "teamName": "Stade Rennais"
+        },
+        {
           "rank": 5,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 411169,
-          "athleteName": "Enzo Koffi",
-          "teamId": 3236,
-          "teamName": "Le Havre AC"
+          "athleteId": 266027,
+          "athleteName": "Timothy Weah",
+          "teamId": 176,
+          "teamName": "Marseille"
         },
         {
           "rank": 6,
@@ -1477,13 +1477,22 @@
           "rank": 9,
           "value": 1,
           "displayValue": "1",
+          "athleteId": 411169,
+          "athleteName": "Enzo Koffi",
+          "teamId": 3236,
+          "teamName": "Le Havre AC"
+        },
+        {
+          "rank": 10,
+          "value": 1,
+          "displayValue": "1",
           "athleteId": 362476,
           "athleteName": "Christ Makosso",
           "teamId": 172,
           "teamName": "AJ Auxerre"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "value": 1,
           "displayValue": "1",
           "athleteId": 265953,
@@ -1492,7 +1501,7 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "value": 1,
           "displayValue": "1",
           "athleteId": 290165,
@@ -1501,7 +1510,7 @@
           "teamName": "Lille"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "value": 1,
           "displayValue": "1",
           "athleteId": 30302,
@@ -1510,7 +1519,7 @@
           "teamName": "Le Mans"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 1,
           "displayValue": "1",
           "athleteId": 416458,
@@ -1519,7 +1528,7 @@
           "teamName": "AJ Auxerre"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 1,
           "displayValue": "1",
           "athleteId": 401306,
@@ -1528,7 +1537,16 @@
           "teamName": "Lens"
         },
         {
-          "rank": 15,
+          "rank": 16,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 344517,
+          "athleteName": "Robin Risser",
+          "teamId": 175,
+          "teamName": "Lens"
+        },
+        {
+          "rank": 17,
           "value": 0,
           "displayValue": "0",
           "athleteId": 332549,
@@ -1537,7 +1555,16 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 16,
+          "rank": 18,
+          "value": 0,
+          "displayValue": "0",
+          "athleteId": 304256,
+          "athleteName": "Filip Jørgensen",
+          "teamId": 180,
+          "teamName": "Strasbourg"
+        },
+        {
+          "rank": 19,
           "value": 0,
           "displayValue": "0",
           "athleteId": 286433,
@@ -1546,85 +1573,58 @@
           "teamName": "Brest"
         },
         {
-          "rank": 17,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 324572,
-          "athleteName": "Bradley Locko",
-          "teamId": 6997,
-          "teamName": "Brest"
-        },
-        {
-          "rank": 18,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 192015,
-          "athleteName": "Ludovic Ajorque",
-          "teamId": 6997,
-          "teamName": "Brest"
-        },
-        {
-          "rank": 19,
-          "value": 0,
-          "displayValue": "0",
-          "athleteId": 221527,
-          "athleteName": "Pierre Lees-Melou",
-          "teamId": 6851,
-          "teamName": "Paris FC"
-        },
-        {
           "rank": 20,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 291850,
-          "athleteName": "Joris Chotard",
-          "teamId": 6997,
-          "teamName": "Brest"
+          "athleteId": 265099,
+          "athleteName": "Montassar Talbi",
+          "teamId": 273,
+          "teamName": "Lorient"
         },
         {
           "rank": 21,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 223122,
-          "athleteName": "Maxime López",
-          "teamId": 6851,
-          "teamName": "Paris FC"
+          "athleteId": 248699,
+          "athleteName": "Matvei Safonov",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
         },
         {
           "rank": 22,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 334359,
-          "athleteName": "Pablo Pagis",
-          "teamId": 6851,
-          "teamName": "Paris FC"
+          "athleteId": 241029,
+          "athleteName": "Yehvann Diouf",
+          "teamId": 2502,
+          "teamName": "Nice"
         },
         {
           "rank": 23,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 304918,
-          "athleteName": "Ilan Kebbal",
-          "teamId": 6851,
-          "teamName": "Paris FC"
+          "athleteId": 199381,
+          "athleteName": "Yvon Mvogo",
+          "teamId": 273,
+          "teamName": "Lorient"
         },
         {
           "rank": 24,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 365783,
-          "athleteName": "Pathé Mboup",
-          "teamId": 6997,
-          "teamName": "Brest"
+          "athleteId": 181582,
+          "athleteName": "Adrien Monfray",
+          "teamId": 170,
+          "teamName": "Troyes"
         },
         {
           "rank": 25,
           "value": 0,
           "displayValue": "0",
-          "athleteId": 215574,
-          "athleteName": "Lucas Tousart",
-          "teamId": 6997,
-          "teamName": "Brest"
+          "athleteId": 131743,
+          "athleteName": "Anthony Lopes",
+          "teamId": 7868,
+          "teamName": "Angers"
         }
       ]
     },
@@ -1653,21 +1653,21 @@
         },
         {
           "rank": 3,
+          "value": 26,
+          "displayValue": "26",
+          "athleteId": 270173,
+          "athleteName": "Antoine Mille",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 4,
           "value": 25,
           "displayValue": "25",
           "athleteId": 319285,
           "athleteName": "Amir Richardson",
           "teamId": 3236,
           "teamName": "Le Havre AC"
-        },
-        {
-          "rank": 4,
-          "value": 24,
-          "displayValue": "24",
-          "athleteId": 270173,
-          "athleteName": "Antoine Mille",
-          "teamId": 170,
-          "teamName": "Troyes"
         },
         {
           "rank": 5,
@@ -1680,8 +1680,8 @@
         },
         {
           "rank": 6,
-          "value": 20,
-          "displayValue": "20",
+          "value": 21,
+          "displayValue": "21",
           "athleteId": 323058,
           "athleteName": "Dermane Karim",
           "teamId": 170,
@@ -1709,13 +1709,22 @@
           "rank": 9,
           "value": 18,
           "displayValue": "18",
+          "athleteId": 338006,
+          "athleteName": "Yassin Belkhdim",
+          "teamId": 7868,
+          "teamName": "Angers"
+        },
+        {
+          "rank": 10,
+          "value": 18,
+          "displayValue": "18",
           "athleteId": 385000,
           "athleteName": "Christ Tapé",
           "teamId": 179,
           "teamName": "Toulouse"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "value": 18,
           "displayValue": "18",
           "athleteId": 243748,
@@ -1724,31 +1733,22 @@
           "teamName": "AJ Auxerre"
         },
         {
-          "rank": 11,
-          "value": 17,
-          "displayValue": "17",
-          "athleteId": 316559,
-          "athleteName": "Názinho",
-          "teamId": 174,
-          "teamName": "AS Monaco"
-        },
-        {
           "rank": 12,
-          "value": 17,
-          "displayValue": "17",
-          "athleteId": 338006,
-          "athleteName": "Yassin Belkhdim",
-          "teamId": 7868,
-          "teamName": "Angers"
-        },
-        {
-          "rank": 13,
           "value": 17,
           "displayValue": "17",
           "athleteId": 3117410,
           "athleteName": "Jacobo Ortega Conde",
           "teamId": 180,
           "teamName": "Strasbourg"
+        },
+        {
+          "rank": 13,
+          "value": 17,
+          "displayValue": "17",
+          "athleteId": 316559,
+          "athleteName": "Názinho",
+          "teamId": 174,
+          "teamName": "AS Monaco"
         },
         {
           "rank": 14,
@@ -1763,19 +1763,19 @@
           "rank": 15,
           "value": 16,
           "displayValue": "16",
-          "athleteId": 221527,
-          "athleteName": "Pierre Lees-Melou",
-          "teamId": 6851,
-          "teamName": "Paris FC"
+          "athleteId": 196234,
+          "athleteName": "Branco van den Boomen",
+          "teamId": 7868,
+          "teamName": "Angers"
         },
         {
           "rank": 16,
           "value": 16,
           "displayValue": "16",
-          "athleteId": 196234,
-          "athleteName": "Branco van den Boomen",
-          "teamId": 7868,
-          "teamName": "Angers"
+          "athleteId": 221527,
+          "athleteName": "Pierre Lees-Melou",
+          "teamId": 6851,
+          "teamName": "Paris FC"
         },
         {
           "rank": 17,
@@ -1788,24 +1788,15 @@
         },
         {
           "rank": 18,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 334359,
-          "athleteName": "Pablo Pagis",
-          "teamId": 6851,
-          "teamName": "Paris FC"
+          "value": 16,
+          "displayValue": "16",
+          "athleteId": 123683,
+          "athleteName": "Benjamin André",
+          "teamId": 166,
+          "teamName": "Lille"
         },
         {
           "rank": 19,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 271137,
-          "athleteName": "Lassine Sinayoko",
-          "teamId": 6851,
-          "teamName": "Paris FC"
-        },
-        {
-          "rank": 20,
           "value": 15,
           "displayValue": "15",
           "athleteId": 379012,
@@ -1814,7 +1805,34 @@
           "teamName": "Strasbourg"
         },
         {
+          "rank": 20,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 334359,
+          "athleteName": "Pablo Pagis",
+          "teamId": 6851,
+          "teamName": "Paris FC"
+        },
+        {
           "rank": 21,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 271137,
+          "athleteName": "Lassine Sinayoko",
+          "teamId": 6851,
+          "teamName": "Paris FC"
+        },
+        {
+          "rank": 22,
+          "value": 15,
+          "displayValue": "15",
+          "athleteId": 3132216,
+          "athleteName": "Djibril Ouziad",
+          "teamId": 3236,
+          "teamName": "Le Havre AC"
+        },
+        {
+          "rank": 23,
           "value": 15,
           "displayValue": "15",
           "athleteId": 173266,
@@ -1823,7 +1841,7 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 15,
           "displayValue": "15",
           "athleteId": 341333,
@@ -1832,31 +1850,13 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "value": 15,
           "displayValue": "15",
           "athleteId": 181946,
           "athleteName": "Ruben Aguilar",
           "teamId": 175,
           "teamName": "Lens"
-        },
-        {
-          "rank": 24,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 123683,
-          "athleteName": "Benjamin André",
-          "teamId": 166,
-          "teamName": "Lille"
-        },
-        {
-          "rank": 25,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 190806,
-          "athleteName": "Przemyslaw Frankowski",
-          "teamId": 169,
-          "teamName": "Stade Rennais"
         }
       ]
     },
@@ -1876,8 +1876,8 @@
         },
         {
           "rank": 2,
-          "value": 34,
-          "displayValue": "34",
+          "value": 36,
+          "displayValue": "36",
           "athleteId": 225557,
           "athleteName": "Jean-Victor Makengo",
           "teamId": 273,
@@ -1885,8 +1885,8 @@
         },
         {
           "rank": 3,
-          "value": 33,
-          "displayValue": "33",
+          "value": 36,
+          "displayValue": "36",
           "athleteId": 379012,
           "athleteName": "Gessime Yassine",
           "teamId": 180,
@@ -1932,22 +1932,31 @@
           "rank": 8,
           "value": 20,
           "displayValue": "20",
-          "athleteId": 334359,
-          "athleteName": "Pablo Pagis",
-          "teamId": 6851,
-          "teamName": "Paris FC"
-        },
-        {
-          "rank": 9,
-          "value": 20,
-          "displayValue": "20",
           "athleteId": 156898,
           "athleteName": "Florian Thauvin",
           "teamId": 175,
           "teamName": "Lens"
         },
         {
+          "rank": 9,
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 347940,
+          "athleteName": "Dembo Sylla",
+          "teamId": 273,
+          "teamName": "Lorient"
+        },
+        {
           "rank": 10,
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 346359,
+          "athleteName": "Mouhamed Diop",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 11,
           "value": 20,
           "displayValue": "20",
           "athleteId": 319285,
@@ -1956,7 +1965,16 @@
           "teamName": "Le Havre AC"
         },
         {
-          "rank": 11,
+          "rank": 12,
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 334359,
+          "athleteName": "Pablo Pagis",
+          "teamId": 6851,
+          "teamName": "Paris FC"
+        },
+        {
+          "rank": 13,
           "value": 20,
           "displayValue": "20",
           "athleteId": 330412,
@@ -1965,7 +1983,16 @@
           "teamName": "Brest"
         },
         {
-          "rank": 12,
+          "rank": 14,
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 3132216,
+          "athleteName": "Djibril Ouziad",
+          "teamId": 3236,
+          "teamName": "Le Havre AC"
+        },
+        {
+          "rank": 15,
           "value": 20,
           "displayValue": "20",
           "athleteId": 268591,
@@ -1974,16 +2001,16 @@
           "teamName": "AJ Auxerre"
         },
         {
-          "rank": 13,
-          "value": 19,
-          "displayValue": "19",
-          "athleteId": 347940,
-          "athleteName": "Dembo Sylla",
-          "teamId": 273,
-          "teamName": "Lorient"
+          "rank": 16,
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 262482,
+          "athleteName": "Lucas Buades",
+          "teamId": 2697,
+          "teamName": "Le Mans"
         },
         {
-          "rank": 14,
+          "rank": 17,
           "value": 19,
           "displayValue": "19",
           "athleteId": 192060,
@@ -1992,7 +2019,16 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 15,
+          "rank": 18,
+          "value": 19,
+          "displayValue": "19",
+          "athleteId": 408780,
+          "athleteName": "Anis Ouzenadji",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 19,
           "value": 18,
           "displayValue": "18",
           "athleteId": 324572,
@@ -2001,25 +2037,7 @@
           "teamName": "Brest"
         },
         {
-          "rank": 16,
-          "value": 18,
-          "displayValue": "18",
-          "athleteId": 346359,
-          "athleteName": "Mouhamed Diop",
-          "teamId": 170,
-          "teamName": "Troyes"
-        },
-        {
-          "rank": 17,
-          "value": 18,
-          "displayValue": "18",
-          "athleteId": 262482,
-          "athleteName": "Lucas Buades",
-          "teamId": 2697,
-          "teamName": "Le Mans"
-        },
-        {
-          "rank": 18,
+          "rank": 20,
           "value": 17,
           "displayValue": "17",
           "athleteId": 192015,
@@ -2028,16 +2046,7 @@
           "teamName": "Brest"
         },
         {
-          "rank": 19,
-          "value": 17,
-          "displayValue": "17",
-          "athleteId": 238917,
-          "athleteName": "Amine Harit",
-          "teamId": 176,
-          "teamName": "Marseille"
-        },
-        {
-          "rank": 20,
+          "rank": 21,
           "value": 17,
           "displayValue": "17",
           "athleteId": 318779,
@@ -2046,7 +2055,7 @@
           "teamName": "Lille"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "value": 17,
           "displayValue": "17",
           "athleteId": 284333,
@@ -2055,22 +2064,13 @@
           "teamName": "Angers"
         },
         {
-          "rank": 22,
-          "value": 17,
-          "displayValue": "17",
-          "athleteId": 3132216,
-          "athleteName": "Djibril Ouziad",
-          "teamId": 3236,
-          "teamName": "Le Havre AC"
-        },
-        {
           "rank": 23,
           "value": 17,
           "displayValue": "17",
-          "athleteId": 408780,
-          "athleteName": "Anis Ouzenadji",
-          "teamId": 170,
-          "teamName": "Troyes"
+          "athleteId": 238917,
+          "athleteName": "Amine Harit",
+          "teamId": 176,
+          "teamName": "Marseille"
         },
         {
           "rank": 24,
@@ -2085,10 +2085,10 @@
           "rank": 25,
           "value": 16,
           "displayValue": "16",
-          "athleteId": 323722,
-          "athleteName": "Kévin Danois",
-          "teamId": 172,
-          "teamName": "AJ Auxerre"
+          "athleteId": 250853,
+          "athleteName": "Romain Perraud",
+          "teamId": 166,
+          "teamName": "Lille"
         }
       ]
     },
@@ -2099,8 +2099,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 38,
-          "displayValue": "38",
+          "value": 39,
+          "displayValue": "39",
           "athleteId": 231366,
           "athleteName": "Mbwana Samatta",
           "teamId": 3236,
@@ -2137,13 +2137,22 @@
           "rank": 5,
           "value": 30,
           "displayValue": "30",
+          "athleteId": 156898,
+          "athleteName": "Florian Thauvin",
+          "teamId": 175,
+          "teamName": "Lens"
+        },
+        {
+          "rank": 6,
+          "value": 30,
+          "displayValue": "30",
           "athleteId": 306664,
           "athleteName": "Casper Tengstedt",
           "teamId": 179,
           "teamName": "Toulouse"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 29,
           "displayValue": "29",
           "athleteId": 323850,
@@ -2152,16 +2161,16 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 7,
-          "value": 28,
-          "displayValue": "28",
-          "athleteId": 156898,
-          "athleteName": "Florian Thauvin",
-          "teamId": 175,
-          "teamName": "Lens"
+          "rank": 8,
+          "value": 29,
+          "displayValue": "29",
+          "athleteId": 229744,
+          "athleteName": "Ousmane Dembélé",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 28,
           "displayValue": "28",
           "athleteId": 336388,
@@ -2170,16 +2179,16 @@
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 27,
           "displayValue": "27",
-          "athleteId": 259743,
-          "athleteName": "Amine Gouiri",
-          "teamId": 176,
-          "teamName": "Marseille"
+          "athleteId": 268720,
+          "athleteName": "Louis Mafouta",
+          "teamId": 2697,
+          "teamName": "Le Mans"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "value": 27,
           "displayValue": "27",
           "athleteId": 314388,
@@ -2188,7 +2197,34 @@
           "teamName": "Angers"
         },
         {
-          "rank": 11,
+          "rank": 12,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 259743,
+          "athleteName": "Amine Gouiri",
+          "teamId": 176,
+          "teamName": "Marseille"
+        },
+        {
+          "rank": 13,
+          "value": 26,
+          "displayValue": "26",
+          "athleteId": 243514,
+          "athleteName": "Josh Maja",
+          "teamId": 3236,
+          "teamName": "Le Havre AC"
+        },
+        {
+          "rank": 14,
+          "value": 26,
+          "displayValue": "26",
+          "athleteId": 311118,
+          "athleteName": "Elye Wahi",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 15,
           "value": 25,
           "displayValue": "25",
           "athleteId": 334359,
@@ -2197,7 +2233,7 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 12,
+          "rank": 16,
           "value": 25,
           "displayValue": "25",
           "athleteId": 304918,
@@ -2206,16 +2242,7 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 13,
-          "value": 25,
-          "displayValue": "25",
-          "athleteId": 268720,
-          "athleteName": "Louis Mafouta",
-          "teamId": 2697,
-          "teamName": "Le Mans"
-        },
-        {
-          "rank": 14,
+          "rank": 17,
           "value": 25,
           "displayValue": "25",
           "athleteId": 265869,
@@ -2224,16 +2251,7 @@
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 15,
-          "value": 25,
-          "displayValue": "25",
-          "athleteId": 243514,
-          "athleteName": "Josh Maja",
-          "teamId": 3236,
-          "teamName": "Le Havre AC"
-        },
-        {
-          "rank": 16,
+          "rank": 18,
           "value": 24,
           "displayValue": "24",
           "athleteId": 289114,
@@ -2242,7 +2260,16 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "value": 23,
+          "displayValue": "23",
+          "athleteId": 176406,
+          "athleteName": "Renaud Ripart",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 20,
           "value": 23,
           "displayValue": "23",
           "athleteId": 341333,
@@ -2251,7 +2278,7 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 18,
+          "rank": 21,
           "value": 23,
           "displayValue": "23",
           "athleteId": 333310,
@@ -2260,7 +2287,16 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 19,
+          "rank": 22,
+          "value": 22,
+          "displayValue": "22",
+          "athleteId": 232089,
+          "athleteName": "Jonathan Clauss",
+          "teamId": 2502,
+          "teamName": "Nice"
+        },
+        {
+          "rank": 23,
           "value": 22,
           "displayValue": "22",
           "athleteId": 330412,
@@ -2269,58 +2305,22 @@
           "teamName": "Brest"
         },
         {
-          "rank": 20,
+          "rank": 24,
           "value": 22,
           "displayValue": "22",
-          "athleteId": 176406,
-          "athleteName": "Renaud Ripart",
-          "teamId": 170,
-          "teamName": "Troyes"
+          "athleteId": 315384,
+          "athleteName": "Mohamed Amoura",
+          "teamId": 2502,
+          "teamName": "Nice"
         },
         {
-          "rank": 21,
+          "rank": 25,
           "value": 21,
           "displayValue": "21",
           "athleteId": 268591,
           "athleteName": "Romain Faivre",
           "teamId": 172,
           "teamName": "AJ Auxerre"
-        },
-        {
-          "rank": 22,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 311118,
-          "athleteName": "Elye Wahi",
-          "teamId": 2502,
-          "teamName": "Nice"
-        },
-        {
-          "rank": 23,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 240233,
-          "athleteName": "Achraf Hakimi",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 24,
-          "value": 21,
-          "displayValue": "21",
-          "athleteId": 365789,
-          "athleteName": "Paris Brunner",
-          "teamId": 174,
-          "teamName": "AS Monaco"
-        },
-        {
-          "rank": 25,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 232089,
-          "athleteName": "Jonathan Clauss",
-          "teamId": 2502,
-          "teamName": "Nice"
         }
       ]
     },
@@ -2340,6 +2340,15 @@
         },
         {
           "rank": 2,
+          "value": 972,
+          "displayValue": "972",
+          "athleteId": 288897,
+          "athleteName": "Vitinha",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 3,
           "value": 908,
           "displayValue": "908",
           "athleteId": 332549,
@@ -2348,16 +2357,16 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 3,
-          "value": 849,
-          "displayValue": "849",
-          "athleteId": 288897,
-          "athleteName": "Vitinha",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
+          "rank": 4,
+          "value": 824,
+          "displayValue": "824",
+          "athleteId": 255192,
+          "athleteName": "Youssouf Ndayishimiye",
+          "teamId": 2502,
+          "teamName": "Nice"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 774,
           "displayValue": "774",
           "athleteId": 362288,
@@ -2366,7 +2375,7 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 764,
           "displayValue": "764",
           "athleteId": 271244,
@@ -2375,7 +2384,7 @@
           "teamName": "Toulouse"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "value": 755,
           "displayValue": "755",
           "athleteId": 221527,
@@ -2384,16 +2393,16 @@
           "teamName": "Paris FC"
         },
         {
-          "rank": 7,
-          "value": 733,
-          "displayValue": "733",
-          "athleteId": 255192,
-          "athleteName": "Youssouf Ndayishimiye",
-          "teamId": 2502,
-          "teamName": "Nice"
+          "rank": 8,
+          "value": 720,
+          "displayValue": "720",
+          "athleteId": 345581,
+          "athleteName": "Warren Zaïre-Emery",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "value": 701,
           "displayValue": "701",
           "athleteId": 77072,
@@ -2402,7 +2411,7 @@
           "teamName": "Toulouse"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 685,
           "displayValue": "685",
           "athleteId": 307115,
@@ -2411,7 +2420,7 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "value": 675,
           "displayValue": "675",
           "athleteId": 38721,
@@ -2420,7 +2429,16 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 11,
+          "rank": 12,
+          "value": 672,
+          "displayValue": "672",
+          "athleteId": 318577,
+          "athleteName": "Nathan Ngoy",
+          "teamId": 166,
+          "teamName": "Lille"
+        },
+        {
+          "rank": 13,
           "value": 666,
           "displayValue": "666",
           "athleteId": 155532,
@@ -2429,7 +2447,7 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 12,
+          "rank": 14,
           "value": 661,
           "displayValue": "661",
           "athleteId": 307713,
@@ -2438,16 +2456,16 @@
           "teamName": "Stade Rennais"
         },
         {
-          "rank": 13,
-          "value": 636,
-          "displayValue": "636",
-          "athleteId": 345581,
-          "athleteName": "Warren Zaïre-Emery",
+          "rank": 15,
+          "value": 630,
+          "displayValue": "630",
+          "athleteId": 240233,
+          "athleteName": "Achraf Hakimi",
           "teamId": 160,
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 14,
+          "rank": 16,
           "value": 616,
           "displayValue": "616",
           "athleteId": 213181,
@@ -2456,16 +2474,25 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 15,
-          "value": 600,
-          "displayValue": "600",
-          "athleteId": 318577,
-          "athleteName": "Nathan Ngoy",
-          "teamId": 166,
-          "teamName": "Lille"
+          "rank": 17,
+          "value": 614,
+          "displayValue": "614",
+          "athleteId": 315215,
+          "athleteName": "Noah Cadiou",
+          "teamId": 273,
+          "teamName": "Lorient"
         },
         {
-          "rank": 16,
+          "rank": 18,
+          "value": 603,
+          "displayValue": "603",
+          "athleteId": 265099,
+          "athleteName": "Montassar Talbi",
+          "teamId": 273,
+          "teamName": "Lorient"
+        },
+        {
+          "rank": 19,
           "value": 599,
           "displayValue": "599",
           "athleteId": 245243,
@@ -2474,7 +2501,25 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 17,
+          "rank": 20,
+          "value": 593,
+          "displayValue": "593",
+          "athleteId": 196200,
+          "athleteName": "Lucas Hernández",
+          "teamId": 160,
+          "teamName": "Paris Saint-Germain"
+        },
+        {
+          "rank": 21,
+          "value": 592,
+          "displayValue": "592",
+          "athleteId": 181582,
+          "athleteName": "Adrien Monfray",
+          "teamId": 170,
+          "teamName": "Troyes"
+        },
+        {
+          "rank": 22,
           "value": 585,
           "displayValue": "585",
           "athleteId": 340900,
@@ -2483,7 +2528,7 @@
           "teamName": "Lille"
         },
         {
-          "rank": 18,
+          "rank": 23,
           "value": 581,
           "displayValue": "581",
           "athleteId": 3117261,
@@ -2492,67 +2537,22 @@
           "teamName": "Nice"
         },
         {
-          "rank": 19,
-          "value": 574,
-          "displayValue": "574",
-          "athleteId": 315215,
-          "athleteName": "Noah Cadiou",
-          "teamId": 273,
-          "teamName": "Lorient"
-        },
-        {
-          "rank": 20,
-          "value": 566,
-          "displayValue": "566",
-          "athleteId": 265099,
-          "athleteName": "Montassar Talbi",
-          "teamId": 273,
-          "teamName": "Lorient"
-        },
-        {
-          "rank": 21,
-          "value": 546,
-          "displayValue": "546",
-          "athleteId": 345563,
-          "athleteName": "Nathaniel Adjei",
-          "teamId": 273,
-          "teamName": "Lorient"
-        },
-        {
-          "rank": 22,
-          "value": 543,
-          "displayValue": "543",
-          "athleteId": 240233,
-          "athleteName": "Achraf Hakimi",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
-          "rank": 23,
-          "value": 542,
-          "displayValue": "542",
-          "athleteId": 196200,
-          "athleteName": "Lucas Hernández",
-          "teamId": 160,
-          "teamName": "Paris Saint-Germain"
-        },
-        {
           "rank": 24,
-          "value": 540,
-          "displayValue": "540",
-          "athleteId": 159543,
-          "athleteName": "Pierre-Emile Højbjerg",
-          "teamId": 176,
-          "teamName": "Marseille"
+          "value": 575,
+          "displayValue": "575",
+          "athleteId": 236957,
+          "athleteName": "Mohamed Abdelmoneim",
+          "teamId": 2502,
+          "teamName": "Nice"
         },
         {
           "rank": 25,
-          "value": 529,
-          "displayValue": "529",
-          "athleteId": 181582,
-          "athleteName": "Adrien Monfray",
-          "teamId": 170,
-          "teamName": "Troyes"
+          "value": 573,
+          "displayValue": "573",
+          "athleteId": 412232,
+          "athleteName": "Ousmane Camara",
+          "teamId": 7868,
+          "teamName": "Angers"
         }
       ]
     },
@@ -2563,6 +2563,15 @@
       "entries": [
         {
           "rank": 1,
+          "value": 50,
+          "displayValue": "50",
+          "athleteId": 131743,
+          "athleteName": "Anthony Lopes",
+          "teamId": 7868,
+          "teamName": "Angers"
+        },
+        {
+          "rank": 2,
           "value": 47,
           "displayValue": "47",
           "athleteId": 228707,
@@ -2571,34 +2580,43 @@
           "teamName": "Marseille"
         },
         {
-          "rank": 2,
-          "value": 47,
-          "displayValue": "47",
-          "athleteId": 131743,
-          "athleteName": "Anthony Lopes",
-          "teamId": 7868,
-          "teamName": "Angers"
+          "rank": 3,
+          "value": 45,
+          "displayValue": "45",
+          "athleteId": 199381,
+          "athleteName": "Yvon Mvogo",
+          "teamId": 273,
+          "teamName": "Lorient"
         },
         {
-          "rank": 3,
-          "value": 39,
-          "displayValue": "39",
+          "rank": 4,
+          "value": 40,
+          "displayValue": "40",
           "athleteId": 241029,
           "athleteName": "Yehvann Diouf",
           "teamId": 2502,
           "teamName": "Nice"
         },
         {
-          "rank": 4,
-          "value": 37,
-          "displayValue": "37",
+          "rank": 5,
+          "value": 39,
+          "displayValue": "39",
           "athleteId": 344517,
           "athleteName": "Robin Risser",
           "teamId": 175,
           "teamName": "Lens"
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "value": 36,
+          "displayValue": "36",
+          "athleteId": 304256,
+          "athleteName": "Filip Jørgensen",
+          "teamId": 180,
+          "teamName": "Strasbourg"
+        },
+        {
+          "rank": 7,
           "value": 36,
           "displayValue": "36",
           "athleteId": 286433,
@@ -2607,7 +2625,16 @@
           "teamName": "Brest"
         },
         {
-          "rank": 6,
+          "rank": 8,
+          "value": 36,
+          "displayValue": "36",
+          "athleteId": 257267,
+          "athleteName": "Berke Özer",
+          "teamId": 166,
+          "teamName": "Lille"
+        },
+        {
+          "rank": 9,
           "value": 36,
           "displayValue": "36",
           "athleteId": 134169,
@@ -2616,7 +2643,7 @@
           "teamName": "AS Monaco"
         },
         {
-          "rank": 7,
+          "rank": 10,
           "value": 36,
           "displayValue": "36",
           "athleteId": 221278,
@@ -2625,45 +2652,18 @@
           "teamName": "Lyon"
         },
         {
-          "rank": 8,
-          "value": 35,
-          "displayValue": "35",
-          "athleteId": 304256,
-          "athleteName": "Filip Jørgensen",
-          "teamId": 180,
-          "teamName": "Strasbourg"
-        },
-        {
-          "rank": 9,
-          "value": 35,
-          "displayValue": "35",
-          "athleteId": 199381,
-          "athleteName": "Yvon Mvogo",
-          "teamId": 273,
-          "teamName": "Lorient"
-        },
-        {
-          "rank": 10,
-          "value": 33,
-          "displayValue": "33",
+          "rank": 11,
+          "value": 34,
+          "displayValue": "34",
           "athleteId": 248699,
           "athleteName": "Matvei Safonov",
           "teamId": 160,
           "teamName": "Paris Saint-Germain"
         },
         {
-          "rank": 11,
-          "value": 33,
-          "displayValue": "33",
-          "athleteId": 257267,
-          "athleteName": "Berke Özer",
-          "teamId": 166,
-          "teamName": "Lille"
-        },
-        {
           "rank": 12,
-          "value": 32,
-          "displayValue": "32",
+          "value": 34,
+          "displayValue": "34",
           "athleteId": 233308,
           "athleteName": "Nicolas Kocik",
           "teamId": 2697,
@@ -2707,6 +2707,15 @@
         },
         {
           "rank": 17,
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 255780,
+          "athleteName": "Arnaud Bodart",
+          "teamId": 3236,
+          "teamName": "Le Havre AC"
+        },
+        {
+          "rank": 18,
           "value": 17,
           "displayValue": "17",
           "athleteId": 335240,
@@ -2715,7 +2724,7 @@
           "teamName": "Troyes"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "value": 17,
           "displayValue": "17",
           "athleteId": 211669,
@@ -2724,18 +2733,9 @@
           "teamName": "Le Havre AC"
         },
         {
-          "rank": 19,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 159312,
-          "athleteName": "Paul Nardi",
-          "teamId": 172,
-          "teamName": "AJ Auxerre"
-        },
-        {
           "rank": 20,
-          "value": 11,
-          "displayValue": "11",
+          "value": 14,
+          "displayValue": "14",
           "athleteId": 206835,
           "athleteName": "Hillel Konaté",
           "teamId": 170,
@@ -2743,12 +2743,12 @@
         },
         {
           "rank": 21,
-          "value": 11,
-          "displayValue": "11",
-          "athleteId": 255780,
-          "athleteName": "Arnaud Bodart",
-          "teamId": 3236,
-          "teamName": "Le Havre AC"
+          "value": 13,
+          "displayValue": "13",
+          "athleteId": 159312,
+          "athleteName": "Paul Nardi",
+          "teamId": 172,
+          "teamName": "AJ Auxerre"
         },
         {
           "rank": 22,

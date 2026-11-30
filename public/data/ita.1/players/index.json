@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-29T03:39:57.163Z",
+  "updateTime": "2026-11-30T04:07:45.706Z",
   "league": "ita.1",
   "season": "2026",
-  "count": 662,
+  "count": 663,
   "players": [
     {
       "id": 259481,
@@ -45,6 +45,19 @@
       "team": "Frosinone"
     },
     {
+      "id": 217331,
+      "name": "Marcus Thuram",
+      "teamId": 110,
+      "position": "F",
+      "age": 29,
+      "goals": 8,
+      "assists": 3,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 9,
+      "team": "Internazionale"
+    },
+    {
       "id": 258158,
       "name": "Nikola Krstovic",
       "teamId": 105,
@@ -69,19 +82,6 @@
       "flag": "flags/it.png",
       "jersey": 70,
       "team": "AC Milan"
-    },
-    {
-      "id": 217331,
-      "name": "Marcus Thuram",
-      "teamId": 110,
-      "position": "F",
-      "age": 29,
-      "goals": 6,
-      "assists": 3,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 9,
-      "team": "Internazionale"
     },
     {
       "id": 275444,
@@ -136,6 +136,19 @@
       "team": "AC Milan"
     },
     {
+      "id": 213725,
+      "name": "Ché Adams",
+      "teamId": 239,
+      "position": "F",
+      "age": 30,
+      "goals": 5,
+      "assists": 0,
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
+      "jersey": 19,
+      "team": "Torino"
+    },
+    {
       "id": 225607,
       "name": "Christian Pulisic",
       "teamId": 103,
@@ -188,6 +201,32 @@
       "team": "Frosinone"
     },
     {
+      "id": 291550,
+      "name": "Gustav Isaksen",
+      "teamId": 112,
+      "position": "F",
+      "age": 25,
+      "goals": 5,
+      "assists": 2,
+      "citizenship": "Denmark",
+      "flag": "flags/dk.png",
+      "jersey": 11,
+      "team": "Lazio"
+    },
+    {
+      "id": 219713,
+      "name": "Lautaro Martínez",
+      "teamId": 110,
+      "position": "F",
+      "age": 29,
+      "goals": 5,
+      "assists": 1,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 10,
+      "team": "Internazionale"
+    },
+    {
       "id": 387204,
       "name": "Rodrigo Mora",
       "teamId": 104,
@@ -212,19 +251,6 @@
       "flag": "flags/gr.png",
       "jersey": 9,
       "team": "Como"
-    },
-    {
-      "id": 213725,
-      "name": "Ché Adams",
-      "teamId": 239,
-      "position": "F",
-      "age": 30,
-      "goals": 4,
-      "assists": 0,
-      "citizenship": "Scotland",
-      "flag": "flags/gb-sct.png",
-      "jersey": 19,
-      "team": "Torino"
     },
     {
       "id": 340678,
@@ -253,19 +279,6 @@
       "team": "Fiorentina"
     },
     {
-      "id": 291550,
-      "name": "Gustav Isaksen",
-      "teamId": 112,
-      "position": "F",
-      "age": 25,
-      "goals": 4,
-      "assists": 2,
-      "citizenship": "Denmark",
-      "flag": "flags/dk.png",
-      "jersey": 11,
-      "team": "Lazio"
-    },
-    {
       "id": 134947,
       "name": "Kevin De Bruyne",
       "teamId": 114,
@@ -277,19 +290,6 @@
       "flag": "flags/be.png",
       "jersey": 11,
       "team": "Napoli"
-    },
-    {
-      "id": 219713,
-      "name": "Lautaro Martínez",
-      "teamId": 110,
-      "position": "F",
-      "age": 29,
-      "goals": 4,
-      "assists": 0,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 10,
-      "team": "Internazionale"
     },
     {
       "id": 312757,
@@ -487,6 +487,19 @@
       "team": "Como"
     },
     {
+      "id": 341494,
+      "name": "Petar Sucic",
+      "teamId": 110,
+      "position": "M",
+      "age": 23,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Croatia",
+      "flag": "flags/hr.png",
+      "jersey": 8,
+      "team": "Internazionale"
+    },
+    {
       "id": 309273,
       "name": "Rasmus Højlund",
       "teamId": 114,
@@ -537,6 +550,19 @@
       "flag": "flags/it.png",
       "jersey": 76,
       "team": "Parma"
+    },
+    {
+      "id": 306390,
+      "name": "Tomas Bobcek",
+      "teamId": 4057,
+      "position": "F",
+      "age": 25,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Slovakia",
+      "flag": "flags/sk.png",
+      "jersey": 89,
+      "team": "Frosinone"
     },
     {
       "id": 344917,
@@ -922,7 +948,7 @@
       "position": "M",
       "age": 31,
       "goals": 2,
-      "assists": 5,
+      "assists": 7,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 10,
@@ -968,17 +994,17 @@
       "team": "Udinese"
     },
     {
-      "id": 341494,
-      "name": "Petar Sucic",
-      "teamId": 110,
-      "position": "M",
+      "id": 333311,
+      "name": "Oliver Provstgaard",
+      "teamId": 112,
+      "position": "D",
       "age": 23,
       "goals": 2,
       "assists": 0,
-      "citizenship": "Croatia",
-      "flag": "flags/hr.png",
-      "jersey": 8,
-      "team": "Internazionale"
+      "citizenship": "Denmark",
+      "flag": "flags/dk.png",
+      "jersey": 25,
+      "team": "Lazio"
     },
     {
       "id": 177782,
@@ -1580,14 +1606,14 @@
     },
     {
       "id": 139008,
-      "name": "Joao Victor",
+      "name": "João Mário",
       "teamId": 109,
       "position": "D",
-      "age": 31,
+      "age": 26,
       "goals": 1,
       "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
       "jersey": 17,
       "team": "Fiorentina"
     },
@@ -1995,19 +2021,6 @@
       "team": "Lecce"
     },
     {
-      "id": 333311,
-      "name": "Oliver Provstgaard",
-      "teamId": 112,
-      "position": "D",
-      "age": 23,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Denmark",
-      "flag": "flags/dk.png",
-      "jersey": 25,
-      "team": "Lazio"
-    },
-    {
       "id": 322771,
       "name": "Omari Hutchinson",
       "teamId": 103,
@@ -2027,7 +2040,7 @@
       "position": "M",
       "age": 25,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 73,
@@ -2272,7 +2285,7 @@
       "name": "Yann Bisseck",
       "teamId": 110,
       "position": "D",
-      "age": 25,
+      "age": 26,
       "goals": 1,
       "assists": 0,
       "citizenship": "Germany",
@@ -2599,7 +2612,7 @@
       "position": "F",
       "age": 27,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 24,
@@ -4305,7 +4318,7 @@
       "assists": 0,
       "citizenship": "Italy",
       "flag": "flags/it.png",
-      "jersey": null,
+      "jersey": 75,
       "team": "Bologna"
     },
     {
@@ -4497,7 +4510,7 @@
       "position": "M",
       "age": 22,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Lithuania",
       "flag": "flags/lt.png",
       "jersey": 66,
@@ -5137,7 +5150,7 @@
       "assists": 0,
       "citizenship": null,
       "flag": null,
-      "jersey": 98,
+      "jersey": 34,
       "team": "Bologna"
     },
     {
@@ -5808,7 +5821,7 @@
       "name": "Manuel Lazzari",
       "teamId": 112,
       "position": "M",
-      "age": 32,
+      "age": 33,
       "goals": 0,
       "assists": 0,
       "citizenship": "Italy",
@@ -7624,19 +7637,6 @@
       "team": "Venezia"
     },
     {
-      "id": 306390,
-      "name": "Tomas Bobcek",
-      "teamId": 4057,
-      "position": "F",
-      "age": 25,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Slovakia",
-      "flag": "flags/sk.png",
-      "jersey": 89,
-      "team": "Frosinone"
-    },
-    {
       "id": 388285,
       "name": "Toni Fernández",
       "teamId": 17530,
@@ -7940,7 +7940,7 @@
       "name": "Yunus Musah",
       "teamId": 103,
       "position": "M",
-      "age": 23,
+      "age": 24,
       "goals": 0,
       "assists": 0,
       "citizenship": "USA",
@@ -8506,6 +8506,19 @@
       "flag": "flags/it.png",
       "jersey": 44,
       "team": "Juventus"
+    },
+    {
+      "id": 5335014,
+      "name": "Niccolò Turnone",
+      "teamId": 109,
+      "position": "D",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 77,
+      "team": "Fiorentina"
     },
     {
       "id": 391033,

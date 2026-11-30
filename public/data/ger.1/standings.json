@@ -1,22 +1,22 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-11-29T04:02:17.731Z",
+  "updateTime": "2026-11-30T04:30:23.240Z",
   "league": "ger.1",
   "season": "2026",
-  "matchesCounted": 96,
+  "matchesCounted": 99,
   "count": 18,
   "standings": [
     {
       "rank": 1,
       "teamId": 124,
       "team": "Borussia Dortmund",
-      "played": 10,
+      "played": 11,
       "won": 7,
       "drawn": 3,
-      "lost": 0,
-      "goalsFor": 17,
-      "goalsAgainst": 7,
-      "goalDiff": 10,
+      "lost": 1,
+      "goalsFor": 18,
+      "goalsAgainst": 9,
+      "goalDiff": 9,
       "points": 24
     },
     {
@@ -36,40 +36,40 @@
       "rank": 3,
       "teamId": 126,
       "team": "SC Freiburg",
-      "played": 10,
+      "played": 11,
       "won": 7,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 2,
-      "goalsFor": 21,
-      "goalsAgainst": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 12,
       "goalDiff": 11,
-      "points": 22
+      "points": 23
     },
     {
       "rank": 4,
       "teamId": 11420,
       "team": "RB Leipzig",
-      "played": 10,
+      "played": 11,
       "won": 7,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 3,
-      "goalsFor": 32,
-      "goalsAgainst": 14,
+      "goalsFor": 34,
+      "goalsAgainst": 16,
       "goalDiff": 18,
-      "points": 21
+      "points": 22
     },
     {
       "rank": 5,
       "teamId": 131,
       "team": "Bayer Leverkusen",
-      "played": 10,
-      "won": 6,
+      "played": 11,
+      "won": 7,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
-      "goalDiff": 7,
-      "points": 19
+      "goalsFor": 26,
+      "goalsAgainst": 18,
+      "goalDiff": 8,
+      "points": 22
     },
     {
       "rank": 6,
@@ -99,6 +99,19 @@
     },
     {
       "rank": 8,
+      "teamId": 3841,
+      "team": "FC Augsburg",
+      "played": 11,
+      "won": 4,
+      "drawn": 3,
+      "lost": 4,
+      "goalsFor": 27,
+      "goalsAgainst": 21,
+      "goalDiff": 6,
+      "points": 15
+    },
+    {
+      "rank": 9,
       "teamId": 134,
       "team": "VfB Stuttgart",
       "played": 11,
@@ -111,7 +124,7 @@
       "points": 14
     },
     {
-      "rank": 9,
+      "rank": 10,
       "teamId": 122,
       "team": "FC Cologne",
       "played": 11,
@@ -124,7 +137,7 @@
       "points": 13
     },
     {
-      "rank": 10,
+      "rank": 11,
       "teamId": 3307,
       "team": "SC Paderborn 07",
       "played": 11,
@@ -137,7 +150,7 @@
       "points": 13
     },
     {
-      "rank": 11,
+      "rank": 12,
       "teamId": 2950,
       "team": "Mainz",
       "played": 11,
@@ -150,7 +163,7 @@
       "points": 13
     },
     {
-      "rank": 12,
+      "rank": 13,
       "teamId": 10388,
       "team": "SV Elversberg",
       "played": 11,
@@ -163,7 +176,7 @@
       "points": 13
     },
     {
-      "rank": 13,
+      "rank": 14,
       "teamId": 127,
       "team": "Hamburg SV",
       "played": 11,
@@ -176,29 +189,16 @@
       "points": 13
     },
     {
-      "rank": 14,
-      "teamId": 3841,
-      "team": "FC Augsburg",
-      "played": 10,
-      "won": 3,
-      "drawn": 3,
-      "lost": 4,
-      "goalsFor": 23,
-      "goalsAgainst": 21,
-      "goalDiff": 2,
-      "points": 12
-    },
-    {
       "rank": 15,
       "teamId": 7911,
       "team": "TSG Hoffenheim",
-      "played": 10,
+      "played": 11,
       "won": 4,
       "drawn": 0,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 16,
-      "goalsAgainst": 18,
-      "goalDiff": -2,
+      "goalsAgainst": 22,
+      "goalDiff": -6,
       "points": 12
     },
     {
