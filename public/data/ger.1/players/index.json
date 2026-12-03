@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-30T04:12:10.466Z",
+  "updateTime": "2026-12-03T22:15:40.532Z",
   "league": "ger.1",
   "season": "2026",
   "count": 545,
@@ -24,7 +24,7 @@
       "teamId": 131,
       "position": "F",
       "age": 30,
-      "goals": 9,
+      "goals": 10,
       "assists": 2,
       "citizenship": "Czechia",
       "flag": "flags/cz.png",
@@ -69,6 +69,45 @@
       "flag": "flags/de.png",
       "jersey": 11,
       "team": "Eintracht Frankfurt"
+    },
+    {
+      "id": 222176,
+      "name": "Christopher Nkunku",
+      "teamId": 11420,
+      "position": "F",
+      "age": 29,
+      "goals": 6,
+      "assists": 3,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 28,
+      "team": "RB Leipzig"
+    },
+    {
+      "id": 281122,
+      "name": "Felix Nmecha",
+      "teamId": 124,
+      "position": "M",
+      "age": 26,
+      "goals": 6,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 8,
+      "team": "Borussia Dortmund"
+    },
+    {
+      "id": 310883,
+      "name": "Igor Matanovic",
+      "teamId": 126,
+      "position": "F",
+      "age": 23,
+      "goals": 6,
+      "assists": 1,
+      "citizenship": "Croatia",
+      "flag": "flags/hr.png",
+      "jersey": 31,
+      "team": "SC Freiburg"
     },
     {
       "id": 274887,
@@ -123,19 +162,6 @@
       "team": "RB Leipzig"
     },
     {
-      "id": 222176,
-      "name": "Christopher Nkunku",
-      "teamId": 11420,
-      "position": "F",
-      "age": 29,
-      "goals": 5,
-      "assists": 3,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 28,
-      "team": "RB Leipzig"
-    },
-    {
       "id": 269136,
       "name": "Ermedin Demirovic",
       "teamId": 134,
@@ -147,32 +173,6 @@
       "flag": "flags/ba.png",
       "jersey": 9,
       "team": "VfB Stuttgart"
-    },
-    {
-      "id": 281122,
-      "name": "Felix Nmecha",
-      "teamId": 124,
-      "position": "M",
-      "age": 26,
-      "goals": 5,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 8,
-      "team": "Borussia Dortmund"
-    },
-    {
-      "id": 310883,
-      "name": "Igor Matanovic",
-      "teamId": 126,
-      "position": "F",
-      "age": 23,
-      "goals": 5,
-      "assists": 1,
-      "citizenship": "Croatia",
-      "flag": "flags/hr.png",
-      "jersey": 31,
-      "team": "SC Freiburg"
     },
     {
       "id": 380795,
@@ -292,6 +292,32 @@
       "team": "SV Elversberg"
     },
     {
+      "id": 214203,
+      "name": "Maximilian Eggestein",
+      "teamId": 126,
+      "position": "M",
+      "age": 29,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 8,
+      "team": "SC Freiburg"
+    },
+    {
+      "id": 274897,
+      "name": "Christoph Baumgartner",
+      "teamId": 11420,
+      "position": "M",
+      "age": 27,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Austria",
+      "flag": "flags/at.png",
+      "jersey": 14,
+      "team": "RB Leipzig"
+    },
+    {
       "id": 222793,
       "name": "Dayot Upamecano",
       "teamId": 132,
@@ -303,6 +329,32 @@
       "flag": "flags/fr.png",
       "jersey": 2,
       "team": "Bayern Munich"
+    },
+    {
+      "id": 364080,
+      "name": "Ezequiel Fernández",
+      "teamId": 131,
+      "position": "M",
+      "age": 24,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 6,
+      "team": "Bayer Leverkusen"
+    },
+    {
+      "id": 308908,
+      "name": "Fabian Rieder",
+      "teamId": 3841,
+      "position": "M",
+      "age": 24,
+      "goals": 3,
+      "assists": 6,
+      "citizenship": "Switzerland",
+      "flag": "flags/ch.png",
+      "jersey": 32,
+      "team": "FC Augsburg"
     },
     {
       "id": 291629,
@@ -355,19 +407,6 @@
       "flag": "flags/us.png",
       "jersey": 29,
       "team": "Borussia Mönchengladbach"
-    },
-    {
-      "id": 214203,
-      "name": "Maximilian Eggestein",
-      "teamId": 126,
-      "position": "M",
-      "age": 29,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 8,
-      "team": "SC Freiburg"
     },
     {
       "id": 243626,
@@ -441,7 +480,7 @@
       "position": "F",
       "age": 20,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 27,
@@ -604,19 +643,6 @@
       "team": "Bayer Leverkusen"
     },
     {
-      "id": 274897,
-      "name": "Christoph Baumgartner",
-      "teamId": 11420,
-      "position": "M",
-      "age": 27,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Austria",
-      "flag": "flags/at.png",
-      "jersey": 14,
-      "team": "RB Leipzig"
-    },
-    {
       "id": 379024,
       "name": "Cole Campbell",
       "teamId": 10388,
@@ -649,7 +675,7 @@
       "position": "F",
       "age": 24,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 7,
@@ -667,32 +693,6 @@
       "flag": "flags/nl.png",
       "jersey": 6,
       "team": "RB Leipzig"
-    },
-    {
-      "id": 364080,
-      "name": "Ezequiel Fernández",
-      "teamId": 131,
-      "position": "M",
-      "age": 24,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 6,
-      "team": "Bayer Leverkusen"
-    },
-    {
-      "id": 308908,
-      "name": "Fabian Rieder",
-      "teamId": 3841,
-      "position": "M",
-      "age": 24,
-      "goals": 2,
-      "assists": 5,
-      "citizenship": "Switzerland",
-      "flag": "flags/ch.png",
-      "jersey": 32,
-      "team": "FC Augsburg"
     },
     {
       "id": 340739,
@@ -771,6 +771,19 @@
       "flag": "flags/de.png",
       "jersey": 4,
       "team": "VfB Stuttgart"
+    },
+    {
+      "id": 370703,
+      "name": "Juma Bah",
+      "teamId": 3841,
+      "position": "D",
+      "age": 20,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Sierra Leone",
+      "flag": "flags/sl.png",
+      "jersey": 35,
+      "team": "FC Augsburg"
     },
     {
       "id": 340639,
@@ -1052,7 +1065,7 @@
       "position": "M",
       "age": 29,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 24,
@@ -1065,7 +1078,7 @@
       "position": "M",
       "age": 28,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 20,
@@ -1336,7 +1349,7 @@
       "name": "Gabriel Vidovic",
       "teamId": 3307,
       "position": "F",
-      "age": 22,
+      "age": 23,
       "goals": 1,
       "assists": 1,
       "citizenship": "Croatia",
@@ -1460,19 +1473,6 @@
       "flag": "flags/de.png",
       "jersey": 6,
       "team": "Bayern Munich"
-    },
-    {
-      "id": 370703,
-      "name": "Juma Bah",
-      "teamId": 3841,
-      "position": "D",
-      "age": 20,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Sierra Leone",
-      "flag": "flags/sl.png",
-      "jersey": 35,
-      "team": "FC Augsburg"
     },
     {
       "id": 305957,
@@ -1657,6 +1657,19 @@
       "team": "Werder Bremen"
     },
     {
+      "id": 207623,
+      "name": "Marius Wolf",
+      "teamId": 3841,
+      "position": "D",
+      "age": 31,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 27,
+      "team": "FC Augsburg"
+    },
+    {
       "id": 312389,
       "name": "Marvin Pieringer",
       "teamId": 3307,
@@ -1791,7 +1804,7 @@
       "name": "Nico Schlotterbeck",
       "teamId": 124,
       "position": "D",
-      "age": 26,
+      "age": 27,
       "goals": 1,
       "assists": 0,
       "citizenship": "Germany",
@@ -2008,6 +2021,19 @@
       "team": "RB Leipzig"
     },
     {
+      "id": 266657,
+      "name": "Yannik Keitel",
+      "teamId": 3841,
+      "position": "M",
+      "age": 26,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 14,
+      "team": "FC Augsburg"
+    },
+    {
       "id": 384380,
       "name": "Abdoul Koné",
       "teamId": 11420,
@@ -2204,9 +2230,9 @@
     },
     {
       "id": 341441,
-      "name": "Andrej Ilic",
+      "name": "Andrej Ilić",
       "teamId": 598,
-      "position": "F",
+      "position": "M",
       "age": 26,
       "goals": 0,
       "assists": 0,
@@ -2311,7 +2337,7 @@
       "name": "Ayoube Amaimouni",
       "teamId": 125,
       "position": "F",
-      "age": 21,
+      "age": 22,
       "goals": 0,
       "assists": 0,
       "citizenship": "Morocco",
@@ -2701,7 +2727,7 @@
       "name": "Dennis Seimen",
       "teamId": 134,
       "position": "G",
-      "age": 20,
+      "age": 21,
       "goals": 0,
       "assists": 0,
       "citizenship": "Germany",
@@ -3533,7 +3559,7 @@
       "name": "Jonas Hofmann",
       "teamId": 131,
       "position": "M",
-      "age": 29,
+      "age": 34,
       "goals": 0,
       "assists": 0,
       "citizenship": "Germany",
@@ -3899,7 +3925,7 @@
       "position": "M",
       "age": 19,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Greece",
       "flag": "flags/gr.png",
       "jersey": 19,
@@ -4452,19 +4478,6 @@
       "team": "VfB Stuttgart"
     },
     {
-      "id": 207623,
-      "name": "Marius Wolf",
-      "teamId": 3841,
-      "position": "D",
-      "age": 31,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 27,
-      "team": "FC Augsburg"
-    },
-    {
       "id": 177821,
       "name": "Mark Flekken",
       "teamId": 131,
@@ -4495,7 +4508,7 @@
       "name": "Martin Adeline",
       "teamId": 127,
       "position": "M",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -5106,7 +5119,7 @@
       "name": "Noahkai Banks",
       "teamId": 3841,
       "position": "D",
-      "age": 19,
+      "age": 20,
       "goals": 0,
       "assists": 0,
       "citizenship": "USA",
@@ -5271,6 +5284,19 @@
       "team": "Hamburg SV"
     },
     {
+      "id": 174521,
+      "name": "Patrick Drewes",
+      "teamId": 124,
+      "position": "G",
+      "age": 33,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 30,
+      "team": "Borussia Dortmund"
+    },
+    {
       "id": 291203,
       "name": "Patrick Osterhage",
       "teamId": 126,
@@ -5379,7 +5405,7 @@
       "name": "Philipp Treu",
       "teamId": 126,
       "position": "D",
-      "age": 25,
+      "age": 26,
       "goals": 0,
       "assists": 1,
       "citizenship": "Germany",
@@ -6142,19 +6168,6 @@
       "team": "VfB Stuttgart"
     },
     {
-      "id": 266657,
-      "name": "Yannik Keitel",
-      "teamId": 3841,
-      "position": "M",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 14,
-      "team": "FC Augsburg"
-    },
-    {
       "id": 297292,
       "name": "Youri Regeer",
       "teamId": 137,
@@ -6842,19 +6855,6 @@
       "flag": "flags/de.png",
       "jersey": 4,
       "team": "SC Paderborn 07"
-    },
-    {
-      "id": 174521,
-      "name": "Patrick Drewes",
-      "teamId": 124,
-      "position": "G",
-      "age": 33,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 30,
-      "team": "Borussia Dortmund"
     },
     {
       "id": 419274,

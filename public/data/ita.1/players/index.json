@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-30T04:07:45.706Z",
+  "updateTime": "2026-12-03T22:11:08.849Z",
   "league": "ita.1",
   "season": "2026",
-  "count": 663,
+  "count": 665,
   "players": [
     {
       "id": 259481,
@@ -11,8 +11,8 @@
       "teamId": 104,
       "position": "F",
       "age": 27,
-      "goals": 12,
-      "assists": 2,
+      "goals": 13,
+      "assists": 3,
       "citizenship": "Netherlands",
       "flag": "flags/nl.png",
       "jersey": 14,
@@ -63,12 +63,38 @@
       "teamId": 105,
       "position": "F",
       "age": 26,
-      "goals": 7,
+      "goals": 8,
       "assists": 2,
       "citizenship": "Montenegro",
       "flag": "flags/me.png",
       "jersey": 90,
       "team": "Atalanta"
+    },
+    {
+      "id": 262071,
+      "name": "Tasos Douvikas",
+      "teamId": 2572,
+      "position": "F",
+      "age": 27,
+      "goals": 7,
+      "assists": 0,
+      "citizenship": "Greece",
+      "flag": "flags/gr.png",
+      "jersey": 9,
+      "team": "Como"
+    },
+    {
+      "id": 176203,
+      "name": "Adrien Rabiot",
+      "teamId": 103,
+      "position": "M",
+      "age": 31,
+      "goals": 6,
+      "assists": 6,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 12,
+      "team": "AC Milan"
     },
     {
       "id": 359754,
@@ -121,19 +147,6 @@
       "flag": "flags/nl.png",
       "jersey": 14,
       "team": "Lazio"
-    },
-    {
-      "id": 176203,
-      "name": "Adrien Rabiot",
-      "teamId": 103,
-      "position": "M",
-      "age": 31,
-      "goals": 5,
-      "assists": 6,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 12,
-      "team": "AC Milan"
     },
     {
       "id": 213725,
@@ -227,30 +240,30 @@
       "team": "Internazionale"
     },
     {
+      "id": 323974,
+      "name": "Matìas Soulè",
+      "teamId": 104,
+      "position": "F",
+      "age": 23,
+      "goals": 5,
+      "assists": 3,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 18,
+      "team": "AS Roma"
+    },
+    {
       "id": 387204,
       "name": "Rodrigo Mora",
       "teamId": 104,
       "position": "M",
       "age": 19,
       "goals": 5,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 86,
       "team": "AS Roma"
-    },
-    {
-      "id": 262071,
-      "name": "Tasos Douvikas",
-      "teamId": 2572,
-      "position": "F",
-      "age": 27,
-      "goals": 5,
-      "assists": 0,
-      "citizenship": "Greece",
-      "flag": "flags/gr.png",
-      "jersey": 9,
-      "team": "Como"
     },
     {
       "id": 340678,
@@ -305,6 +318,19 @@
       "team": "Fiorentina"
     },
     {
+      "id": 337970,
+      "name": "Nico Paz",
+      "teamId": 2572,
+      "position": "M",
+      "age": 22,
+      "goals": 4,
+      "assists": 4,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 10,
+      "team": "Como"
+    },
+    {
       "id": 367743,
       "name": "Alieu Njie",
       "teamId": 109,
@@ -341,6 +367,19 @@
       "citizenship": "Belgium",
       "flag": "flags/be.png",
       "jersey": 17,
+      "team": "Atalanta"
+    },
+    {
+      "id": 237435,
+      "name": "Eljif Elmas",
+      "teamId": 105,
+      "position": "M",
+      "age": 27,
+      "goals": 3,
+      "assists": 1,
+      "citizenship": "North Macedonia",
+      "flag": "flags/mk.png",
+      "jersey": 99,
       "team": "Atalanta"
     },
     {
@@ -448,19 +487,6 @@
       "team": "Como"
     },
     {
-      "id": 323974,
-      "name": "Matìas Soulè",
-      "teamId": 104,
-      "position": "F",
-      "age": 23,
-      "goals": 3,
-      "assists": 3,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 18,
-      "team": "AS Roma"
-    },
-    {
       "id": 360235,
       "name": "Niccolò Pisilli",
       "teamId": 104,
@@ -472,19 +498,6 @@
       "flag": "flags/it.png",
       "jersey": 61,
       "team": "AS Roma"
-    },
-    {
-      "id": 337970,
-      "name": "Nico Paz",
-      "teamId": 2572,
-      "position": "M",
-      "age": 22,
-      "goals": 3,
-      "assists": 3,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 10,
-      "team": "Como"
     },
     {
       "id": 341494,
@@ -747,19 +760,6 @@
       "team": "Juventus"
     },
     {
-      "id": 237435,
-      "name": "Eljif Elmas",
-      "teamId": 105,
-      "position": "M",
-      "age": 27,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "North Macedonia",
-      "flag": "flags/mk.png",
-      "jersey": 99,
-      "team": "Atalanta"
-    },
-    {
       "id": 409371,
       "name": "Emanuele Lulli",
       "teamId": 104,
@@ -909,7 +909,7 @@
       "position": "M",
       "age": 25,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 17,
@@ -987,7 +987,7 @@
       "position": "M",
       "age": 27,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 10,
@@ -1070,6 +1070,19 @@
       "flag": "flags/hr.png",
       "jersey": 17,
       "team": "Torino"
+    },
+    {
+      "id": 250284,
+      "name": "Santiago Castro",
+      "teamId": 104,
+      "position": "F",
+      "age": 22,
+      "goals": 2,
+      "assists": 2,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 9,
+      "team": "AS Roma"
     },
     {
       "id": 286929,
@@ -1312,7 +1325,7 @@
       "position": "D",
       "age": 23,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 87,
@@ -1606,14 +1619,14 @@
     },
     {
       "id": 139008,
-      "name": "João Mário",
+      "name": "Joao Victor",
       "teamId": 109,
       "position": "D",
-      "age": 26,
+      "age": 31,
       "goals": 1,
       "assists": 0,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
       "jersey": 17,
       "team": "Fiorentina"
     },
@@ -1878,6 +1891,19 @@
       "team": "Como"
     },
     {
+      "id": 341756,
+      "name": "Medon Berisha",
+      "teamId": 113,
+      "position": "M",
+      "age": 23,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Albania",
+      "flag": "flags/al.png",
+      "jersey": 10,
+      "team": "Lecce"
+    },
+    {
       "id": 272745,
       "name": "Michel Adopo",
       "teamId": 2925,
@@ -1936,7 +1962,7 @@
       "position": "M",
       "age": 24,
       "goals": 1,
-      "assists": 5,
+      "assists": 7,
       "citizenship": "Poland",
       "flag": "flags/pl.png",
       "jersey": 59,
@@ -2190,17 +2216,17 @@
       "team": "Monza"
     },
     {
-      "id": 250284,
-      "name": "Santiago Castro",
-      "teamId": 104,
-      "position": "F",
-      "age": 22,
+      "id": 219725,
+      "name": "Sandi Lovric",
+      "teamId": 118,
+      "position": "M",
+      "age": 28,
       "goals": 1,
-      "assists": 2,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 9,
-      "team": "AS Roma"
+      "assists": 0,
+      "citizenship": "Slovenia",
+      "flag": "flags/si.png",
+      "jersey": 4,
+      "team": "Udinese"
     },
     {
       "id": 188412,
@@ -3468,7 +3494,7 @@
       "name": "Darryl Bakola",
       "teamId": 3997,
       "position": "M",
-      "age": 18,
+      "age": 19,
       "goals": 0,
       "assists": 2,
       "citizenship": "France",
@@ -3585,7 +3611,7 @@
       "name": "Demba Thiam",
       "teamId": 4007,
       "position": "D",
-      "age": 36,
+      "age": 37,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -3932,6 +3958,19 @@
       "team": "Lecce"
     },
     {
+      "id": 414987,
+      "name": "Emanuele Borsani",
+      "teamId": 103,
+      "position": "F",
+      "age": 18,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 45,
+      "team": "AC Milan"
+    },
+    {
       "id": 261274,
       "name": "Emanuele Valeri",
       "teamId": 115,
@@ -4034,6 +4073,19 @@
       "flag": "flags/ch.png",
       "jersey": 11,
       "team": "Genoa"
+    },
+    {
+      "id": 5335148,
+      "name": "Fabio Pandolfi",
+      "teamId": 103,
+      "position": "M",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 50,
+      "team": "AC Milan"
     },
     {
       "id": 287677,
@@ -5210,7 +5262,7 @@
       "name": "Lazar Jovanovic",
       "teamId": 118,
       "position": "F",
-      "age": 19,
+      "age": 20,
       "goals": 0,
       "assists": 0,
       "citizenship": "Serbia",
@@ -6094,7 +6146,7 @@
       "name": "Matteo Darmian",
       "teamId": 107,
       "position": "D",
-      "age": 36,
+      "age": 37,
       "goals": 0,
       "assists": 0,
       "citizenship": "Italy",
@@ -6298,19 +6350,6 @@
       "team": "Como"
     },
     {
-      "id": 341756,
-      "name": "Medon Berisha",
-      "teamId": 113,
-      "position": "M",
-      "age": 23,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Albania",
-      "flag": "flags/al.png",
-      "jersey": 10,
-      "team": "Lecce"
-    },
-    {
       "id": 221436,
       "name": "Mërgim Vojvoda",
       "teamId": 118,
@@ -6491,6 +6530,19 @@
       "flag": "flags/it.png",
       "jersey": 29,
       "team": "Torino"
+    },
+    {
+      "id": 5335014,
+      "name": "Niccolò Turnone",
+      "teamId": 109,
+      "position": "D",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 77,
+      "team": "Fiorentina"
     },
     {
       "id": 233088,
@@ -6922,6 +6974,19 @@
       "team": "AC Milan"
     },
     {
+      "id": 421471,
+      "name": "Piotr Pardel",
+      "teamId": 105,
+      "position": "G",
+      "age": 21,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Poland",
+      "flag": "flags/pl.png",
+      "jersey": 50,
+      "team": "Atalanta"
+    },
+    {
       "id": 409073,
       "name": "Plamen Penev",
       "teamId": 113,
@@ -7284,19 +7349,6 @@
       "flag": "flags/it.png",
       "jersey": 21,
       "team": "Como"
-    },
-    {
-      "id": 219725,
-      "name": "Sandi Lovric",
-      "teamId": 118,
-      "position": "M",
-      "age": 28,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Slovenia",
-      "flag": "flags/si.png",
-      "jersey": 4,
-      "team": "Udinese"
     },
     {
       "id": 388239,
@@ -8144,6 +8196,19 @@
       "team": "Lazio"
     },
     {
+      "id": 415198,
+      "name": "Christian Frangella",
+      "teamId": 3997,
+      "position": "M",
+      "age": 20,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 28,
+      "team": "Sassuolo"
+    },
+    {
       "id": 422962,
       "name": "Christian Lupo",
       "teamId": 113,
@@ -8160,7 +8225,7 @@
       "id": 5334374,
       "name": "Cristian Mazzara",
       "teamId": 2572,
-      "position": "F",
+      "position": "M",
       "age": null,
       "goals": null,
       "assists": null,
@@ -8207,6 +8272,19 @@
       "flag": null,
       "jersey": 27,
       "team": "Lecce"
+    },
+    {
+      "id": 3099485,
+      "name": "Ettore Broggian",
+      "teamId": 2572,
+      "position": "F",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 76,
+      "team": "Como"
     },
     {
       "id": 308082,
@@ -8495,32 +8573,6 @@
       "team": "Venezia"
     },
     {
-      "id": 397463,
-      "name": "Niccolò Rizzo",
-      "teamId": 111,
-      "position": "D",
-      "age": 19,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 44,
-      "team": "Juventus"
-    },
-    {
-      "id": 5335014,
-      "name": "Niccolò Turnone",
-      "teamId": 109,
-      "position": "D",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 77,
-      "team": "Fiorentina"
-    },
-    {
       "id": 391033,
       "name": "Niko Kovac",
       "teamId": 113,
@@ -8532,19 +8584,6 @@
       "flag": null,
       "jersey": 80,
       "team": "Lecce"
-    },
-    {
-      "id": 421471,
-      "name": "Piotr Pardel",
-      "teamId": 105,
-      "position": "G",
-      "age": 21,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Poland",
-      "flag": "flags/pl.png",
-      "jersey": null,
-      "team": "Atalanta"
     },
     {
       "id": 416531,
@@ -8560,19 +8599,6 @@
       "team": "Genoa"
     },
     {
-      "id": 414157,
-      "name": "Stefano Mangiapoco",
-      "teamId": 111,
-      "position": "G",
-      "age": 22,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 61,
-      "team": "Juventus"
-    },
-    {
       "id": 405623,
       "name": "Stefano Turco",
       "teamId": 111,
@@ -8582,7 +8608,7 @@
       "assists": null,
       "citizenship": "Italy",
       "flag": "flags/it.png",
-      "jersey": null,
+      "jersey": 52,
       "team": "Juventus"
     },
     {
