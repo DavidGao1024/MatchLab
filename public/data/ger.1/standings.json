@@ -1,13 +1,26 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-03T22:34:26.407Z",
+  "updateTime": "2026-12-05T04:37:24.599Z",
   "league": "ger.1",
   "season": "2026",
-  "matchesCounted": 99,
+  "matchesCounted": 100,
   "count": 18,
   "standings": [
     {
       "rank": 1,
+      "teamId": 132,
+      "team": "Bayern Munich",
+      "played": 12,
+      "won": 7,
+      "drawn": 5,
+      "lost": 0,
+      "goalsFor": 31,
+      "goalsAgainst": 10,
+      "goalDiff": 21,
+      "points": 26
+    },
+    {
+      "rank": 2,
       "teamId": 124,
       "team": "Borussia Dortmund",
       "played": 11,
@@ -18,19 +31,6 @@
       "goalsAgainst": 9,
       "goalDiff": 9,
       "points": 24
-    },
-    {
-      "rank": 2,
-      "teamId": 132,
-      "team": "Bayern Munich",
-      "played": 11,
-      "won": 6,
-      "drawn": 5,
-      "lost": 0,
-      "goalsFor": 30,
-      "goalsAgainst": 10,
-      "goalDiff": 20,
-      "points": 23
     },
     {
       "rank": 3,
@@ -140,13 +140,13 @@
       "rank": 11,
       "teamId": 3307,
       "team": "SC Paderborn 07",
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 16,
-      "goalsAgainst": 16,
-      "goalDiff": 0,
+      "goalsAgainst": 17,
+      "goalDiff": -1,
       "points": 13
     },
     {

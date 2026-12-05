@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-03T22:00:15.381Z",
+  "updateTime": "2026-12-05T04:04:44.391Z",
   "league": "eng.1",
   "season": "2026",
   "count": 609,
@@ -251,6 +251,19 @@
       "flag": "flags/de.png",
       "jersey": 13,
       "team": "Brighton & Hove Albion"
+    },
+    {
+      "id": 301525,
+      "name": "Rodrigo Muniz",
+      "teamId": 370,
+      "position": "F",
+      "age": 25,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 9,
+      "team": "Fulham"
     },
     {
       "id": 382839,
@@ -550,19 +563,6 @@
       "flag": "flags/pt.png",
       "jersey": 7,
       "team": "Chelsea"
-    },
-    {
-      "id": 301525,
-      "name": "Rodrigo Muniz",
-      "teamId": 370,
-      "position": "F",
-      "age": 25,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 9,
-      "team": "Fulham"
     },
     {
       "id": 397545,
@@ -1761,6 +1761,19 @@
       "team": "Tottenham Hotspur"
     },
     {
+      "id": 356379,
+      "name": "Lucas Bergvall",
+      "teamId": 367,
+      "position": "M",
+      "age": 20,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Sweden",
+      "flag": "flags/se.png",
+      "jersey": 15,
+      "team": "Tottenham Hotspur"
+    },
+    {
       "id": 364962,
       "name": "Luka Vuskovic",
       "teamId": 331,
@@ -1910,7 +1923,7 @@
       "position": "F",
       "age": 27,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Egypt",
       "flag": "flags/eg.png",
       "jersey": 22,
@@ -2456,7 +2469,7 @@
       "position": "D",
       "age": 29,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "USA",
       "flag": "flags/us.png",
       "jersey": 33,
@@ -4442,12 +4455,12 @@
       "id": 48106,
       "name": "Juan Angulo",
       "teamId": 366,
-      "position": "F",
-      "age": 18,
+      "position": "D",
+      "age": 38,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Ecuador",
-      "flag": "flags/ec.png",
+      "citizenship": "Colombia",
+      "flag": "flags/co.png",
       "jersey": 50,
       "team": "Sunderland"
     },
@@ -4814,19 +4827,6 @@
       "flag": "flags/de.png",
       "jersey": 25,
       "team": "Nottingham Forest"
-    },
-    {
-      "id": 356379,
-      "name": "Lucas Bergvall",
-      "teamId": 367,
-      "position": "M",
-      "age": 20,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Sweden",
-      "flag": "flags/se.png",
-      "jersey": 15,
-      "team": "Tottenham Hotspur"
     },
     {
       "id": 303338,
@@ -5795,7 +5795,7 @@
       "name": "Ousmane Diomande",
       "teamId": 393,
       "position": "D",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 0,
       "citizenship": "Ivory Coast",
@@ -7289,8 +7289,8 @@
       "id": 139744,
       "name": "Jack Taylor",
       "teamId": 373,
-      "position": "D",
-      "age": 21,
+      "position": "M",
+      "age": 28,
       "goals": null,
       "assists": null,
       "citizenship": "England",
