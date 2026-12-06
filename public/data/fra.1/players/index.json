@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-05T04:23:47.720Z",
+  "updateTime": "2026-12-06T04:03:49.835Z",
   "league": "fra.1",
   "season": "2026",
-  "count": 536,
+  "count": 537,
   "players": [
     {
       "id": 259743,
@@ -110,6 +110,19 @@
       "team": "Toulouse"
     },
     {
+      "id": 265869,
+      "name": "Ferran Torres",
+      "teamId": 160,
+      "position": "F",
+      "age": 26,
+      "goals": 6,
+      "assists": 1,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 9,
+      "team": "Paris Saint-Germain"
+    },
+    {
       "id": 268720,
       "name": "Louis Mafouta",
       "teamId": 2697,
@@ -121,19 +134,6 @@
       "flag": "flags/cf.png",
       "jersey": 14,
       "team": "Le Mans"
-    },
-    {
-      "id": 265869,
-      "name": "Ferran Torres",
-      "teamId": 160,
-      "position": "F",
-      "age": 26,
-      "goals": 5,
-      "assists": 1,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 9,
-      "team": "Paris Saint-Germain"
     },
     {
       "id": 156898,
@@ -4156,12 +4156,12 @@
       "id": 38721,
       "name": "Lamine Camara",
       "teamId": 174,
-      "position": "F",
-      "age": 24,
+      "position": "M",
+      "age": 22,
       "goals": 0,
       "assists": 1,
-      "citizenship": "Mali",
-      "flag": "flags/ml.png",
+      "citizenship": "Senegal",
+      "flag": "flags/sn.png",
       "jersey": 8,
       "team": "AS Monaco"
     },
@@ -4793,7 +4793,7 @@
       "id": 213535,
       "name": "Moussa Diarra",
       "teamId": 175,
-      "position": "D",
+      "position": "F",
       "age": 26,
       "goals": 0,
       "assists": 0,
@@ -5069,7 +5069,7 @@
       "position": "D",
       "age": 24,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 25,
@@ -6610,6 +6610,19 @@
       "team": "AJ Auxerre"
     },
     {
+      "id": 392475,
+      "name": "Louis Moussier",
+      "teamId": 3236,
+      "position": "M",
+      "age": 20,
+      "goals": null,
+      "assists": null,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 33,
+      "team": "Le Havre AC"
+    },
+    {
       "id": 3121791,
       "name": "Martin Ponsot",
       "teamId": 2502,
@@ -6723,7 +6736,7 @@
       "assists": null,
       "citizenship": null,
       "flag": null,
-      "jersey": null,
+      "jersey": 45,
       "team": "Marseille"
     },
     {

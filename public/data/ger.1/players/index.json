@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-05T04:19:32.335Z",
+  "updateTime": "2026-12-06T03:59:17.759Z",
   "league": "ger.1",
   "season": "2026",
-  "count": 545,
+  "count": 546,
   "players": [
     {
       "id": 170257,
@@ -43,6 +43,19 @@
       "flag": "flags/at.png",
       "jersey": 11,
       "team": "FC Augsburg"
+    },
+    {
+      "id": 286831,
+      "name": "Michael Olise",
+      "teamId": 132,
+      "position": "M",
+      "age": 24,
+      "goals": 7,
+      "assists": 3,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 17,
+      "team": "Bayern Munich"
     },
     {
       "id": 234376,
@@ -121,19 +134,6 @@
       "flag": "flags/de.png",
       "jersey": 9,
       "team": "Eintracht Frankfurt"
-    },
-    {
-      "id": 286831,
-      "name": "Michael Olise",
-      "teamId": 132,
-      "position": "M",
-      "age": 24,
-      "goals": 6,
-      "assists": 3,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 17,
-      "team": "Bayern Munich"
     },
     {
       "id": 324766,
@@ -805,7 +805,7 @@
       "position": "M",
       "age": 18,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 42,
@@ -2697,6 +2697,19 @@
       "team": "Hamburg SV"
     },
     {
+      "id": 3110056,
+      "name": "David Podar-Stiube",
+      "teamId": 132,
+      "position": "G",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 38,
+      "team": "Bayern Munich"
+    },
+    {
       "id": 262862,
       "name": "Dejan Ljubicic",
       "teamId": 133,
@@ -3117,7 +3130,7 @@
       "name": "Gideon Mensah",
       "teamId": 122,
       "position": "D",
-      "age": 26,
+      "age": 28,
       "goals": 0,
       "assists": 0,
       "citizenship": "Ghana",
@@ -4411,6 +4424,19 @@
       "flag": "flags/es.png",
       "jersey": 9,
       "team": "RB Leipzig"
+    },
+    {
+      "id": 291207,
+      "name": "Marcel Hoffmeier",
+      "teamId": 3307,
+      "position": "D",
+      "age": 27,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 33,
+      "team": "SC Paderborn 07"
     },
     {
       "id": 173907,
@@ -5743,7 +5769,7 @@
       "name": "Seol Young-Woo",
       "teamId": 3841,
       "position": "D",
-      "age": 27,
+      "age": 28,
       "goals": 0,
       "assists": 1,
       "citizenship": "South Korea",
@@ -6324,19 +6350,6 @@
       "team": "VfB Stuttgart"
     },
     {
-      "id": 3110056,
-      "name": "David Podar-Stiube",
-      "teamId": 132,
-      "position": "G",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 38,
-      "team": "Bayern Munich"
-    },
-    {
       "id": 3113346,
       "name": "Elias Etringer",
       "teamId": 10388,
@@ -6554,7 +6567,7 @@
       "assists": null,
       "citizenship": null,
       "flag": null,
-      "jersey": null,
+      "jersey": 45,
       "team": "TSG Hoffenheim"
     },
     {
@@ -6671,7 +6684,7 @@
       "assists": null,
       "citizenship": null,
       "flag": null,
-      "jersey": null,
+      "jersey": 49,
       "team": "TSG Hoffenheim"
     },
     {
@@ -6701,6 +6714,19 @@
       "team": "TSG Hoffenheim"
     },
     {
+      "id": 3099648,
+      "name": "Luis Magnus Stapelmann",
+      "teamId": 122,
+      "position": "D",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 38,
+      "team": "FC Cologne"
+    },
+    {
       "id": 377481,
       "name": "Luis Seifert",
       "teamId": 10388,
@@ -6725,19 +6751,6 @@
       "flag": "flags/is.png",
       "jersey": 36,
       "team": "TSG Hoffenheim"
-    },
-    {
-      "id": 291207,
-      "name": "Marcel Hoffmeier",
-      "teamId": 3307,
-      "position": "D",
-      "age": 27,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 33,
-      "team": "SC Paderborn 07"
     },
     {
       "id": 162111,

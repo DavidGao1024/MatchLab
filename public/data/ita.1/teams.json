@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-05T04:10:13.234Z",
+  "updateTime": "2026-12-06T03:49:29.585Z",
   "league": "ita.1",
   "season": "2026",
   "count": 20,
@@ -18,9 +18,9 @@
       "logo": "logos/103.png",
       "logoDark": "logos/103-dark.png",
       "venue": {
-        "name": "Optus Stadium",
-        "city": "Perth",
-        "country": "Australia"
+        "name": "San Siro",
+        "city": "Milano",
+        "country": "Italy"
       },
       "isActive": true,
       "record": {
@@ -176,13 +176,13 @@
       "record": {
         "wins": 9,
         "draws": 2,
-        "losses": 2,
-        "played": 13,
+        "losses": 3,
+        "played": 14,
         "points": 29,
-        "goalDiff": 13,
+        "goalDiff": 11,
         "goalsFor": 23,
-        "goalsAgainst": 10,
-        "summary": "9-2-2"
+        "goalsAgainst": 12,
+        "summary": "9-2-3"
       }
     },
     {
@@ -198,8 +198,8 @@
       "logo": "logos/109.png",
       "logoDark": "logos/109-dark.png",
       "venue": {
-        "name": "Stadio Curva Fiesole - Viola Park",
-        "city": "Bagno a Ripoli",
+        "name": "Stadio Artemio Franchi",
+        "city": "Firenze",
         "country": "Italy"
       },
       "isActive": true,
@@ -235,14 +235,14 @@
       "isActive": true,
       "record": {
         "wins": 7,
-        "draws": 2,
+        "draws": 3,
         "losses": 4,
-        "played": 13,
-        "points": 23,
+        "played": 14,
+        "points": 24,
         "goalDiff": 8,
-        "goalsFor": 28,
-        "goalsAgainst": 20,
-        "summary": "7-2-4"
+        "goalsFor": 32,
+        "goalsAgainst": 24,
+        "summary": "7-3-4"
       }
     },
     {
@@ -287,18 +287,22 @@
       "alternateColor": "#000000",
       "logo": "logos/110.png",
       "logoDark": "logos/110-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "San Siro",
+        "city": "Milano",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 10,
-        "draws": 2,
+        "draws": 3,
         "losses": 1,
-        "played": 13,
-        "points": 32,
+        "played": 14,
+        "points": 33,
         "goalDiff": 19,
-        "goalsFor": 36,
-        "goalsAgainst": 17,
-        "summary": "10-2-1"
+        "goalsFor": 40,
+        "goalsAgainst": 21,
+        "summary": "10-3-1"
       }
     },
     {
@@ -313,7 +317,11 @@
       "alternateColor": "#FFFFFF",
       "logo": "logos/111.png",
       "logoDark": "logos/111-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Allianz Stadium",
+        "city": "Torino",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 6,
@@ -340,8 +348,8 @@
       "logo": "logos/112.png",
       "logoDark": "logos/112-dark.png",
       "venue": {
-        "name": "Centro Sportivo Lazio",
-        "city": "Formello",
+        "name": "Olimpico",
+        "city": "Roma",
         "country": "Italy"
       },
       "isActive": true,
@@ -369,18 +377,22 @@
       "alternateColor": "#FFD700",
       "logo": "logos/113.png",
       "logoDark": "logos/113-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Via Del Mare",
+        "city": "Lecce",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
-        "wins": 3,
+        "wins": 4,
         "draws": 1,
         "losses": 9,
-        "played": 13,
-        "points": 10,
-        "goalDiff": -14,
-        "goalsFor": 13,
+        "played": 14,
+        "points": 13,
+        "goalDiff": -13,
+        "goalsFor": 14,
         "goalsAgainst": 27,
-        "summary": "3-1-9"
+        "summary": "4-1-9"
       }
     },
     {
@@ -395,18 +407,22 @@
       "alternateColor": "#ffffff",
       "logo": "logos/4007.png",
       "logoDark": "logos/4007-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "U-Power Stadium",
+        "city": "Monza",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
-        "wins": 3,
+        "wins": 4,
         "draws": 1,
         "losses": 9,
-        "played": 13,
-        "points": 10,
-        "goalDiff": -9,
-        "goalsFor": 20,
+        "played": 14,
+        "points": 13,
+        "goalDiff": -7,
+        "goalsFor": 22,
         "goalsAgainst": 29,
-        "summary": "3-1-9"
+        "summary": "4-1-9"
       }
     },
     {
@@ -422,21 +438,21 @@
       "logo": "logos/114.png",
       "logoDark": "logos/114-dark.png",
       "venue": {
-        "name": "Stadio Teofilo Patini",
-        "city": "Castel di Sangro",
+        "name": "Stadio Diego Armando Maradona",
+        "city": "Napoli",
         "country": "Italy"
       },
       "isActive": true,
       "record": {
         "wins": 5,
         "draws": 4,
-        "losses": 4,
-        "played": 13,
+        "losses": 5,
+        "played": 14,
         "points": 19,
-        "goalDiff": 5,
+        "goalDiff": 4,
         "goalsFor": 19,
-        "goalsAgainst": 14,
-        "summary": "5-4-4"
+        "goalsAgainst": 15,
+        "summary": "5-4-5"
       }
     },
     {
@@ -451,7 +467,11 @@
       "alternateColor": "#0056A0",
       "logo": "logos/115.png",
       "logoDark": "logos/115-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Ennio Tardini",
+        "city": "Parma",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 2,
