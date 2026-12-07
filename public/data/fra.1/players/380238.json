@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-09-09T08:32:42.946Z",
+  "updateTime": "2026-12-07T04:17:32.272Z",
   "league": "fra.1",
   "season": "2026",
   "id": 380238,
@@ -32,7 +32,7 @@
       "recoveries": 0
     },
     "general": {
-      "appearances": 0,
+      "appearances": 1,
       "avgRatingFromCorrespondent": 0,
       "avgRatingFromDataFeed": 0,
       "avgRatingFromEditor": 0,
@@ -45,12 +45,12 @@
       "handBalls": 0,
       "losses": 0,
       "lostCorners": 0,
-      "minutes": 0,
+      "minutes": 6,
       "ownGoals": 0,
-      "passPct": 0,
+      "passPct": 0.75,
       "redCards": 0,
       "starts": 0,
-      "subIns": 0,
+      "subIns": 1,
       "subOuts": 0,
       "suspensions": 0,
       "timeEnded": 0,
@@ -60,10 +60,10 @@
       "wonCorners": 0,
       "yellowCards": 0,
       "duelsLost": 0,
-      "duelsWon": 0,
-      "duels": 0,
+      "duelsWon": 2,
+      "duels": 2,
       "secondYellow": 0,
-      "touches": 0
+      "touches": 13
     },
     "goalKeeping": {
       "cleanSheet": 0,
@@ -87,7 +87,7 @@
     "offensive": {
       "accurateCrosses": 0,
       "accurateLongBalls": 0,
-      "accuratePasses": 0,
+      "accuratePasses": 6,
       "accurateThroughBalls": 0,
       "attemptsInBox": 0,
       "attemptsOutBox": 0,
@@ -101,7 +101,7 @@
       "headedGoals": 0,
       "inaccurateCrosses": 0,
       "inaccurateLongBalls": 0,
-      "inaccuratePasses": 0,
+      "inaccuratePasses": 2,
       "inaccurateThroughBalls": 0,
       "leftFootedShots": 0,
       "longballPct": 0,
@@ -122,16 +122,16 @@
       "shotsOnPost": 0,
       "shotsOnTarget": 0,
       "throughBallPct": 0,
-      "totalCrosses": 0,
+      "totalCrosses": 2,
       "totalGoals": 0,
       "totalLongBalls": 0,
-      "totalPasses": 0,
+      "totalPasses": 8,
       "totalShots": 0,
       "totalThroughBalls": 0,
       "bigChanceCreated": 0,
       "bigChanceMissed": 0,
       "progressiveCarries": 0,
-      "touchesInOppBox": 0
+      "touchesInOppBox": 2
     }
   }
 }

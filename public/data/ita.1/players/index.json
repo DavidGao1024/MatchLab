@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-06T03:54:42.407Z",
+  "updateTime": "2026-12-07T04:10:30.885Z",
   "league": "ita.1",
   "season": "2026",
   "count": 665,
@@ -24,12 +24,25 @@
       "teamId": 4007,
       "position": "F",
       "age": 21,
-      "goals": 11,
+      "goals": 12,
       "assists": 1,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 9,
       "team": "Monza"
+    },
+    {
+      "id": 217331,
+      "name": "Marcus Thuram",
+      "teamId": 110,
+      "position": "F",
+      "age": 29,
+      "goals": 9,
+      "assists": 3,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 9,
+      "team": "Internazionale"
     },
     {
       "id": 319265,
@@ -45,19 +58,6 @@
       "team": "Frosinone"
     },
     {
-      "id": 217331,
-      "name": "Marcus Thuram",
-      "teamId": 110,
-      "position": "F",
-      "age": 29,
-      "goals": 8,
-      "assists": 3,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 9,
-      "team": "Internazionale"
-    },
-    {
       "id": 258158,
       "name": "Nikola Krstovic",
       "teamId": 105,
@@ -69,6 +69,19 @@
       "flag": "flags/me.png",
       "jersey": 90,
       "team": "Atalanta"
+    },
+    {
+      "id": 362674,
+      "name": "Pio Esposito",
+      "teamId": 110,
+      "position": "F",
+      "age": 21,
+      "goals": 8,
+      "assists": 1,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 94,
+      "team": "Internazionale"
     },
     {
       "id": 262071,
@@ -121,19 +134,6 @@
       "flag": "flags/me.png",
       "jersey": 18,
       "team": "Genoa"
-    },
-    {
-      "id": 362674,
-      "name": "Pio Esposito",
-      "teamId": 110,
-      "position": "F",
-      "age": 21,
-      "goals": 6,
-      "assists": 1,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 94,
-      "team": "Internazionale"
     },
     {
       "id": 323113,
@@ -233,7 +233,7 @@
       "position": "F",
       "age": 29,
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Argentina",
       "flag": "flags/ar.png",
       "jersey": 10,
@@ -329,6 +329,19 @@
       "flag": "flags/ar.png",
       "jersey": 10,
       "team": "Como"
+    },
+    {
+      "id": 306390,
+      "name": "Tomas Bobcek",
+      "teamId": 4057,
+      "position": "F",
+      "age": 25,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "Slovakia",
+      "flag": "flags/sk.png",
+      "jersey": 89,
+      "team": "Frosinone"
     },
     {
       "id": 367743,
@@ -565,19 +578,6 @@
       "team": "Parma"
     },
     {
-      "id": 306390,
-      "name": "Tomas Bobcek",
-      "teamId": 4057,
-      "position": "F",
-      "age": 25,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Slovakia",
-      "flag": "flags/sk.png",
-      "jersey": 89,
-      "team": "Frosinone"
-    },
-    {
       "id": 276654,
       "name": "Tommaso Pobega",
       "teamId": 107,
@@ -784,6 +784,19 @@
       "flag": "flags/it.png",
       "jersey": 77,
       "team": "AS Roma"
+    },
+    {
+      "id": 356536,
+      "name": "Farès Ghedjemis",
+      "teamId": 4057,
+      "position": "F",
+      "age": 24,
+      "goals": 2,
+      "assists": 4,
+      "citizenship": "Algeria",
+      "flag": "flags/dz.png",
+      "jersey": 7,
+      "team": "Frosinone"
     },
     {
       "id": 194711,
@@ -1046,6 +1059,19 @@
       "team": "Juventus"
     },
     {
+      "id": 259871,
+      "name": "Ricardo Mangas",
+      "teamId": 4007,
+      "position": "D",
+      "age": 28,
+      "goals": 2,
+      "assists": 3,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 7,
+      "team": "Monza"
+    },
+    {
       "id": 234426,
       "name": "Riccardo Orsolini",
       "teamId": 107,
@@ -1189,6 +1215,19 @@
       "team": "Cagliari"
     },
     {
+      "id": 252447,
+      "name": "Alessio Zerbin",
+      "teamId": 4057,
+      "position": "F",
+      "age": 27,
+      "goals": 1,
+      "assists": 3,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 24,
+      "team": "Frosinone"
+    },
+    {
       "id": 330550,
       "name": "Amar Ahmed",
       "teamId": 113,
@@ -1213,6 +1252,19 @@
       "flag": "flags/it.png",
       "jersey": 28,
       "team": "Monza"
+    },
+    {
+      "id": 315213,
+      "name": "Anthony Oyono",
+      "teamId": 4057,
+      "position": "D",
+      "age": 25,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Gabon",
+      "flag": "flags/ga.png",
+      "jersey": 20,
+      "team": "Frosinone"
     },
     {
       "id": 332411,
@@ -1397,19 +1449,6 @@
       "team": "Monza"
     },
     {
-      "id": 356536,
-      "name": "Farès Ghedjemis",
-      "teamId": 4057,
-      "position": "F",
-      "age": 24,
-      "goals": 1,
-      "assists": 4,
-      "citizenship": "Algeria",
-      "flag": "flags/dz.png",
-      "jersey": 7,
-      "team": "Frosinone"
-    },
-    {
       "id": 323147,
       "name": "Federico Gatti",
       "teamId": 111,
@@ -1572,7 +1611,7 @@
       "position": "D",
       "age": 24,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 5,
@@ -1619,14 +1658,14 @@
     },
     {
       "id": 139008,
-      "name": "Joao Victor",
+      "name": "João Mário",
       "teamId": 109,
       "position": "D",
-      "age": 31,
+      "age": 26,
       "goals": 1,
       "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
       "jersey": 17,
       "team": "Fiorentina"
     },
@@ -1811,6 +1850,19 @@
       "flag": "flags/rs.png",
       "jersey": 10,
       "team": "Atalanta"
+    },
+    {
+      "id": 286369,
+      "name": "Luis Henrique",
+      "teamId": 110,
+      "position": "F",
+      "age": 24,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 11,
+      "team": "Internazionale"
     },
     {
       "id": 255650,
@@ -2138,19 +2190,6 @@
       "team": "Torino"
     },
     {
-      "id": 259871,
-      "name": "Ricardo Mangas",
-      "teamId": 4007,
-      "position": "D",
-      "age": 28,
-      "goals": 1,
-      "assists": 2,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 7,
-      "team": "Monza"
-    },
-    {
       "id": 345713,
       "name": "Richie Sagrado",
       "teamId": 17530,
@@ -2305,6 +2344,19 @@
       "flag": "flags/us.png",
       "jersey": 22,
       "team": "Juventus"
+    },
+    {
+      "id": 259744,
+      "name": "Willem Geubbels",
+      "teamId": 113,
+      "position": "F",
+      "age": 25,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 69,
+      "team": "Lecce"
     },
     {
       "id": 266660,
@@ -2632,19 +2684,6 @@
       "team": "Torino"
     },
     {
-      "id": 252447,
-      "name": "Alessio Zerbin",
-      "teamId": 4057,
-      "position": "F",
-      "age": 27,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 24,
-      "team": "Frosinone"
-    },
-    {
       "id": 209746,
       "name": "Alex Meret",
       "teamId": 114,
@@ -2885,7 +2924,7 @@
       "position": "M",
       "age": 23,
       "goals": 0,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 17,
@@ -2902,19 +2941,6 @@
       "citizenship": "Morocco",
       "flag": "flags/ma.png",
       "jersey": 34,
-      "team": "Frosinone"
-    },
-    {
-      "id": 315213,
-      "name": "Anthony Oyono",
-      "teamId": 4057,
-      "position": "D",
-      "age": 25,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Gabon",
-      "flag": "flags/ga.png",
-      "jersey": 20,
       "team": "Frosinone"
     },
     {
@@ -3379,7 +3405,7 @@
       "position": "M",
       "age": 25,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 21,
@@ -3483,7 +3509,7 @@
       "position": "F",
       "age": 28,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 47,
@@ -4133,7 +4159,7 @@
       "position": "D",
       "age": 29,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 32,
@@ -5713,19 +5739,6 @@
       "team": "Frosinone"
     },
     {
-      "id": 286369,
-      "name": "Luis Henrique",
-      "teamId": 110,
-      "position": "F",
-      "age": 24,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 11,
-      "team": "Internazionale"
-    },
-    {
       "id": 264211,
       "name": "Luis Milla",
       "teamId": 2572,
@@ -7282,7 +7295,7 @@
       "assists": 0,
       "citizenship": "Italy",
       "flag": "flags/it.png",
-      "jersey": 71,
+      "jersey": 76,
       "team": "Fiorentina"
     },
     {
@@ -7869,19 +7882,6 @@
       "flag": "flags/it.png",
       "jersey": 29,
       "team": "Fiorentina"
-    },
-    {
-      "id": 259744,
-      "name": "Willem Geubbels",
-      "teamId": 113,
-      "position": "F",
-      "age": 25,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 69,
-      "team": "Lecce"
     },
     {
       "id": 325553,
@@ -8504,7 +8504,7 @@
       "assists": null,
       "citizenship": "Italy",
       "flag": "flags/it.png",
-      "jersey": null,
+      "jersey": 44,
       "team": "Internazionale"
     },
     {

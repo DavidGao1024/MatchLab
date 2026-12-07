@@ -1,10 +1,23 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-06T03:59:17.759Z",
+  "updateTime": "2026-12-07T04:14:50.333Z",
   "league": "ger.1",
   "season": "2026",
-  "count": 546,
+  "count": 548,
   "players": [
+    {
+      "id": 212330,
+      "name": "Patrik Schick",
+      "teamId": 131,
+      "position": "F",
+      "age": 30,
+      "goals": 13,
+      "assists": 2,
+      "citizenship": "Czechia",
+      "flag": "flags/cz.png",
+      "jersey": 14,
+      "team": "Bayer Leverkusen"
+    },
     {
       "id": 170257,
       "name": "Niclas Füllkrug",
@@ -19,17 +32,17 @@
       "team": "Werder Bremen"
     },
     {
-      "id": 212330,
-      "name": "Patrik Schick",
-      "teamId": 131,
+      "id": 234376,
+      "name": "Phillip Tietz",
+      "teamId": 2950,
       "position": "F",
-      "age": 30,
-      "goals": 10,
-      "assists": 2,
-      "citizenship": "Czechia",
-      "flag": "flags/cz.png",
-      "jersey": 14,
-      "team": "Bayer Leverkusen"
+      "age": 29,
+      "goals": 8,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 9,
+      "team": "Mainz"
     },
     {
       "id": 146804,
@@ -58,26 +71,13 @@
       "team": "Bayern Munich"
     },
     {
-      "id": 234376,
-      "name": "Phillip Tietz",
-      "teamId": 2950,
-      "position": "F",
-      "age": 29,
-      "goals": 7,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 9,
-      "team": "Mainz"
-    },
-    {
       "id": 359793,
       "name": "Younes Ebnoutalib",
       "teamId": 125,
       "position": "F",
       "age": 23,
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 11,
@@ -305,6 +305,19 @@
       "team": "SC Freiburg"
     },
     {
+      "id": 338854,
+      "name": "Adam Daghim",
+      "teamId": 7911,
+      "position": "F",
+      "age": 21,
+      "goals": 3,
+      "assists": 2,
+      "citizenship": "Denmark",
+      "flag": "flags/dk.png",
+      "jersey": 14,
+      "team": "TSG Hoffenheim"
+    },
+    {
       "id": 274897,
       "name": "Christoph Baumgartner",
       "teamId": 11420,
@@ -448,6 +461,19 @@
       "team": "FC Augsburg"
     },
     {
+      "id": 307364,
+      "name": "Rocco Reitz",
+      "teamId": 11420,
+      "position": "M",
+      "age": 24,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 20,
+      "team": "RB Leipzig"
+    },
+    {
       "id": 186381,
       "name": "Serhou Guirassy",
       "teamId": 124,
@@ -487,17 +513,17 @@
       "team": "RB Leipzig"
     },
     {
-      "id": 338854,
-      "name": "Adam Daghim",
-      "teamId": 7911,
-      "position": "F",
-      "age": 21,
-      "goals": 2,
+      "id": 408539,
+      "name": "Wael Mohya",
+      "teamId": 268,
+      "position": "M",
+      "age": 17,
+      "goals": 3,
       "assists": 2,
-      "citizenship": "Denmark",
-      "flag": "flags/dk.png",
-      "jersey": 14,
-      "team": "TSG Hoffenheim"
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 36,
+      "team": "Borussia Mönchengladbach"
     },
     {
       "id": 292169,
@@ -799,6 +825,19 @@
       "team": "Werder Bremen"
     },
     {
+      "id": 134103,
+      "name": "Lee Jae-Sung",
+      "teamId": 2950,
+      "position": "M",
+      "age": 34,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "South Korea",
+      "flag": "flags/kr.png",
+      "jersey": 7,
+      "team": "Mainz"
+    },
+    {
       "id": 402841,
       "name": "Lennart Karl",
       "teamId": 132,
@@ -890,6 +929,19 @@
       "team": "Bayern Munich"
     },
     {
+      "id": 284835,
+      "name": "Nicolás Capaldo",
+      "teamId": 127,
+      "position": "M",
+      "age": 28,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 24,
+      "team": "Hamburg SV"
+    },
+    {
       "id": 300961,
       "name": "Ransford-Yeboah Königsdörffer",
       "teamId": 2950,
@@ -901,19 +953,6 @@
       "flag": "flags/gh.png",
       "jersey": 11,
       "team": "Mainz"
-    },
-    {
-      "id": 307364,
-      "name": "Rocco Reitz",
-      "teamId": 11420,
-      "position": "M",
-      "age": 24,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 20,
-      "team": "RB Leipzig"
     },
     {
       "id": 332689,
@@ -948,7 +987,7 @@
       "position": "F",
       "age": 27,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Japan",
       "flag": "flags/jp.png",
       "jersey": 18,
@@ -1007,19 +1046,6 @@
       "team": "1. FC Union Berlin"
     },
     {
-      "id": 408539,
-      "name": "Wael Mohya",
-      "teamId": 268,
-      "position": "M",
-      "age": 17,
-      "goals": 2,
-      "assists": 2,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 36,
-      "team": "Borussia Mönchengladbach"
-    },
-    {
       "id": 337079,
       "name": "Yannick Engelhardt",
       "teamId": 126,
@@ -1052,7 +1078,7 @@
       "position": "M",
       "age": 25,
       "goals": 1,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "Denmark",
       "flag": "flags/dk.png",
       "jersey": 11,
@@ -1085,6 +1111,19 @@
       "team": "FC Augsburg"
     },
     {
+      "id": 341441,
+      "name": "Andrej Ilić",
+      "teamId": 598,
+      "position": "M",
+      "age": 26,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Serbia",
+      "flag": "flags/rs.png",
+      "jersey": 23,
+      "team": "1. FC Union Berlin"
+    },
+    {
       "id": 139520,
       "name": "Andrej Kramaric",
       "teamId": 7911,
@@ -1104,7 +1143,7 @@
       "position": "M",
       "age": 19,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Serbia",
       "flag": "flags/rs.png",
       "jersey": 30,
@@ -1169,7 +1208,7 @@
       "position": "F",
       "age": 21,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Burkina Faso",
       "flag": "flags/bf.png",
       "jersey": 22,
@@ -1247,7 +1286,7 @@
       "position": "F",
       "age": 27,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": null,
       "flag": null,
       "jersey": 29,
@@ -1267,6 +1306,19 @@
       "team": "Mainz"
     },
     {
+      "id": 88865,
+      "name": "Fabio Vieira",
+      "teamId": 127,
+      "position": "M",
+      "age": 26,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 20,
+      "team": "Hamburg SV"
+    },
+    {
       "id": 249663,
       "name": "Facundo Medina",
       "teamId": 131,
@@ -1278,6 +1330,19 @@
       "flag": "flags/ar.png",
       "jersey": 2,
       "team": "Bayer Leverkusen"
+    },
+    {
+      "id": 337306,
+      "name": "Farès Chaïbi",
+      "teamId": 125,
+      "position": "M",
+      "age": 24,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Algeria",
+      "flag": "flags/dz.png",
+      "jersey": 8,
+      "team": "Eintracht Frankfurt"
     },
     {
       "id": 245940,
@@ -1299,7 +1364,7 @@
       "position": "F",
       "age": 24,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Kosovo",
       "flag": "flags/xk.png",
       "jersey": 11,
@@ -1553,19 +1618,6 @@
       "team": "SV Elversberg"
     },
     {
-      "id": 134103,
-      "name": "Lee Jae-Sung",
-      "teamId": 2950,
-      "position": "M",
-      "age": 34,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "South Korea",
-      "flag": "flags/kr.png",
-      "jersey": 7,
-      "team": "Mainz"
-    },
-    {
       "id": 362590,
       "name": "Leon Avdullahu",
       "teamId": 7911,
@@ -1748,6 +1800,19 @@
       "team": "1. FC Union Berlin"
     },
     {
+      "id": 399865,
+      "name": "Mick Schmetgens",
+      "teamId": 137,
+      "position": "D",
+      "age": 19,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 33,
+      "team": "Werder Bremen"
+    },
+    {
       "id": 290044,
       "name": "Miguel Gutiérrez",
       "teamId": 131,
@@ -1813,24 +1878,11 @@
       "team": "Borussia Dortmund"
     },
     {
-      "id": 284835,
-      "name": "Nicolás Capaldo",
-      "teamId": 127,
-      "position": "M",
-      "age": 28,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 24,
-      "team": "Hamburg SV"
-    },
-    {
       "id": 306991,
       "name": "Noel Futkeu",
       "teamId": 10388,
       "position": "F",
-      "age": 23,
+      "age": 24,
       "goals": 1,
       "assists": 1,
       "citizenship": "Germany",
@@ -2006,6 +2058,19 @@
       "flag": "flags/ng.png",
       "jersey": 39,
       "team": "FC Augsburg"
+    },
+    {
+      "id": 179571,
+      "name": "Vincenzo Grifo",
+      "teamId": 126,
+      "position": "M",
+      "age": 33,
+      "goals": 1,
+      "assists": 2,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 32,
+      "team": "SC Freiburg"
     },
     {
       "id": 162162,
@@ -2226,19 +2291,6 @@
       "citizenship": "Hungary",
       "flag": "flags/hu.png",
       "jersey": 13,
-      "team": "1. FC Union Berlin"
-    },
-    {
-      "id": 341441,
-      "name": "Andrej Ilić",
-      "teamId": 598,
-      "position": "M",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Serbia",
-      "flag": "flags/rs.png",
-      "jersey": 23,
       "team": "1. FC Union Berlin"
     },
     {
@@ -2586,7 +2638,7 @@
       "position": "M",
       "age": 22,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 20,
@@ -2957,32 +3009,6 @@
       "team": "Mainz"
     },
     {
-      "id": 88865,
-      "name": "Fabio Vieira",
-      "teamId": 127,
-      "position": "M",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 20,
-      "team": "Hamburg SV"
-    },
-    {
-      "id": 337306,
-      "name": "Farès Chaïbi",
-      "teamId": 125,
-      "position": "M",
-      "age": 24,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Algeria",
-      "flag": "flags/dz.png",
-      "jersey": 8,
-      "team": "Eintracht Frankfurt"
-    },
-    {
       "id": 233499,
       "name": "Felix Uduokhai",
       "teamId": 598,
@@ -3143,7 +3169,7 @@
       "name": "Gregor Kobel",
       "teamId": 124,
       "position": "G",
-      "age": 28,
+      "age": 29,
       "goals": 0,
       "assists": 0,
       "citizenship": "Switzerland",
@@ -3574,7 +3600,7 @@
       "position": "M",
       "age": 34,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 7,
@@ -4270,6 +4296,19 @@
       "team": "Bayer Leverkusen"
     },
     {
+      "id": 3099648,
+      "name": "Luis Magnus Stapelmann",
+      "teamId": 122,
+      "position": "D",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 38,
+      "team": "FC Cologne"
+    },
+    {
       "id": 399219,
       "name": "Luka Djuric",
       "teamId": 3307,
@@ -4762,19 +4801,6 @@
       "flag": "flags/tr.png",
       "jersey": 43,
       "team": "Schalke 04"
-    },
-    {
-      "id": 399865,
-      "name": "Mick Schmetgens",
-      "teamId": 137,
-      "position": "D",
-      "age": 19,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 33,
-      "team": "Werder Bremen"
     },
     {
       "id": 338852,
@@ -5791,6 +5817,19 @@
       "team": "Mainz"
     },
     {
+      "id": 330964,
+      "name": "Skelly Alvero",
+      "teamId": 137,
+      "position": "M",
+      "age": 24,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 28,
+      "team": "Werder Bremen"
+    },
+    {
       "id": 333646,
       "name": "Sota Kawasaki",
       "teamId": 2950,
@@ -5836,7 +5875,7 @@
       "position": "D",
       "age": 29,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Austria",
       "flag": "flags/at.png",
       "jersey": 4,
@@ -6101,19 +6140,6 @@
       "flag": "flags/ng.png",
       "jersey": 22,
       "team": "Bayer Leverkusen"
-    },
-    {
-      "id": 179571,
-      "name": "Vincenzo Grifo",
-      "teamId": 126,
-      "position": "M",
-      "age": 33,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 32,
-      "team": "SC Freiburg"
     },
     {
       "id": 386465,
@@ -6714,19 +6740,6 @@
       "team": "TSG Hoffenheim"
     },
     {
-      "id": 3099648,
-      "name": "Luis Magnus Stapelmann",
-      "teamId": 122,
-      "position": "D",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 38,
-      "team": "FC Cologne"
-    },
-    {
       "id": 377481,
       "name": "Luis Seifert",
       "teamId": 10388,
@@ -6829,6 +6842,19 @@
       "flag": "flags/ch.png",
       "jersey": 47,
       "team": "Borussia Dortmund"
+    },
+    {
+      "id": 414521,
+      "name": "Mika Khadr",
+      "teamId": 133,
+      "position": "D",
+      "age": 20,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 45,
+      "team": "Schalke 04"
     },
     {
       "id": 403933,
@@ -6935,19 +6961,6 @@
       "team": "Borussia Dortmund"
     },
     {
-      "id": 330964,
-      "name": "Skelly Alvero",
-      "teamId": 137,
-      "position": "M",
-      "age": 24,
-      "goals": null,
-      "assists": null,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 28,
-      "team": "Werder Bremen"
-    },
-    {
       "id": 268808,
       "name": "Stanley N'Soki",
       "teamId": 598,
@@ -6998,6 +7011,19 @@
       "flag": "flags/bj.png",
       "jersey": 15,
       "team": "FC Augsburg"
+    },
+    {
+      "id": 410768,
+      "name": "Takato Yamamoto",
+      "teamId": 124,
+      "position": "M",
+      "age": 19,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
+      "jersey": 43,
+      "team": "Borussia Dortmund"
     },
     {
       "id": 238520,

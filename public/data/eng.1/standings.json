@@ -1,23 +1,23 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-06T04:18:04.127Z",
+  "updateTime": "2026-12-07T04:32:29.775Z",
   "league": "eng.1",
   "season": "2026",
-  "matchesCounted": 137,
+  "matchesCounted": 140,
   "count": 20,
   "standings": [
     {
       "rank": 1,
       "teamId": 359,
       "team": "Arsenal",
-      "played": 13,
+      "played": 14,
       "won": 9,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 1,
-      "goalsFor": 20,
-      "goalsAgainst": 10,
+      "goalsFor": 21,
+      "goalsAgainst": 11,
       "goalDiff": 10,
-      "points": 30
+      "points": 31
     },
     {
       "rank": 2,
@@ -127,30 +127,17 @@
       "rank": 10,
       "teamId": 367,
       "team": "Tottenham Hotspur",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 4,
-      "goalsFor": 15,
-      "goalsAgainst": 12,
+      "goalsFor": 16,
+      "goalsAgainst": 13,
       "goalDiff": 3,
-      "points": 19
+      "points": 20
     },
     {
       "rank": 11,
-      "teamId": 361,
-      "team": "Newcastle United",
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 18,
-      "goalsAgainst": 19,
-      "goalDiff": -1,
-      "points": 19
-    },
-    {
-      "rank": 12,
       "teamId": 362,
       "team": "Aston Villa",
       "played": 14,
@@ -163,17 +150,30 @@
       "points": 19
     },
     {
+      "rank": 12,
+      "teamId": 361,
+      "team": "Newcastle United",
+      "played": 14,
+      "won": 5,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 18,
+      "goalsAgainst": 20,
+      "goalDiff": -2,
+      "points": 19
+    },
+    {
       "rank": 13,
       "teamId": 368,
       "team": "Everton",
-      "played": 13,
+      "played": 14,
       "won": 4,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 17,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
       "goalDiff": -3,
-      "points": 17
+      "points": 18
     },
     {
       "rank": 14,
@@ -205,14 +205,14 @@
       "rank": 16,
       "teamId": 370,
       "team": "Fulham",
-      "played": 13,
+      "played": 14,
       "won": 2,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 5,
-      "goalsFor": 13,
-      "goalsAgainst": 16,
+      "goalsFor": 15,
+      "goalsAgainst": 18,
       "goalDiff": -3,
-      "points": 12
+      "points": 13
     },
     {
       "rank": 17,
@@ -229,6 +229,19 @@
     },
     {
       "rank": 18,
+      "teamId": 366,
+      "team": "Sunderland",
+      "played": 14,
+      "won": 3,
+      "drawn": 3,
+      "lost": 8,
+      "goalsFor": 10,
+      "goalsAgainst": 21,
+      "goalDiff": -11,
+      "points": 12
+    },
+    {
+      "rank": 19,
       "teamId": 360,
       "team": "Manchester United",
       "played": 14,
@@ -239,19 +252,6 @@
       "goalsAgainst": 30,
       "goalDiff": -12,
       "points": 11
-    },
-    {
-      "rank": 19,
-      "teamId": 366,
-      "team": "Sunderland",
-      "played": 13,
-      "won": 2,
-      "drawn": 3,
-      "lost": 8,
-      "goalsFor": 9,
-      "goalsAgainst": 21,
-      "goalDiff": -12,
-      "points": 9
     },
     {
       "rank": 20,

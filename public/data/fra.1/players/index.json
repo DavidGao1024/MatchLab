@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-06T04:03:49.835Z",
+  "updateTime": "2026-12-07T04:19:06.227Z",
   "league": "fra.1",
   "season": "2026",
   "count": 537,
@@ -58,6 +58,19 @@
       "team": "Paris FC"
     },
     {
+      "id": 293347,
+      "name": "Cameron Archer",
+      "teamId": 172,
+      "position": "F",
+      "age": 24,
+      "goals": 7,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 9,
+      "team": "AJ Auxerre"
+    },
+    {
       "id": 308246,
       "name": "Abdallah Sima",
       "teamId": 175,
@@ -82,19 +95,6 @@
       "flag": "flags/sn.png",
       "jersey": 22,
       "team": "Stade Rennais"
-    },
-    {
-      "id": 293347,
-      "name": "Cameron Archer",
-      "teamId": 172,
-      "position": "F",
-      "age": 24,
-      "goals": 6,
-      "assists": 0,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 9,
-      "team": "AJ Auxerre"
     },
     {
       "id": 306664,
@@ -136,6 +136,19 @@
       "team": "Le Mans"
     },
     {
+      "id": 301262,
+      "name": "Amine El Ouazzani",
+      "teamId": 7868,
+      "position": "F",
+      "age": 25,
+      "goals": 5,
+      "assists": 2,
+      "citizenship": "Morocco",
+      "flag": "flags/ma.png",
+      "jersey": 19,
+      "team": "Angers"
+    },
+    {
       "id": 156898,
       "name": "Florian Thauvin",
       "teamId": 175,
@@ -175,17 +188,17 @@
       "team": "Brest"
     },
     {
-      "id": 301262,
-      "name": "Amine El Ouazzani",
-      "teamId": 7868,
+      "id": 274277,
+      "name": "Ayase Ueda",
+      "teamId": 166,
       "position": "F",
-      "age": 25,
+      "age": 28,
       "goals": 4,
-      "assists": 2,
-      "citizenship": "Morocco",
-      "flag": "flags/ma.png",
-      "jersey": 19,
-      "team": "Angers"
+      "assists": 0,
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
+      "jersey": 18,
+      "team": "Lille"
     },
     {
       "id": 333310,
@@ -238,6 +251,19 @@
       "flag": "flags/ml.png",
       "jersey": 23,
       "team": "Brest"
+    },
+    {
+      "id": 318389,
+      "name": "Matthis Abline",
+      "teamId": 174,
+      "position": "F",
+      "age": 23,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 11,
+      "team": "AS Monaco"
     },
     {
       "id": 365789,
@@ -344,19 +370,6 @@
       "team": "Troyes"
     },
     {
-      "id": 274277,
-      "name": "Ayase Ueda",
-      "teamId": 166,
-      "position": "F",
-      "age": 28,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Japan",
-      "flag": "flags/jp.png",
-      "jersey": 18,
-      "team": "Lille"
-    },
-    {
       "id": 362794,
       "name": "Conrad Harder",
       "teamId": 180,
@@ -446,6 +459,19 @@
       "flag": "flags/fr.png",
       "jersey": 92,
       "team": "Nice"
+    },
+    {
+      "id": 416429,
+      "name": "Mamadou Koné",
+      "teamId": 273,
+      "position": "F",
+      "age": 20,
+      "goals": 3,
+      "assists": 1,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 42,
+      "team": "Lorient"
     },
     {
       "id": 159047,
@@ -706,19 +732,6 @@
       "flag": "flags/fr.png",
       "jersey": 14,
       "team": "Lens"
-    },
-    {
-      "id": 318389,
-      "name": "Matthis Abline",
-      "teamId": 174,
-      "position": "F",
-      "age": 23,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 11,
-      "team": "AS Monaco"
     },
     {
       "id": 231366,
@@ -987,7 +1000,7 @@
       "position": "M",
       "age": 31,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Netherlands",
       "flag": "flags/nl.png",
       "jersey": 8,
@@ -1475,19 +1488,6 @@
       "team": "AS Monaco"
     },
     {
-      "id": 416429,
-      "name": "Mamadou Koné",
-      "teamId": 273,
-      "position": "F",
-      "age": 20,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 42,
-      "team": "Lorient"
-    },
-    {
       "id": 77072,
       "name": "Mark McKenzie",
       "teamId": 179,
@@ -1819,7 +1819,7 @@
       "position": "M",
       "age": 21,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Belgium",
       "flag": "flags/be.png",
       "jersey": 17,
@@ -1897,7 +1897,7 @@
       "position": "D",
       "age": 25,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Brazil",
       "flag": "flags/br.png",
       "jersey": 2,
@@ -1915,6 +1915,19 @@
       "flag": "flags/fr.png",
       "jersey": 4,
       "team": "Paris FC"
+    },
+    {
+      "id": 138563,
+      "name": "Vincent Sasso",
+      "teamId": 3236,
+      "position": "D",
+      "age": 35,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 23,
+      "team": "Le Havre AC"
     },
     {
       "id": 288897,
@@ -2846,7 +2859,7 @@
       "position": "D",
       "age": 24,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Guinea",
       "flag": "flags/gn.png",
       "jersey": 20,
@@ -4042,7 +4055,7 @@
       "position": "M",
       "age": 26,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Japan",
       "flag": "flags/jp.png",
       "jersey": 17,
@@ -4202,6 +4215,32 @@
       "citizenship": "Congo DR",
       "flag": "flags/cd.png",
       "jersey": 77,
+      "team": "Le Havre AC"
+    },
+    {
+      "id": 409261,
+      "name": "Louis Mezerette",
+      "teamId": 172,
+      "position": "G",
+      "age": 20,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 37,
+      "team": "AJ Auxerre"
+    },
+    {
+      "id": 392475,
+      "name": "Louis Moussier",
+      "teamId": 3236,
+      "position": "M",
+      "age": 20,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 33,
       "team": "Le Havre AC"
     },
     {
@@ -4619,6 +4658,19 @@
       "flag": "flags/fr.png",
       "jersey": 38,
       "team": "Lille"
+    },
+    {
+      "id": 347919,
+      "name": "Maximillian Oyedele",
+      "teamId": 180,
+      "position": "M",
+      "age": 22,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Poland",
+      "flag": "flags/pl.png",
+      "jersey": 8,
+      "team": "Strasbourg"
     },
     {
       "id": 297161,
@@ -5960,19 +6012,6 @@
       "team": "Marseille"
     },
     {
-      "id": 138563,
-      "name": "Vincent Sasso",
-      "teamId": 3236,
-      "position": "D",
-      "age": 35,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 23,
-      "team": "Le Havre AC"
-    },
-    {
       "id": 345581,
       "name": "Warren Zaïre-Emery",
       "teamId": 160,
@@ -5984,6 +6023,19 @@
       "flag": "flags/fr.png",
       "jersey": 33,
       "team": "Paris Saint-Germain"
+    },
+    {
+      "id": 400649,
+      "name": "Wei Xiangxin",
+      "teamId": 172,
+      "position": "F",
+      "age": 18,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 49,
+      "team": "AJ Auxerre"
     },
     {
       "id": 407614,
@@ -6597,32 +6649,6 @@
       "team": "AS Monaco"
     },
     {
-      "id": 409261,
-      "name": "Louis Mezerette",
-      "teamId": 172,
-      "position": "G",
-      "age": 20,
-      "goals": null,
-      "assists": null,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 37,
-      "team": "AJ Auxerre"
-    },
-    {
-      "id": 392475,
-      "name": "Louis Moussier",
-      "teamId": 3236,
-      "position": "M",
-      "age": 20,
-      "goals": null,
-      "assists": null,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 33,
-      "team": "Le Havre AC"
-    },
-    {
       "id": 3121791,
       "name": "Martin Ponsot",
       "teamId": 2502,
@@ -6675,19 +6701,6 @@
       "team": "Lyon"
     },
     {
-      "id": 347919,
-      "name": "Maximillian Oyedele",
-      "teamId": 180,
-      "position": "M",
-      "age": 22,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Poland",
-      "flag": "flags/pl.png",
-      "jersey": 8,
-      "team": "Strasbourg"
-    },
-    {
       "id": 5334547,
       "name": "Melvin Gomes Da Veiga",
       "teamId": 174,
@@ -6704,8 +6717,8 @@
       "id": 345529,
       "name": "Mohamed Bamba",
       "teamId": 273,
-      "position": "F",
-      "age": 24,
+      "position": "M",
+      "age": 22,
       "goals": null,
       "assists": null,
       "citizenship": "France",
@@ -6920,19 +6933,6 @@
       "flag": "flags/pt.png",
       "jersey": 46,
       "team": "Lyon"
-    },
-    {
-      "id": 400649,
-      "name": "Wei Xiangxin",
-      "teamId": 172,
-      "position": "F",
-      "age": 18,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 49,
-      "team": "AJ Auxerre"
     },
     {
       "id": 5328215,
