@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-07T04:00:07.408Z",
+  "updateTime": "2026-12-10T11:03:46.214Z",
   "league": "eng.1",
   "season": "2026",
-  "count": 608,
+  "count": 610,
   "players": [
     {
       "id": 253989,
@@ -45,6 +45,19 @@
       "team": "Leeds United"
     },
     {
+      "id": 301166,
+      "name": "Thierno Barry",
+      "teamId": 368,
+      "position": "F",
+      "age": 24,
+      "goals": 7,
+      "assists": 2,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 11,
+      "team": "Everton"
+    },
+    {
       "id": 102368,
       "name": "Evanilson",
       "teamId": 349,
@@ -62,7 +75,7 @@
       "name": "Harvey Barnes",
       "teamId": 361,
       "position": "M",
-      "age": 28,
+      "age": 29,
       "goals": 6,
       "assists": 2,
       "citizenship": "England",
@@ -108,19 +121,6 @@
       "flag": "flags/gb-sct.png",
       "jersey": 9,
       "team": "Hull City"
-    },
-    {
-      "id": 301166,
-      "name": "Thierno Barry",
-      "teamId": 368,
-      "position": "F",
-      "age": 24,
-      "goals": 6,
-      "assists": 2,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 11,
-      "team": "Everton"
     },
     {
       "id": 124091,
@@ -266,6 +266,19 @@
       "team": "Brentford"
     },
     {
+      "id": 252389,
+      "name": "Kiernan Dewsbury-Hall",
+      "teamId": 368,
+      "position": "M",
+      "age": 28,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 8,
+      "team": "Everton"
+    },
+    {
       "id": 320417,
       "name": "Mohamed Belloumi",
       "teamId": 306,
@@ -311,7 +324,7 @@
       "position": "F",
       "age": 25,
       "goals": 4,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Brazil",
       "flag": "flags/br.png",
       "jersey": 9,
@@ -511,19 +524,6 @@
       "flag": "flags/nl.png",
       "jersey": 19,
       "team": "AFC Bournemouth"
-    },
-    {
-      "id": 252389,
-      "name": "Kiernan Dewsbury-Hall",
-      "teamId": 368,
-      "position": "M",
-      "age": 28,
-      "goals": 3,
-      "assists": 1,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 8,
-      "team": "Everton"
     },
     {
       "id": 283086,
@@ -836,6 +836,19 @@
       "flag": "flags/pt.png",
       "jersey": 12,
       "team": "Ipswich Town"
+    },
+    {
+      "id": 236322,
+      "name": "Gabriel Magalhães",
+      "teamId": 359,
+      "position": "D",
+      "age": 28,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 6,
+      "team": "Arsenal"
     },
     {
       "id": 287869,
@@ -1488,19 +1501,6 @@
       "team": "Arsenal"
     },
     {
-      "id": 236322,
-      "name": "Gabriel Magalhães",
-      "teamId": 359,
-      "position": "D",
-      "age": 28,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 6,
-      "team": "Arsenal"
-    },
-    {
       "id": 87297,
       "name": "Gonzalo García",
       "teamId": 370,
@@ -1511,6 +1511,19 @@
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 7,
+      "team": "Fulham"
+    },
+    {
+      "id": 336460,
+      "name": "Hugo Larsson",
+      "teamId": 370,
+      "position": "M",
+      "age": 22,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Sweden",
+      "flag": "flags/se.png",
+      "jersey": 15,
       "team": "Fulham"
     },
     {
@@ -1722,6 +1735,19 @@
       "team": "Arsenal"
     },
     {
+      "id": 190974,
+      "name": "Kenny Tete",
+      "teamId": 370,
+      "position": "D",
+      "age": 31,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 2,
+      "team": "Fulham"
+    },
+    {
       "id": 174550,
       "name": "Leon Goretzka",
       "teamId": 362,
@@ -1902,6 +1928,19 @@
       "flag": "flags/fr.png",
       "jersey": 50,
       "team": "Hull City"
+    },
+    {
+      "id": 266599,
+      "name": "Mohammed Kudus",
+      "teamId": 367,
+      "position": "M",
+      "age": 26,
+      "goals": 1,
+      "assists": 3,
+      "citizenship": "Ghana",
+      "flag": "flags/gh.png",
+      "jersey": 20,
+      "team": "Tottenham Hotspur"
     },
     {
       "id": 289877,
@@ -2175,6 +2214,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 42,
       "team": "Hull City"
+    },
+    {
+      "id": 290207,
+      "name": "Trai Hume",
+      "teamId": 366,
+      "position": "D",
+      "age": 24,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Northern Ireland",
+      "flag": "flags/gb-nir.png",
+      "jersey": 32,
+      "team": "Sunderland"
     },
     {
       "id": 368864,
@@ -2495,7 +2547,7 @@
       "position": "D",
       "age": 32,
       "goals": 0,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Scotland",
       "flag": "flags/gb-sct.png",
       "jersey": 3,
@@ -2896,7 +2948,7 @@
       "name": "Cedric Kipre",
       "teamId": 373,
       "position": "D",
-      "age": 29,
+      "age": 30,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -3000,7 +3052,7 @@
       "name": "Chris Wood",
       "teamId": 393,
       "position": "F",
-      "age": 34,
+      "age": 35,
       "goals": 0,
       "assists": 0,
       "citizenship": "New Zealand",
@@ -3275,7 +3327,7 @@
       "position": "M",
       "age": 27,
       "goals": 0,
-      "assists": 5,
+      "assists": 6,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 41,
@@ -3880,19 +3932,6 @@
       "team": "Crystal Palace"
     },
     {
-      "id": 336460,
-      "name": "Hugo Larsson",
-      "teamId": 370,
-      "position": "M",
-      "age": 22,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Sweden",
-      "flag": "flags/se.png",
-      "jersey": 15,
-      "team": "Fulham"
-    },
-    {
       "id": 281125,
       "name": "Ian Maatsen",
       "teamId": 362,
@@ -4287,7 +4326,7 @@
       "name": "Jeremie Frimpong",
       "teamId": 364,
       "position": "D",
-      "age": 25,
+      "age": 26,
       "goals": 0,
       "assists": 0,
       "citizenship": "Netherlands",
@@ -4606,19 +4645,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 20,
       "team": "Ipswich Town"
-    },
-    {
-      "id": 190974,
-      "name": "Kenny Tete",
-      "teamId": 370,
-      "position": "D",
-      "age": 31,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 2,
-      "team": "Fulham"
     },
     {
       "id": 169532,
@@ -4962,12 +4988,12 @@
       "id": 340645,
       "name": "Malick Fofana",
       "teamId": 366,
-      "position": "F",
-      "age": 21,
+      "position": "D",
+      "age": 26,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Belgium",
-      "flag": "flags/be.png",
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
       "jersey": 39,
       "team": "Sunderland"
     },
@@ -5557,19 +5583,6 @@
       "team": "Aston Villa"
     },
     {
-      "id": 266599,
-      "name": "Mohammed Kudus",
-      "teamId": 367,
-      "position": "M",
-      "age": 26,
-      "goals": 0,
-      "assists": 3,
-      "citizenship": "Ghana",
-      "flag": "flags/gh.png",
-      "jersey": 20,
-      "team": "Tottenham Hotspur"
-    },
-    {
       "id": 338894,
       "name": "Murillo",
       "teamId": 393,
@@ -5951,7 +5964,7 @@
       "name": "Reece James",
       "teamId": 363,
       "position": "D",
-      "age": 26,
+      "age": 27,
       "goals": 0,
       "assists": 0,
       "citizenship": "England",
@@ -6265,7 +6278,7 @@
       "position": "M",
       "age": 23,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Northern Ireland",
       "flag": "flags/gb-nir.png",
       "jersey": 19,
@@ -6478,19 +6491,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 4,
       "team": "Tottenham Hotspur"
-    },
-    {
-      "id": 290207,
-      "name": "Trai Hume",
-      "teamId": 366,
-      "position": "D",
-      "age": 24,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Northern Ireland",
-      "flag": "flags/gb-nir.png",
-      "jersey": 32,
-      "team": "Sunderland"
     },
     {
       "id": 356075,
@@ -7198,7 +7198,7 @@
       "id": 380082,
       "name": "Giovanni Leoni",
       "teamId": 364,
-      "position": "G",
+      "position": "D",
       "age": 19,
       "goals": null,
       "assists": null,
@@ -7329,7 +7329,7 @@
       "name": "Jaydan Kamason",
       "teamId": 360,
       "position": "D",
-      "age": 19,
+      "age": 20,
       "goals": null,
       "assists": null,
       "citizenship": "England",
@@ -7349,6 +7349,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 76,
       "team": "Liverpool"
+    },
+    {
+      "id": 381057,
+      "name": "Jim Thwaites",
+      "teamId": 360,
+      "position": "M",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 0,
+      "team": "Manchester United"
     },
     {
       "id": 369363,
@@ -7687,6 +7700,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 60,
       "team": "Aston Villa"
+    },
+    {
+      "id": 397133,
+      "name": "Reece Munro",
+      "teamId": 360,
+      "position": "D",
+      "age": 19,
+      "goals": null,
+      "assists": null,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 65,
+      "team": "Manchester United"
     },
     {
       "id": 399564,

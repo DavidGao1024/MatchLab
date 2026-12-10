@@ -1,10 +1,23 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-07T04:19:06.227Z",
+  "updateTime": "2026-12-10T11:23:04.851Z",
   "league": "fra.1",
   "season": "2026",
   "count": 537,
   "players": [
+    {
+      "id": 323850,
+      "name": "Esteban Lepaul",
+      "teamId": 169,
+      "position": "F",
+      "age": 26,
+      "goals": 11,
+      "assists": 1,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 9,
+      "team": "Stade Rennais"
+    },
     {
       "id": 259743,
       "name": "Amine Gouiri",
@@ -32,24 +45,11 @@
       "team": "Nice"
     },
     {
-      "id": 323850,
-      "name": "Esteban Lepaul",
-      "teamId": 169,
-      "position": "F",
-      "age": 26,
-      "goals": 9,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 9,
-      "team": "Stade Rennais"
-    },
-    {
       "id": 271137,
       "name": "Lassine Sinayoko",
       "teamId": 6851,
       "position": "F",
-      "age": 26,
+      "age": 27,
       "goals": 9,
       "assists": 5,
       "citizenship": "Mali",
@@ -62,7 +62,7 @@
       "name": "Cameron Archer",
       "teamId": 172,
       "position": "F",
-      "age": 24,
+      "age": 25,
       "goals": 7,
       "assists": 0,
       "citizenship": "England",
@@ -136,6 +136,19 @@
       "team": "Le Mans"
     },
     {
+      "id": 192015,
+      "name": "Ludovic Ajorque",
+      "teamId": 6997,
+      "position": "F",
+      "age": 32,
+      "goals": 6,
+      "assists": 2,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 19,
+      "team": "Brest"
+    },
+    {
       "id": 301262,
       "name": "Amine El Ouazzani",
       "teamId": 7868,
@@ -173,19 +186,6 @@
       "flag": "flags/ng.png",
       "jersey": 9,
       "team": "Le Havre AC"
-    },
-    {
-      "id": 192015,
-      "name": "Ludovic Ajorque",
-      "teamId": 6997,
-      "position": "F",
-      "age": 32,
-      "goals": 5,
-      "assists": 1,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 19,
-      "team": "Brest"
     },
     {
       "id": 274277,
@@ -285,7 +285,7 @@
       "position": "M",
       "age": 27,
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Poland",
       "flag": "flags/pl.png",
       "jersey": 17,
@@ -543,9 +543,9 @@
       "name": "Adrien Thomasson",
       "teamId": 169,
       "position": "M",
-      "age": 32,
+      "age": 33,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 28,
@@ -558,7 +558,7 @@
       "position": "M",
       "age": 32,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 8,
@@ -708,6 +708,19 @@
       "team": "Paris FC"
     },
     {
+      "id": 334281,
+      "name": "Lucas Maronnier",
+      "teamId": 170,
+      "position": "D",
+      "age": 26,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 2,
+      "team": "Troyes"
+    },
+    {
       "id": 259960,
       "name": "Mama Baldé",
       "teamId": 6997,
@@ -810,6 +823,19 @@
       "flag": "flags/sn.png",
       "jersey": 9,
       "team": "Brest"
+    },
+    {
+      "id": 159543,
+      "name": "Pierre-Emile Højbjerg",
+      "teamId": 176,
+      "position": "M",
+      "age": 31,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Denmark",
+      "flag": "flags/dk.png",
+      "jersey": 23,
+      "team": "Marseille"
     },
     {
       "id": 403232,
@@ -929,6 +955,19 @@
       "team": "Lyon"
     },
     {
+      "id": 402949,
+      "name": "Alejandro Rodríguez",
+      "teamId": 167,
+      "position": "F",
+      "age": 18,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 32,
+      "team": "Lyon"
+    },
+    {
       "id": 265234,
       "name": "Ali Abdi",
       "teamId": 2502,
@@ -979,6 +1018,19 @@
       "flag": "flags/fr.png",
       "jersey": 9,
       "team": "Le Mans"
+    },
+    {
+      "id": 242738,
+      "name": "Arnaud Nordin",
+      "teamId": 169,
+      "position": "F",
+      "age": 28,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 70,
+      "team": "Stade Rennais"
     },
     {
       "id": 252740,
@@ -1085,6 +1137,19 @@
       "team": "Strasbourg"
     },
     {
+      "id": 332862,
+      "name": "Eliezer Mayenda",
+      "teamId": 169,
+      "position": "F",
+      "age": 21,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 12,
+      "team": "Stade Rennais"
+    },
+    {
       "id": 155532,
       "name": "Eric Dier",
       "teamId": 174,
@@ -1135,6 +1200,32 @@
       "flag": "flags/fr.png",
       "jersey": 33,
       "team": "Lorient"
+    },
+    {
+      "id": 180174,
+      "name": "Gautier Lloris",
+      "teamId": 6997,
+      "position": "D",
+      "age": 31,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 4,
+      "team": "Brest"
+    },
+    {
+      "id": 359402,
+      "name": "Giovani Versini",
+      "teamId": 6997,
+      "position": "F",
+      "age": 22,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 10,
+      "team": "Brest"
     },
     {
       "id": 223376,
@@ -1286,7 +1377,7 @@
       "position": "F",
       "age": 26,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Japan",
       "flag": "flags/jp.png",
       "jersey": 11,
@@ -1377,7 +1468,7 @@
       "position": "D",
       "age": 21,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": null,
       "flag": null,
       "jersey": 20,
@@ -1421,19 +1512,6 @@
       "flag": "flags/fr.png",
       "jersey": 22,
       "team": "Le Mans"
-    },
-    {
-      "id": 334281,
-      "name": "Lucas Maronnier",
-      "teamId": 170,
-      "position": "D",
-      "age": 26,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 2,
-      "team": "Troyes"
     },
     {
       "id": 215574,
@@ -1670,19 +1748,6 @@
       "team": "Lens"
     },
     {
-      "id": 159543,
-      "name": "Pierre-Emile Højbjerg",
-      "teamId": 176,
-      "position": "M",
-      "age": 31,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Denmark",
-      "flag": "flags/dk.png",
-      "jersey": 23,
-      "team": "Marseille"
-    },
-    {
       "id": 190806,
       "name": "Przemyslaw Frankowski",
       "teamId": 169,
@@ -1694,6 +1759,19 @@
       "flag": "flags/pl.png",
       "jersey": 95,
       "team": "Stade Rennais"
+    },
+    {
+      "id": 403842,
+      "name": "Rémi Himbert",
+      "teamId": 167,
+      "position": "F",
+      "age": 18,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 45,
+      "team": "Lyon"
     },
     {
       "id": 349185,
@@ -1882,7 +1960,7 @@
       "name": "Valentin Rongier",
       "teamId": 169,
       "position": "M",
-      "age": 31,
+      "age": 32,
       "goals": 1,
       "assists": 1,
       "citizenship": "France",
@@ -2099,19 +2177,6 @@
       "team": "Lorient"
     },
     {
-      "id": 402949,
-      "name": "Alejandro Rodríguez",
-      "teamId": 167,
-      "position": "F",
-      "age": 18,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 32,
-      "team": "Lyon"
-    },
-    {
       "id": 195501,
       "name": "Aleksandr Golovin",
       "teamId": 174,
@@ -2274,7 +2339,7 @@
       "position": "D",
       "age": 20,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 3,
@@ -2383,19 +2448,6 @@
       "flag": "flags/be.png",
       "jersey": 16,
       "team": "Le Havre AC"
-    },
-    {
-      "id": 242738,
-      "name": "Arnaud Nordin",
-      "teamId": 169,
-      "position": "F",
-      "age": 28,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 70,
-      "team": "Stade Rennais"
     },
     {
       "id": 381626,
@@ -2643,6 +2695,19 @@
       "flag": "flags/fr.png",
       "jersey": 7,
       "team": "Le Mans"
+    },
+    {
+      "id": 186408,
+      "name": "Brendan Chardonnet",
+      "teamId": 6997,
+      "position": "D",
+      "age": 31,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 5,
+      "team": "Brest"
     },
     {
       "id": 164126,
@@ -3048,19 +3113,6 @@
       "team": "Stade Rennais"
     },
     {
-      "id": 332862,
-      "name": "Eliezer Mayenda",
-      "teamId": 169,
-      "position": "F",
-      "age": 21,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 12,
-      "team": "Stade Rennais"
-    },
-    {
       "id": 404532,
       "name": "Elikya Legros",
       "teamId": 172,
@@ -3321,19 +3373,6 @@
       "team": "Nice"
     },
     {
-      "id": 180174,
-      "name": "Gautier Lloris",
-      "teamId": 6997,
-      "position": "D",
-      "age": 31,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 4,
-      "team": "Brest"
-    },
-    {
       "id": 374221,
       "name": "Genesis Antwi",
       "teamId": 180,
@@ -3371,19 +3410,6 @@
       "flag": "flags/fr.png",
       "jersey": 37,
       "team": "Strasbourg"
-    },
-    {
-      "id": 359402,
-      "name": "Giovani Versini",
-      "teamId": 6997,
-      "position": "F",
-      "age": 22,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 10,
-      "team": "Brest"
     },
     {
       "id": 401410,
@@ -3975,7 +4001,7 @@
       "name": "Julián Vignolo",
       "teamId": 179,
       "position": "F",
-      "age": 19,
+      "age": 20,
       "goals": 0,
       "assists": 0,
       "citizenship": "Argentina",
@@ -4429,7 +4455,7 @@
       "id": 345926,
       "name": "Mamadou Diop",
       "teamId": 172,
-      "position": "G",
+      "position": "F",
       "age": 26,
       "goals": 0,
       "assists": 1,
@@ -5479,19 +5505,6 @@
       "team": "AJ Auxerre"
     },
     {
-      "id": 403842,
-      "name": "Rémi Himbert",
-      "teamId": 167,
-      "position": "F",
-      "age": 18,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 45,
-      "team": "Lyon"
-    },
-    {
       "id": 222175,
       "name": "Rémy Descamps",
       "teamId": 167,
@@ -5756,7 +5769,7 @@
       "name": "Steeve Kango",
       "teamId": 167,
       "position": "D",
-      "age": 19,
+      "age": 20,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -6389,19 +6402,6 @@
       "team": "Lorient"
     },
     {
-      "id": 186408,
-      "name": "Brendan Chardonnet",
-      "teamId": 6997,
-      "position": "D",
-      "age": 31,
-      "goals": null,
-      "assists": null,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 5,
-      "team": "Brest"
-    },
-    {
       "id": 321097,
       "name": "Bryan Okoh",
       "teamId": 172,
@@ -6835,7 +6835,7 @@
       "name": "Régis Gurtner",
       "teamId": 175,
       "position": "G",
-      "age": 39,
+      "age": 40,
       "goals": null,
       "assists": null,
       "citizenship": "France",

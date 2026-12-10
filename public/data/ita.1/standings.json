@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-07T04:32:37.962Z",
+  "updateTime": "2026-12-10T11:37:23.680Z",
   "league": "ita.1",
   "season": "2026",
-  "matchesCounted": 138,
+  "matchesCounted": 140,
   "count": 20,
   "standings": [
     {
@@ -153,13 +153,13 @@
       "rank": 12,
       "teamId": 2925,
       "team": "Cagliari",
-      "played": 13,
+      "played": 14,
       "won": 5,
       "drawn": 1,
-      "lost": 7,
-      "goalsFor": 10,
-      "goalsAgainst": 18,
-      "goalDiff": -8,
+      "lost": 8,
+      "goalsFor": 11,
+      "goalsAgainst": 21,
+      "goalDiff": -10,
       "points": 16
     },
     {
@@ -205,30 +205,43 @@
       "rank": 16,
       "teamId": 109,
       "team": "Fiorentina",
-      "played": 13,
-      "won": 2,
+      "played": 14,
+      "won": 3,
       "drawn": 3,
       "lost": 8,
-      "goalsFor": 17,
-      "goalsAgainst": 29,
-      "goalDiff": -12,
-      "points": 9
+      "goalsFor": 20,
+      "goalsAgainst": 30,
+      "goalDiff": -10,
+      "points": 12
     },
     {
       "rank": 17,
-      "teamId": 3997,
-      "team": "Sassuolo",
-      "played": 13,
-      "won": 2,
-      "drawn": 3,
-      "lost": 8,
-      "goalsFor": 16,
-      "goalsAgainst": 31,
-      "goalDiff": -15,
-      "points": 9
+      "teamId": 17530,
+      "team": "Venezia",
+      "played": 14,
+      "won": 3,
+      "drawn": 1,
+      "lost": 10,
+      "goalsFor": 10,
+      "goalsAgainst": 26,
+      "goalDiff": -16,
+      "points": 10
     },
     {
       "rank": 18,
+      "teamId": 3997,
+      "team": "Sassuolo",
+      "played": 14,
+      "won": 2,
+      "drawn": 3,
+      "lost": 9,
+      "goalsFor": 17,
+      "goalsAgainst": 33,
+      "goalDiff": -16,
+      "points": 9
+    },
+    {
+      "rank": 19,
       "teamId": 118,
       "team": "Udinese",
       "played": 14,
@@ -241,7 +254,7 @@
       "points": 9
     },
     {
-      "rank": 19,
+      "rank": 20,
       "teamId": 115,
       "team": "Parma",
       "played": 14,
@@ -252,19 +265,6 @@
       "goalsAgainst": 26,
       "goalDiff": -16,
       "points": 8
-    },
-    {
-      "rank": 20,
-      "teamId": 17530,
-      "team": "Venezia",
-      "played": 13,
-      "won": 2,
-      "drawn": 1,
-      "lost": 10,
-      "goalsFor": 8,
-      "goalsAgainst": 25,
-      "goalDiff": -17,
-      "points": 7
     }
   ]
 }
