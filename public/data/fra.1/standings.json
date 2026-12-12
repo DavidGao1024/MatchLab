@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-10T11:37:29.982Z",
+  "updateTime": "2026-12-12T12:42:22.244Z",
   "league": "fra.1",
   "season": "2026",
-  "matchesCounted": 117,
+  "matchesCounted": 118,
   "count": 18,
   "standings": [
     {
@@ -138,6 +138,19 @@
     },
     {
       "rank": 11,
+      "teamId": 179,
+      "team": "Toulouse",
+      "played": 14,
+      "won": 4,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 20,
+      "goalsAgainst": 20,
+      "goalDiff": 0,
+      "points": 18
+    },
+    {
+      "rank": 12,
       "teamId": 175,
       "team": "Lens",
       "played": 13,
@@ -147,19 +160,6 @@
       "goalsFor": 23,
       "goalsAgainst": 19,
       "goalDiff": 4,
-      "points": 17
-    },
-    {
-      "rank": 12,
-      "teamId": 179,
-      "team": "Toulouse",
-      "played": 13,
-      "won": 4,
-      "drawn": 5,
-      "lost": 4,
-      "goalsFor": 19,
-      "goalsAgainst": 19,
-      "goalDiff": 0,
       "points": 17
     },
     {
@@ -192,14 +192,14 @@
       "rank": 15,
       "teamId": 172,
       "team": "AJ Auxerre",
-      "played": 13,
+      "played": 14,
       "won": 3,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 7,
-      "goalsFor": 15,
-      "goalsAgainst": 28,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
       "goalDiff": -13,
-      "points": 12
+      "points": 13
     },
     {
       "rank": 16,
