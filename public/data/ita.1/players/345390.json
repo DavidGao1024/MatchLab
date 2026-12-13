@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-23T03:39:52.312Z",
+  "updateTime": "2026-12-13T10:07:13.858Z",
   "league": "ita.1",
   "season": "2026",
   "id": 345390,
@@ -23,16 +23,16 @@
       "blockedShots": 0,
       "effectiveClearance": 1,
       "effectiveTackles": 1,
-      "inneffectiveTackles": 1,
+      "inneffectiveTackles": 2,
       "interceptions": 2,
-      "tacklePct": 0.5,
+      "tacklePct": 0.333,
       "totalClearance": 1,
-      "totalTackles": 2,
-      "tacklesLost": 1,
+      "totalTackles": 3,
+      "tacklesLost": 2,
       "recoveries": 10
     },
     "general": {
-      "appearances": 4,
+      "appearances": 5,
       "avgRatingFromCorrespondent": 0,
       "avgRatingFromDataFeed": 0,
       "avgRatingFromEditor": 0,
@@ -45,12 +45,12 @@
       "handBalls": 0,
       "losses": 0,
       "lostCorners": 0,
-      "minutes": 158,
+      "minutes": 167,
       "ownGoals": 0,
-      "passPct": 0.852,
+      "passPct": 0.866,
       "redCards": 0,
       "starts": 2,
-      "subIns": 2,
+      "subIns": 3,
       "subOuts": 2,
       "suspensions": 0,
       "timeEnded": 0,
@@ -60,10 +60,10 @@
       "wonCorners": 0,
       "yellowCards": 0,
       "duelsLost": 8,
-      "duelsWon": 11,
-      "duels": 19,
+      "duelsWon": 12,
+      "duels": 20,
       "secondYellow": 0,
-      "touches": 97
+      "touches": 105
     },
     "goalKeeping": {
       "cleanSheet": 0,
@@ -87,7 +87,7 @@
     "offensive": {
       "accurateCrosses": 0,
       "accurateLongBalls": 3,
-      "accuratePasses": 52,
+      "accuratePasses": 58,
       "accurateThroughBalls": 0,
       "attemptsInBox": 11,
       "attemptsOutBox": 14,
@@ -125,12 +125,12 @@
       "totalCrosses": 0,
       "totalGoals": 0,
       "totalLongBalls": 5,
-      "totalPasses": 61,
+      "totalPasses": 67,
       "totalShots": 0,
       "totalThroughBalls": 0,
       "bigChanceCreated": 1,
       "bigChanceMissed": 0,
-      "progressiveCarries": 7,
+      "progressiveCarries": 8,
       "touchesInOppBox": 0
     }
   }

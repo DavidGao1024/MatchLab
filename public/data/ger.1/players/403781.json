@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-11-23T03:42:17.858Z",
+  "updateTime": "2026-12-13T10:09:34.864Z",
   "league": "ger.1",
   "season": "2026",
   "id": 403781,
@@ -20,7 +20,7 @@
   "flag": "flags/us.png",
   "stats": {
     "defensive": {
-      "blockedShots": 0,
+      "blockedShots": 1,
       "effectiveClearance": 1,
       "effectiveTackles": 2,
       "inneffectiveTackles": 1,
@@ -32,7 +32,7 @@
       "recoveries": 1
     },
     "general": {
-      "appearances": 2,
+      "appearances": 3,
       "avgRatingFromCorrespondent": 0,
       "avgRatingFromDataFeed": 0,
       "avgRatingFromEditor": 0,
@@ -45,12 +45,12 @@
       "handBalls": 0,
       "losses": 0,
       "lostCorners": 0,
-      "minutes": 38,
+      "minutes": 39,
       "ownGoals": 0,
       "passPct": 0.938,
       "redCards": 0,
       "starts": 0,
-      "subIns": 2,
+      "subIns": 3,
       "subOuts": 0,
       "suspensions": 0,
       "timeEnded": 0,
@@ -59,11 +59,11 @@
       "wins": 0,
       "wonCorners": 0,
       "yellowCards": 0,
-      "duelsLost": 1,
+      "duelsLost": 3,
       "duelsWon": 5,
-      "duels": 6,
+      "duels": 8,
       "secondYellow": 0,
-      "touches": 32
+      "touches": 35
     },
     "goalKeeping": {
       "cleanSheet": 0,
@@ -103,7 +103,7 @@
       "inaccurateLongBalls": 0,
       "inaccuratePasses": 1,
       "inaccurateThroughBalls": 0,
-      "leftFootedShots": 0,
+      "leftFootedShots": 1,
       "longballPct": 0,
       "offsides": 2,
       "penaltyKickGoals": 0,
@@ -118,7 +118,7 @@
       "shotAssists": 0,
       "shotPct": 0,
       "shotsHeaded": 0,
-      "shotsOffTarget": 1,
+      "shotsOffTarget": 2,
       "shotsOnPost": 0,
       "shotsOnTarget": 0,
       "throughBallPct": 0,
@@ -126,12 +126,12 @@
       "totalGoals": 0,
       "totalLongBalls": 0,
       "totalPasses": 16,
-      "totalShots": 1,
+      "totalShots": 2,
       "totalThroughBalls": 0,
       "bigChanceCreated": 0,
       "bigChanceMissed": 0,
-      "progressiveCarries": 1,
-      "touchesInOppBox": 3
+      "progressiveCarries": 2,
+      "touchesInOppBox": 5
     }
   }
 }

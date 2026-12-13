@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-12-12T12:42:15.155Z",
+  "updateTime": "2026-12-13T10:33:23.129Z",
   "league": "ita.1",
   "month": "2026-12",
   "count": 30,
@@ -295,9 +295,10 @@
       "eventId": "401874820",
       "date": "2026-12-12T14:00Z",
       "name": "Venezia at Cagliari",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "Unipol Domus",
       "home": {
         "id": 2925,
@@ -320,9 +321,10 @@
       "eventId": "401874982",
       "date": "2026-12-12T17:00Z",
       "name": "Sassuolo at Lecce",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+6'",
+      "period": 2,
       "venue": "Via Del Mare",
       "home": {
         "id": 113,
@@ -337,32 +339,33 @@
         "name": "Sassuolo",
         "abbreviation": "SAS",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-        "score": 0,
-        "winner": null
+        "score": 1,
+        "winner": true
       }
     },
     {
       "eventId": "401874821",
       "date": "2026-12-12T19:45Z",
       "name": "Bologna at Como",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "Giuseppe Sinigaglia",
       "home": {
         "id": 2572,
         "name": "Como",
         "abbreviation": "COMO",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "score": 0,
-        "winner": null
+        "score": 2,
+        "winner": true
       },
       "away": {
         "id": 107,
         "name": "Bologna",
         "abbreviation": "BOL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-        "score": 0,
+        "score": 1,
         "winner": null
       }
     },

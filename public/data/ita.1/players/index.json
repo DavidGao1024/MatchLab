@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-12T12:19:32.111Z",
+  "updateTime": "2026-12-13T10:08:42.666Z",
   "league": "ita.1",
   "season": "2026",
   "count": 666,
@@ -90,7 +90,7 @@
       "position": "F",
       "age": 27,
       "goals": 7,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Greece",
       "flag": "flags/gr.png",
       "jersey": 9,
@@ -305,6 +305,19 @@
       "team": "Fiorentina"
     },
     {
+      "id": 380318,
+      "name": "Jacobo Ramón",
+      "teamId": 2572,
+      "position": "D",
+      "age": 21,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 4,
+      "team": "Como"
+    },
+    {
       "id": 134947,
       "name": "Kevin De Bruyne",
       "teamId": 114,
@@ -324,7 +337,7 @@
       "position": "M",
       "age": 22,
       "goals": 4,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "Argentina",
       "flag": "flags/ar.png",
       "jersey": 10,
@@ -472,19 +485,6 @@
       "flag": "flags/tr.png",
       "jersey": 20,
       "team": "Internazionale"
-    },
-    {
-      "id": 380318,
-      "name": "Jacobo Ramón",
-      "teamId": 2572,
-      "position": "D",
-      "age": 21,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 4,
-      "team": "Como"
     },
     {
       "id": 355359,
@@ -1007,6 +1007,19 @@
       "team": "Sassuolo"
     },
     {
+      "id": 284212,
+      "name": "Kristian Thorstvedt",
+      "teamId": 3997,
+      "position": "M",
+      "age": 27,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Norway",
+      "flag": "flags/no.png",
+      "jersey": 42,
+      "team": "Sassuolo"
+    },
+    {
       "id": 223947,
       "name": "Lassana Coulibaly",
       "teamId": 113,
@@ -1330,6 +1343,19 @@
       "flag": "flags/it.png",
       "jersey": 24,
       "team": "Frosinone"
+    },
+    {
+      "id": 192146,
+      "name": "Álex Valle",
+      "teamId": 2572,
+      "position": "D",
+      "age": 22,
+      "goals": 1,
+      "assists": 2,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 3,
+      "team": "Como"
     },
     {
       "id": 330550,
@@ -1917,19 +1943,6 @@
       "team": "Lecce"
     },
     {
-      "id": 284212,
-      "name": "Kristian Thorstvedt",
-      "teamId": 3997,
-      "position": "M",
-      "age": 27,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Norway",
-      "flag": "flags/no.png",
-      "jersey": 42,
-      "team": "Sassuolo"
-    },
-    {
       "id": 303296,
       "name": "Lazar Samardzic",
       "teamId": 105,
@@ -1941,6 +1954,19 @@
       "flag": "flags/rs.png",
       "jersey": 10,
       "team": "Atalanta"
+    },
+    {
+      "id": 202429,
+      "name": "Lewis Ferguson",
+      "teamId": 107,
+      "position": "M",
+      "age": 27,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
+      "jersey": 19,
+      "team": "Bologna"
     },
     {
       "id": 286369,
@@ -2773,19 +2799,6 @@
       "flag": "flags/it.png",
       "jersey": 1,
       "team": "Napoli"
-    },
-    {
-      "id": 192146,
-      "name": "Álex Valle",
-      "teamId": 2572,
-      "position": "D",
-      "age": 22,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 3,
-      "team": "Como"
     },
     {
       "id": 308318,
@@ -5030,7 +5043,7 @@
       "position": "D",
       "age": 26,
       "goals": 0,
-      "assists": 5,
+      "assists": 6,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 33,
@@ -5412,19 +5425,6 @@
       "flag": null,
       "jersey": 12,
       "team": "AS Roma"
-    },
-    {
-      "id": 202429,
-      "name": "Lewis Ferguson",
-      "teamId": 107,
-      "position": "M",
-      "age": 27,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Scotland",
-      "flag": "flags/gb-sct.png",
-      "jersey": 19,
-      "team": "Bologna"
     },
     {
       "id": 259357,
@@ -7643,7 +7643,7 @@
       "position": "M",
       "age": 23,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Ghana",
       "flag": "flags/gh.png",
       "jersey": 55,
