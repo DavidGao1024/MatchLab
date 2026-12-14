@@ -1,16 +1,16 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-13T10:02:53.694Z",
+  "updateTime": "2026-12-14T10:33:04.750Z",
   "league": "esp.1",
   "season": "2026",
-  "count": 657,
+  "count": 658,
   "players": [
     {
       "id": 231050,
       "name": "Raphinha",
       "teamId": 83,
       "position": "F",
-      "age": 29,
+      "age": 30,
       "goals": 22,
       "assists": 4,
       "citizenship": "Brazil",
@@ -24,7 +24,7 @@
       "teamId": 86,
       "position": "F",
       "age": 27,
-      "goals": 14,
+      "goals": 15,
       "assists": 3,
       "citizenship": "France",
       "flag": "flags/fr.png",
@@ -84,6 +84,19 @@
       "team": "Barcelona"
     },
     {
+      "id": 166396,
+      "name": "Alejandro Grimaldo",
+      "teamId": 1068,
+      "position": "D",
+      "age": 31,
+      "goals": 8,
+      "assists": 2,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 22,
+      "team": "Atlético Madrid"
+    },
+    {
       "id": 318773,
       "name": "Roberto Fernández",
       "teamId": 88,
@@ -108,19 +121,6 @@
       "flag": "flags/es.png",
       "jersey": 21,
       "team": "Málaga"
-    },
-    {
-      "id": 166396,
-      "name": "Alejandro Grimaldo",
-      "teamId": 1068,
-      "position": "D",
-      "age": 31,
-      "goals": 7,
-      "assists": 2,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 22,
-      "team": "Atlético Madrid"
     },
     {
       "id": 297373,
@@ -240,6 +240,19 @@
       "team": "Real Betis"
     },
     {
+      "id": 310452,
+      "name": "Arda Güler",
+      "teamId": 86,
+      "position": "M",
+      "age": 21,
+      "goals": 5,
+      "assists": 7,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": 15,
+      "team": "Real Madrid"
+    },
+    {
       "id": 217289,
       "name": "Gabriel Jesus",
       "teamId": 83,
@@ -298,7 +311,7 @@
       "position": "M",
       "age": 23,
       "goals": 5,
-      "assists": 4,
+      "assists": 6,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 5,
@@ -344,16 +357,16 @@
       "team": "Rayo Vallecano"
     },
     {
-      "id": 310452,
-      "name": "Arda Güler",
+      "id": 380286,
+      "name": "Carlos Espí",
       "teamId": 86,
-      "position": "M",
+      "position": "F",
       "age": 21,
       "goals": 4,
-      "assists": 6,
-      "citizenship": "Türkiye",
-      "flag": "flags/tr.png",
-      "jersey": 15,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 19,
       "team": "Real Madrid"
     },
     {
@@ -409,13 +422,26 @@
       "team": "Alavés"
     },
     {
+      "id": 229018,
+      "name": "Mikel Oyarzabal",
+      "teamId": 89,
+      "position": "F",
+      "age": 29,
+      "goals": 4,
+      "assists": 5,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 10,
+      "team": "Real Sociedad"
+    },
+    {
       "id": 341367,
       "name": "Orri Óskarsson",
       "teamId": 89,
       "position": "F",
       "age": 22,
       "goals": 4,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Iceland",
       "flag": "flags/is.png",
       "jersey": 9,
@@ -448,17 +474,30 @@
       "team": "Barcelona"
     },
     {
-      "id": 380286,
-      "name": "Carlos Espí",
-      "teamId": 86,
+      "id": 231618,
+      "name": "Arnaut Danjuma",
+      "teamId": 94,
       "position": "F",
-      "age": 21,
+      "age": 29,
+      "goals": 3,
+      "assists": 1,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 7,
+      "team": "Valencia"
+    },
+    {
+      "id": 414299,
+      "name": "Bil Nsongo",
+      "teamId": 90,
+      "position": "F",
+      "age": 22,
       "goals": 3,
       "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 19,
-      "team": "Real Madrid"
+      "citizenship": "Cameroon",
+      "flag": "flags/cm.png",
+      "jersey": 32,
+      "team": "Deportivo"
     },
     {
       "id": 336809,
@@ -578,19 +617,6 @@
       "team": "Getafe"
     },
     {
-      "id": 229018,
-      "name": "Mikel Oyarzabal",
-      "teamId": 89,
-      "position": "F",
-      "age": 29,
-      "goals": 3,
-      "assists": 5,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 10,
-      "team": "Real Sociedad"
-    },
-    {
       "id": 312146,
       "name": "Nico Williams",
       "teamId": 93,
@@ -708,6 +734,32 @@
       "team": "Racing Santander"
     },
     {
+      "id": 211770,
+      "name": "Umar Sadiq",
+      "teamId": 94,
+      "position": "F",
+      "age": 29,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Nigeria",
+      "flag": "flags/ng.png",
+      "jersey": 6,
+      "team": "Valencia"
+    },
+    {
+      "id": 252107,
+      "name": "Vinícius Júnior",
+      "teamId": 86,
+      "position": "F",
+      "age": 26,
+      "goals": 3,
+      "assists": 3,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 7,
+      "team": "Real Madrid"
+    },
+    {
       "id": 402479,
       "name": "Yan Diomande",
       "teamId": 86,
@@ -812,19 +864,6 @@
       "team": "Real Madrid"
     },
     {
-      "id": 231618,
-      "name": "Arnaut Danjuma",
-      "teamId": 94,
-      "position": "F",
-      "age": 29,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 7,
-      "team": "Valencia"
-    },
-    {
       "id": 159317,
       "name": "Aymeric Laporte",
       "teamId": 93,
@@ -849,19 +888,6 @@
       "flag": "flags/es.png",
       "jersey": 22,
       "team": "Villarreal"
-    },
-    {
-      "id": 414299,
-      "name": "Bil Nsongo",
-      "teamId": 90,
-      "position": "F",
-      "age": 22,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Cameroon",
-      "flag": "flags/cm.png",
-      "jersey": 32,
-      "team": "Deportivo"
     },
     {
       "id": 371608,
@@ -901,6 +927,19 @@
       "flag": "flags/es.png",
       "jersey": 20,
       "team": "Villarreal"
+    },
+    {
+      "id": 235072,
+      "name": "Carlos Soler",
+      "teamId": 89,
+      "position": "M",
+      "age": 29,
+      "goals": 2,
+      "assists": 3,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 18,
+      "team": "Real Sociedad"
     },
     {
       "id": 227765,
@@ -1111,32 +1150,6 @@
       "team": "Real Betis"
     },
     {
-      "id": 211770,
-      "name": "Umar Sadiq",
-      "teamId": 94,
-      "position": "F",
-      "age": 29,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Nigeria",
-      "flag": "flags/ng.png",
-      "jersey": 6,
-      "team": "Valencia"
-    },
-    {
-      "id": 252107,
-      "name": "Vinícius Júnior",
-      "teamId": 86,
-      "position": "F",
-      "age": 26,
-      "goals": 2,
-      "assists": 3,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 7,
-      "team": "Real Madrid"
-    },
-    {
       "id": 419048,
       "name": "Aaron Mayol",
       "teamId": 94,
@@ -1345,6 +1358,19 @@
       "team": "Real Sociedad"
     },
     {
+      "id": 199833,
+      "name": "Bernardo Silva",
+      "teamId": 86,
+      "position": "M",
+      "age": 32,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 20,
+      "team": "Real Madrid"
+    },
+    {
       "id": 311571,
       "name": "Bryan Zaragoza",
       "teamId": 88,
@@ -1382,19 +1408,6 @@
       "flag": "flags/se.png",
       "jersey": 2,
       "team": "Celta Vigo"
-    },
-    {
-      "id": 235072,
-      "name": "Carlos Soler",
-      "teamId": 89,
-      "position": "M",
-      "age": 29,
-      "goals": 1,
-      "assists": 3,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 18,
-      "team": "Real Sociedad"
     },
     {
       "id": 254270,
@@ -2027,7 +2040,7 @@
       "position": "F",
       "age": 33,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 11,
@@ -3566,19 +3579,6 @@
       "flag": "flags/es.png",
       "jersey": 6,
       "team": "Athletic Club"
-    },
-    {
-      "id": 199833,
-      "name": "Bernardo Silva",
-      "teamId": 86,
-      "position": "M",
-      "age": 32,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 20,
-      "team": "Real Madrid"
     },
     {
       "id": 214995,
@@ -6220,6 +6220,19 @@
       "team": "Real Madrid"
     },
     {
+      "id": 389455,
+      "name": "Marc Domenech",
+      "teamId": 1068,
+      "position": "F",
+      "age": 20,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 43,
+      "team": "Atlético Madrid"
+    },
+    {
       "id": 242008,
       "name": "Marc Roca",
       "teamId": 244,
@@ -6486,7 +6499,7 @@
       "position": "D",
       "age": 30,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 15,
@@ -8031,7 +8044,7 @@
       "name": "Álvaro Odriozola",
       "teamId": 89,
       "position": "D",
-      "age": 30,
+      "age": 31,
       "goals": null,
       "assists": null,
       "citizenship": "Spain",

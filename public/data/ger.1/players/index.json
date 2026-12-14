@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-13T10:13:32.825Z",
+  "updateTime": "2026-12-14T10:43:26.939Z",
   "league": "ger.1",
   "season": "2026",
   "count": 549,
@@ -30,6 +30,19 @@
       "flag": "flags/de.png",
       "jersey": 10,
       "team": "Werder Bremen"
+    },
+    {
+      "id": 310883,
+      "name": "Igor Matanovic",
+      "teamId": 126,
+      "position": "F",
+      "age": 23,
+      "goals": 8,
+      "assists": 1,
+      "citizenship": "Croatia",
+      "flag": "flags/hr.png",
+      "jersey": 31,
+      "team": "SC Freiburg"
     },
     {
       "id": 234376,
@@ -110,19 +123,6 @@
       "team": "RB Leipzig"
     },
     {
-      "id": 310883,
-      "name": "Igor Matanovic",
-      "teamId": 126,
-      "position": "F",
-      "age": 23,
-      "goals": 6,
-      "assists": 1,
-      "citizenship": "Croatia",
-      "flag": "flags/hr.png",
-      "jersey": 31,
-      "team": "SC Freiburg"
-    },
-    {
       "id": 274887,
       "name": "Jonathan Burkardt",
       "teamId": 125,
@@ -160,6 +160,19 @@
       "flag": "flags/de.png",
       "jersey": 10,
       "team": "FC Cologne"
+    },
+    {
+      "id": 303031,
+      "name": "Yuito Suzuki",
+      "teamId": 126,
+      "position": "M",
+      "age": 25,
+      "goals": 6,
+      "assists": 0,
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
+      "jersey": 14,
+      "team": "SC Freiburg"
     },
     {
       "id": 319368,
@@ -227,17 +240,17 @@
       "team": "SC Paderborn 07"
     },
     {
-      "id": 303031,
-      "name": "Yuito Suzuki",
-      "teamId": 126,
-      "position": "M",
-      "age": 25,
-      "goals": 5,
-      "assists": 0,
-      "citizenship": "Japan",
-      "flag": "flags/jp.png",
-      "jersey": 14,
-      "team": "SC Freiburg"
+      "id": 292169,
+      "name": "Adam Hlozek",
+      "teamId": 7911,
+      "position": "F",
+      "age": 24,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "Czechia",
+      "flag": "flags/cz.png",
+      "jersey": 10,
+      "team": "TSG Hoffenheim"
     },
     {
       "id": 241297,
@@ -409,6 +422,19 @@
       "team": "TSG Hoffenheim"
     },
     {
+      "id": 361258,
+      "name": "Afonso Moreira",
+      "teamId": 131,
+      "position": "F",
+      "age": 21,
+      "goals": 3,
+      "assists": 2,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 9,
+      "team": "Bayer Leverkusen"
+    },
+    {
       "id": 333837,
       "name": "Anton Kade",
       "teamId": 3841,
@@ -433,6 +459,19 @@
       "flag": "flags/ma.png",
       "jersey": 11,
       "team": "VfB Stuttgart"
+    },
+    {
+      "id": 398709,
+      "name": "Christian Kofane",
+      "teamId": 131,
+      "position": "F",
+      "age": 20,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Cameroon",
+      "flag": "flags/cm.png",
+      "jersey": 35,
+      "team": "Bayer Leverkusen"
     },
     {
       "id": 222793,
@@ -467,7 +506,7 @@
       "position": "M",
       "age": 21,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Algeria",
       "flag": "flags/dz.png",
       "jersey": 30,
@@ -539,6 +578,32 @@
       "team": "Hamburg SV"
     },
     {
+      "id": 120829,
+      "name": "Nathaniel Brown",
+      "teamId": 132,
+      "position": "D",
+      "age": 23,
+      "goals": 3,
+      "assists": 2,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 11,
+      "team": "Bayern Munich"
+    },
+    {
+      "id": 300961,
+      "name": "Ransford-Yeboah Königsdörffer",
+      "teamId": 2950,
+      "position": "F",
+      "age": 25,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Ghana",
+      "flag": "flags/gh.png",
+      "jersey": 11,
+      "team": "Mainz"
+    },
+    {
       "id": 258963,
       "name": "Ridle Baku",
       "teamId": 11420,
@@ -604,19 +669,6 @@
       "team": "RB Leipzig"
     },
     {
-      "id": 292169,
-      "name": "Adam Hlozek",
-      "teamId": 7911,
-      "position": "F",
-      "age": 24,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "Czechia",
-      "flag": "flags/cz.png",
-      "jersey": 10,
-      "team": "TSG Hoffenheim"
-    },
-    {
       "id": 290166,
       "name": "Adil Aouchiche",
       "teamId": 133,
@@ -628,19 +680,6 @@
       "flag": "flags/dz.png",
       "jersey": 24,
       "team": "Schalke 04"
-    },
-    {
-      "id": 361258,
-      "name": "Afonso Moreira",
-      "teamId": 131,
-      "position": "F",
-      "age": 21,
-      "goals": 2,
-      "assists": 2,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 9,
-      "team": "Bayer Leverkusen"
     },
     {
       "id": 359370,
@@ -721,19 +760,6 @@
       "team": "VfB Stuttgart"
     },
     {
-      "id": 398709,
-      "name": "Christian Kofane",
-      "teamId": 131,
-      "position": "F",
-      "age": 20,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Cameroon",
-      "flag": "flags/cm.png",
-      "jersey": 35,
-      "team": "Bayer Leverkusen"
-    },
-    {
       "id": 379024,
       "name": "Cole Campbell",
       "teamId": 10388,
@@ -810,6 +836,19 @@
       "flag": "flags/de.png",
       "jersey": 43,
       "team": "SV Elversberg"
+    },
+    {
+      "id": 331057,
+      "name": "Fisnik Asllani",
+      "teamId": 7911,
+      "position": "F",
+      "age": 24,
+      "goals": 2,
+      "assists": 3,
+      "citizenship": "Kosovo",
+      "flag": "flags/xk.png",
+      "jersey": 11,
+      "team": "TSG Hoffenheim"
     },
     {
       "id": 238527,
@@ -961,7 +1000,7 @@
       "position": "M",
       "age": 18,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 42,
@@ -1020,19 +1059,6 @@
       "team": "VfB Stuttgart"
     },
     {
-      "id": 120829,
-      "name": "Nathaniel Brown",
-      "teamId": 132,
-      "position": "D",
-      "age": 23,
-      "goals": 2,
-      "assists": 2,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 11,
-      "team": "Bayern Munich"
-    },
-    {
       "id": 284835,
       "name": "Nicolás Capaldo",
       "teamId": 127,
@@ -1057,19 +1083,6 @@
       "flag": "flags/de.png",
       "jersey": 9,
       "team": "FC Cologne"
-    },
-    {
-      "id": 300961,
-      "name": "Ransford-Yeboah Königsdörffer",
-      "teamId": 2950,
-      "position": "F",
-      "age": 25,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Ghana",
-      "flag": "flags/gh.png",
-      "jersey": 11,
-      "team": "Mainz"
     },
     {
       "id": 332689,
@@ -1143,7 +1156,7 @@
       "position": "F",
       "age": 24,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 19,
@@ -1208,7 +1221,7 @@
       "position": "M",
       "age": 29,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 24,
@@ -1473,19 +1486,6 @@
       "flag": "flags/de.png",
       "jersey": 20,
       "team": "SC Paderborn 07"
-    },
-    {
-      "id": 331057,
-      "name": "Fisnik Asllani",
-      "teamId": 7911,
-      "position": "F",
-      "age": 24,
-      "goals": 1,
-      "assists": 3,
-      "citizenship": "Kosovo",
-      "flag": "flags/xk.png",
-      "jersey": 11,
-      "team": "TSG Hoffenheim"
     },
     {
       "id": 386454,
@@ -1787,6 +1787,19 @@
       "team": "FC Cologne"
     },
     {
+      "id": 301416,
+      "name": "Malik Tillman",
+      "teamId": 131,
+      "position": "M",
+      "age": 24,
+      "goals": 1,
+      "assists": 2,
+      "citizenship": "USA",
+      "flag": "flags/us.png",
+      "jersey": 10,
+      "team": "Bayer Leverkusen"
+    },
+    {
       "id": 232477,
       "name": "Marco Friedl",
       "teamId": 137,
@@ -1936,7 +1949,7 @@
       "position": "F",
       "age": 27,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 19,
@@ -1967,6 +1980,19 @@
       "flag": "flags/de.png",
       "jersey": 4,
       "team": "Borussia Dortmund"
+    },
+    {
+      "id": 231190,
+      "name": "Niklas Beste",
+      "teamId": 126,
+      "position": "M",
+      "age": 27,
+      "goals": 1,
+      "assists": 3,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 19,
+      "team": "SC Freiburg"
     },
     {
       "id": 266565,
@@ -2157,7 +2183,7 @@
       "position": "M",
       "age": 33,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 32,
@@ -3975,7 +4001,7 @@
       "name": "Klaus Gjasula",
       "teamId": 7911,
       "position": "M",
-      "age": 36,
+      "age": 37,
       "goals": 0,
       "assists": 0,
       "citizenship": "Albania",
@@ -4432,7 +4458,7 @@
       "position": "D",
       "age": 34,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 17,
@@ -4489,19 +4515,6 @@
       "flag": "flags/dk.png",
       "jersey": 35,
       "team": "Eintracht Frankfurt"
-    },
-    {
-      "id": 301416,
-      "name": "Malik Tillman",
-      "teamId": 131,
-      "position": "M",
-      "age": 24,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "USA",
-      "flag": "flags/us.png",
-      "jersey": 10,
-      "team": "Bayer Leverkusen"
     },
     {
       "id": 84774,
@@ -5113,19 +5126,6 @@
       "flag": "flags/at.png",
       "jersey": 13,
       "team": "RB Leipzig"
-    },
-    {
-      "id": 231190,
-      "name": "Niklas Beste",
-      "teamId": 126,
-      "position": "M",
-      "age": 27,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 19,
-      "team": "SC Freiburg"
     },
     {
       "id": 409108,
@@ -5953,7 +5953,7 @@
       "position": "D",
       "age": 29,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Austria",
       "flag": "flags/at.png",
       "jersey": 4,
@@ -6278,7 +6278,7 @@
       "position": "M",
       "age": 25,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Netherlands",
       "flag": "flags/nl.png",
       "jersey": 18,

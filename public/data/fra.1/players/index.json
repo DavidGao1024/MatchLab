@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-13T10:18:19.600Z",
+  "updateTime": "2026-12-14T10:48:06.120Z",
   "league": "fra.1",
   "season": "2026",
   "count": 542,
@@ -11,8 +11,8 @@
       "teamId": 169,
       "position": "F",
       "age": 26,
-      "goals": 11,
-      "assists": 1,
+      "goals": 12,
+      "assists": 2,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 9,
@@ -24,7 +24,7 @@
       "teamId": 176,
       "position": "F",
       "age": 26,
-      "goals": 9,
+      "goals": 11,
       "assists": 4,
       "citizenship": "Algeria",
       "flag": "flags/dz.png",
@@ -56,6 +56,19 @@
       "flag": "flags/ml.png",
       "jersey": 9,
       "team": "Paris FC"
+    },
+    {
+      "id": 282381,
+      "name": "Boulaye Dia",
+      "teamId": 169,
+      "position": "F",
+      "age": 30,
+      "goals": 7,
+      "assists": 0,
+      "citizenship": "Senegal",
+      "flag": "flags/sn.png",
+      "jersey": 22,
+      "team": "Stade Rennais"
     },
     {
       "id": 293347,
@@ -95,19 +108,6 @@
       "flag": "flags/ma.png",
       "jersey": 19,
       "team": "Angers"
-    },
-    {
-      "id": 282381,
-      "name": "Boulaye Dia",
-      "teamId": 169,
-      "position": "F",
-      "age": 30,
-      "goals": 6,
-      "assists": 0,
-      "citizenship": "Senegal",
-      "flag": "flags/sn.png",
-      "jersey": 22,
-      "team": "Stade Rennais"
     },
     {
       "id": 306664,
@@ -214,6 +214,19 @@
       "team": "Lyon"
     },
     {
+      "id": 282643,
+      "name": "Folarin Balogun",
+      "teamId": 174,
+      "position": "F",
+      "age": 25,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "USA",
+      "flag": "flags/us.png",
+      "jersey": 9,
+      "team": "AS Monaco"
+    },
+    {
       "id": 379012,
       "name": "Gessime Yassine",
       "teamId": 180,
@@ -272,7 +285,7 @@
       "position": "F",
       "age": 23,
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 11,
@@ -539,6 +552,19 @@
       "team": "Lille"
     },
     {
+      "id": 370758,
+      "name": "Zachary Athekame",
+      "teamId": 167,
+      "position": "D",
+      "age": 22,
+      "goals": 3,
+      "assists": 3,
+      "citizenship": "Switzerland",
+      "flag": "flags/ch.png",
+      "jersey": 13,
+      "team": "Lyon"
+    },
+    {
       "id": 173266,
       "name": "Adrien Thomasson",
       "teamId": 169,
@@ -549,6 +575,19 @@
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 28,
+      "team": "Stade Rennais"
+    },
+    {
+      "id": 242738,
+      "name": "Arnaud Nordin",
+      "teamId": 169,
+      "position": "F",
+      "age": 28,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 70,
       "team": "Stade Rennais"
     },
     {
@@ -604,6 +643,19 @@
       "team": "Lille"
     },
     {
+      "id": 332862,
+      "name": "Eliezer Mayenda",
+      "teamId": 169,
+      "position": "F",
+      "age": 21,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 12,
+      "team": "Stade Rennais"
+    },
+    {
       "id": 357006,
       "name": "Erwan Colas",
       "teamId": 2697,
@@ -643,19 +695,6 @@
       "team": "Lens"
     },
     {
-      "id": 282643,
-      "name": "Folarin Balogun",
-      "teamId": 174,
-      "position": "F",
-      "age": 25,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "USA",
-      "flag": "flags/us.png",
-      "jersey": 9,
-      "team": "AS Monaco"
-    },
-    {
       "id": 364180,
       "name": "Franjo Ivanovic",
       "teamId": 175,
@@ -667,6 +706,19 @@
       "flag": "flags/hr.png",
       "jersey": 29,
       "team": "Lens"
+    },
+    {
+      "id": 397392,
+      "name": "Gabin Bernardeau",
+      "teamId": 273,
+      "position": "M",
+      "age": 20,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 33,
+      "team": "Lorient"
     },
     {
       "id": 304503,
@@ -799,6 +851,19 @@
       "team": "Troyes"
     },
     {
+      "id": 315454,
+      "name": "Noah Mbamba",
+      "teamId": 273,
+      "position": "M",
+      "age": 21,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Belgium",
+      "flag": "flags/be.png",
+      "jersey": 72,
+      "team": "Lorient"
+    },
+    {
       "id": 229744,
       "name": "Ousmane Dembélé",
       "teamId": 160,
@@ -844,7 +909,7 @@
       "position": "M",
       "age": 31,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Denmark",
       "flag": "flags/dk.png",
       "jersey": 23,
@@ -968,19 +1033,6 @@
       "team": "Paris Saint-Germain"
     },
     {
-      "id": 370758,
-      "name": "Zachary Athekame",
-      "teamId": 167,
-      "position": "D",
-      "age": 22,
-      "goals": 2,
-      "assists": 3,
-      "citizenship": "Switzerland",
-      "flag": "flags/ch.png",
-      "jersey": 13,
-      "team": "Lyon"
-    },
-    {
       "id": 402949,
       "name": "Alejandro Rodríguez",
       "teamId": 167,
@@ -1044,19 +1096,6 @@
       "flag": "flags/fr.png",
       "jersey": 9,
       "team": "Le Mans"
-    },
-    {
-      "id": 242738,
-      "name": "Arnaud Nordin",
-      "teamId": 169,
-      "position": "F",
-      "age": 28,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 70,
-      "team": "Stade Rennais"
     },
     {
       "id": 252740,
@@ -1163,19 +1202,6 @@
       "team": "Strasbourg"
     },
     {
-      "id": 332862,
-      "name": "Eliezer Mayenda",
-      "teamId": 169,
-      "position": "F",
-      "age": 21,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 12,
-      "team": "Stade Rennais"
-    },
-    {
       "id": 155532,
       "name": "Eric Dier",
       "teamId": 174,
@@ -1200,19 +1226,6 @@
       "flag": "flags/at.png",
       "jersey": 20,
       "team": "Lyon"
-    },
-    {
-      "id": 397392,
-      "name": "Gabin Bernardeau",
-      "teamId": 273,
-      "position": "M",
-      "age": 20,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 33,
-      "team": "Lorient"
     },
     {
       "id": 180174,
@@ -1719,19 +1732,6 @@
       "citizenship": "Guadeloupe",
       "flag": "flags/gp.png",
       "jersey": 8,
-      "team": "Lorient"
-    },
-    {
-      "id": 315454,
-      "name": "Noah Mbamba",
-      "teamId": 273,
-      "position": "M",
-      "age": 21,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Belgium",
-      "flag": "flags/be.png",
-      "jersey": 72,
       "team": "Lorient"
     },
     {
@@ -4182,8 +4182,8 @@
       "id": 122280,
       "name": "Kevin Trapp",
       "teamId": 6851,
-      "position": "G",
-      "age": 36,
+      "position": "D",
+      "age": 34,
       "goals": 0,
       "assists": 0,
       "citizenship": "Germany",
@@ -4445,7 +4445,7 @@
       "position": "D",
       "age": 21,
       "goals": 0,
-      "assists": 2,
+      "assists": 5,
       "citizenship": "Cameroon",
       "flag": "flags/cm.png",
       "jersey": 18,
@@ -4736,6 +4736,19 @@
       "flag": "flags/pl.png",
       "jersey": 8,
       "team": "Strasbourg"
+    },
+    {
+      "id": 5334547,
+      "name": "Melvin Gomes Da Veiga",
+      "teamId": 174,
+      "position": "D",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 52,
+      "team": "AS Monaco"
     },
     {
       "id": 297161,
@@ -5873,7 +5886,7 @@
       "name": "Telli Siwe",
       "teamId": 172,
       "position": "D",
-      "age": 21,
+      "age": 22,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -5960,6 +5973,19 @@
       "team": "Le Havre AC"
     },
     {
+      "id": 408362,
+      "name": "Tiago Manuel Gonçalves Silva",
+      "teamId": 167,
+      "position": "M",
+      "age": 19,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 46,
+      "team": "Lyon"
+    },
+    {
       "id": 409262,
       "name": "Tidiane Devernois",
       "teamId": 172,
@@ -6005,7 +6031,7 @@
       "position": "F",
       "age": 28,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Benin",
       "flag": "flags/bj.png",
       "jersey": 15,
@@ -6766,19 +6792,6 @@
       "team": "Lyon"
     },
     {
-      "id": 5334547,
-      "name": "Melvin Gomes Da Veiga",
-      "teamId": 174,
-      "position": "D",
-      "age": null,
-      "goals": null,
-      "assists": null,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 52,
-      "team": "AS Monaco"
-    },
-    {
       "id": 345529,
       "name": "Mohamed Bamba",
       "teamId": 273,
@@ -6985,19 +6998,6 @@
       "flag": "flags/fr.png",
       "jersey": 50,
       "team": "Lille"
-    },
-    {
-      "id": 408362,
-      "name": "Tiago Manuel Gonçalves Silva",
-      "teamId": 167,
-      "position": "M",
-      "age": 19,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 46,
-      "team": "Lyon"
     },
     {
       "id": 5328215,

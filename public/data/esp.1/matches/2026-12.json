@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-12-13T10:33:19.942Z",
+  "updateTime": "2026-12-14T11:02:43.257Z",
   "league": "esp.1",
   "month": "2026-12",
   "count": 33,
@@ -477,16 +477,17 @@
       "eventId": "401882776",
       "date": "2026-12-13T13:00Z",
       "name": "Valencia at Atlético Madrid",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "Riyadh Air Metropolitano",
       "home": {
         "id": 1068,
         "name": "Atlético Madrid",
         "abbreviation": "ATM",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "score": 0,
+        "score": 2,
         "winner": null
       },
       "away": {
@@ -494,7 +495,7 @@
         "name": "Valencia",
         "abbreviation": "VAL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "score": 0,
+        "score": 2,
         "winner": null
       }
     },
@@ -502,16 +503,17 @@
       "eventId": "401882774",
       "date": "2026-12-13T15:15Z",
       "name": "Athletic Club at Deportivo",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "Riazor",
       "home": {
         "id": 90,
         "name": "Deportivo",
         "abbreviation": "DEP",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-        "score": 0,
+        "score": 1,
         "winner": null
       },
       "away": {
@@ -519,7 +521,7 @@
         "name": "Athletic Club",
         "abbreviation": "ATH",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "score": 0,
+        "score": 1,
         "winner": null
       }
     },
@@ -527,17 +529,18 @@
       "eventId": "401882768",
       "date": "2026-12-13T17:30Z",
       "name": "Getafe at Real Sociedad",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+4'",
+      "period": 2,
       "venue": "Reale Arena",
       "home": {
         "id": 89,
         "name": "Real Sociedad",
         "abbreviation": "RSO",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "score": 0,
-        "winner": null
+        "score": 2,
+        "winner": true
       },
       "away": {
         "id": 2922,
@@ -552,17 +555,18 @@
       "eventId": "401882769",
       "date": "2026-12-13T20:00Z",
       "name": "Osasuna at Real Madrid",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+3'",
+      "period": 2,
       "venue": "Santiago Bernabéu",
       "home": {
         "id": 86,
         "name": "Real Madrid",
         "abbreviation": "RMA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "score": 0,
-        "winner": null
+        "score": 5,
+        "winner": true
       },
       "away": {
         "id": 97,

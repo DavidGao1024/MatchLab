@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-13T10:08:42.666Z",
+  "updateTime": "2026-12-14T10:38:44.182Z",
   "league": "ita.1",
   "season": "2026",
   "count": 666,
@@ -11,7 +11,7 @@
       "teamId": 104,
       "position": "F",
       "age": 27,
-      "goals": 13,
+      "goals": 14,
       "assists": 3,
       "citizenship": "Netherlands",
       "flag": "flags/nl.png",
@@ -84,6 +84,19 @@
       "team": "Internazionale"
     },
     {
+      "id": 219713,
+      "name": "Lautaro Martínez",
+      "teamId": 110,
+      "position": "F",
+      "age": 29,
+      "goals": 7,
+      "assists": 3,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 10,
+      "team": "Internazionale"
+    },
+    {
       "id": 262071,
       "name": "Tasos Douvikas",
       "teamId": 2572,
@@ -95,6 +108,19 @@
       "flag": "flags/gr.png",
       "jersey": 9,
       "team": "Como"
+    },
+    {
+      "id": 323113,
+      "name": "Tijjani Noslin",
+      "teamId": 112,
+      "position": "F",
+      "age": 27,
+      "goals": 7,
+      "assists": 5,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 14,
+      "team": "Lazio"
     },
     {
       "id": 176203,
@@ -123,6 +149,32 @@
       "team": "AC Milan"
     },
     {
+      "id": 213725,
+      "name": "Ché Adams",
+      "teamId": 239,
+      "position": "F",
+      "age": 30,
+      "goals": 6,
+      "assists": 0,
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
+      "jersey": 19,
+      "team": "Torino"
+    },
+    {
+      "id": 225607,
+      "name": "Christian Pulisic",
+      "teamId": 103,
+      "position": "M",
+      "age": 28,
+      "goals": 6,
+      "assists": 1,
+      "citizenship": "USA",
+      "flag": "flags/us.png",
+      "jersey": 11,
+      "team": "AC Milan"
+    },
+    {
       "id": 312757,
       "name": "Mateo Pellegrino",
       "teamId": 109,
@@ -147,45 +199,6 @@
       "flag": "flags/me.png",
       "jersey": 18,
       "team": "Genoa"
-    },
-    {
-      "id": 323113,
-      "name": "Tijjani Noslin",
-      "teamId": 112,
-      "position": "F",
-      "age": 27,
-      "goals": 6,
-      "assists": 5,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 14,
-      "team": "Lazio"
-    },
-    {
-      "id": 213725,
-      "name": "Ché Adams",
-      "teamId": 239,
-      "position": "F",
-      "age": 30,
-      "goals": 5,
-      "assists": 0,
-      "citizenship": "Scotland",
-      "flag": "flags/gb-sct.png",
-      "jersey": 19,
-      "team": "Torino"
-    },
-    {
-      "id": 225607,
-      "name": "Christian Pulisic",
-      "teamId": 103,
-      "position": "M",
-      "age": 28,
-      "goals": 5,
-      "assists": 1,
-      "citizenship": "USA",
-      "flag": "flags/us.png",
-      "jersey": 11,
-      "team": "AC Milan"
     },
     {
       "id": 290545,
@@ -233,24 +246,11 @@
       "position": "F",
       "age": 25,
       "goals": 5,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Denmark",
       "flag": "flags/dk.png",
       "jersey": 11,
       "team": "Lazio"
-    },
-    {
-      "id": 219713,
-      "name": "Lautaro Martínez",
-      "teamId": 110,
-      "position": "F",
-      "age": 29,
-      "goals": 5,
-      "assists": 2,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 10,
-      "team": "Internazionale"
     },
     {
       "id": 323974,
@@ -324,11 +324,24 @@
       "position": "M",
       "age": 35,
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Belgium",
       "flag": "flags/be.png",
       "jersey": 11,
       "team": "Napoli"
+    },
+    {
+      "id": 204669,
+      "name": "Mattia Zaccagni",
+      "teamId": 112,
+      "position": "M",
+      "age": 31,
+      "goals": 4,
+      "assists": 7,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 10,
+      "team": "Lazio"
     },
     {
       "id": 337970,
@@ -342,6 +355,19 @@
       "flag": "flags/ar.png",
       "jersey": 10,
       "team": "Como"
+    },
+    {
+      "id": 255850,
+      "name": "Scott McTominay",
+      "teamId": 114,
+      "position": "M",
+      "age": 30,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
+      "jersey": 8,
+      "team": "Napoli"
     },
     {
       "id": 306390,
@@ -461,6 +487,19 @@
       "team": "Frosinone"
     },
     {
+      "id": 189974,
+      "name": "Giovanni Simeone",
+      "teamId": 239,
+      "position": "F",
+      "age": 31,
+      "goals": 3,
+      "assists": 1,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 18,
+      "team": "Torino"
+    },
+    {
       "id": 288896,
       "name": "Gonçalo Ramos",
       "teamId": 103,
@@ -537,19 +576,6 @@
       "flag": "flags/hr.png",
       "jersey": 20,
       "team": "Como"
-    },
-    {
-      "id": 204669,
-      "name": "Mattia Zaccagni",
-      "teamId": 112,
-      "position": "M",
-      "age": 31,
-      "goals": 3,
-      "assists": 7,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 10,
-      "team": "Lazio"
     },
     {
       "id": 360235,
@@ -641,19 +667,6 @@
       "flag": "flags/be.png",
       "jersey": 11,
       "team": "Bologna"
-    },
-    {
-      "id": 255850,
-      "name": "Scott McTominay",
-      "teamId": 114,
-      "position": "M",
-      "age": 30,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Scotland",
-      "flag": "flags/gb-sct.png",
-      "jersey": 8,
-      "team": "Napoli"
     },
     {
       "id": 413818,
@@ -903,19 +916,6 @@
       "team": "AS Roma"
     },
     {
-      "id": 189974,
-      "name": "Giovanni Simeone",
-      "teamId": 239,
-      "position": "F",
-      "age": 31,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 18,
-      "team": "Torino"
-    },
-    {
       "id": 193919,
       "name": "Hassane Kamara",
       "teamId": 118,
@@ -1137,6 +1137,32 @@
       "team": "Genoa"
     },
     {
+      "id": 361749,
+      "name": "Nesta Elphege",
+      "teamId": 115,
+      "position": "F",
+      "age": 25,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 23,
+      "team": "Parma"
+    },
+    {
+      "id": 204441,
+      "name": "Nicolò Barella",
+      "teamId": 110,
+      "position": "M",
+      "age": 29,
+      "goals": 2,
+      "assists": 3,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 23,
+      "team": "Internazionale"
+    },
+    {
       "id": 333311,
       "name": "Oliver Provstgaard",
       "teamId": 112,
@@ -1200,6 +1226,19 @@
       "flag": "flags/it.png",
       "jersey": 7,
       "team": "Bologna"
+    },
+    {
+      "id": 210392,
+      "name": "Rolando Mandragora",
+      "teamId": 239,
+      "position": "M",
+      "age": 29,
+      "goals": 2,
+      "assists": 2,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 8,
+      "team": "Torino"
     },
     {
       "id": 330041,
@@ -1455,7 +1494,7 @@
       "position": "M",
       "age": 31,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 4,
@@ -1622,7 +1661,7 @@
       "name": "Francisco Conceição",
       "teamId": 111,
       "position": "F",
-      "age": 23,
+      "age": 24,
       "goals": 1,
       "assists": 2,
       "citizenship": "Portugal",
@@ -1973,7 +2012,7 @@
       "name": "Luis Henrique",
       "teamId": 110,
       "position": "F",
-      "age": 24,
+      "age": 25,
       "goals": 1,
       "assists": 0,
       "citizenship": "Brazil",
@@ -2086,19 +2125,6 @@
       "team": "Bologna"
     },
     {
-      "id": 361749,
-      "name": "Nesta Elphege",
-      "teamId": 115,
-      "position": "F",
-      "age": 25,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 23,
-      "team": "Parma"
-    },
-    {
       "id": 76017,
       "name": "Nico González",
       "teamId": 111,
@@ -2123,19 +2149,6 @@
       "flag": "flags/pl.png",
       "jersey": 59,
       "team": "Atalanta"
-    },
-    {
-      "id": 204441,
-      "name": "Nicolò Barella",
-      "teamId": 110,
-      "position": "M",
-      "age": 29,
-      "goals": 1,
-      "assists": 2,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 23,
-      "team": "Internazionale"
     },
     {
       "id": 250707,
@@ -2331,19 +2344,6 @@
       "flag": "flags/it.png",
       "jersey": 91,
       "team": "Bologna"
-    },
-    {
-      "id": 210392,
-      "name": "Rolando Mandragora",
-      "teamId": 239,
-      "position": "M",
-      "age": 29,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 8,
-      "team": "Torino"
     },
     {
       "id": 363886,
@@ -4055,7 +4055,7 @@
       "position": "D",
       "age": 28,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 14,
@@ -4320,6 +4320,19 @@
       "flag": "flags/it.png",
       "jersey": 73,
       "team": "AC Milan"
+    },
+    {
+      "id": 387837,
+      "name": "Francesco Stante",
+      "teamId": 110,
+      "position": "D",
+      "age": 21,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 45,
+      "team": "Internazionale"
     },
     {
       "id": 416154,
@@ -4640,7 +4653,7 @@
       "position": "M",
       "age": 22,
       "goals": 0,
-      "assists": 3,
+      "assists": 5,
       "citizenship": "Lithuania",
       "flag": "flags/lt.png",
       "jersey": 66,
@@ -8135,7 +8148,7 @@
       "name": "Alessio Pozzi",
       "teamId": 17530,
       "position": "G",
-      "age": 25,
+      "age": 26,
       "goals": null,
       "assists": null,
       "citizenship": "Italy",
@@ -8376,19 +8389,6 @@
       "flag": "flags/it.png",
       "jersey": 31,
       "team": "Atalanta"
-    },
-    {
-      "id": 387837,
-      "name": "Francesco Stante",
-      "teamId": 110,
-      "position": "D",
-      "age": 21,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 45,
-      "team": "Internazionale"
     },
     {
       "id": 271445,
