@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 import { fetchJsonCached } from '../composables/useJsonFetch'
 import { fetchLiveScores } from '../composables/useEspanFetch'
 import type { Match, StandingRow } from '../types/models'
-import type { MatchesFile, RawStanding, TeamNameMapFile, XgFile } from '../types/static'
+import type { MatchesFile, RawStanding, SeasonMatchesFile, TeamNameMapFile, XgFile } from '../types/static'
 import { applyForm, applyMatchFixes, computeStandings, HEAD_TO_HEAD_TIEBREAK, mergeStandings, POINT_DEDUCTIONS, standingsMatches } from '../utils/standings'
 import { currentMonth, seasonMonths, type LeagueSlug } from '../utils/constants'
 
@@ -48,15 +48,39 @@ export const useStandingsStore = defineStore('standings', {
         return [] // 文件不存在（休赛期/未来月）→ 空
       }
     },
+    /** 赛季聚合文件（2026-12-14 首页减请求）：缺失/损坏返回 null，调用方回退逐月路径 */
+    async fetchSeasonAggregate(league: LeagueSlug, season: string): Promise<SeasonMatchesFile | null> {
+      try {
+        const f = await fetchJsonCached<SeasonMatchesFile>(`data/${league}/matches/season-${season}.json`, MATCHES_TTL, season)
+        return f && f.byMonth && typeof f.byMonth === 'object' ? f : null
+      } catch {
+        return null // 尚未生成（Fetch Data 未跑）/ 404 / 断网 → 逐月兜底
+      }
+    },
     async load(league: LeagueSlug, season: string, opts: { withForm?: boolean; seasonType?: 'european' | 'calendar'; forceFresh?: boolean } = {}) {
       const withForm = opts.withForm ?? true
       const sType = opts.seasonType ?? 'european'
       this.loading[league] = true
       try {
-        // 整赛季比分 → 本地算积分榜：当月实时 + 历史月静态
+        // 整赛季比分 → 本地算积分榜：当月实时 + 历史月静态。
+        // 历史月优先从赛季聚合文件一次取（7 联赛 ~35 个静态请求 → 7 个）；
+        // 聚合缺失整体回退逐月，覆盖缺口月逐个补拉——两条路径口径一致（同 Match 形状，同勘误/阶段过滤）。
         const cur = currentMonth()
         const months = seasonMonths(season, sType, league)
-        const files = await Promise.all(months.map((m) => this.fetchMonthMatches(league, m, season, m === cur)))
+        const hasCur = months.includes(cur)
+        const past = months.filter((m) => m !== cur)
+        let files: Match[][]
+        const agg = await this.fetchSeasonAggregate(league, season)
+        if (agg) {
+          const missing = past.filter((m) => !(m in agg.byMonth))
+          files = [
+            ...past.filter((m) => m in agg.byMonth).map((m) => agg.byMonth[m]),
+            ...(await Promise.all(missing.map((m) => this.fetchMonthMatches(league, m, season, false)))),
+          ]
+          if (hasCur) files.push(await this.fetchMonthMatches(league, cur, season, true))
+        } else {
+          files = await Promise.all(months.map((m) => this.fetchMonthMatches(league, m, season, m === cur)))
+        }
         // 欧冠只把联赛阶段计入积分榜，淘汰赛只进赛程（其余联赛原样透传）
         const allMatches = standingsMatches(league, applyMatchFixes(files.flat()))
         this.formMatches[league] = withForm ? allMatches : []

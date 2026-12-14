@@ -77,6 +77,17 @@ export interface MatchesFile {
   matches: Match[]
 }
 
+/** 赛季聚合文件（2026-12-14 首页减请求）：byMonth 键 = 管线抓取成功的月份（含空月 []），
+ *  Match 与月文件同构；覆盖缺口月由前端补拉月文件，文件缺失整体回退逐月路径 */
+export interface SeasonMatchesFile {
+  source: string
+  updateTime: string
+  league: string
+  season: string
+  count: number
+  byMonth: Record<string, Match[]>
+}
+
 /** Understat 原始行——只声明要用的字段，history 等大宗字段不建模（规格规则 7 白名单） */
 export interface RawXgStanding {
   rank: number

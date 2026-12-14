@@ -149,3 +149,144 @@ describe('standings.load 实时算榜', () => {
     expect(store.rows['uefa.champions']!.map((r) => r.teamId).sort()).toEqual([1, 2])
   })
 })
+
+describe('standings.load 赛季聚合（2026-12-14 首页减请求）', () => {
+  /** 欧洲制 2026 赛季全部历史月（当月 2026-12 之外的 9 个月） */
+  const PAST_MONTHS = ['2026-08', '2026-09', '2026-10', '2026-11', '2027-01', '2027-02', '2027-03', '2027-04', '2027-05']
+  const emptyByMonth = () => Object.fromEntries(PAST_MONTHS.map((m) => [m, []]))
+
+  it('聚合命中：历史月零静态请求，当月照旧直播', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-12-14T00:00:00Z'))
+    const urls: string[] = []
+    const byMonth = { ...emptyByMonth(), '2026-08': [staticMatch(200, 201)] }
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      urls.push(url)
+      if (url.includes('site.api.espn.com')) return ok({ events: [espnEvent('live')] })
+      if (url.includes('matches/season-2026.json')) return ok({ byMonth })
+      return Promise.resolve({ ok: false, status: 404 })
+    })
+    const store = useStandingsStore()
+    await store.load('eng.1', '2026', { seasonType: 'european' })
+    // 只发了 聚合 + 直播 两个请求，没有任何逐月静态请求
+    expect(urls.filter((u) => /matches\/\d{4}-\d{2}\.json/.test(u))).toHaveLength(0)
+    expect(urls.filter((u) => u.includes('site.api.espn.com'))).toHaveLength(1)
+    expect(urls.filter((u) => u.includes('season-2026.json'))).toHaveLength(1)
+    const rows = store.rows['eng.1']!
+    expect(rows.find((r) => r.teamId === 200)!.points).toBe(3) // 聚合里的历史月
+    expect(rows.find((r) => r.teamId === 359)!.points).toBe(3) // 直播当月
+  })
+
+  it('覆盖缺口月逐个补拉（聚合生成后新月完赛）', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-12-14T00:00:00Z'))
+    const urls: string[] = []
+    // 聚合覆盖除 2026-11 外的全部历史月（如 11 月抓取失败）：只 11 月需补拉
+    const byMonth = { ...emptyByMonth(), '2026-08': [staticMatch(200, 201)] }
+    delete (byMonth as Record<string, unknown>)['2026-11']
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      urls.push(url)
+      if (url.includes('site.api.espn.com')) return ok({ events: [] })
+      if (url.includes('matches/season-2026.json')) return ok({ byMonth })
+      if (url.includes('matches/2026-11.json')) return ok({ matches: [staticMatch(300, 301)] })
+      return Promise.resolve({ ok: false, status: 404 })
+    })
+    const store = useStandingsStore()
+    await store.load('eng.1', '2026', { seasonType: 'european' })
+    const monthly = urls.filter((u) => /matches\/\d{4}-\d{2}\.json/.test(u))
+    expect(monthly).toHaveLength(1) // 只补拉缺口月 2026-11，其余历史月零请求
+    expect(monthly[0]).toContain('2026-11.json')
+    const rows = store.rows['eng.1']!
+    expect(rows.find((r) => r.teamId === 200)!.points).toBe(3)
+    expect(rows.find((r) => r.teamId === 300)!.points).toBe(3)
+  })
+
+  it('聚合 404 → 整体回退逐月路径（行为与旧版一致）', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-08-24T00:00:00Z'))
+    const urls: string[] = []
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      urls.push(url)
+      if (url.includes('site.api.espn.com')) return ok({ events: [espnEvent('live')] })
+      if (url.includes('matches/2026-09.json')) return ok({ matches: [staticMatch(200, 201)] })
+      return Promise.resolve({ ok: false, status: 404 })
+    })
+    const store = useStandingsStore()
+    await store.load('eng.1', '2026', { seasonType: 'european' })
+    expect(urls.some((u) => u.includes('season-2026.json'))).toBe(true) // 先试聚合
+    expect(urls.filter((u) => /matches\/\d{4}-\d{2}\.json/.test(u)).length).toBeGreaterThan(1) // 回退逐月
+    const rows = store.rows['eng.1']!
+    expect(rows.find((r) => r.teamId === 200)!.points).toBe(3)
+    expect(rows.find((r) => r.teamId === 359)!.points).toBe(3)
+  })
+
+  it('聚合形状损坏（无 byMonth）→ 回退逐月', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-08-24T00:00:00Z'))
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      if (url.includes('site.api.espn.com')) return ok({ events: [] })
+      if (url.includes('matches/season-2026.json')) return ok({ matches: [] }) // 错形状
+      if (url.includes('matches/2026-09.json')) return ok({ matches: [staticMatch(200, 201)] })
+      return Promise.resolve({ ok: false, status: 404 })
+    })
+    const store = useStandingsStore()
+    await store.load('eng.1', '2026', { seasonType: 'european' })
+    expect(store.rows['eng.1']!.find((r) => r.teamId === 200)!.points).toBe(3)
+  })
+
+  it('休赛期（当月不在窗口）：不发直播，聚合历史月照常出榜', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2027-07-15T00:00:00Z')) // cur=2027-07 不在 2026 赛季窗口
+    const urls: string[] = []
+    const byMonth = { ...emptyByMonth(), '2026-08': [staticMatch(200, 201)], '2027-05': [staticMatch(300, 301)] }
+    // 窗口末月 2027-05 也在 past 里（cur 不在窗口 → 全部月份都是历史月）
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      urls.push(url)
+      if (url.includes('matches/season-2026.json')) return ok({ byMonth })
+      return Promise.resolve({ ok: false, status: 404 })
+    })
+    const store = useStandingsStore()
+    await store.load('eng.1', '2026', { seasonType: 'european' })
+    expect(urls.filter((u) => u.includes('site.api.espn.com'))).toHaveLength(0)
+    const rows = store.rows['eng.1']!
+    expect(rows.find((r) => r.teamId === 200)!.points).toBe(3)
+    expect(rows.find((r) => r.teamId === 300)!.points).toBe(3)
+  })
+
+  it('聚合命中时当月直播失败仍回落当月静态快照', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-12-14T00:00:00Z'))
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      if (url.includes('site.api.espn.com')) return Promise.reject(new Error('espn down'))
+      if (url.includes('matches/season-2026.json')) return ok({ byMonth: emptyByMonth() })
+      if (url.includes('matches/2026-12.json')) return ok({ matches: [staticMatch(359, 100)] })
+      return Promise.resolve({ ok: false, status: 404 })
+    })
+    const store = useStandingsStore()
+    await store.load('eng.1', '2026', { seasonType: 'european' })
+    expect(store.rows['eng.1']!.find((r) => r.teamId === 359)!.points).toBe(3)
+  })
+
+  it('欧冠经聚合同样只计联赛阶段，淘汰赛不污染', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-12-14T00:00:00Z'))
+    const lp = { ...staticMatch(1, 2), eventId: 'lp', stage: 'league-phase' }
+    const ko = { ...staticMatch(3, 4), eventId: 'ko', stage: 'round-of-16' }
+    const byMonth = { '2026-09': [lp, ko] }
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      if (url.includes('site.api.espn.com')) return ok({ events: [] })
+      if (url.includes('uefa.champions/matches/season-2026.json')) return ok({ byMonth })
+      return Promise.resolve({ ok: false, status: 404 })
+    })
+    const store = useStandingsStore()
+    await store.load('uefa.champions', '2026', { seasonType: 'european' })
+    expect(store.rows['uefa.champions']!.map((r) => r.teamId).sort()).toEqual([1, 2])
+  })
+})

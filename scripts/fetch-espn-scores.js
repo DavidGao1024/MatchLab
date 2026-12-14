@@ -6,6 +6,7 @@
  *
  * 输出：
  *   public/data/{league}/matches/{YYYY-MM}.json   按月拆分的赛程/比分
+ *   public/data/{league}/matches/season-{YYYY}.json  赛季聚合（byMonth 按月分组，前端积分榜一次拉取替代逐月请求，2026-12-14）
  *   public/data/{league}/standings.json           本地从已完赛比分计算（ESPN standings 端点返回空的已知坑）
  *
  * 用法：
@@ -155,6 +156,8 @@ async function processLeague(league) {
   console.log(`\n===== [${league.slug}] ${league.name} 赛程（${rangeLabel}） =====`);
   const leagueDir = path.join(DATA_ROOT, league.slug);
   const allMatches = [];
+  // 赛季聚合料：键 = 本次抓取成功的月份（含零赛事空月），值 = 与月文件逐字节同构的 Match 数组
+  const byMonth = {};
   let successMonths = 0; // 请求成功的月份数（含空赛月）；0 = 全失败，防线拒绝空榜覆写（2026-08-10）
 
   for (const key of months) {
@@ -166,11 +169,13 @@ async function processLeague(league) {
       successMonths += 1;
       const events = resp.events || [];
       if (events.length === 0) {
+        byMonth[key] = []; // 空月也记覆盖：前端据此免发该月的静态请求
         console.log(`  · ${key}: 无比赛`);
         continue;
       }
       const matches = events.map((ev) => mapEvent(ev, league));
       allMatches.push(...matches);
+      byMonth[key] = matches;
       const changed = writeJsonIfChanged(path.join(leagueDir, 'matches', `${key}.json`), {
         source: 'site.api.espn.com',
         updateTime: new Date().toISOString(),
@@ -212,6 +217,21 @@ async function processLeague(league) {
   });
   const top = standings[0];
   console.log(`  · standings: ${standings.length} 队${top ? `，榜首 ${top.team} ${top.points} 分` : ''}`);
+
+  // 赛季聚合文件（2026-12-14 首页减请求）：前端积分榜优先一次拉取，替代逐月静态请求。
+  // 文件名年份取月窗口口径（SEASON_START 覆写时跟随窗口，防止跨赛季数据串文件）；
+  // 覆盖缺口（某月抓取失败/聚合生成后新月完赛）由前端逐个补拉月文件兜底。
+  const windowYear = Number(process.env.SEASON_START || league.season || SEASON);
+  const aggCount = Object.values(byMonth).reduce((n, arr) => n + arr.length, 0);
+  const aggChanged = writeJsonIfChanged(path.join(leagueDir, 'matches', `season-${windowYear}.json`), {
+    source: 'site.api.espn.com',
+    updateTime: new Date().toISOString(),
+    league: league.slug,
+    season: String(windowYear),
+    count: aggCount,
+    byMonth,
+  });
+  console.log(`  · season-${windowYear}: 覆盖 ${Object.keys(byMonth).length} 个月 / ${aggCount} 场${aggChanged ? '' : ' 无变化'}`);
 }
 
 async function main() {
