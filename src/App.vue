@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { onMounted, watchEffect } from 'vue'
-import { useRoute } from 'vue-router'
+import { computed, onMounted, watch, watchEffect } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 import AppFooter from './components/layout/AppFooter.vue'
 import AppHeader from './components/layout/AppHeader.vue'
 import BackgroundParticles from './components/layout/BackgroundParticles.vue'
@@ -16,9 +16,20 @@ import { isLeagueSlug } from './utils/constants'
 
 const app = useAppStore()
 const route = useRoute()
+const router = useRouter()
 const matches = useMatchesStore()
 const userStore = useUserDataStore()
 const auth = useAuthStore()
+
+// 登录页自带极简顶栏/底栏，全站页头页脚让位（样式稿 login-wall）
+const isLoginRoute = computed(() => route.name === 'login')
+
+// 会话中途过期（API 401 清登录态）或退出登录 → 弹回登录页并带上原目标（登录墙）
+watch(() => auth.user, (u, old) => {
+  if (old && !u && route.name !== 'login') {
+    router.push({ path: '/login', query: { redirect: route.fullPath } })
+  }
+})
 
 // 启动即拉联赛列表（1.4KB，首页板块与页脚都靠它）
 app.loadLeagues().catch(() => {
@@ -57,11 +68,14 @@ watchEffect(() => {
       <span class="flood flood-r"></span>
     </div>
     <BackgroundParticles />
-    <AppHeader />
-    <main class="relative z-10 flex-1 flex flex-col w-full max-w-[1600px] mx-auto px-4">
+    <AppHeader v-if="!isLoginRoute" />
+    <main
+      class="relative z-10 flex-1 flex flex-col"
+      :class="isLoginRoute ? 'w-full' : 'w-full max-w-[1600px] mx-auto px-4'"
+    >
       <router-view class="flex flex-col flex-1" />
     </main>
-    <AppFooter />
+    <AppFooter v-if="!isLoginRoute" />
     <!-- Phase 3：全局比赛详情弹窗 -->
     <MatchModal
       v-if="matches.activeMatch"

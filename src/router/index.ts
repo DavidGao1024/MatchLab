@@ -1,5 +1,6 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
 import { isLeagueSlug } from '../utils/constants'
+import { useAuthStore } from '../stores/auth'
 import HomeView from '../views/HomeView.vue'
 
 // GitHub Pages 无服务端回退，统一 hash mode（图纸 §7 决策）
@@ -32,9 +33,17 @@ const router = createRouter({
 })
 
 // 联赛参数非法 → 打回首页（规格规则 6）。月份格式校验在 ScheduleView 内做（回落默认月份）
-router.beforeEach((to) => {
+// 登录墙（子项目 3 追加，2026-12-14）：仅后端可用线路（CF）生效；GH 无后端维持公开体验。
+// 守卫 await auth.init()（幂等 + 并发闸 + 8s 超时）：老访客会话验完直达，不闪登录页；
+// 探测失败暂时放行（可用性优先，网络抖动不把所有人锁死）。
+router.beforeEach(async (to) => {
   const league = to.params.league
   if (typeof league === 'string' && !isLeagueSlug(league)) return '/'
+  const auth = useAuthStore()
+  await auth.init()
+  if (auth.backendAvailable && !auth.user && to.name !== 'login') {
+    return { path: '/login', query: { redirect: to.fullPath } }
+  }
   return true
 })
 

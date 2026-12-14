@@ -27,6 +27,20 @@ interface AuthState {
 }
 
 let pushTimer: ReturnType<typeof setTimeout> | null = null
+// init 并发闸：路由守卫与 App 启动可能同时调 init，共享同一 Promise；测试用重置器清闸
+let initPromise: Promise<void> | null = null
+export function __resetAuthInitForTests() { initPromise = null }
+
+/** 带超时的 fetch（探测/验会话用：网络挂起不能把路由守卫吊死） */
+async function fetchTimeout(url: string, ms = 8000, init?: RequestInit): Promise<Response> {
+  const ctl = new AbortController()
+  const timer = setTimeout(() => ctl.abort(), ms)
+  try {
+    return await fetch(url, { ...init, signal: ctl.signal })
+  } finally {
+    clearTimeout(timer)
+  }
+}
 
 export const useAuthStore = defineStore('auth', {
   state: (): AuthState => ({
@@ -40,9 +54,16 @@ export const useAuthStore = defineStore('auth', {
     pushing: false,
   }),
   actions: {
-    /** 启动初始化：探测后端（sessionStorage 缓存）→ 已登录则认会话 + 拉云端数据 */
+    /** 启动初始化（幂等 + 并发闸）：探测后端 → 已登录则认会话 + 拉云端数据。路由守卫 await 它 */
     async init() {
       if (this.probed) return
+      if (!initPromise) {
+        initPromise = this.doInit().catch(() => { /* 探测失败按不可用，已在内部兜底 */ })
+      }
+      return initPromise
+    },
+
+    async doInit() {
       let cached: string | null = null
       try { cached = sessionStorage.getItem(BACKEND_KEY) } catch { /* 隐私模式 */ }
       if (cached === '1' || cached === '0') {
@@ -50,7 +71,7 @@ export const useAuthStore = defineStore('auth', {
       } else {
         try {
           // GH Pages 无 Functions：/api/health 落 SPA 回退返回 HTML → json() 抛错 → 判不可用
-          const res = await fetch(`${BASE}api/health`, { cache: 'no-store' })
+          const res = await fetchTimeout(`${BASE}api/health`, 8000, { cache: 'no-store' })
           const ok = res.ok && ((await res.json()) as { ok?: boolean }).ok === true
           this.backendAvailable = ok
         } catch {
@@ -61,7 +82,7 @@ export const useAuthStore = defineStore('auth', {
       this.probed = true
       if (!this.backendAvailable) return
       try {
-        const res = await fetch(`${BASE}api/auth/me`)
+        const res = await fetchTimeout(`${BASE}api/auth/me`)
         if (res.ok) {
           const d = (await res.json()) as { username: string; isAdmin?: boolean }
           this.user = d.username
@@ -72,6 +93,12 @@ export const useAuthStore = defineStore('auth', {
           await this.resolveMigrationIfAny()
         }
       } catch { /* 会话校验失败按未登录处理 */ }
+    },
+
+    /** 会话过期统一处理：任何 /api 调用收到 401 → 清登录态（App 监听后弹回登录页） */
+    handleUnauthorized() {
+      this.user = null
+      this.isAdmin = false
     },
 
     async login(username: string, password: string): Promise<boolean> {
@@ -115,6 +142,7 @@ export const useAuthStore = defineStore('auth', {
       if (!this.user) return
       try {
         const res = await fetch(`${BASE}api/user/data`)
+        if (res.status === 401) { this.handleUnauthorized(); return }
         if (!res.ok) return
         const cloud = (await res.json()) as {
           subscriptions?: { version: number; items: unknown[] }
@@ -160,7 +188,7 @@ export const useAuthStore = defineStore('auth', {
       const ud = useUserDataStore()
       this.pushing = true
       try {
-        await fetch(`${BASE}api/user/data`, {
+        const res = await fetch(`${BASE}api/user/data`, {
           method: 'PUT',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({
@@ -168,6 +196,7 @@ export const useAuthStore = defineStore('auth', {
             favorites: { version: USER_DATA_VERSION, teams: ud.favorites.teams, players: ud.favorites.players },
           }),
         })
+        if (res.status === 401) this.handleUnauthorized()
       } catch { /* 推送失败静默：下次改动再推（全量载荷，天然自愈） */ } finally {
         this.pushing = false
       }

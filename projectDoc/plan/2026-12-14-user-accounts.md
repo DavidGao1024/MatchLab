@@ -97,6 +97,16 @@ throttle(key TEXT PK, hits INTEGER, reset_at TEXT)                 -- 固定窗�
 - 任务：T16 迁移+make-admin 脚本；T17 admin 端点+单测；T18 AdminView+路由+页头+单测；T19 全量回归+build；T20 实跑建管理员+commit（push 仍候令）
 - 进度（2026-12-14 22:50）：T16–T20 完工——is_admin 列已迁移，管理员 `admin` 已建（随机密码当场呈交总司令，库内仅存哈希），526 单测全绿（新增 18），build 过；防重复机制：code 主键覆盖全部存量（含已用，永不删除）+ UNIQUE 冲突换码重试
 
+## 十、追加：登录墙（2026-12-14 总司令令「不登录就不让看」，样式稿 login-wall 已拍板）
+
+- 决策：**维持邀请码（私密站）**；**GH 暂留公开当后门（过渡期）** → 墙仅 CF 线路生效（后端可用才立墙），GH 体验零变化
+- 门面：LoginView 重做为全屏品牌页（样式稿 tmp/mockup/login-wall.html）；页签措辞**「登录 / 邀请」**（全站无「注册」字样，按钮「接受邀请并登录」）；redirect 提示条（线图标锁，无 emoji）；七联赛徽标带 + 标语；登录页自带极简顶栏/底栏（App.vue 按路由隐藏全站页头页脚）
+- 守卫：router.beforeEach await auth.init()（幂等 + 并发闸 + 8s 超时防吊死）；未登录访问内容页 → /login?redirect=原路径；登录成功直达原目标；redirect 只收站内路径（防开放重定向）
+- 会话过期：/api 401 → handleUnauthorized 清登录态 → App.vue watch 弹回登录页带 redirect；退出登录同样弹回
+- 如实交底：体验墙非数据墙（静态 JSON/ESPN 直连仍可 URL 取）；探测失败暂时放行（可用性优先）
+- unslop 精修关：emoji→线图标、问候标题→上下文标题、4px 间距栅格、transition-colors 单一动效
+- 任务：T21 LoginView 重做+守卫+401 链路；T22 测试（守卫/redirect/防开放重定向/401/并发闸）；T23 全量回归+build；T24 commit（push 候令）
+
 ## 八、不做的事
 
 - 不动既有数据结构与接口（订阅/收藏 localStorage 契约原样，云端载荷同构）

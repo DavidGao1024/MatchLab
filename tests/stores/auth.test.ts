@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import { setActivePinia, createPinia } from 'pinia'
-import { useAuthStore } from '../../src/stores/auth'
+import { useAuthStore, __resetAuthInitForTests } from '../../src/stores/auth'
 import { useUserDataStore } from '../../src/stores/userData'
 
 const mockFetch = vi.fn()
@@ -37,6 +37,7 @@ beforeEach(() => {
   mockFetch.mockReset()
   confirmOpen.mockClear()
   confirmOpen.mockResolvedValue(true)
+  __resetAuthInitForTests()
   setActivePinia(createPinia())
 })
 afterEach(() => { vi.useRealTimers() })
@@ -243,5 +244,45 @@ describe('isAdmin 贯穿（管理后台追加）', () => {
     const auth = useAuthStore()
     await auth.init()
     expect(auth.isAdmin).toBe(true)
+  })
+})
+
+describe('登录墙配套（401 处理 + init 并发闸）', () => {
+  it('init 并发调用共享同一探测（health 只发一次）', async () => {
+    routeFetch({
+      'api/health': () => ok({ ok: true }),
+      'api/auth/me': () => bad(401),
+    })
+    const auth = useAuthStore()
+    await Promise.all([auth.init(), auth.init(), auth.init()])
+    const healthCalls = mockFetch.mock.calls.filter((c) => String(c[0]).includes('api/health'))
+    expect(healthCalls).toHaveLength(1)
+  })
+
+  it('拉云端遇 401 → 清登录态（会话过期）', async () => {
+    routeFetch({
+      'api/auth/login': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    await auth.login('david_1024', 'password123')
+    routeFetch({ 'api/user/data': () => bad(401) })
+    await auth.pullCloudData()
+    expect(auth.user).toBeNull()
+    expect(auth.isAdmin).toBe(false)
+  })
+
+  it('推云端遇 401 → 清登录态', async () => {
+    routeFetch({
+      'api/auth/login': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    await auth.login('david_1024', 'password123')
+    routeFetch({ 'api/user/data': () => bad(401) })
+    await auth.pushCloudData()
+    expect(auth.user).toBeNull()
   })
 })

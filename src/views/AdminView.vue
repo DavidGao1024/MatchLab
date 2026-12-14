@@ -37,6 +37,11 @@ async function api<T>(path: string, init?: RequestInit): Promise<T | null> {
   try {
     const res = await fetch(`${BASE}api/admin/${path}`, init)
     const data = (await res.json().catch(() => ({}))) as T & { error?: string }
+    if (res.status === 401) {
+      // 会话过期：清登录态，App 监听后弹回登录页
+      auth.handleUnauthorized()
+      return null
+    }
     if (!res.ok) {
       error.value = data.error || (zh.value ? '加载失败' : 'Failed to load')
       return null
