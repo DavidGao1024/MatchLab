@@ -5,12 +5,12 @@ import LeagueLogo from '../../src/components/common/LeagueLogo.vue'
 import { LEAGUE_SLUGS } from '../../src/utils/constants'
 
 describe('LeagueLogo', () => {
-  it('七联赛都有本地徽标，src 指向 leagues/<slug>.png', () => {
+  it('七联赛都有本地小图徽标，src 指向 leagues/sm/<slug>.png（jsdom 无 WebP）', () => {
     for (const slug of LEAGUE_SLUGS) {
       const w = mount(LeagueLogo, { props: { league: slug } })
       const img = w.find('img')
       expect(img.exists()).toBe(true)
-      expect(img.attributes('src')).toContain(`leagues/${slug}.png`)
+      expect(img.attributes('src')).toContain(`leagues/sm/${slug}.png`)
     }
   })
 
@@ -35,9 +35,23 @@ describe('LeagueLogo', () => {
     expect(w2.find('img').attributes('height')).toBe('22')
   })
 
-  it('加载失败后隐藏（不裂图）', async () => {
+  it('小图失败回退 512px 原图，再失败才隐藏（不裂图）', async () => {
     const w = mount(LeagueLogo, { props: { league: 'eng.1' } })
     await w.find('img').trigger('error')
+    const img = w.find('img')
+    expect(img.exists()).toBe(true)
+    expect(img.attributes('src')).toContain('leagues/eng.1.png')
+    expect(img.attributes('src')).not.toContain('/sm/')
+    await w.find('img').trigger('error')
     expect(w.find('img').exists()).toBe(false)
+  })
+
+  it('换联赛后回退状态重置', async () => {
+    const w = mount(LeagueLogo, { props: { league: 'eng.1' } })
+    await w.find('img').trigger('error')
+    await w.find('img').trigger('error')
+    expect(w.find('img').exists()).toBe(false)
+    await w.setProps({ league: 'esp.1' })
+    expect(w.find('img').attributes('src')).toContain('leagues/sm/esp.1.png')
   })
 })

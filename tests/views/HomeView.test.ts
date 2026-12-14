@@ -118,7 +118,7 @@ describe('首页昨日战报带（v2：七联赛混合·实时区间取数）', 
     // 2026-09-28 起：有徽标的联赛出图，不再用文字角标
     const logo = w.find('img[src*="/leagues/"]')
     expect(logo.exists()).toBe(true)
-    expect(logo.attributes('src')).toContain('leagues/eng.1.png')
+    expect(logo.attributes('src')).toContain('leagues/sm/eng.1.png')
     expect(w.text()).toContain('昨日战报')
   })
 })

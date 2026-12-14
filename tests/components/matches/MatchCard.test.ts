@@ -43,13 +43,13 @@ describe('MatchCard plain 模式', () => {
     const w = mount(MatchCard, { props: { match, league: 'eng.1', leagueTag: '英超' } })
     const img = w.find('img[src*="/leagues/"]')
     expect(img.exists()).toBe(true)
-    expect(img.attributes('src')).toContain('leagues/eng.1.png')
+    expect(img.attributes('src')).toContain('leagues/sm/eng.1.png')
     expect(img.attributes('alt')).toBe('英超')
   })
 
   it('leagueTag 传入 + 中超 → 同样出中超徽标', () => {
     const w = mount(MatchCard, { props: { match, league: 'chn.1', leagueTag: '中超' } })
-    expect(w.find('img[src*="/leagues/chn.1.png"]').exists()).toBe(true)
+    expect(w.find('img[src*="/leagues/sm/chn.1.png"]').exists()).toBe(true)
   })
 })
 

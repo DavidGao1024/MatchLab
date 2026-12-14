@@ -31,8 +31,8 @@ describe('MatchdayStrip v2（跨联赛）', () => {
     // 2026-09-28 起联赛标识一律出徽标（六大联赛齐全），不再用文字角标
     const logos = w.findAll('img[src*="/leagues/"]')
     expect(logos).toHaveLength(2)
-    expect(logos[0].attributes('src')).toContain('leagues/eng.1.png')
-    expect(logos[1].attributes('src')).toContain('leagues/chn.1.png')
+    expect(logos[0].attributes('src')).toContain('leagues/sm/eng.1.png')
+    expect(logos[1].attributes('src')).toContain('leagues/sm/chn.1.png')
     expect(w.text()).toContain('2')
   })
 })
