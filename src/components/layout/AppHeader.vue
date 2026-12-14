@@ -71,6 +71,13 @@ const hasActiveLeague = computed(() => {
           {{ app.lang === 'zh' ? '登录' : 'Sign in' }}
         </router-link>
         <div v-else class="shrink-0 flex items-center gap-1.5">
+          <router-link
+            v-if="auth.isAdmin"
+            to="/admin"
+            class="text-[11px] font-mono-d border border-amber-400/30 rounded-full px-2.5 py-1 text-amber-300 hover:text-amber-200 transition-colors"
+          >
+            {{ app.lang === 'zh' ? '管理' : 'Admin' }}
+          </router-link>
           <span class="text-[11px] text-slate-300 max-w-[72px] truncate" :title="auth.user">{{ auth.user }}</span>
           <button
             type="button"

@@ -123,21 +123,36 @@ export async function createSession(env: Env, userId: number): Promise<string> {
 export interface SessionUser {
   id: number
   username: string
+  isAdmin: boolean
 }
 
 export async function getSessionUser(env: Env, request: Request): Promise<SessionUser | null> {
   const token = getCookie(request, SESSION_COOKIE)
   if (!token) return null
   const row = await env.DB
-    .prepare('SELECT u.id AS id, u.username AS username, s.expires_at AS expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token = ?')
+    .prepare('SELECT u.id AS id, u.username AS username, u.is_admin AS is_admin, s.expires_at AS expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token = ?')
     .bind(token)
-    .first<{ id: number; username: string; expires_at: string }>()
+    .first<{ id: number; username: string; is_admin: number; expires_at: string }>()
   if (!row) return null
   if (row.expires_at <= new Date().toISOString()) {
     await env.DB.prepare('DELETE FROM sessions WHERE token = ?').bind(token).run()
     return null
   }
-  return { id: row.id, username: row.username }
+  return { id: row.id, username: row.username, isAdmin: row.is_admin === 1 }
+}
+
+/** 管理闸：未登录 null（调用方回 401），登录但非管理员 false（回 403） */
+export async function requireAdmin(env: Env, request: Request): Promise<SessionUser | null | false> {
+  const user = await getSessionUser(env, request)
+  if (!user) return null
+  return user.isAdmin ? user : false
+}
+
+/** 邀请码生成：ML-XXXX-XXXX（去易混淆 I/O/0/1；与 scripts/lib/cloudflare.js 同字母表） */
+export function genInviteCode(): string {
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
+  const pick = () => Array.from(crypto.getRandomValues(new Uint8Array(4))).map((b) => alphabet[b % alphabet.length]).join('')
+  return `ML-${pick()}-${pick()}`
 }
 
 // ===== 限频（固定窗口，D1 持久化，跨 isolate 有效）=====

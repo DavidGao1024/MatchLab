@@ -23,6 +23,7 @@ const SCHEMA = [
      pwd_hash TEXT NOT NULL,
      salt TEXT NOT NULL,
      pwd_iters INTEGER NOT NULL,
+     is_admin INTEGER NOT NULL DEFAULT 0,
      created_at TEXT NOT NULL
    )`,
   `CREATE TABLE IF NOT EXISTS sessions (

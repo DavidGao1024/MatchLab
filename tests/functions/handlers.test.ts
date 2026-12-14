@@ -100,7 +100,7 @@ describe('POST /api/auth/login + me + logout', () => {
 
     const meRes = await me({ request: get('/api/auth/me', token), env })
     expect(meRes.status).toBe(200)
-    expect(await meRes.json()).toEqual({ username: 'david_1024' })
+    expect(await meRes.json()).toMatchObject({ username: 'david_1024' })
 
     const out = await logout({
       request: new Request('https://matchlab-c2o.pages.dev/api/auth/logout', {

@@ -85,6 +85,18 @@ throttle(key TEXT PK, hits INTEGER, reset_at TEXT)                 -- 固定窗�
 4. 全量单测绿（存量 453 + 新增）、typecheck/build 过
 5. 令牌零泄漏：仓库/构建产物/前端代码 grep 无令牌痕迹
 
+## 九、追加：管理后台（2026-12-14 总司令追加令）
+
+- 管理员账号：users 表加 `is_admin` 列（ALTER 迁移，脚本幂等）；`scripts/make-admin.js` 直插/重置管理员（PBKDF2 参数与 Functions 完全一致），不占邀请码
+- 管理端点（functions/api/admin/，会话 + is_admin 双闸，非管理员 403）：
+  - GET users：id/用户名/注册时间/订阅数/收藏数/最后同步（**绝不返回哈希与盐**）
+  - GET codes：码 + 使用人 + 使用时间 + 创建时间
+  - POST codes {count 1–100}：生成新码；**code 主键覆盖全部存量（含已用），UNIQUE 冲突自动换码重试**，已用码永不删除 → 数学上不可能与已用码重复；限频 10 次/分
+  - GET stats：用户/会话/码/数据行计数
+- 前端：#/admin 管理界面（概览/用户/邀请码三页签，中英双语），仅管理员可见入口（页头「管理」）；me/login/register 响应带 isAdmin
+- 任务：T16 迁移+make-admin 脚本；T17 admin 端点+单测；T18 AdminView+路由+页头+单测；T19 全量回归+build；T20 实跑建管理员+commit（push 仍候令）
+- 进度（2026-12-14 22:50）：T16–T20 完工——is_admin 列已迁移，管理员 `admin` 已建（随机密码当场呈交总司令，库内仅存哈希），526 单测全绿（新增 18），build 过；防重复机制：code 主键覆盖全部存量（含已用，永不删除）+ UNIQUE 冲突换码重试
+
 ## 八、不做的事
 
 - 不动既有数据结构与接口（订阅/收藏 localStorage 契约原样，云端载荷同构）

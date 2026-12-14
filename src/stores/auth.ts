@@ -19,6 +19,7 @@ interface AuthState {
   backendAvailable: boolean
   probed: boolean
   user: string | null
+  isAdmin: boolean
   busy: boolean
   error: string | null
   pendingMigration: boolean
@@ -32,6 +33,7 @@ export const useAuthStore = defineStore('auth', {
     backendAvailable: false,
     probed: false,
     user: null,
+    isAdmin: false,
     busy: false,
     error: null,
     pendingMigration: false,
@@ -61,8 +63,9 @@ export const useAuthStore = defineStore('auth', {
       try {
         const res = await fetch(`${BASE}api/auth/me`)
         if (res.ok) {
-          const d = (await res.json()) as { username: string }
+          const d = (await res.json()) as { username: string; isAdmin?: boolean }
           this.user = d.username
+          this.isAdmin = d.isAdmin === true
           const ud = useUserDataStore()
           await ud.init() // 先 hydrate 本地，再拉云端，避免启动时序互相覆盖
           await this.pullCloudData()
@@ -88,12 +91,13 @@ export const useAuthStore = defineStore('auth', {
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify(body),
         })
-        const data = (await res.json().catch(() => ({}))) as { username?: string; error?: string }
+        const data = (await res.json().catch(() => ({}))) as { username?: string; isAdmin?: boolean; error?: string }
         if (!res.ok) {
           this.error = data.error || (useAppStore().lang === 'zh' ? '请求失败，请稍后再试' : 'Request failed, please retry')
           return false
         }
         this.user = data.username ?? null
+        this.isAdmin = data.isAdmin === true
         const ud = useUserDataStore()
         await ud.init()
         await this.pullCloudData()
@@ -172,6 +176,7 @@ export const useAuthStore = defineStore('auth', {
     async logout() {
       try { await fetch(`${BASE}api/auth/logout`, { method: 'POST' }) } catch { /* 离线也清本地登录态 */ }
       this.user = null
+      this.isAdmin = false
       this.pendingMigration = false
       // 本地数据保留：退出后设备继续纯本地体验
     },

@@ -56,5 +56,5 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
   }
 
   const token = await createSession(env, userId)
-  return json({ username }, 200, { 'set-cookie': sessionCookie(token) })
+  return json({ username, isAdmin: false }, 200, { 'set-cookie': sessionCookie(token) })
 }

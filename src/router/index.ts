@@ -20,6 +20,8 @@ const router = createRouter({
     { path: '/favorites', name: 'favorites', component: () => import('../views/FavoritesView.vue') },
     // 子项目 3：登录/注册（静态路径优先级高于 /:league，vue-router 按秩匹配）
     { path: '/login', name: 'login', component: () => import('../views/LoginView.vue') },
+    // 子项目 3 追加：管理后台（概览/用户/邀请码，仅管理员）
+    { path: '/admin', name: 'admin', component: () => import('../views/AdminView.vue') },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   // 路由切换重置滚动：新导航回顶部，后退/前进恢复原位置（否则从滚动过的列表页

@@ -218,3 +218,30 @@ describe('云端数据策略', () => {
     expect(ud.subscriptions).toHaveLength(1)
   })
 })
+
+describe('isAdmin 贯穿（管理后台追加）', () => {
+  it('登录响应带 isAdmin → store 置位；logout 清零', async () => {
+    routeFetch({
+      'api/auth/login': () => ok({ username: 'admin', isAdmin: true }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+      'api/auth/logout': () => ok({ ok: true }),
+    })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    await auth.login('admin', 'adminpass1')
+    expect(auth.isAdmin).toBe(true)
+    await auth.logout()
+    expect(auth.isAdmin).toBe(false)
+  })
+
+  it('启动 me 带 isAdmin → store 置位', async () => {
+    routeFetch({
+      'api/health': () => ok({ ok: true }),
+      'api/auth/me': () => ok({ username: 'admin', isAdmin: true }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.isAdmin).toBe(true)
+  })
+})

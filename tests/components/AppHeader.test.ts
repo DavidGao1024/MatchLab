@@ -138,4 +138,23 @@ describe('AppHeader 账号入口（子项目 3）', () => {
     await outBtn.trigger('click')
     expect(spy).toHaveBeenCalled()
   })
+
+  it('管理员：出现「管理」入口；非管理员零出现', async () => {
+    const { useAuthStore } = await import('../../src/stores/auth')
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    auth.user = 'admin'
+    auth.isAdmin = true
+    const router = makeRouter()
+    router.push('/')
+    await router.isReady()
+    const w = mount(AppHeader, { global: { plugins: [router] } })
+    const adminLink = w.find('a[href="/admin"]')
+    expect(adminLink.exists()).toBe(true)
+    expect(adminLink.text()).toContain('管理')
+
+    auth.isAdmin = false
+    await nextTick()
+    expect(w.find('a[href="/admin"]').exists()).toBe(false)
+  })
 })
