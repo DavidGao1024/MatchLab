@@ -59,21 +59,23 @@ throttle(key TEXT PK, hits INTEGER, reset_at TEXT)                 -- 固定窗�
 
 ## 六、任务分解（TDD，逐 Task 测试先行）
 
-- T1 计划文档（本文件）
-- T2 functions/_lib：env 类型/密码哈希/会话/校验/限频/响应助手 + 单测
-- T3 /api/health + /api/auth/register（含销码原子性）+ 单测
-- T4 /api/auth/login、logout、me + 单测
-- T5 /api/user/data GET/PUT（上限/形状校验）+ 单测
-- T6 scripts/cf-setup.js + scripts/invite-codes.js（零依赖）
-- T7 auth store + 后端探测 + 单测
-- T8 LoginView + 路由 + i18n + 单测
-- T9 AppHeader 用户菜单 + 单测
-- T10 userData 同步层（防抖 PUT/登录拉取/迁移确认）+ 单测
-- T11 全量回归 + typecheck + build
-- T12 建库实跑（需总司令令牌入 .env）+ 绑定确认
-- T13 push（候令）+ CF 部署 + 线上注册/登录/同步实测（含 CPU 限额实测）
-- T14 GH 线路回归：登录 UI 零出现、既有功能零变化
-- T15 验收汇报 + 档案更新（候令）
+> 进度（2026-12-14 22:30）：T1–T12 完工。T1–T11 commit `dc660d0c6`（508 单测全绿）；T12 建库实跑成功——D1 库 `matchlab`（id `3181b6f6-7325-4707-8f35-d9ba05b83ae1`）、6 条 DDL、首批 20 邀请码、Pages 项目 `matchlab`（子域 matchlab-c2o.pages.dev，已核对对象无误）production+preview 绑定 `DB` 经 API 配妥。施工插曲：账户级 API Token（53 位）在 /user/tokens/verify 恒 401，验证逻辑改用 /accounts 判据（两类令牌通用）。T13–T15 候令。
+
+- [x] T1 计划文档（本文件）
+- [x] T2 functions/_lib：env 类型/密码哈希/会话/校验/限频/响应助手 + 单测
+- [x] T3 /api/health + /api/auth/register（含销码原子性）+ 单测
+- [x] T4 /api/auth/login、logout、me + 单测
+- [x] T5 /api/user/data GET/PUT（上限/形状校验）+ 单测
+- [x] T6 scripts/cf-setup.js + scripts/invite-codes.js（零依赖）
+- [x] T7 auth store + 后端探测 + 单测
+- [x] T8 LoginView + 路由 + i18n + 单测
+- [x] T9 AppHeader 用户菜单 + 单测
+- [x] T10 userData 同步层（防抖 PUT/登录拉取/迁移确认）+ 单测
+- [x] T11 全量回归 + typecheck + build
+- [x] T12 建库实跑（需总司令令牌入 .env）+ 绑定确认
+- [ ] T13 push（候令）+ CF 部署 + 线上注册/登录/同步实测（含 CPU 限额实测）
+- [ ] T14 GH 线路回归：登录 UI 零出现、既有功能零变化
+- [ ] T15 验收汇报 + 档案更新（候令）
 
 ## 七、验收标准
 

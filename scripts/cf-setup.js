@@ -58,10 +58,11 @@ async function main() {
     process.exit(1);
   }
 
-  // 1. 验令牌
-  const verify = await cfApi(token, 'GET', '/user/tokens/verify');
-  if (!verify.data.success) {
-    console.error(`[setup] 令牌无效: ${JSON.stringify(verify.data.errors || verify.data)}`);
+  // 1. 验令牌：不用 /user/tokens/verify——它只认用户级令牌，账户级 API Token（新版，53 位）
+  //    在该端点恒 401（2026-12-14 实测）。改用「能列出账户」作有效性判据，两类令牌通用。
+  const probe = await cfApi(token, 'GET', '/accounts?per_page=1');
+  if (!probe.data.success) {
+    console.error(`[setup] 令牌无效或无账户读取权限: ${JSON.stringify(probe.data.errors || probe.data)}`);
     process.exit(1);
   }
   console.log('[setup] 令牌有效 ✓');
