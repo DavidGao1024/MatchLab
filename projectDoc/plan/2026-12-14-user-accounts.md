@@ -1,0 +1,91 @@
+# 子项目 3「用户账号 + 云端个人数据」（CF Pages Functions + D1）
+
+> 日期：2026-12-14　下令：总司令（「加个登录页面，记录用户个人数据，数据存 Cloudflare 数据库」）
+> 决策拍板：用户名+密码登录 / 数据范围=订阅+收藏夹 / **邀请码注册** / GH 线路暂不变（登录完全隐藏，体验逐字节不变）
+> 战略背景：总司令计划逐步以 CF Pages 为主、废弃 GH Pages；营长意见已汇报——赞成 CF 为主（能挂后端/缓存可配/可绑自定义域名），建议 GH 先留作免费镜像，CF 绑域名后再退役。
+
+## 一、架构
+
+```
+浏览器（CF 线路）
+  ├─ 静态 SPA：Pages 现有构建不变（hash 路由，/login 走 #/login，无需服务端 rewrite）
+  └─ /api/*：Pages Functions（仓库 functions/ 目录，CF Git 集成自动部署，同域无 CORS）
+        └─ D1 绑定 env.DB（免费 5GB / 日 500 万读 / 10 万写；Functions 免费 10 万请求/日）
+GH Pages 线路：纯静态，/api/* 落 SPA 回退返回 HTML → 前端探测失败 → 登录 UI 全隐藏
+```
+
+- 令牌纪律：`.env`（已 gitignore）只供本地建库/邀请码脚本走 D1 REST API 用；**运行时走绑定不需要令牌；令牌永不进前端/构建产物/仓库**
+- 不引入 wrangler.toml（避免改变 CF 现有构建行为）；D1 绑定在 CF 控制台配置（脚本尝试 API 代配，失败给手动指引）
+
+## 二、D1 库表（库名 matchlab）
+
+```sql
+users(id INTEGER PK AUTOINCREMENT, username TEXT UNIQUE, pwd_hash TEXT, salt TEXT, created_at TEXT)
+sessions(token TEXT PK, user_id INTEGER, expires_at TEXT)          -- 随机会话令牌，可吊销，30 天
+user_data(user_id INTEGER PK, subscriptions TEXT, favorites TEXT, updated_at TEXT)  -- JSON 与 localStorage 载荷同构
+invite_codes(code TEXT PK, used_by INTEGER, used_at TEXT, created_at TEXT)  -- 一次性邀请码
+throttle(key TEXT PK, hits INTEGER, reset_at TEXT)                 -- 固定窗口限频（login/register/put 按 IP/用户）
+```
+
+## 三、API 契约（全部 JSON；错误 {error: 中文消息} + 恰当状态码）
+
+| 端点 | 说明 |
+|---|---|
+| GET /api/health | {ok:true}，前端后端探测用（GH 返回 HTML → 判不可用） |
+| POST /api/auth/register | {username, password, inviteCode} → 校验码未用 → 建号+原子销码+发会话 Cookie；限频 5 次/时/IP |
+| POST /api/auth/login | {username, password} → 会话 Cookie；限频 10 次/15 分/IP |
+| POST /api/auth/logout | 吊销会话 |
+| GET /api/auth/me | 200 {username} 或 401 |
+| GET /api/user/data | {subscriptions, favorites, updatedAt}（服务端空数据返回 version=1 空载荷） |
+| PUT /api/user/data | {subscriptions, favorites} → 校验上限（订阅 3 / 收藏 50）与形状 → 落库；限频 60 次/5 分/用户 |
+
+- 用户名 `[A-Za-z0-9_-]{3,20}`；密码 ≥8 位；邀请码形如 `ML-XXXX-XXXX`
+- 会话 Cookie：`ml_session`，HttpOnly + Secure + SameSite=Lax + Path=/，30 天；CSRF 靠 Lax + JSON 内容型
+- 密码：PBKDF2-SHA256（WebCrypto），16 字节随机盐、32 字节导出，**迭代数可配**（env.PBKDF2_ITERATIONS，默认 100000）
+- **CPU 风险如实报**：免费版 10ms CPU/请求，高迭代 PBKDF2 可能超限 → 上线实测；超限则降迭代+限频补偿或请总司令拍板 Workers Paid（$5/月）
+
+## 四、前端
+
+- `stores/auth.ts`：后端探测（启动 GET /api/health，sessionStorage 缓存结果）、user 状态、login/register/logout、数据拉取/推送
+- `views/LoginView.vue`（#/login）：登录/注册双页签（注册含邀请码框），中英双语，错误/加载态齐全
+- AppHeader：后端可用且未登录 → 登录入口；已登录 → 用户名菜单（退出登录）；GH 线路零变化
+- userData store 同步层：登录态下本地 persist 后防抖 PUT 云端；登录成功拉云端——云端空且本地有货 → ConfirmDialog 一键迁移；云端有货 → 云端权威覆盖本地；退出登录保留本地数据
+- 未登录/后端不可用：行为与今天完全一致（localStorage 单通道）
+
+## 五、邀请码管理（零依赖脚本，走 D1 REST API + .env 令牌）
+
+- `scripts/cf-setup.js`：验令牌 → 取 account → 建库 → 建表 → 生成首批 20 个邀请码打印 → 尝试 API 配 Pages D1 绑定（失败给控制台手动指引）
+- `scripts/invite-codes.js`：`--gen N` 生成新码 / `--list` 查看使用情况（总司令随时补码）
+
+## 六、任务分解（TDD，逐 Task 测试先行）
+
+- T1 计划文档（本文件）
+- T2 functions/_lib：env 类型/密码哈希/会话/校验/限频/响应助手 + 单测
+- T3 /api/health + /api/auth/register（含销码原子性）+ 单测
+- T4 /api/auth/login、logout、me + 单测
+- T5 /api/user/data GET/PUT（上限/形状校验）+ 单测
+- T6 scripts/cf-setup.js + scripts/invite-codes.js（零依赖）
+- T7 auth store + 后端探测 + 单测
+- T8 LoginView + 路由 + i18n + 单测
+- T9 AppHeader 用户菜单 + 单测
+- T10 userData 同步层（防抖 PUT/登录拉取/迁移确认）+ 单测
+- T11 全量回归 + typecheck + build
+- T12 建库实跑（需总司令令牌入 .env）+ 绑定确认
+- T13 push（候令）+ CF 部署 + 线上注册/登录/同步实测（含 CPU 限额实测）
+- T14 GH 线路回归：登录 UI 零出现、既有功能零变化
+- T15 验收汇报 + 档案更新（候令）
+
+## 七、验收标准
+
+1. 邀请码注册 → 登录 → 订阅/收藏改动秒级上云 → 换浏览器登录数据还在 → 退出登录本地保留
+2. 无码/错码/重码注册被拒；错密码限频生效；密码库内无明文
+3. GH 线路逐字节级零变化（登录 UI 不出现）；未登录 CF 用户体验与今天一致
+4. 全量单测绿（存量 453 + 新增）、typecheck/build 过
+5. 令牌零泄漏：仓库/构建产物/前端代码 grep 无令牌痕迹
+
+## 八、不做的事
+
+- 不动既有数据结构与接口（订阅/收藏 localStorage 契约原样，云端载荷同构）
+- 不做邮箱验证/第三方 OAuth/管理后台 UI（邀请码走脚本）
+- 不动 GH 部署管线（deploy.yml 原样，留作镜像）
+- 不做实时多端推送（登录时拉取 + 改动时推送足够）

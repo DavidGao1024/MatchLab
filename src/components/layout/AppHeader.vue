@@ -2,6 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useAppStore } from '../../stores/app'
+import { useAuthStore } from '../../stores/auth'
 import { isLeagueSlug } from '../../utils/constants'
 import FavoritesDropdown from './FavoritesDropdown.vue'
 import LeagueTabs from './LeagueTabs.vue'
@@ -9,6 +10,7 @@ import LeagueSubNav from './LeagueSubNav.vue'
 import SearchBar from '../common/SearchBar.vue'
 
 const app = useAppStore()
+const auth = useAuthStore()
 const route = useRoute()
 const searchOpen = ref(false)
 
@@ -59,6 +61,26 @@ const hasActiveLeague = computed(() => {
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
       </button>
       <FavoritesDropdown />
+      <!-- 子项目 3：账号入口（仅后端可用时出现；GH 线路零变化） -->
+      <template v-if="auth.backendAvailable">
+        <router-link
+          v-if="!auth.user"
+          to="/login"
+          class="shrink-0 text-[11px] font-mono-d border border-white/15 rounded-full px-2.5 py-1 text-slate-300 hover:text-white transition-colors"
+        >
+          {{ app.lang === 'zh' ? '登录' : 'Sign in' }}
+        </router-link>
+        <div v-else class="shrink-0 flex items-center gap-1.5">
+          <span class="text-[11px] text-slate-300 max-w-[72px] truncate" :title="auth.user">{{ auth.user }}</span>
+          <button
+            type="button"
+            class="text-[11px] font-mono-d border border-white/15 rounded-full px-2.5 py-1 text-slate-400 hover:text-white transition-colors"
+            @click="auth.logout()"
+          >
+            {{ app.lang === 'zh' ? '退出' : 'Sign out' }}
+          </button>
+        </div>
+      </template>
       <button
         type="button"
         @click="app.toggleLang()"

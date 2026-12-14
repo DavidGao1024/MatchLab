@@ -5,6 +5,7 @@ import {
   type Subscription, type Favorite, type UserData, type FavoritesData,
 } from '../types/user-data'
 import { migrateUserData, migrateFavorites } from '../utils/migrate'
+import { useAuthStore } from './auth'
 
 interface State {
   subscriptions: Subscription[]
@@ -64,6 +65,12 @@ export const useUserDataStore = defineStore('userData', {
     },
     persist() {
       if (this.readOnly) return
+      this.writeLocal()
+      // 子项目 3：登录态下本地落盘后防抖推送云端（未登录/后端不可用为空操作）
+      useAuthStore().schedulePush()
+    },
+    /** 只写 localStorage，不触发云推送（云端覆盖本地时用，防回声） */
+    writeLocal() {
       const subsData: UserData = { version: USER_DATA_VERSION, items: this.subscriptions }
       localStorage.setItem(SUBSCRIPTIONS_KEY, JSON.stringify(subsData))
       const favData: FavoritesData = {
@@ -72,6 +79,13 @@ export const useUserDataStore = defineStore('userData', {
         players: this.favorites.players,
       }
       localStorage.setItem(FAVORITES_KEY, JSON.stringify(favData))
+    },
+    /** 云端权威覆盖本地（登录拉取）：走既有 migrate 容错，只写本地不回推 */
+    applyCloud(subs: unknown, favs: unknown) {
+      this.subscriptions = migrateUserData(subs).items
+      const m = migrateFavorites(favs)
+      this.favorites = { teams: m.teams, players: m.players }
+      if (!this.readOnly) this.writeLocal()
     },
     onStorageEvent(e: StorageEvent) {
       if (e.key === SUBSCRIPTIONS_KEY || e.key === FAVORITES_KEY) {

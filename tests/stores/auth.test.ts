@@ -1,0 +1,220 @@
+// @vitest-environment jsdom
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
+import { setActivePinia, createPinia } from 'pinia'
+import { useAuthStore } from '../../src/stores/auth'
+import { useUserDataStore } from '../../src/stores/userData'
+
+const mockFetch = vi.fn()
+globalThis.fetch = mockFetch as any
+
+const ok = (json: unknown) => Promise.resolve({ ok: true, json: async () => json })
+const bad = (status: number, json: unknown = {}) => Promise.resolve({ ok: false, status, json: async () => json })
+
+const confirmOpen = vi.fn(async () => true)
+vi.mock('../../src/composables/useConfirm', () => ({
+  useConfirm: () => ({ open: confirmOpen, state: { value: { visible: false } }, resolve: vi.fn() }),
+}))
+
+const EMPTY_CLOUD = {
+  subscriptions: { version: 1, items: [] },
+  favorites: { version: 1, teams: [], players: [] },
+  updatedAt: null,
+}
+
+function routeFetch(routes: Record<string, () => Promise<unknown>>) {
+  mockFetch.mockImplementation((input: unknown) => {
+    const url = String(input)
+    for (const [frag, handler] of Object.entries(routes)) {
+      if (url.includes(frag)) return handler()
+    }
+    return bad(404)
+  })
+}
+
+beforeEach(() => {
+  localStorage.clear()
+  sessionStorage.clear()
+  mockFetch.mockReset()
+  confirmOpen.mockClear()
+  confirmOpen.mockResolvedValue(true)
+  setActivePinia(createPinia())
+})
+afterEach(() => { vi.useRealTimers() })
+
+describe('auth.init 后端探测', () => {
+  it('health ok → 可用并缓存 sessionStorage；me 401 → 未登录', async () => {
+    routeFetch({
+      'api/health': () => ok({ ok: true }),
+      'api/auth/me': () => bad(401),
+    })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.backendAvailable).toBe(true)
+    expect(auth.user).toBeNull()
+    expect(sessionStorage.getItem('matchlab:backend-available')).toBe('1')
+  })
+
+  it('GH 线路：health 返回 HTML（json 解析失败）→ 不可用，登录 UI 隐藏', async () => {
+    mockFetch.mockImplementation(() => Promise.resolve({ ok: true, json: async () => { throw new Error('not json') } }))
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.backendAvailable).toBe(false)
+    expect(sessionStorage.getItem('matchlab:backend-available')).toBe('0')
+  })
+
+  it('探测结果走缓存，不重复发 health', async () => {
+    sessionStorage.setItem('matchlab:backend-available', '1')
+    routeFetch({ 'api/auth/me': () => bad(401) })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/health'))).toBe(false)
+  })
+
+  it('已登录启动：me 认会话 + 云端有货覆盖本地', async () => {
+    const cloud = {
+      subscriptions: { version: 1, items: [{ league: 'eng.1', teamId: 359, teamName: 'Arsenal', addedAt: 'x' }] },
+      favorites: { version: 1, teams: [], players: [] },
+      updatedAt: '2026-12-14T00:00:00Z',
+    }
+    routeFetch({
+      'api/health': () => ok({ ok: true }),
+      'api/auth/me': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(cloud),
+    })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.user).toBe('david_1024')
+    const ud = useUserDataStore()
+    expect(ud.subscriptions.map((s) => s.teamId)).toEqual([359])
+    expect(JSON.parse(localStorage.getItem('matchlab:subscriptions')!).items).toHaveLength(1)
+  })
+})
+
+describe('auth.login / register', () => {
+  it('登录成功：置用户 + 拉云端', async () => {
+    routeFetch({
+      'api/auth/login': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    const success = await auth.login('david_1024', 'password123')
+    expect(success).toBe(true)
+    expect(auth.user).toBe('david_1024')
+    expect(auth.error).toBeNull()
+  })
+
+  it('登录失败：透传服务端错误文案', async () => {
+    routeFetch({ 'api/auth/login': () => bad(401, { error: '用户名或密码错误' }) })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    const success = await auth.login('david_1024', 'wrongpass1')
+    expect(success).toBe(false)
+    expect(auth.error).toBe('用户名或密码错误')
+    expect(auth.user).toBeNull()
+  })
+
+  it('注册成功同登录；网络错误兜底文案', async () => {
+    routeFetch({
+      'api/auth/register': () => ok({ username: 'new_user' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    expect(await auth.register('new_user', 'password123', 'ML-AB2D-EF3H')).toBe(true)
+    expect(auth.user).toBe('new_user')
+
+    mockFetch.mockImplementation(() => Promise.reject(new Error('offline')))
+    expect(await auth.login('x', 'y')).toBe(false)
+    expect(auth.error).toBeTruthy()
+  })
+})
+
+describe('云端数据策略', () => {
+  async function loggedIn() {
+    routeFetch({
+      'api/auth/login': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    await auth.login('david_1024', 'password123')
+    return auth
+  }
+
+  it('云端空 + 本地有货 → 挂迁移旗标；确认后全量推送', async () => {
+    const auth = await loggedIn()
+    const ud = useUserDataStore()
+    ud.addSubscription({ league: 'eng.1', teamId: 359, teamName: 'Arsenal' })
+    await auth.pullCloudData()
+    expect(auth.pendingMigration).toBe(true)
+    await auth.resolveMigrationIfAny()
+    expect(confirmOpen).toHaveBeenCalled()
+    expect(auth.pendingMigration).toBe(false)
+    const putCall = mockFetch.mock.calls.find((c) => String(c[0]).includes('api/user/data') && (c[1] as RequestInit)?.method === 'PUT')
+    expect(putCall).toBeTruthy()
+    const body = JSON.parse((putCall![1] as RequestInit).body as string)
+    expect(body.subscriptions.items).toHaveLength(1)
+  })
+
+  it('迁移选否 → 不推送，本地保留', async () => {
+    confirmOpen.mockResolvedValue(false)
+    const auth = await loggedIn()
+    const ud = useUserDataStore()
+    ud.addSubscription({ league: 'eng.1', teamId: 359, teamName: 'Arsenal' })
+    await auth.pullCloudData()
+    await auth.resolveMigrationIfAny()
+    expect(auth.pendingMigration).toBe(false)
+    expect(ud.subscriptions).toHaveLength(1)
+    expect(mockFetch.mock.calls.some((c) => (c[1] as RequestInit)?.method === 'PUT')).toBe(false)
+  })
+
+  it('云端有货 → 权威覆盖本地（不挂迁移旗标）', async () => {
+    const auth = await loggedIn()
+    const ud = useUserDataStore()
+    ud.addSubscription({ league: 'eng.1', teamId: 367, teamName: 'Spurs' })
+    routeFetch({
+      'api/user/data': () => ok({
+        subscriptions: { version: 1, items: [{ league: 'esp.1', teamId: 86, teamName: 'Real Madrid', addedAt: 'x' }] },
+        favorites: { version: 1, teams: [], players: [] },
+        updatedAt: 'x',
+      }),
+    })
+    await auth.pullCloudData()
+    expect(auth.pendingMigration).toBe(false)
+    expect(ud.subscriptions.map((s) => s.teamId)).toEqual([86])
+  })
+
+  it('schedulePush 防抖：连改多次只推一次，载荷与本地契约同构', async () => {
+    vi.useFakeTimers()
+    const auth = await loggedIn()
+    const ud = useUserDataStore()
+    auth.schedulePush()
+    auth.schedulePush()
+    auth.schedulePush()
+    await vi.advanceTimersByTimeAsync(1000)
+    const puts = mockFetch.mock.calls.filter((c) => String(c[0]).includes('api/user/data') && (c[1] as RequestInit)?.method === 'PUT')
+    expect(puts).toHaveLength(1)
+    const body = JSON.parse((puts[0][1] as RequestInit).body as string)
+    expect(body.subscriptions).toEqual({ version: 1, items: ud.subscriptions })
+    expect(body.favorites).toEqual({ version: 1, teams: ud.favorites.teams, players: ud.favorites.players })
+  })
+
+  it('未登录 schedulePush/pushCloudData 零请求', async () => {
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    auth.schedulePush()
+    await auth.pushCloudData()
+    expect(mockFetch).not.toHaveBeenCalled()
+  })
+
+  it('logout：吊销会话 + 清用户，本地数据保留', async () => {
+    const auth = await loggedIn()
+    const ud = useUserDataStore()
+    ud.addSubscription({ league: 'eng.1', teamId: 359, teamName: 'Arsenal' })
+    routeFetch({ 'api/auth/logout': () => ok({ ok: true }) })
+    await auth.logout()
+    expect(auth.user).toBeNull()
+    expect(ud.subscriptions).toHaveLength(1)
+  })
+})

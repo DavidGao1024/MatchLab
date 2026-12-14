@@ -1,0 +1,179 @@
+import { defineStore } from 'pinia'
+import { useConfirm } from '../composables/useConfirm'
+import { useAppStore } from './app'
+import { useUserDataStore } from './userData'
+import { USER_DATA_VERSION } from '../types/user-data'
+
+/**
+ * 子项目 3「用户账号 + 云端个人数据」前端中枢。
+ * 后端 = CF Pages Functions（/api/*）；GH Pages 线路探测失败 → 登录 UI 全隐藏，体验与纯本地版一致。
+ * 数据策略：登录且云端有货 → 云端权威覆盖本地；云端空且本地有货 → 询问一键迁移；
+ * 登录态下本地每次落盘后防抖推送云端；退出登录保留本地数据。
+ */
+
+const BASE = import.meta.env.BASE_URL
+const BACKEND_KEY = 'matchlab:backend-available'
+const PUSH_DEBOUNCE_MS = 1000
+
+interface AuthState {
+  backendAvailable: boolean
+  probed: boolean
+  user: string | null
+  busy: boolean
+  error: string | null
+  pendingMigration: boolean
+  pushing: boolean
+}
+
+let pushTimer: ReturnType<typeof setTimeout> | null = null
+
+export const useAuthStore = defineStore('auth', {
+  state: (): AuthState => ({
+    backendAvailable: false,
+    probed: false,
+    user: null,
+    busy: false,
+    error: null,
+    pendingMigration: false,
+    pushing: false,
+  }),
+  actions: {
+    /** 启动初始化：探测后端（sessionStorage 缓存）→ 已登录则认会话 + 拉云端数据 */
+    async init() {
+      if (this.probed) return
+      let cached: string | null = null
+      try { cached = sessionStorage.getItem(BACKEND_KEY) } catch { /* 隐私模式 */ }
+      if (cached === '1' || cached === '0') {
+        this.backendAvailable = cached === '1'
+      } else {
+        try {
+          // GH Pages 无 Functions：/api/health 落 SPA 回退返回 HTML → json() 抛错 → 判不可用
+          const res = await fetch(`${BASE}api/health`, { cache: 'no-store' })
+          const ok = res.ok && ((await res.json()) as { ok?: boolean }).ok === true
+          this.backendAvailable = ok
+        } catch {
+          this.backendAvailable = false
+        }
+        try { sessionStorage.setItem(BACKEND_KEY, this.backendAvailable ? '1' : '0') } catch { /* 隐私模式 */ }
+      }
+      this.probed = true
+      if (!this.backendAvailable) return
+      try {
+        const res = await fetch(`${BASE}api/auth/me`)
+        if (res.ok) {
+          const d = (await res.json()) as { username: string }
+          this.user = d.username
+          const ud = useUserDataStore()
+          await ud.init() // 先 hydrate 本地，再拉云端，避免启动时序互相覆盖
+          await this.pullCloudData()
+          await this.resolveMigrationIfAny()
+        }
+      } catch { /* 会话校验失败按未登录处理 */ }
+    },
+
+    async login(username: string, password: string): Promise<boolean> {
+      return this.authRequest('login', { username, password })
+    },
+
+    async register(username: string, password: string, inviteCode: string): Promise<boolean> {
+      return this.authRequest('register', { username, password, inviteCode })
+    },
+
+    async authRequest(kind: 'login' | 'register', body: Record<string, string>): Promise<boolean> {
+      this.busy = true
+      this.error = null
+      try {
+        const res = await fetch(`${BASE}api/auth/${kind}`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(body),
+        })
+        const data = (await res.json().catch(() => ({}))) as { username?: string; error?: string }
+        if (!res.ok) {
+          this.error = data.error || (useAppStore().lang === 'zh' ? '请求失败，请稍后再试' : 'Request failed, please retry')
+          return false
+        }
+        this.user = data.username ?? null
+        const ud = useUserDataStore()
+        await ud.init()
+        await this.pullCloudData()
+        return true
+      } catch {
+        this.error = useAppStore().lang === 'zh' ? '网络错误，请稍后再试' : 'Network error, please retry'
+        return false
+      } finally {
+        this.busy = false
+      }
+    },
+
+    /** 拉云端数据：云端有货 → 权威覆盖本地；云端空且本地有货 → 挂迁移旗标等用户确认 */
+    async pullCloudData() {
+      if (!this.user) return
+      try {
+        const res = await fetch(`${BASE}api/user/data`)
+        if (!res.ok) return
+        const cloud = (await res.json()) as {
+          subscriptions?: { version: number; items: unknown[] }
+          favorites?: { version: number; teams: unknown[]; players: unknown[] }
+        }
+        const ud = useUserDataStore()
+        const cloudEmpty = !(cloud.subscriptions?.items?.length) && !(cloud.favorites?.teams?.length) && !(cloud.favorites?.players?.length)
+        const localHas = ud.subscriptions.length > 0 || ud.favorites.teams.length > 0 || ud.favorites.players.length > 0
+        if (cloudEmpty && localHas) {
+          this.pendingMigration = true
+          return
+        }
+        if (!cloudEmpty && cloud.subscriptions && cloud.favorites) {
+          ud.applyCloud(cloud.subscriptions, cloud.favorites)
+        }
+      } catch { /* 拉取失败保留本地，下次登录再试 */ }
+    },
+
+    /** 迁移确认（全局 ConfirmDialog）：同步 → 推本地全量上云；不同步 → 本地保留，后续改动自然全量推送 */
+    async resolveMigrationIfAny() {
+      if (!this.pendingMigration) return
+      const app = useAppStore()
+      const confirm = useConfirm()
+      const ok = await confirm.open(
+        app.lang === 'zh' ? '同步本地数据到账号？' : 'Sync local data to your account?',
+        app.lang === 'zh'
+          ? '检测到本设备已有订阅/收藏。同步后换设备登录也能看到；选择暂不同步则保留本地，之后的改动仍会同步。'
+          : 'This device already has subscriptions/favorites. Sync them so other devices can see them too. If you skip, local data stays and future changes will still sync.',
+      )
+      this.pendingMigration = false
+      if (ok) await this.pushCloudData()
+    },
+
+    /** 本地落盘后的防抖推送（userData.persist 钩子调用） */
+    schedulePush() {
+      if (!this.user || !this.backendAvailable) return
+      if (pushTimer) clearTimeout(pushTimer)
+      pushTimer = setTimeout(() => { void this.pushCloudData() }, PUSH_DEBOUNCE_MS)
+    },
+
+    async pushCloudData() {
+      if (!this.user || !this.backendAvailable) return
+      const ud = useUserDataStore()
+      this.pushing = true
+      try {
+        await fetch(`${BASE}api/user/data`, {
+          method: 'PUT',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            subscriptions: { version: USER_DATA_VERSION, items: ud.subscriptions },
+            favorites: { version: USER_DATA_VERSION, teams: ud.favorites.teams, players: ud.favorites.players },
+          }),
+        })
+      } catch { /* 推送失败静默：下次改动再推（全量载荷，天然自愈） */ } finally {
+        this.pushing = false
+      }
+    },
+
+    async logout() {
+      try { await fetch(`${BASE}api/auth/logout`, { method: 'POST' }) } catch { /* 离线也清本地登录态 */ }
+      this.user = null
+      this.pendingMigration = false
+      // 本地数据保留：退出后设备继续纯本地体验
+    },
+  },
+})

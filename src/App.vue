@@ -10,6 +10,7 @@ import ConfirmDialog from './components/common/ConfirmDialog.vue'
 import { useAppStore } from './stores/app'
 import { useMatchesStore } from './stores/matches'
 import { useUserDataStore } from './stores/userData'
+import { useAuthStore } from './stores/auth'
 import { loadPlayerNames, loadPlayerValues, loadTeamValues } from './utils/i18n'
 import { isLeagueSlug } from './utils/constants'
 
@@ -17,6 +18,7 @@ const app = useAppStore()
 const route = useRoute()
 const matches = useMatchesStore()
 const userStore = useUserDataStore()
+const auth = useAuthStore()
 
 // 启动即拉联赛列表（1.4KB，首页板块与页脚都靠它）
 app.loadLeagues().catch(() => {
@@ -30,7 +32,11 @@ loadPlayerValues()
 loadTeamValues()
 
 // 个人化数据 hydrate（订阅 + 收藏，localStorage 读取 + 多 tab 同步监听）
-onMounted(() => userStore.init())
+// 子项目 3：账号初始化（后端探测 + 会话校验 + 云端拉取），异步不阻塞首屏；GH 线路探测失败即纯本地
+onMounted(() => {
+  userStore.init()
+  void auth.init()
+})
 
 // 联赛光晕：路由 league 优先，否则用当前焦点联赛；颜色写根节点 CSS 变量
 watchEffect(() => {

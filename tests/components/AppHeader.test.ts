@@ -11,6 +11,7 @@ function makeRouter() {
     history: createMemoryHistory(),
     routes: [
       { path: '/', name: 'home', component: { template: '<div/>' } },
+      { path: '/login', name: 'login', component: { template: '<div/>' } },
       { path: '/:league/standings', name: 'standings', component: { template: '<div/>' } },
     ],
   })
@@ -97,5 +98,44 @@ describe('AppHeader', () => {
     const wrapper = nav.element.parentElement as HTMLElement
     expect(wrapper.className).toContain('hidden')
     expect(wrapper.className).toContain('md:min-w-0')
+  })
+})
+
+describe('AppHeader 账号入口（子项目 3）', () => {
+  it('后端不可用（GH 线路默认）：登录入口零出现', () => {
+    const w = mount(AppHeader, { global: { plugins: [makeRouter()] } })
+    expect(w.text()).not.toContain('登录')
+    expect(w.find('a[href="/login"]').exists()).toBe(false)
+  })
+
+  it('后端可用 + 未登录：出现登录链接', async () => {
+    const { useAuthStore } = await import('../../src/stores/auth')
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    const router = makeRouter()
+    router.push('/')
+    await router.isReady()
+    const w = mount(AppHeader, { global: { plugins: [router] } })
+    const link = w.find('a[href="/login"]')
+    expect(link.exists()).toBe(true)
+    expect(link.text()).toContain('登录')
+  })
+
+  it('后端可用 + 已登录：用户名 + 退出按钮，点击调 logout', async () => {
+    const { useAuthStore } = await import('../../src/stores/auth')
+    const { vi } = await import('vitest')
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    auth.user = 'david_1024'
+    const spy = vi.spyOn(auth, 'logout').mockResolvedValue(undefined)
+    const router = makeRouter()
+    router.push('/')
+    await router.isReady()
+    const w = mount(AppHeader, { global: { plugins: [router] } })
+    expect(w.text()).toContain('david_1024')
+    expect(w.find('a[href="/login"]').exists()).toBe(false)
+    const outBtn = w.findAll('button').find((b) => b.text().includes('退出'))!
+    await outBtn.trigger('click')
+    expect(spy).toHaveBeenCalled()
   })
 })
