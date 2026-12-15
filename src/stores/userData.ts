@@ -87,6 +87,15 @@ export const useUserDataStore = defineStore('userData', {
       this.favorites = { teams: m.teams, players: m.players }
       if (!this.readOnly) this.writeLocal()
     },
+    /** 清空本机个人数据（退出登录/会话失效）：账号拥有数据，本机不留，账号间互不串（2026-12-15） */
+    clearAll() {
+      this.subscriptions = []
+      this.favorites = { teams: [], players: [] }
+      try {
+        localStorage.removeItem(SUBSCRIPTIONS_KEY)
+        localStorage.removeItem(FAVORITES_KEY)
+      } catch { /* 隐私模式忽略 */ }
+    },
     onStorageEvent(e: StorageEvent) {
       if (e.key === SUBSCRIPTIONS_KEY || e.key === FAVORITES_KEY) {
         this.hydrate()

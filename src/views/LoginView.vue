@@ -48,7 +48,6 @@ async function submit() {
     ? await auth.login(username.value, password.value)
     : await auth.register(username.value, password.value, inviteCode.value.trim())
   if (!ok) return
-  await auth.resolveMigrationIfAny()
   // 总司令拍板（2026-12-15）：登录完一律进首页，不做回原页
   router.push('/')
 }

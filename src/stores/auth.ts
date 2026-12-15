@@ -1,5 +1,4 @@
 import { defineStore } from 'pinia'
-import { useConfirm } from '../composables/useConfirm'
 import { useAppStore } from './app'
 import { useUserDataStore } from './userData'
 import { USER_DATA_VERSION } from '../types/user-data'
@@ -7,8 +6,8 @@ import { USER_DATA_VERSION } from '../types/user-data'
 /**
  * 子项目 3「用户账号 + 云端个人数据」前端中枢。
  * 后端 = CF Pages Functions（/api/*）；GH Pages 线路探测失败 → 登录 UI 全隐藏，体验与纯本地版一致。
- * 数据策略：登录且云端有货 → 云端权威覆盖本地；云端空且本地有货 → 询问一键迁移；
- * 登录态下本地每次落盘后防抖推送云端；退出登录保留本地数据。
+ * 数据策略（2026-12-15 总司令拍板）：账号拥有数据——登录拉云端权威覆盖本地；
+ * 登录态改动防抖推云端；退出登录/会话失效清空本机个人数据，账号之间互不串。
  */
 
 const BASE = import.meta.env.BASE_URL
@@ -23,7 +22,6 @@ interface AuthState {
   isAdmin: boolean
   busy: boolean
   error: string | null
-  pendingMigration: boolean
   pushing: boolean
   /** 上次服务端验会话成功的时间戳（路由复验节流用） */
   lastVerifiedAt: number
@@ -53,7 +51,6 @@ export const useAuthStore = defineStore('auth', {
     isAdmin: false,
     busy: false,
     error: null,
-    pendingMigration: false,
     pushing: false,
     lastVerifiedAt: 0,
   }),
@@ -95,15 +92,15 @@ export const useAuthStore = defineStore('auth', {
           const ud = useUserDataStore()
           await ud.init() // 先 hydrate 本地，再拉云端，避免启动时序互相覆盖
           await this.pullCloudData()
-          await this.resolveMigrationIfAny()
         }
       } catch { /* 会话校验失败按未登录处理 */ }
     },
 
-    /** 会话过期统一处理：任何 /api 调用收到 401 → 清登录态（App 监听后弹回登录页） */
+    /** 会话过期统一处理：任何 /api 调用收到 401 → 清登录态 + 清空本机个人数据（防账号间串数据） */
     handleUnauthorized() {
       this.user = null
       this.isAdmin = false
+      useUserDataStore().clearAll()
     },
 
     /** 放行前必验服务端（总司令拍板 2026-12-15）：账号可能已失效，只信 Cookie 复检结果，不信 pinia 旧态 */
@@ -163,7 +160,7 @@ export const useAuthStore = defineStore('auth', {
       }
     },
 
-    /** 拉云端数据：云端有货 → 权威覆盖本地；云端空且本地有货 → 挂迁移旗标等用户确认 */
+    /** 拉云端数据：账号拥有数据，云端权威覆盖本地（退出已清空本机，账号间互不串） */
     async pullCloudData() {
       if (!this.user) return
       try {
@@ -175,31 +172,12 @@ export const useAuthStore = defineStore('auth', {
           favorites?: { version: number; teams: unknown[]; players: unknown[] }
         }
         const ud = useUserDataStore()
-        const cloudEmpty = !(cloud.subscriptions?.items?.length) && !(cloud.favorites?.teams?.length) && !(cloud.favorites?.players?.length)
-        const localHas = ud.subscriptions.length > 0 || ud.favorites.teams.length > 0 || ud.favorites.players.length > 0
-        if (cloudEmpty && localHas) {
-          this.pendingMigration = true
-          return
+        if (cloud.subscriptions && cloud.favorites) {
+          ud.applyCloud(cloud.subscriptions, cloud.favorites) // 云端有货覆盖；空载荷则清成本机空
+        } else {
+          ud.clearAll()
         }
-        if (!cloudEmpty && cloud.subscriptions && cloud.favorites) {
-          ud.applyCloud(cloud.subscriptions, cloud.favorites)
-        }
-      } catch { /* 拉取失败保留本地，下次登录再试 */ }
-    },
-
-    /** 迁移确认（全局 ConfirmDialog）：同步 → 推本地全量上云；不同步 → 本地保留，后续改动自然全量推送 */
-    async resolveMigrationIfAny() {
-      if (!this.pendingMigration) return
-      const app = useAppStore()
-      const confirm = useConfirm()
-      const ok = await confirm.open(
-        app.lang === 'zh' ? '同步本地数据到账号？' : 'Sync local data to your account?',
-        app.lang === 'zh'
-          ? '检测到本设备已有订阅/收藏。同步后换设备登录也能看到；选择暂不同步则保留本地，之后的改动仍会同步。'
-          : 'This device already has subscriptions/favorites. Sync them so other devices can see them too. If you skip, local data stays and future changes will still sync.',
-      )
-      this.pendingMigration = false
-      if (ok) await this.pushCloudData()
+      } catch { /* 拉取失败保留本地，下次再试 */ }
     },
 
     /** 本地落盘后的防抖推送（userData.persist 钩子调用） */
@@ -235,8 +213,8 @@ export const useAuthStore = defineStore('auth', {
       try { document.cookie = `${SESSION_COOKIE}=; Path=/; Max-Age=0` } catch { /* 非浏览器环境忽略 */ }
       this.user = null
       this.isAdmin = false
-      this.pendingMigration = false
-      // 本地数据保留：退出后设备继续纯本地体验
+      // 账号拥有数据：退出清空本机订阅/收藏，账号之间互不串（2026-12-15 总司令拍板）
+      useUserDataStore().clearAll()
     },
   },
 })

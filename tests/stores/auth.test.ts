@@ -143,34 +143,47 @@ describe('云端数据策略', () => {
     return auth
   }
 
-  it('云端空 + 本地有货 → 挂迁移旗标；确认后全量推送', async () => {
+  it('云端空 → 清空本机（账号无数据，本机不留）', async () => {
     const auth = await loggedIn()
     const ud = useUserDataStore()
     ud.addSubscription({ league: 'eng.1', teamId: 359, teamName: 'Arsenal' })
-    await auth.pullCloudData()
-    expect(auth.pendingMigration).toBe(true)
-    await auth.resolveMigrationIfAny()
-    expect(confirmOpen).toHaveBeenCalled()
-    expect(auth.pendingMigration).toBe(false)
-    const putCall = mockFetch.mock.calls.find((c) => String(c[0]).includes('api/user/data') && (c[1] as RequestInit)?.method === 'PUT')
-    expect(putCall).toBeTruthy()
-    const body = JSON.parse((putCall![1] as RequestInit).body as string)
-    expect(body.subscriptions.items).toHaveLength(1)
+    await auth.pullCloudData() // EMPTY_CLOUD
+    expect(ud.subscriptions).toHaveLength(0)
   })
 
-  it('迁移选否 → 不推送，本地保留', async () => {
-    confirmOpen.mockResolvedValue(false)
+  it('退出登录清空本机订阅/收藏与 localStorage', async () => {
     const auth = await loggedIn()
     const ud = useUserDataStore()
     ud.addSubscription({ league: 'eng.1', teamId: 359, teamName: 'Arsenal' })
-    await auth.pullCloudData()
-    await auth.resolveMigrationIfAny()
-    expect(auth.pendingMigration).toBe(false)
-    expect(ud.subscriptions).toHaveLength(1)
-    expect(mockFetch.mock.calls.some((c) => (c[1] as RequestInit)?.method === 'PUT')).toBe(false)
+    ud.addFavorite('team', { league: 'eng.1', teamId: 359, name: 'Arsenal' })
+    routeFetch({ 'api/auth/logout': () => ok({ ok: true }) })
+    await auth.logout()
+    expect(ud.subscriptions).toHaveLength(0)
+    expect(ud.favorites.teams).toHaveLength(0)
+    expect(localStorage.getItem('matchlab:subscriptions')).toBeNull()
+    expect(localStorage.getItem('matchlab:favorites')).toBeNull()
   })
 
-  it('云端有货 → 权威覆盖本地（不挂迁移旗标）', async () => {
+  it('账号隔离：甲退出清空 → 乙登录只见乙的云端数据', async () => {
+    const auth = await loggedIn() // 甲
+    const ud = useUserDataStore()
+    ud.addSubscription({ league: 'eng.1', teamId: 359, teamName: 'Arsenal' })
+    routeFetch({ 'api/auth/logout': () => ok({ ok: true }) })
+    await auth.logout()
+    expect(ud.subscriptions).toHaveLength(0)
+    routeFetch({
+      'api/auth/login': () => ok({ username: 'user_b' }),
+      'api/user/data': () => ok({
+        subscriptions: { version: 1, items: [{ league: 'esp.1', teamId: 86, teamName: 'Real Madrid', addedAt: 'x' }] },
+        favorites: { version: 1, teams: [], players: [] },
+        updatedAt: 'x',
+      }),
+    })
+    await auth.login('user_b', 'password123')
+    expect(ud.subscriptions.map((s) => s.teamId)).toEqual([86])
+  })
+
+  it('云端有货 → 权威覆盖本地', async () => {
     const auth = await loggedIn()
     const ud = useUserDataStore()
     ud.addSubscription({ league: 'eng.1', teamId: 367, teamName: 'Spurs' })
@@ -182,7 +195,6 @@ describe('云端数据策略', () => {
       }),
     })
     await auth.pullCloudData()
-    expect(auth.pendingMigration).toBe(false)
     expect(ud.subscriptions.map((s) => s.teamId)).toEqual([86])
   })
 
@@ -209,14 +221,14 @@ describe('云端数据策略', () => {
     expect(mockFetch).not.toHaveBeenCalled()
   })
 
-  it('logout：吊销会话 + 清用户，本地数据保留', async () => {
+  it('logout：吊销会话 + 清用户 + 清空本机数据（账号拥有数据）', async () => {
     const auth = await loggedIn()
     const ud = useUserDataStore()
     ud.addSubscription({ league: 'eng.1', teamId: 359, teamName: 'Arsenal' })
     routeFetch({ 'api/auth/logout': () => ok({ ok: true }) })
     await auth.logout()
     expect(auth.user).toBeNull()
-    expect(ud.subscriptions).toHaveLength(1)
+    expect(ud.subscriptions).toHaveLength(0)
   })
 })
 
