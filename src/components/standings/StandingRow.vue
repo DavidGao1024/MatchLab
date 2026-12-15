@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import type { StandingRow } from '../../types/models'
-import type { LeagueSlug } from '../../utils/constants'
+import { zoneColorFor, type LeagueSlug } from '../../utils/constants'
 import { useAppStore } from '../../stores/app'
 import { useStandingsStore } from '../../stores/standings'
 import { useTeamsStore } from '../../stores/teams'
@@ -29,16 +29,17 @@ const dots = computed(() =>
   }),
 )
 
-// 区带色条：ucl 吃联赛品牌色，其余功能色（规格 §四）
-const zoneBar = computed(() => {
-  switch (props.row.zone) {
-    case 'ucl': return 'var(--league-color)'
-    case 'uel': return '#f59e0b'
-    case 'playoff': return '#fb923c'
-    case 'rel': return '#ef4444'
-    default: return 'transparent'
-  }
-})
+// 区带配色（unslop 重设计 2026-12-15）：赛事官方主题色，固定不随联赛变（避免西甲橙与欧联橙撞色）；
+// 中超顶部区是亚冠，用专属绿（zoneColorFor 联赛感知）。行加语义底色 + 左色条移到 sticky 队名列左缘。
+const zoneColor = computed(() => zoneColorFor(props.league, props.row.zone))
+// 行底色：语义色 13% 淡染（醒目但不刺眼）
+const rowStyle = computed(() => zoneColor.value
+  ? { background: `color-mix(in srgb, ${zoneColor.value} 13%, transparent)` }
+  : {})
+// sticky 队名列：实底染同色（盖不住色条）+ 左缘 3px 色条
+const thStyle = computed(() => zoneColor.value
+  ? { background: `color-mix(in srgb, ${zoneColor.value} 18%, #0e1424)`, borderLeft: `3px solid ${zoneColor.value}` }
+  : {})
 
 const stat = 'tabular px-1 py-2.5 text-center text-xs text-slate-300'
 
@@ -53,10 +54,10 @@ function toggleExpand() {
   <tr
     class="group border-b border-white/5 transition-colors hover:bg-white/[0.04] md:cursor-default cursor-pointer md:[&:hover]:bg-white/[0.04]"
     :class="expanded ? 'bg-white/[0.06]' : ''"
-    :style="{ boxShadow: `inset 3px 0 0 ${zoneBar}` }"
+    :style="rowStyle"
     @click="toggleExpand"
   >
-    <th scope="row" class="sticky left-0 z-[1] bg-[#0e1424] px-2 py-2.5 text-left font-normal transition-colors group-hover:bg-[#161d31]">
+    <th scope="row" class="sticky left-0 z-[1] bg-[#0e1424] px-2 py-2.5 text-left font-normal transition-colors group-hover:bg-[#161d31]" :style="thStyle">
       <router-link :to="teamLink" class="inline-flex min-w-44 items-center gap-2.5 hover:text-white" @click.stop>
         <span class="font-score w-5 text-right text-base" :class="row.rank === 1 ? 'text-white' : 'text-slate-400'">{{ row.rank }}</span>
         <TeamLogo :team="team" :size="20" />

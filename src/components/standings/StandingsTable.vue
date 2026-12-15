@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { StandingRow as StandingRowData } from '../../types/models'
-import type { LeagueSlug } from '../../utils/constants'
+import { ZONE_COLORS, ZONE_CONFIG, zoneColorFor, type LeagueSlug } from '../../utils/constants'
 import { useAppStore } from '../../stores/app'
 import { t } from '../../utils/i18n'
 import StandingRow from './StandingRow.vue'
@@ -39,7 +39,7 @@ const th = 'px-1 py-2 text-center font-cond text-[10px] font-medium uppercase tr
   <div class="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-[10px] text-slate-500">
     <template v-if="league === 'uefa.champions'">
       <span class="inline-flex items-center gap-1.5">
-        <i class="inline-block h-2 w-2 rounded-sm" style="background: var(--league-color)"></i>{{ t('legend.uclTop8', app.lang) }}
+        <i class="inline-block h-2 w-2 rounded-sm" :style="{ background: ZONE_COLORS.ucl }"></i>{{ t('legend.uclTop8', app.lang) }}
       </span>
       <span class="inline-flex items-center gap-1.5">
         <i class="inline-block h-2 w-2 rounded-sm bg-slate-600"></i>{{ t('legend.uclPlayoff', app.lang) }}
@@ -50,16 +50,16 @@ const th = 'px-1 py-2 text-center font-cond text-[10px] font-medium uppercase tr
     </template>
     <template v-else>
       <span class="inline-flex items-center gap-1.5">
-        <i class="inline-block h-2 w-2 rounded-sm" style="background: var(--league-color)"></i>{{ t('legend.ucl', app.lang) }}
+        <i class="inline-block h-2 w-2 rounded-sm" :style="{ background: zoneColorFor(league, 'ucl') }"></i>{{ league === 'chn.1' ? (app.lang === 'zh' ? '亚冠区' : 'ACL') : t('legend.ucl', app.lang) }}
       </span>
-      <span class="inline-flex items-center gap-1.5">
-        <i class="inline-block h-2 w-2 rounded-sm bg-amber-500"></i>{{ t('legend.uel', app.lang) }}
+      <span v-if="ZONE_CONFIG[league].uel > 0" class="inline-flex items-center gap-1.5">
+        <i class="inline-block h-2 w-2 rounded-sm" :style="{ background: ZONE_COLORS.uel }"></i>{{ t('legend.uel', app.lang) }}
       </span>
       <span v-if="league === 'ger.1'" class="inline-flex items-center gap-1.5">
-        <i class="inline-block h-2 w-2 rounded-sm bg-orange-400"></i>{{ t('legend.playoff', app.lang) }}
+        <i class="inline-block h-2 w-2 rounded-sm" :style="{ background: ZONE_COLORS.playoff }"></i>{{ t('legend.playoff', app.lang) }}
       </span>
-      <span class="inline-flex items-center gap-1.5">
-        <i class="inline-block h-2 w-2 rounded-sm bg-red-500"></i>{{ t('legend.rel', app.lang) }}
+      <span v-if="ZONE_CONFIG[league].rel > 0" class="inline-flex items-center gap-1.5">
+        <i class="inline-block h-2 w-2 rounded-sm" :style="{ background: ZONE_COLORS.rel }"></i>{{ t('legend.rel', app.lang) }}
       </span>
     </template>
   </div>

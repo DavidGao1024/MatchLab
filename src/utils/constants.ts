@@ -48,6 +48,23 @@ export const LEAGUE_ACCENT: Record<LeagueSlug, string> = {
   'uefa.champions': '#2E5BFF',
 }
 
+/** 积分榜区带色（2026-12-15 unslop 重设计）：用赛事官方主题色，固定不随联赛变，避免与联赛色撞色。
+ *  欧冠蓝 / 欧联橙 / 附加赛（欧协联）青 / 降级红 / 亚冠绿——天然分离。 */
+export const ZONE_COLORS = {
+  ucl: '#2563EB',     // 欧冠主题蓝
+  uel: '#F58220',     // 欧联主题橙
+  playoff: '#14B8A6', // 欧协联附加赛青
+  rel: '#EF4444',     // 降级红
+  acl: '#16A34A',     // 亚冠专属绿（亚足联）
+} as const
+
+/** 联赛感知区带色：中超顶部区是亚冠（非欧冠），用专属绿；其余按赛事主题色 */
+export function zoneColorFor(league: LeagueSlug, zone: Zone | null): string {
+  if (!zone) return ''
+  if (league === 'chn.1' && zone === 'ucl') return ZONE_COLORS.acl
+  return ZONE_COLORS[zone]
+}
+
 export type Zone = 'ucl' | 'uel' | 'playoff' | 'rel'
 
 /** 名次对应的区带，无区带返回 null */
