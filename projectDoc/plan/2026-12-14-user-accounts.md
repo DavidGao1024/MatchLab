@@ -113,3 +113,18 @@ throttle(key TEXT PK, hits INTEGER, reset_at TEXT)                 -- 固定窗�
 - 不做邮箱验证/第三方 OAuth/管理后台 UI（邀请码走脚本）
 - 不动 GH 部署管线（deploy.yml 原样，留作镜像）
 - 不做实时多端推送（登录时拉取 + 改动时推送足够）
+
+## 十一、完工与后续修订（2026-12-15）
+
+- **全部完工并双线部署验收**：T1–T24 全绿；管理员 admin 已建；登录墙/管理后台/账号体系上线 CF（GH 维持公开）。
+- **后续修订（总司令 12-15 连环反馈，均已落地）**：
+  1. 登录完**一律进首页**（反转第十节「直达原目标」），移除 redirect 回原页机制。
+  2. 放行前**必验服务端**（checkSession + lastVerifiedAt 5 分钟节流复验），失效账号不误放；退出客户端也清 Cookie。
+  3. 退出/登录/路由加载条**转圈反馈**；登录退出云同步统一 **fetchTimeout**（12s/10s，根治跨境卡死转圈无限挂起）。
+  4. 退出**直达登录页**（UserMenu 显式 push + App watch）。
+  5. **账号数据归属模型**：账号拥有数据——退出/会话失效 clearAll 清空本机订阅收藏，登录拉云端权威覆盖，账号间互不串；**退役「本地迁移上云」**（resolveMigrationIfAny/pendingMigration 移除，与隔离模型冲突）。
+- **首页重设计 + icon**（另见 CLAUDE.md 2026-12-15 军衔条目）：MyTeamCard v6 左旗右数、战报横排比分卡、英超焦点宽卡、UserMenu 头像菜单、icon A 字标金点、首页整区转圈等齐再亮。
+- **积分榜区带配色**（unslop）：ZONE_COLORS 赛事主题色 + zoneColorFor 联赛感知（中超亚冠绿 + 图例正名）。
+- **队名译名后缀容错**：teamName 剥 FC/AFC 等后缀再查。
+- **遗留待办**：赛季聚合文件（`2026-12-14-season-aggregate.md`）待 Fetch Data 生成（周四定时或手动触发），期间前端回退逐月不破窗。
+- 经验教训详见 CLAUDE.md「近期经验教训（2026-12-15）」八条。
