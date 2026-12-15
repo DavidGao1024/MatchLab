@@ -319,4 +319,15 @@ describe('请求超时兜底（转圈不无限挂起，2026-12-15）', () => {
     await p
     expect(auth.user).toBeNull()
   })
+
+  it('退出清客户端会话 Cookie（即便服务端登出失败）', async () => {
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    auth.user = 'david_1024'
+    document.cookie = 'ml_session=abc123; Path=/'
+    mockFetch.mockImplementation(() => Promise.reject(new Error('offline')))
+    await auth.logout()
+    expect(auth.user).toBeNull()
+    expect(document.cookie).not.toContain('ml_session=abc123')
+  })
 })

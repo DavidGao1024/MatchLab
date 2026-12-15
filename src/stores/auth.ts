@@ -14,6 +14,7 @@ import { USER_DATA_VERSION } from '../types/user-data'
 const BASE = import.meta.env.BASE_URL
 const BACKEND_KEY = 'matchlab:backend-available'
 const PUSH_DEBOUNCE_MS = 1000
+const SESSION_COOKIE = 'ml_session'
 
 interface AuthState {
   backendAvailable: boolean
@@ -230,6 +231,8 @@ export const useAuthStore = defineStore('auth', {
     async logout() {
       // 12s 超时：连接卡死也要落定清态，不让退出转圈无限挂起
       try { await fetchTimeout(`${BASE}api/auth/logout`, 12000, { method: 'POST' }) } catch { /* 离线/超时也清本地登录态 */ }
+      // 客户端也清会话 Cookie：即便服务端登出失败/超时，守卫复检也不会拿旧 Cookie 把人认回去（2026-12-15）
+      try { document.cookie = `${SESSION_COOKIE}=; Path=/; Max-Age=0` } catch { /* 非浏览器环境忽略 */ }
       this.user = null
       this.isAdmin = false
       this.pendingMigration = false

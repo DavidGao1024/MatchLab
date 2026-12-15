@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import { useAuthStore } from '../../stores/auth'
 import { useAppStore } from '../../stores/app'
 
@@ -12,6 +12,7 @@ import { useAppStore } from '../../stores/app'
 const auth = useAuthStore()
 const app = useAppStore()
 const route = useRoute()
+const router = useRouter()
 
 const open = ref(false)
 const loggingOut = ref(false)
@@ -38,6 +39,8 @@ async function doLogout() {
     loggingOut.value = false
     open.value = false
   }
+  // 退出后直接落登录页，不停留在原页面（总司令拍板 2026-12-15）
+  router.push('/login')
 }
 </script>
 

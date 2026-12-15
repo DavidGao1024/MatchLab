@@ -60,16 +60,18 @@ describe('UserMenu 头像菜单', () => {
     w.unmount()
   })
 
-  it('退出登录：调 auth.logout 并收起菜单', async () => {
+  it('退出登录：调 auth.logout、收起菜单并直接落登录页', async () => {
     const auth = useAuthStore()
     auth.user = 'david_1024'
     const spy = vi.spyOn(auth, 'logout').mockResolvedValue(undefined)
-    const { w } = await mountMenu()
+    const { w, router } = await mountMenu()
     await w.find('button[aria-haspopup="menu"]').trigger('click')
     const out = w.findAll('[role="menuitem"]').find((b) => b.text().includes('退出登录'))!
     await out.trigger('click')
+    await flushPromises()
     expect(spy).toHaveBeenCalled()
     expect(w.find('[role="menu"]').exists()).toBe(false)
+    expect(router.currentRoute.value.path).toBe('/login')
     w.unmount()
   })
 
