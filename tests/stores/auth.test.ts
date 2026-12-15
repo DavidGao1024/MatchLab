@@ -286,3 +286,37 @@ describe('登录墙配套（401 处理 + init 并发闸）', () => {
     expect(auth.user).toBeNull()
   })
 })
+
+describe('请求超时兜底（转圈不无限挂起，2026-12-15）', () => {
+  // fetch 永不返回，但监听 abort → reject（模拟真实 fetch 被 AbortController 中断）
+  function hangingFetch() {
+    mockFetch.mockImplementation((_u: unknown, init?: RequestInit) => new Promise((_res, rej) => {
+      init?.signal?.addEventListener('abort', () => rej(new Error('aborted')))
+    }))
+  }
+
+  it('登录请求卡死 → 12s 超时落定，busy 清除 + 报错', async () => {
+    vi.useFakeTimers()
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    hangingFetch()
+    const p = auth.login('david_1024', 'password123')
+    await vi.advanceTimersByTimeAsync(12000)
+    const ok = await p
+    expect(ok).toBe(false)
+    expect(auth.busy).toBe(false)
+    expect(auth.error).toBeTruthy()
+  })
+
+  it('退出请求卡死 → 超时仍清登录态', async () => {
+    vi.useFakeTimers()
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    auth.user = 'david_1024'
+    hangingFetch()
+    const p = auth.logout()
+    await vi.advanceTimersByTimeAsync(12000)
+    await p
+    expect(auth.user).toBeNull()
+  })
+})

@@ -136,7 +136,8 @@ export const useAuthStore = defineStore('auth', {
       this.busy = true
       this.error = null
       try {
-        const res = await fetch(`${BASE}api/auth/${kind}`, {
+        // 12s 超时：跨境连接卡死时 fetch 永不返回会让转圈无限挂起（2026-12-15 总司令反馈）
+        const res = await fetchTimeout(`${BASE}api/auth/${kind}`, 12000, {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify(body),
@@ -165,7 +166,7 @@ export const useAuthStore = defineStore('auth', {
     async pullCloudData() {
       if (!this.user) return
       try {
-        const res = await fetch(`${BASE}api/user/data`)
+        const res = await fetchTimeout(`${BASE}api/user/data`, 10000)
         if (res.status === 401) { this.handleUnauthorized(); return }
         if (!res.ok) return
         const cloud = (await res.json()) as {
@@ -212,7 +213,7 @@ export const useAuthStore = defineStore('auth', {
       const ud = useUserDataStore()
       this.pushing = true
       try {
-        const res = await fetch(`${BASE}api/user/data`, {
+        const res = await fetchTimeout(`${BASE}api/user/data`, 10000, {
           method: 'PUT',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({
@@ -227,7 +228,8 @@ export const useAuthStore = defineStore('auth', {
     },
 
     async logout() {
-      try { await fetch(`${BASE}api/auth/logout`, { method: 'POST' }) } catch { /* 离线也清本地登录态 */ }
+      // 12s 超时：连接卡死也要落定清态，不让退出转圈无限挂起
+      try { await fetchTimeout(`${BASE}api/auth/logout`, 12000, { method: 'POST' }) } catch { /* 离线/超时也清本地登录态 */ }
       this.user = null
       this.isAdmin = false
       this.pendingMigration = false
