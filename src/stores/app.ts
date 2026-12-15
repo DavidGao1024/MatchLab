@@ -20,6 +20,8 @@ export const useAppStore = defineStore('app', {
     currentLeague: FOCUS_LEAGUE as LeagueSlug,
     lang: savedLang(),
     leagues: [] as LeagueInfo[],
+    /** 路由守卫异步验真期间为 true，App 顶部加载条据此显示（2026-12-15 请求等待反馈） */
+    routeLoading: false,
   }),
   getters: {
     leagueInfo: (s) => (slug: LeagueSlug): LeagueInfo | undefined => s.leagues.find((l) => l.slug === slug),

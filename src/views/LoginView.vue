@@ -147,8 +147,9 @@ async function submit() {
             <button
               type="submit"
               :disabled="auth.busy"
-              class="w-full rounded-lg bg-emerald-500/90 hover:bg-emerald-400 disabled:opacity-50 text-black text-sm font-medium py-2 transition-colors"
+              class="flex w-full items-center justify-center gap-2 rounded-lg bg-emerald-500/90 hover:bg-emerald-400 disabled:opacity-60 text-black text-sm font-medium py-2 transition-colors"
             >
+              <svg v-if="auth.busy" class="animate-spin" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.3"></circle><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
               {{ auth.busy ? (zh ? '请稍候…' : 'Please wait…') : mode === 'login' ? (zh ? '登录' : 'Sign in') : (zh ? '接受邀请并登录' : 'Accept invite & sign in') }}
             </button>
           </form>

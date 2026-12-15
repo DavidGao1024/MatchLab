@@ -14,6 +14,7 @@ const app = useAppStore()
 const route = useRoute()
 
 const open = ref(false)
+const loggingOut = ref(false)
 const root = ref<HTMLElement | null>(null)
 
 function toggle() {
@@ -29,8 +30,14 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocPointer))
 watch(() => route.fullPath, () => { open.value = false })
 
 async function doLogout() {
-  open.value = false
-  await auth.logout()
+  if (loggingOut.value) return
+  loggingOut.value = true
+  try {
+    await auth.logout()
+  } finally {
+    loggingOut.value = false
+    open.value = false
+  }
 }
 </script>
 
@@ -80,11 +87,13 @@ async function doLogout() {
       <button
         type="button"
         role="menuitem"
-        class="flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-xs text-slate-300 transition-colors hover:bg-white/[0.06] hover:text-white"
+        :disabled="loggingOut"
+        class="flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-xs text-slate-300 transition-colors hover:bg-white/[0.06] hover:text-white disabled:opacity-70"
         @click="doLogout"
       >
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
-        {{ app.lang === 'zh' ? '退出登录' : 'Sign out' }}
+        <svg v-if="loggingOut" class="animate-spin" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.25"></circle><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+        <svg v-else width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+        {{ loggingOut ? (app.lang === 'zh' ? '退出中…' : 'Signing out…') : (app.lang === 'zh' ? '退出登录' : 'Sign out') }}
       </button>
     </div>
   </div>

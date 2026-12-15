@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { describe, it, expect, beforeEach, vi } from 'vitest'
-import { mount } from '@vue/test-utils'
+import { mount, flushPromises } from '@vue/test-utils'
 import { setActivePinia, createPinia } from 'pinia'
 import { createRouter, createMemoryHistory } from 'vue-router'
 import { nextTick } from 'vue'
@@ -69,6 +69,27 @@ describe('UserMenu 头像菜单', () => {
     const out = w.findAll('[role="menuitem"]').find((b) => b.text().includes('退出登录'))!
     await out.trigger('click')
     expect(spy).toHaveBeenCalled()
+    expect(w.find('[role="menu"]').exists()).toBe(false)
+    w.unmount()
+  })
+
+  it('退出请求在飞 → 转圈 + 禁用 + 菜单保持开，落定后收起', async () => {
+    const auth = useAuthStore()
+    auth.user = 'david_1024'
+    let resolveLogout!: () => void
+    vi.spyOn(auth, 'logout').mockImplementation(() => new Promise<void>((r) => { resolveLogout = r }))
+    const { w } = await mountMenu()
+    await w.find('button[aria-haspopup="menu"]').trigger('click')
+    const out = w.findAll('[role="menuitem"]').find((b) => b.text().includes('退出登录'))!
+    await out.trigger('click')
+    await nextTick()
+    expect(w.text()).toContain('退出中')
+    expect(w.find('.animate-spin').exists()).toBe(true)
+    const pending = w.findAll('[role="menuitem"]').find((b) => b.text().includes('退出中'))!
+    expect(pending.attributes('disabled')).toBeDefined()
+    expect(w.find('[role="menu"]').exists()).toBe(true) // 请求未回，菜单不提前关
+    resolveLogout()
+    await flushPromises()
     expect(w.find('[role="menu"]').exists()).toBe(false)
     w.unmount()
   })

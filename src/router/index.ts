@@ -1,6 +1,7 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
 import { isLeagueSlug } from '../utils/constants'
 import { useAuthStore } from '../stores/auth'
+import { useAppStore } from '../stores/app'
 import HomeView from '../views/HomeView.vue'
 
 // GitHub Pages 无服务端回退，统一 hash mode（图纸 §7 决策）
@@ -38,6 +39,7 @@ const router = createRouter({
 // 日常浏览超 5 分钟未验则复验（节流，不每页都打）；探测失败暂时放行（可用性优先）。
 const REVERIFY_MS = 5 * 60 * 1000
 router.beforeEach(async (to) => {
+  useAppStore().routeLoading = true
   const league = to.params.league
   if (typeof league === 'string' && !isLeagueSlug(league)) return '/'
   const auth = useAuthStore()
@@ -55,6 +57,14 @@ router.beforeEach(async (to) => {
   }
   if (auth.backendAvailable && !auth.user) return '/login'
   return true
+})
+
+// 路由落定（含重定向后的最终导航）→ 收加载条
+router.afterEach(() => {
+  useAppStore().routeLoading = false
+})
+router.onError(() => {
+  useAppStore().routeLoading = false
 })
 
 export default router
