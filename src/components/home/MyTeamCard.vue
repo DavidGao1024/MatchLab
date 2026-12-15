@@ -143,7 +143,10 @@ function formatDateLong(iso: string): string {
 
 <template>
   <article class="banner-card" :style="themeVars">
-    <div v-if="loading" class="state-pad">{{ t('card.loading', app.lang) }}</div>
+    <div v-if="loading" class="state-pad state-loading">
+      <svg class="animate-spin" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.25"></circle><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+      <span>{{ t('card.loading', app.lang) }}</span>
+    </div>
     <div v-else-if="error" class="state-pad state-err">{{ error }}</div>
     <div v-else class="card-inner">
       <!-- 左：队色旗面（身份段，点击进球队详情） -->
@@ -229,6 +232,7 @@ function formatDateLong(iso: string): string {
   background: #131a2b;
 }
 .state-pad { padding: 16px; font-size: 14px; color: #64748b; }
+.state-loading { display: flex; align-items: center; gap: 8px; }
 .state-err { color: #f87171; }
 
 .card-inner { display: flex; flex-direction: column; }

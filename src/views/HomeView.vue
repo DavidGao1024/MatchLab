@@ -105,7 +105,8 @@ const stripPicks = computed(() =>
 <template>
   <div class="py-6 flex flex-col flex-1">
     <DataError v-if="error" :message="error" @retry="load" />
-    <DataLoading v-else-if="loading && !standings.rows[focus]" kind="cards" />
+    <!-- 整区转圈等齐（含各联赛榜 + 战报带），再一次性亮出，不逐个蹦（2026-12-15） -->
+    <DataLoading v-else-if="loading" kind="spinner" />
     <template v-else>
       <!-- ① 订阅主队卡片（无订阅 → 引导去积分榜订阅） -->
       <section v-if="userStore.initialized">
