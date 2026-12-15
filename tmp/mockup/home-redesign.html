@@ -1,371 +1,512 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>首页重设计 · 玻璃拟态（设计稿）</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MatchLab 首页重设计 · 样式稿 v3</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c101b'/%3E%3Cpath d='M17 47 V19 L32 37 L47 19 V47' fill='none' stroke='white' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='51' cy='13' r='5.5' fill='%23fbbf24'/%3E%3C/svg%3E" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
-  * { box-sizing: border-box; }
-
-  /* ===== 玻璃拟态主题（唯一方案） ===== */
-  body {
-    --bg: #0a0e15; --bg-elev: #10141c; --card: rgba(255,255,255,.055); --card-hover: rgba(255,255,255,.085);
-    --border: rgba(255,255,255,.13); --border-strong: rgba(255,255,255,.2);
-    --text: #f4f7fb; --text-dim: #b6c2d0; --text-faint: #8a97a8;
-    --header-bg: rgba(10,14,21,.6);
-    --chip-bg: rgba(255,255,255,.08);
-    --shadow: none;
+  :root {
+    --bg:#0c101b; --card:#131a2b; --card2:#11162a; --line:rgba(255,255,255,.1);
+    --txt:#e2e8f0; --dim:#94a3b8; --faint:#64748b; --ghost:#475569;
+    --gold:#fbbf24; --green:#34d399;
+    --epl:#3D195B; --epl-bright:#9D4EDD; --laliga:#EE8707; --seriea:#008FD7;
+    --buli:#D20100; --l1:#14213D; --l1-bright:#3B5BDB; --csl:#C8102E; --ucl:#0B1E5C; --ucl-bright:#2E5BFF;
   }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--txt); font-family:"IBM Plex Sans","PingFang SC","Microsoft YaHei",sans-serif; min-height:100vh; position:relative; }
+  /* 站点既有背景语言：球场纹理 + 光晕 + 灯束 */
+  body::before { content:""; position:fixed; inset:0; background:
+    repeating-linear-gradient(90deg, transparent 0 119px, rgba(255,255,255,.014) 119px 120px),
+    repeating-linear-gradient(0deg, transparent 0 119px, rgba(255,255,255,.010) 119px 120px); pointer-events:none; z-index:0; }
+  .glow { position:fixed; border-radius:50%; filter:blur(90px); pointer-events:none; z-index:0; }
+  .glow-green { width:480px; height:480px; background:#10b981; opacity:.13; top:-160px; right:-120px; }
+  .glow-gold { width:420px; height:420px; background:#f59e0b; opacity:.08; bottom:-180px; left:-140px; }
+  .flood { position:fixed; top:-80px; width:220px; height:420px; background:linear-gradient(180deg, rgba(251,191,36,.05), transparent 70%); transform:skewX(-14deg); pointer-events:none; z-index:0; }
+  .flood-l { left:12%; } .flood-r { right:12%; transform:skewX(14deg); }
+  .frame { position:relative; z-index:1; max-width:1600px; margin:0 auto; padding:0 16px; }
+  .mono { font-family:"IBM Plex Mono",monospace; }
+  .score { font-family:"Bebas Neue",sans-serif; }
+  .cond { font-family:"Oswald","PingFang SC",sans-serif; }
 
-  body {
-    margin: 0; padding: 0; background: var(--bg); color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-    -webkit-font-smoothing: antialiased; transition: background .25s, color .25s;
-  }
-  .fc { font-family: "Arial Narrow", "DIN Condensed", sans-serif; }
-  .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
-
-  /* 玻璃景深：六色联赛光斑（慢速微漂移，为毛玻璃提供折射层次） */
-  .bg-glow {
-    position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
-  }
-  .blob { position: absolute; border-radius: 50%; filter: blur(52px); will-change: transform; }
-  .b1 { width: 52vw; height: 52vw; left: -14%; top: -22%; background: radial-gradient(circle, rgba(124,92,255,.32), transparent 64%); animation: drift1 26s ease-in-out infinite; }
-  .b2 { width: 42vw; height: 42vw; right: -12%; top: -8%; background: radial-gradient(circle, rgba(61,141,253,.28), transparent 64%); animation: drift2 32s ease-in-out infinite; }
-  .b3 { width: 44vw; height: 44vw; left: 16%; top: 44%; background: radial-gradient(circle, rgba(209,80,80,.20), transparent 64%); animation: drift3 38s ease-in-out infinite; }
-  .b4 { width: 38vw; height: 38vw; right: 6%; top: 54%; background: radial-gradient(circle, rgba(46,160,67,.18), transparent 64%); animation: drift4 30s ease-in-out infinite; }
-  .b5 { width: 34vw; height: 34vw; left: 46%; top: -20%; background: radial-gradient(circle, rgba(238,135,7,.16), transparent 62%); animation: drift2 36s ease-in-out infinite; }
-  .b6 { width: 30vw; height: 30vw; left: -6%; bottom: -14%; background: radial-gradient(circle, rgba(0,143,215,.16), transparent 62%); animation: drift1 42s ease-in-out infinite; }
-  @keyframes drift1 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(7%,9%) scale(1.14); } }
-  @keyframes drift2 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-8%,6%) scale(1.10); } }
-  @keyframes drift3 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(5%,-8%) scale(1.16); } }
-  @keyframes drift4 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-6%,-7%) scale(1.12); } }
-
-  /* 金色光点粒子：canvas 绘制，大小/速度/透明度对齐真实页面 BackgroundParticles */
-  #gold-particles {
-    position: fixed; inset: 0; z-index: 0; pointer-events: none;
-  }
-
-  .wrap { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 0 20px 60px; }
-
-  /* ===== 顶栏 ===== */
-  header {
-    position: sticky; top: 0; z-index: 20;
-    background: var(--header-bg); backdrop-filter: blur(12px) saturate(140%);
-    -webkit-backdrop-filter: blur(12px) saturate(140%);
-    border-bottom: 1px solid var(--border);
-  }
-  body header { background: rgba(10,14,21,.45); box-shadow: inset 0 -1px 0 rgba(255,255,255,.05); }
-  .header-in { max-width: 1200px; margin: 0 auto; padding: 0 20px; height: 56px;
-    display: flex; align-items: center; gap: 24px; }
-  .logo { display: flex; align-items: center; gap: 9px; }
-  .logo-m { width: 26px; height: 26px; border-radius: 7px;
-    background: linear-gradient(135deg, #7c5cff, #3d8bfd); display: grid; place-items: center; }
-  .logo-m::after { content: "⚽"; font-size: 13px; }
-  .logo-t { font-family: "Arial Narrow", sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .03em; }
-  nav { display: flex; gap: 4px; margin-left: 8px; }
-  nav span { padding: 6px 13px; border-radius: 8px; font-size: 13px; color: var(--text-dim); }
-  nav span.on { background: var(--chip-bg); color: var(--text); }
-  .header-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
-  .search { padding: 6px 14px; border-radius: 8px; border: 1px solid var(--border);
-    background: var(--chip-bg); color: var(--text-faint); font-size: 12px; min-width: 180px; }
-  .lang { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border); font-size: 12px; color: var(--text-dim); }
+  /* ===== 页头（站点现有结构示意）===== */
+  header { position:sticky; top:0; z-index:40; background:rgba(12,16,27,.8); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  .header-in { max-width:1600px; margin:0 auto; padding:10px 16px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  .wordmark { display:flex; align-items:center; gap:8px; font-family:"Bebas Neue"; font-size:22px; letter-spacing:.14em; color:#fff; text-decoration:none; }
+  .wordmark .dot { width:10px; height:10px; border-radius:50%; background:var(--epl); box-shadow:0 0 12px var(--epl); }
+  .ltabs { display:flex; gap:2px; overflow-x:auto; }
+  .ltabs a { display:flex; align-items:center; gap:6px; padding:6px 12px; border-radius:8px; font-size:12px; color:var(--dim); text-decoration:none; white-space:nowrap; transition:color .15s, background .15s; }
+  .ltabs a:hover { color:#fff; background:rgba(255,255,255,.05); }
+  .ltabs a.on { color:#fff; background:rgba(255,255,255,.08); }
+  .ltabs img { width:16px; height:16px; object-fit:contain; }
+  .header-right { margin-left:auto; display:flex; align-items:center; gap:10px; }
+  .search { background:rgba(0,0,0,.3); border:1px solid var(--line); border-radius:8px; padding:6px 12px; font-size:12px; color:var(--faint); width:200px; }
+  .pill { font-size:11px; font-family:"IBM Plex Mono"; border:1px solid rgba(255,255,255,.15); border-radius:99px; padding:5px 12px; color:var(--dim); background:none; cursor:pointer; transition:color .15s; }
+  .pill:hover { color:#fff; }
+  /* 账号头像菜单：名字/管理/退出三件收进一个下拉 */
+  .usermenu { position:relative; }
+  .avatar-btn { display:flex; align-items:center; gap:8px; background:none; border:1px solid transparent; border-radius:99px; padding:3px 8px 3px 3px; cursor:pointer; transition:background .15s; }
+  .avatar-btn:hover { background:rgba(255,255,255,.06); }
+  .avatar { width:28px; height:28px; border-radius:50%; background:#1f2937; border:1px solid rgba(255,255,255,.18); color:#fff; font-family:"Oswald"; font-size:13px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .avatar.admin-ring { border-color:rgba(251,191,36,.55); }
+  .avatar-btn .uname { font-size:11px; color:var(--dim); max-width:72px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .avatar-btn .chev { color:var(--faint); transition:transform .15s; }
+  .usermenu.open .chev { transform:rotate(180deg); }
+  .umenu { position:absolute; right:0; top:calc(100% + 8px); width:192px; background:#11162a; border:1px solid var(--line); border-radius:12px; box-shadow:0 16px 40px rgba(0,0,0,.5); padding:6px; display:none; z-index:50; }
+  .usermenu.open .umenu { display:block; }
+  .umenu-head { display:flex; align-items:center; gap:8px; padding:8px 10px 6px; }
+  .umenu-head .n { font-size:12px; color:#fff; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .badge-admin { font-size:9px; color:var(--gold); border:1px solid rgba(251,191,36,.3); background:rgba(251,191,36,.1); border-radius:4px; padding:1px 6px; flex-shrink:0; }
+  .umenu-sep { height:1px; background:var(--line); margin:4px 6px; }
+  .umenu-item { display:flex; align-items:center; gap:10px; width:100%; padding:8px 10px; border-radius:8px; font-size:12px; color:var(--dim); background:none; border:none; cursor:pointer; text-decoration:none; transition:background .15s, color .15s; text-align:left; }
+  .umenu-item:hover { background:rgba(255,255,255,.06); color:#fff; }
+  .umenu-item svg { width:15px; height:15px; flex-shrink:0; }
 
   /* ===== 区块标题 ===== */
-  .sec-head { display: flex; align-items: baseline; gap: 10px; margin: 30px 0 14px; }
-  .sec-title { font-family: "Arial Narrow", sans-serif; font-size: 18px; font-weight: 800; letter-spacing: .04em; }
-  .sec-sub { font-size: 12px; color: var(--text-faint); }
+  .sec-head { display:flex; align-items:baseline; gap:10px; margin:26px 0 12px; }
+  .sec-head h2 { font-family:"Oswald"; font-size:15px; font-weight:500; color:#fff; letter-spacing:.06em; }
+  .sec-head .meta { font-size:10px; color:var(--ghost); }
+  .sec-head .rule { flex:1; height:1px; background:var(--line); }
 
-  /* ===== 卡片通用 ===== */
-  .glass-blur { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+  /* ===== ① 我的主队（v6：左旗右数——左队色旗面立身份，右深底数据区与联赛卡同风格）===== */
+  .myteams { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .teamcard { display:flex; border-radius:12px; border:1px solid var(--line); overflow:hidden; background:var(--card); }
+  .tc-flag { position:relative; width:34%; min-width:170px; max-width:260px; background:var(--fc); color:var(--ft); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:18px 16px; border-right:1px solid var(--fb); overflow:hidden; }
+  .tc-flag .stripes { position:absolute; inset:0; background:repeating-linear-gradient(90deg, transparent 0 19px, var(--fs) 19px 22px); opacity:.28; pointer-events:none; }
+  .tc-flag > * { position:relative; }
+  .tc-flag img.crest { width:48px; height:48px; object-fit:contain; filter:drop-shadow(0 2px 6px rgba(0,0,0,.35)); }
+  .tc-flag .tname { font-family:"Oswald","PingFang SC",sans-serif; font-size:17px; font-weight:600; margin-top:8px; }
+  .tc-flag .tleague { display:flex; align-items:center; justify-content:center; gap:4px; font-size:10px; opacity:.8; margin-top:3px; }
+  .tc-flag .tleague img { width:12px; height:12px; object-fit:contain; }
+  .tc-data { flex:1; min-width:0; padding:12px 14px; display:flex; flex-direction:column; gap:10px; justify-content:center; }
+  .tc-record { display:grid; grid-template-columns:repeat(6,1fr); gap:6px; }
+  .tc-cell { text-align:center; background:rgba(255,255,255,.04); border-radius:8px; padding:6px 4px; }
+  .tc-cell .k { font-family:"IBM Plex Mono",monospace; font-size:9px; color:var(--ghost); letter-spacing:.08em; }
+  .tc-cell .v { font-family:"Bebas Neue"; font-size:17px; color:#fff; line-height:1.15; margin-top:1px; }
+  .tc-cell .v.w { color:#34d399; } .tc-cell .v.d { color:#cbd5e1; } .tc-cell .v.l { color:#f87171; }
+  .tc-bottom { display:flex; gap:12px; align-items:center; border-top:1px solid var(--line); padding-top:10px; }
+  .tc-gd { text-align:center; background:rgba(255,255,255,.04); border-radius:8px; padding:8px 14px; }
+  .tc-gd .k { font-family:"IBM Plex Mono",monospace; font-size:9px; color:var(--dim); }
+  .tc-gd .v { font-family:"Bebas Neue"; font-size:24px; color:#fff; line-height:1.15; }
+  .tc-gd .gd { font-family:"IBM Plex Mono",monospace; font-size:10px; color:var(--dim); margin-top:2px; }
+  .tc-match { flex:1; min-width:0; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+  .tc-match .lbl { font-family:"IBM Plex Mono",monospace; font-size:9px; letter-spacing:.18em; color:var(--dim); text-transform:uppercase; }
+  .tc-match .opp { display:flex; align-items:center; justify-content:center; gap:6px; margin-top:4px; font-size:12px; font-weight:500; color:var(--txt); }
+  .tc-match .opp img { width:20px; height:20px; object-fit:contain; }
+  .tc-match .ha { font-size:9px; padding:1px 6px; border-radius:4px; background:rgba(255,255,255,.06); color:var(--dim); }
+  .tc-match .venue { font-family:"IBM Plex Mono",monospace; font-size:9px; color:var(--ghost); margin-top:3px; }
+  /* 阿森纳：红底白针纹白字 */
+  .flag-ars { --fc:#EF0107; --fs:rgba(255,255,255,.5); --fb:rgba(255,255,255,.65); --ft:#fff; }
+  /* 皇马：白底金针纹深字 */
+  .flag-rma { --fc:#FFFFFF; --fs:rgba(254,190,16,.55); --fb:rgba(254,190,16,.8); --ft:#0f172a; }
 
-  /* ===== 订阅卡 ===== */
-  .subs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .sub-card {
-    border: 1px solid var(--border); border-radius: 13px; overflow: hidden;
-    background: var(--card); box-shadow: var(--shadow);
-    transition: border-color .15s, transform .15s;
-  }
-  .sub-card:hover { border-color: var(--border-strong); transform: translateY(-1px); }
-  body .sub-card {
-    background: linear-gradient(160deg, rgba(255,255,255,.11), rgba(255,255,255,.03) 55%);
-    backdrop-filter: blur(20px) saturate(160%);
-    -webkit-backdrop-filter: blur(20px) saturate(160%);
-    border-color: rgba(255,255,255,.17);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 10px 34px rgba(0,0,0,.34);
-  }
-  body .sub-card:hover { border-color: rgba(255,255,255,.28); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 14px 42px rgba(0,0,0,.42); }
-  .sub-flag { position: relative; display: flex; align-items: center; gap: 11px; padding: 13px 15px; }
-  .sub-flag::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(115deg, transparent 0 20px, rgba(0,0,0,.10) 20px 40px); }
-  .sub-flag > * { position: relative; }
-  .crest { border-radius: 50%; display: grid; place-items: center; color: #fff; font-family: "Arial Narrow", sans-serif; font-weight: 800; flex: none; }
-  .sub-name { font-family: "Arial Narrow", sans-serif; font-size: 22px; font-weight: 800; letter-spacing: .05em; color: #fff; }
-  .sub-league { font-size: 10px; letter-spacing: .12em; opacity: .8; margin-top: 1px; }
-  .sub-rank { margin-left: auto; display: flex; align-items: baseline; gap: 4px; background: rgba(0,0,0,.34); border: 1px solid rgba(255,255,255,.28); border-radius: 9px; padding: 5px 11px; flex: none; }
-  .sub-rank .n { font-family: "Arial Narrow", sans-serif; font-size: 18px; font-weight: 800; color: #fff; }
-  .sub-rank .o { font-size: 10px; color: rgba(255,255,255,.75); }
-  .sub-next { margin: 0 14px 14px; padding: 10px 13px; background: rgba(255,255,255,.045); border-radius: 8px; }
-  .sub-next-label { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-faint); }
-  .sub-next-row { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
-  .sub-next-row .t { flex: 1; font-size: 13px; font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .sub-next-row .t.r { text-align: right; }
-  .sub-next-row .vs { font-size: 10px; color: var(--text-faint); }
-  .sub-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 12px 14px; border-top: 1px solid var(--border); }
-  .sub-stats div { padding: 7px 4px; text-align: center; background: rgba(255,255,255,.045); border-radius: 8px; }
-  .sub-stats .k { font-size: 9px; letter-spacing: .16em; color: var(--text-faint); text-transform: uppercase; font-family: ui-monospace, monospace; }
-  .sub-stats .v { font-family: "Arial Narrow", sans-serif; font-size: 16px; font-weight: 800; margin-top: 1px; color: #fff; }
-  .sub-stats div:nth-child(1) .v { color: #10b981; }
-  .sub-stats div:nth-child(3) .v { color: #ef4444; }
-  .sub-stats div:nth-child(4) { background: rgba(124,92,255,.13); border: 1px solid rgba(124,92,255,.4); }
-  .sub-stats div:nth-child(4) .v { color: #b7a6ff; }
-  .sub-next-venue { font-size: 10px; color: var(--text-faint); margin-top: 5px; font-family: ui-monospace, monospace; letter-spacing: .06em; }
+  /* ===== ② 昨日战报转播带 ===== */
+  .strip { display:flex; gap:12px; align-items:stretch; }
+  .strip-date { flex-shrink:0; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:4px; background:var(--card2); border:1px solid var(--line); border-radius:12px; padding:12px 18px; }
+  .strip-date .cap { font-size:9px; color:var(--ghost); letter-spacing:.2em; }
+  .strip-date .d { font-family:"Oswald","PingFang SC",sans-serif; font-size:17px; font-weight:500; color:#fff; white-space:nowrap; }
+  .strip-date .w { font-size:10px; color:var(--dim); }
+  .strip-cards { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; flex:1; }
+  .matchcard { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 12px 12px; position:relative; cursor:pointer; transition:border-color .15s, transform .15s; }
+  .matchcard:hover { border-color:rgba(255,255,255,.22); transform:translateY(-2px); }
+  .matchcard .lg { position:absolute; top:8px; right:10px; width:15px; height:15px; object-fit:contain; opacity:.9; }
+  /* v2：比分居中，左右队徽加大、队名压徽下 */
+  .match-row { display:grid; grid-template-columns:1fr auto 1fr; gap:8px; align-items:center; margin-top:8px; }
+  .side { display:flex; flex-direction:column; align-items:center; gap:6px; min-width:0; }
+  .side img { width:44px; height:44px; object-fit:contain; filter:drop-shadow(0 2px 6px rgba(0,0,0,.45)); }
+  .side .n { font-family:"Oswald","PingFang SC",sans-serif; font-size:11.5px; color:var(--dim); text-align:center; max-width:100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .side.win .n { color:#fff; font-weight:500; }
+  .side.lose img { opacity:.55; }
+  .side.lose .n { color:var(--faint); }
+  .center { text-align:center; padding:0 2px; }
+  .center .sc { font-family:"Bebas Neue"; font-size:32px; color:#fff; letter-spacing:.04em; line-height:1; }
+  .center .sc .dash { color:var(--ghost); margin:0 3px; }
+  .center .ft { font-size:8px; color:var(--ghost); letter-spacing:.2em; margin-top:5px; }
 
-  /* ===== 战报带 ===== */
-  .strip { border: 1px solid var(--border); border-radius: 13px; background: var(--card); padding: 15px 18px; box-shadow: var(--shadow); }
-  body .strip {
-    background: linear-gradient(160deg, rgba(255,255,255,.10), rgba(255,255,255,.03) 55%);
-    backdrop-filter: blur(20px) saturate(160%);
-    -webkit-backdrop-filter: blur(20px) saturate(160%);
-    border-color: rgba(255,255,255,.16);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.15), 0 10px 34px rgba(0,0,0,.32);
-  }
-  .strip-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-  .strip-head .l { display: flex; align-items: center; gap: 8px; font-family: "Arial Narrow", sans-serif; font-size: 15px; font-weight: 800; }
-  .strip-badge { font-size: 9px; letter-spacing: .18em; padding: 3px 9px; border: 1px solid rgba(124,92,255,.5); border-radius: 4px; color: #b7a6ff; font-family: ui-monospace, monospace; }
-  .strip-link { margin-left: auto; font-size: 11px; color: var(--text-faint); text-decoration: none; }
-  .dot { width: 8px; height: 8px; border-radius: 50%; }
-  body .dot { box-shadow: 0 0 10px rgba(255,255,255,.22); }
-  .strip-head .d { font-size: 11px; color: var(--text-faint); }
-  .strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-  .m-card { border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; background: var(--chip-bg); }
-  .m-card.feat { border-color: rgba(124,92,255,.4); background: rgba(124,92,255,.06); }
-  .m-teams { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; }
-  .m-teams .t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .m-teams .t.r { text-align: right; }
-  .m-score { text-align: center; font-family: "Arial Narrow", sans-serif; font-size: 19px; font-weight: 800; margin-top: 6px; }
-  .m-score .vs { font-size: 11px; color: var(--text-faint); font-weight: 400; }
-  .m-time { text-align: center; font-size: 10px; color: var(--text-faint); margin-top: 4px; font-family: ui-monospace, monospace; }
+  /* ===== ③ 联赛积分榜区 ===== */
+  .league-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; }
+  .lcard { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; position:relative; cursor:pointer; display:flex; flex-direction:column; transition:border-color .15s, transform .15s; }
+  .lcard:hover { border-color:rgba(255,255,255,.22); transform:translateY(-2px); }
+  .lcard .spine { height:2px; background:var(--lc); }
+  .lcard .wm { position:absolute; right:-18px; top:34px; width:110px; height:110px; object-fit:contain; opacity:.05; pointer-events:none; }
+  .lcard-in { padding:14px 16px 12px; display:flex; flex-direction:column; flex:1; position:relative; }
+  .lcard-head { display:flex; align-items:center; gap:8px; margin-bottom:10px; }
+  .lcard-head img { width:22px; height:22px; object-fit:contain; }
+  .lcard-head .nm { font-family:"Oswald"; font-size:16px; font-weight:500; color:#fff; }
+  .lcard-head .season { margin-left:auto; font-family:"IBM Plex Mono"; font-size:9px; color:var(--ghost); border:1px solid var(--line); border-radius:4px; padding:2px 6px; }
+  .lrow { display:grid; grid-template-columns:20px 18px 1fr auto; gap:8px; align-items:center; padding:5px 6px; border-left:2px solid transparent; border-radius:0 6px 6px 0; transition:background .15s; }
+  .lrow:hover { background:rgba(255,255,255,.04); }
+  .lrow.ucl-zone { border-left-color:var(--lc); }
+  .lrow .rk { font-family:"Bebas Neue"; font-size:14px; color:var(--dim); text-align:center; }
+  .lrow.top .rk { color:#fff; }
+  .lrow img { width:16px; height:16px; object-fit:contain; }
+  .lrow .tn { font-size:12px; color:var(--dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .lrow.top .tn { color:var(--txt); }
+  .lrow .pts { font-family:"Bebas Neue"; font-size:17px; color:#fff; }
+  .lrow .pts sup { font-size:8px; color:var(--gold); font-family:"IBM Plex Mono"; margin-left:2px; }
+  .lcard-foot { margin-top:auto; padding-top:10px; display:flex; align-items:center; justify-content:space-between; border-top:1px solid var(--line); font-family:"IBM Plex Mono"; font-size:9px; color:var(--ghost); }
+  .lcard-foot .go { color:var(--faint); transition:color .15s, transform .15s; }
+  .lcard:hover .go { color:#fff; transform:translateX(3px); }
+  .badge-done { font-size:8px; color:var(--green); border:1px solid rgba(52,211,153,.3); background:rgba(52,211,153,.1); border-radius:4px; padding:1px 5px; margin-left:6px; }
 
-  /* ===== 联赛板块 ===== */
-  .leagues { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 12px; margin-top: 6px; }
-  .lg-card { border: 1px solid var(--border); border-radius: 13px; background: var(--card); overflow: hidden; box-shadow: var(--shadow); }
-  body .lg-card {
-    background: linear-gradient(160deg, rgba(255,255,255,.10), rgba(255,255,255,.03) 55%);
-    backdrop-filter: blur(20px) saturate(160%);
-    -webkit-backdrop-filter: blur(20px) saturate(160%);
-    border-color: rgba(255,255,255,.16);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.15), 0 10px 34px rgba(0,0,0,.32);
-  }
-  body .lg-card:hover { border-color: rgba(255,255,255,.26); box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 14px 42px rgba(0,0,0,.4); }
-  .lg-card.feat { grid-row: span 2; }
-  .lg-head { display: flex; align-items: center; gap: 8px; padding: 12px 15px; border-bottom: 1px solid var(--border); }
-  .lg-head .dot { width: 9px; height: 9px; }
-  .lg-head .name { font-family: "Arial Narrow", sans-serif; font-size: 15px; font-weight: 800; letter-spacing: .03em; }
-  .lg-head .full { font-size: 10px; color: var(--text-faint); }
-  .lg-body { padding: 8px 0; }
-  .row { display: flex; align-items: center; gap: 8px; padding: 7px 15px; font-size: 13px; border-left: 2px solid transparent; }
-  .row.ucl { border-left-color: rgba(61,141,253,.7); }
-  .row .pos { width: 16px; text-align: center; font-size: 11px; color: var(--text-faint); font-family: ui-monospace, monospace; }
-  .row .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .row .won, .row .drawn, .row .lost { width: 16px; text-align: center; font-size: 11px; color: var(--text-faint); font-family: ui-monospace, monospace; }
-  .row .pts { font-family: ui-monospace, monospace; font-size: 12px; font-weight: 700; color: var(--text-dim); }
-  .lg-card.feat .row { padding: 8px 16px; font-size: 14px; }
-  .lg-card.feat .row .pts { font-size: 13px; }
-  .lg-foot { padding: 9px 15px; border-top: 1px solid var(--border); font-size: 10px; color: var(--text-faint); font-family: ui-monospace, monospace; }
-  .lg-featured { padding: 12px 16px 0; font-size: 9px; letter-spacing: .24em; color: #9d8cff; font-family: ui-monospace, monospace; }
-  .lg-enter { padding: 0 16px 12px; font-size: 12px; letter-spacing: .08em; color: #9d8cff; }
+  /* 焦点联赛宽卡（英超，跨两列） */
+  .lcard.feature { grid-column:span 2; }
+  .feature-body { display:flex; gap:18px; flex:1; }
+  .feature-table { flex:1; }
+  .frow { display:grid; grid-template-columns:22px 20px 1fr 26px 26px 26px 34px; gap:8px; align-items:center; padding:5px 6px; border-left:2px solid transparent; border-radius:0 6px 6px 0; }
+  .frow:hover { background:rgba(255,255,255,.04); }
+  .frow.ucl-zone { border-left-color:var(--epl-bright); }
+  .frow.head { font-size:8px; color:var(--ghost); letter-spacing:.14em; border-bottom:1px solid var(--line); border-radius:0; padding-bottom:6px; }
+  .frow .rk { font-family:"Bebas Neue"; font-size:15px; color:var(--dim); text-align:center; }
+  .frow.top .rk { color:#fff; }
+  .frow img { width:18px; height:18px; object-fit:contain; }
+  .frow .tn { font-size:12.5px; color:var(--dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .frow.top .tn { color:var(--txt); }
+  .frow .wdl { font-family:"IBM Plex Mono"; font-size:10.5px; color:var(--faint); text-align:center; }
+  .frow .pts { font-family:"Bebas Neue"; font-size:18px; color:#fff; text-align:right; }
+  .feature-side { width:150px; flex-shrink:0; display:flex; flex-direction:column; align-items:center; gap:8px; border-left:1px solid var(--line); padding-left:18px; }
+  .feature-side img.big { width:88px; height:88px; object-fit:contain; filter:drop-shadow(0 4px 14px rgba(0,0,0,.5)); }
+  .feature-side .fl { font-size:9px; letter-spacing:.24em; color:var(--gold); }
+  .feature-side .fs { font-family:"IBM Plex Mono"; font-size:9px; color:var(--ghost); text-align:center; line-height:1.8; }
+  .legend { display:flex; flex-direction:column; gap:5px; margin-top:auto; width:100%; }
+  .legend .li { display:flex; align-items:center; gap:6px; font-size:9px; color:var(--faint); }
+  .legend .sw { width:10px; height:3px; border-radius:2px; }
 
-  h1.m { font-size: 15px; font-weight: 600; color: var(--text-dim); text-align: center; margin: 34px 0 6px; }
-  p.note { font-size: 12px; color: var(--text-faint); text-align: center; line-height: 1.7; max-width: 760px; margin: 0 auto; }
+  footer { margin-top:36px; border-top:1px solid var(--line); padding:16px; text-align:center; font-size:10px; color:var(--ghost); line-height:1.8; }
 
-  /* ===== 响应式（移动端兼容） ===== */
-  @media (max-width: 1024px) {
-    .leagues { grid-template-columns: 1fr 1fr; }
-    .lg-card.feat { grid-row: auto; }
+  /* ===== 响应式 ===== */
+  @media (max-width:1280px) {
+    .league-grid { grid-template-columns:repeat(3, 1fr); }
+    .lcard.feature { grid-column:span 3; }
   }
-  @media (max-width: 768px) {
-    .leagues { grid-template-columns: 1fr; }
-    .subs { grid-template-columns: 1fr; }
-    .strip-grid { grid-template-columns: 1fr 1fr; }
-    nav { display: none; }
-    .search { display: none; }
-  }
-  @media (max-width: 480px) {
-    .strip-grid { grid-template-columns: 1fr; }
-    .wrap { padding: 0 14px 40px; }
-    .header-in { padding: 0 14px; }
+  @media (max-width:900px) {
+    .myteams { grid-template-columns:1fr; }
+    .teamcard { flex-direction:column; }
+    .tc-flag { width:100%; max-width:none; min-width:0; flex-direction:row; text-align:left; gap:10px; padding:12px 16px; border-right:none; border-bottom:1px solid var(--fb); }
+    .tc-flag .tname { margin-top:0; }
+    .tc-flag .tleague { justify-content:flex-start; }
+    .tc-bottom { flex-direction:column; align-items:stretch; gap:8px; }
+    .tc-gd { display:flex; align-items:baseline; justify-content:center; gap:8px; padding:8px 14px; }
+    .tc-gd .gd { margin-top:0; }
+    .strip { flex-direction:column; }
+    .strip-date { flex-direction:row; gap:8px; padding:8px 14px; }
+    .strip-cards { display:flex; overflow-x:auto; padding-bottom:6px; }
+    .matchcard { min-width:230px; }
+    .league-grid { grid-template-columns:1fr; }
+    .lcard.feature { grid-column:span 1; }
+    .feature-body { flex-direction:column; }
+    .feature-side { width:100%; border-left:none; padding-left:0; border-top:1px solid var(--line); padding-top:12px; flex-direction:row; flex-wrap:wrap; justify-content:center; }
+    .ltabs { order:10; width:100%; }
+    .search { display:none; }
+    .avatar-btn .uname, .avatar-btn .chev { display:none; }
+    .avatar-btn { padding:3px; }
   }
 </style>
 </head>
 <body>
-<div class="bg-glow">
-  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
-  <span class="blob b4"></span><span class="blob b5"></span><span class="blob b6"></span>
-</div>
-<canvas id="gold-particles" aria-hidden="true"></canvas>
+<div class="glow glow-green"></div>
+<div class="glow glow-gold"></div>
+<div class="flood flood-l"></div>
+<div class="flood flood-r"></div>
 
-<h1 class="m">首页重设计 · 玻璃拟态</h1>
-<p class="note">布局：订阅卡 → 上轮战报 → 联赛板块（1 大 + 5 小）；联赛主色收敛为小圆点/hover 点缀。背景为六色联赛光斑漂移动画。</p>
-
-<header style="margin-top: 6px;">
+<header>
   <div class="header-in">
-    <div class="logo"><span class="logo-m"></span><span class="logo-t">MatchLab</span></div>
-    <nav><span class="on">联赛</span><span class="on">积分榜</span><span class="on">赛程</span><span>球员</span><span>排行</span><span>对比</span></nav>
-    <div class="header-right"><span class="search">搜索球员 / 球队…</span><span class="lang">中文 ▼</span></div>
+    <a class="wordmark" href="#"><span class="dot"></span>MATCHLAB</a>
+    <nav class="ltabs">
+      <a href="#"><img src="../../public/leagues/sm/eng.1.png" alt="" />英超</a>
+      <a href="#"><img src="../../public/leagues/sm/esp.1.png" alt="" />西甲</a>
+      <a href="#"><img src="../../public/leagues/sm/ita.1.png" alt="" />意甲</a>
+      <a href="#"><img src="../../public/leagues/sm/ger.1.png" alt="" />德甲</a>
+      <a href="#"><img src="../../public/leagues/sm/fra.1.png" alt="" />法甲</a>
+      <a href="#"><img src="../../public/leagues/sm/chn.1.png" alt="" />中超</a>
+      <a href="#"><img src="../../public/leagues/sm/uefa.champions.png" alt="" />欧冠</a>
+    </nav>
+    <div class="header-right">
+      <div class="search">搜索球队 / 球员…</div>
+      <button class="pill">收藏 (3)</button>
+      <button class="pill">中 / EN</button>
+      <div class="usermenu" id="usermenu">
+        <button class="avatar-btn" onclick="toggleUserMenu(event)" aria-label="账号菜单">
+          <span class="avatar admin-ring">A</span>
+          <span class="uname">admin</span>
+          <svg class="chev" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="umenu">
+          <div class="umenu-head"><span class="n">admin</span><span class="badge-admin">管理员</span></div>
+          <div class="umenu-sep"></div>
+          <a class="umenu-item" href="#">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+            管理后台
+          </a>
+          <button class="umenu-item" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+            退出登录
+          </button>
+        </div>
+      </div>
+    </div>
   </div>
 </header>
 
-<div class="wrap">
-  <!-- 订阅区 -->
-  <div class="sec-head"><span class="sec-title">我的球队</span><span class="sec-sub">1 支订阅</span></div>
-  <div class="subs">
-    <div class="sub-card">
-      <div class="sub-flag" style="background: linear-gradient(112deg,#EF0107,#A70105);">
-        <span class="crest" style="width:52px;height:52px;font-size:16px;background:rgba(0,0,0,.22);">ARS</span>
-        <div>
-          <div class="sub-name">阿森纳</div>
-          <div class="sub-league">英超 · Premier League</div>
+<div class="frame">
+
+  <!-- ① 我的主队 -->
+  <div class="sec-head"><h2>我的主队</h2><span class="meta mono">2 / 3 订阅</span><span class="rule"></span></div>
+  <div class="myteams">
+    <div class="teamcard">
+      <div class="tc-flag flag-ars">
+        <div class="stripes"></div>
+        <img class="crest" src="../../public/logos/sm/359.png" alt="阿森纳" />
+        <div class="tname">阿森纳</div>
+        <div class="tleague"><img src="../../public/leagues/sm/eng.1.png" alt="" />英超</div>
+      </div>
+      <div class="tc-data">
+        <div class="tc-record">
+          <div class="tc-cell"><div class="k">排名</div><div class="v">1</div></div>
+          <div class="tc-cell"><div class="k">积分</div><div class="v">34</div></div>
+          <div class="tc-cell"><div class="k">胜</div><div class="v w">10</div></div>
+          <div class="tc-cell"><div class="k">平</div><div class="v d">4</div></div>
+          <div class="tc-cell"><div class="k">负</div><div class="v l">1</div></div>
+          <div class="tc-cell"><div class="k">场次</div><div class="v">15</div></div>
         </div>
-        <div class="sub-rank"><span class="n">2</span><span class="o">/ 20</span></div>
+        <div class="tc-bottom">
+          <div class="tc-gd">
+            <div class="k">进 / 失</div>
+            <div class="v">25 / 12</div>
+            <div class="gd">净胜 +13</div>
+          </div>
+          <div class="tc-match">
+            <div class="lbl">下一场 · 12/21 · 周日 00:30</div>
+            <div class="opp"><img src="../../public/logos/sm/360.png" alt="" />曼联 <span class="ha">主场</span></div>
+            <div class="venue">Emirates Stadium</div>
+          </div>
+        </div>
       </div>
-      <div class="sub-stats">
-        <div><div class="k">胜</div><div class="v">1</div></div>
-        <div><div class="k">平</div><div class="v">0</div></div>
-        <div><div class="k">负</div><div class="v">0</div></div>
-        <div><div class="k">积分</div><div class="v">3</div></div>
+    </div>
+    <div class="teamcard">
+      <div class="tc-flag flag-rma">
+        <div class="stripes"></div>
+        <img class="crest" src="../../public/logos/sm/86.png" alt="皇家马德里" />
+        <div class="tname">皇家马德里</div>
+        <div class="tleague"><img src="../../public/leagues/sm/esp.1.png" alt="" />西甲</div>
       </div>
-      <div class="sub-next">
-        <div class="sub-next-label">下一场 · 8/23 周六 20:00</div>
-        <div class="sub-next-row"><span class="t r">埃弗顿</span><span class="vs">VS</span><span class="t">阿森纳</span></div>
-        <div class="sub-next-venue">◉ 酋长球场</div>
+      <div class="tc-data">
+        <div class="tc-record">
+          <div class="tc-cell"><div class="k">排名</div><div class="v">2</div></div>
+          <div class="tc-cell"><div class="k">积分</div><div class="v">40</div></div>
+          <div class="tc-cell"><div class="k">胜</div><div class="v w">13</div></div>
+          <div class="tc-cell"><div class="k">平</div><div class="v d">1</div></div>
+          <div class="tc-cell"><div class="k">负</div><div class="v l">3</div></div>
+          <div class="tc-cell"><div class="k">场次</div><div class="v">17</div></div>
+        </div>
+        <div class="tc-bottom">
+          <div class="tc-gd">
+            <div class="k">进 / 失</div>
+            <div class="v">44 / 14</div>
+            <div class="gd">净胜 +30</div>
+          </div>
+          <div class="tc-match">
+            <div class="lbl">下一场 · 12/21 · 周日 04:00</div>
+            <div class="opp"><img src="../../public/logos/sm/90.png" alt="" />拉科鲁尼亚 <span class="ha">客场</span></div>
+            <div class="venue">Riazor</div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- 上轮战报 -->
+  <!-- ② 昨日战报 -->
+  <div class="sec-head"><h2>昨日战报</h2><span class="meta mono">七联赛轮转 · 封顶 4 场</span><span class="rule"></span></div>
   <div class="strip">
-    <div class="strip-head"><span class="l"><span class="strip-badge">上轮战报</span><span class="dot" style="background:#7c5cff"></span>英超 · 8 月 16 日 · 周六</span><a class="strip-link">查看完整赛程 →</a></div>
-    <div class="strip-grid">
-      <div class="m-card feat">
-        <div class="m-teams"><span class="t r">阿森纳</span><span class="crest" style="width:18px;height:18px;font-size:5px;background:#EF0107;">ARS</span></div>
-        <div class="m-score">2 - 0</div>
-        <div class="m-teams"><span class="crest" style="width:18px;height:18px;font-size:5px;background:#003399;">EVE</span><span class="t">埃弗顿</span></div>
-        <div class="m-time">已结束</div>
+    <div class="strip-date"><span class="cap">完赛日</span><span class="d">12月13日</span><span class="w">周日</span></div>
+    <div class="strip-cards">
+      <div class="matchcard">
+        <img class="lg" src="../../public/leagues/sm/eng.1.png" alt="英超" />
+        <div class="match-row">
+          <div class="side win"><img src="../../public/logos/sm/388.png" alt="" /><span class="n">考文垂</span></div>
+          <div class="center"><div class="sc">6<span class="dash">–</span>0</div><div class="ft">FT</div></div>
+          <div class="side lose"><img src="../../public/logos/sm/362.png" alt="" /><span class="n">阿斯顿维拉</span></div>
+        </div>
       </div>
-      <div class="m-card">
-        <div class="m-teams"><span class="t r">曼城</span><span class="crest" style="width:18px;height:18px;font-size:5px;background:#6CABDD;">MCI</span></div>
-        <div class="m-score"><span class="vs">VS</span></div>
-        <div class="m-teams"><span class="crest" style="width:18px;height:18px;font-size:5px;background:#13294B;">TOT</span><span class="t">热刺</span></div>
-        <div class="m-time">周六 20:00</div>
+      <div class="matchcard">
+        <img class="lg" src="../../public/leagues/sm/esp.1.png" alt="西甲" />
+        <div class="match-row">
+          <div class="side win"><img src="../../public/logos/sm/86.png" alt="" /><span class="n">皇家马德里</span></div>
+          <div class="center"><div class="sc">5<span class="dash">–</span>0</div><div class="ft">FT</div></div>
+          <div class="side lose"><img src="../../public/logos/sm/97.png" alt="" /><span class="n">奥萨苏纳</span></div>
+        </div>
       </div>
-      <div class="m-card">
-        <div class="m-teams"><span class="t r">利物浦</span><span class="crest" style="width:18px;height:18px;font-size:5px;background:#C8102E;">LIV</span></div>
-        <div class="m-score"><span class="vs">VS</span></div>
-        <div class="m-teams"><span class="crest" style="width:18px;height:18px;font-size:6px;background:#1a1a1a;">CHE</span><span class="t">切尔西</span></div>
-        <div class="m-time">周六 22:00</div>
+      <div class="matchcard">
+        <img class="lg" src="../../public/leagues/sm/eng.1.png" alt="英超" />
+        <div class="match-row">
+          <div class="side win"><img src="../../public/logos/sm/384.png" alt="" /><span class="n">水晶宫</span></div>
+          <div class="center"><div class="sc">2<span class="dash">–</span>1</div><div class="ft">FT</div></div>
+          <div class="side lose"><img src="../../public/logos/sm/360.png" alt="" /><span class="n">曼联</span></div>
+        </div>
       </div>
-      <div class="m-card">
-        <div class="m-teams"><span class="t r">曼联</span><span class="crest" style="width:18px;height:18px;font-size:5px;background:#DA291C;">MUN</span></div>
-        <div class="m-score"><span class="vs">VS</span></div>
-        <div class="m-teams"><span class="crest" style="width:18px;height:18px;font-size:5px;background:#0053A0;">NEW</span><span class="t">纽卡斯尔</span></div>
-        <div class="m-time">周日 23:30</div>
+      <div class="matchcard">
+        <img class="lg" src="../../public/leagues/sm/esp.1.png" alt="西甲" />
+        <div class="match-row">
+          <div class="side win"><img src="../../public/logos/sm/89.png" alt="" /><span class="n">皇家社会</span></div>
+          <div class="center"><div class="sc">2<span class="dash">–</span>0</div><div class="ft">FT</div></div>
+          <div class="side lose"><img src="../../public/logos/sm/2922.png" alt="" /><span class="n">赫塔费</span></div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- 联赛板块 -->
-  <div class="sec-head"><span class="sec-title">联赛</span><span class="sec-sub">五大联赛 + 中超</span></div>
-  <div class="leagues">
-    <div class="lg-card feat">
-      <div class="lg-featured">FEATURED</div>
-      <div class="lg-head"><span class="name">英超</span><span class="full">Premier League</span></div>
-      <div class="lg-body">
-        <div class="row ucl"><span class="pos">1</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#6CABDD;">MCI</span><span class="nm">曼城</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">2</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#EF0107;">ARS</span><span class="nm">阿森纳</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">3</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#C8102E;">LIV</span><span class="nm">利物浦</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">4</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#034694;">CHE</span><span class="nm">切尔西</span><span class="won">0</span><span class="drawn">1</span><span class="lost">0</span><span class="pts">1</span></div>
-        <div class="row"><span class="pos">5</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#13294B;">TOT</span><span class="nm">热刺</span><span class="won">0</span><span class="drawn">1</span><span class="lost">0</span><span class="pts">1</span></div>
+  <!-- ③ 联赛积分榜 -->
+  <div class="sec-head"><h2>联赛积分榜</h2><span class="meta mono">2026-27 赛季 · 实时计算</span><span class="rule"></span></div>
+  <div class="league-grid">
+
+    <!-- 焦点联赛：英超宽卡 -->
+    <article class="lcard feature" style="--lc:var(--epl-bright)">
+      <div class="spine"></div>
+      <div class="lcard-in">
+        <div class="lcard-head">
+          <img src="../../public/leagues/sm/eng.1.png" alt="" />
+          <span class="nm">英超</span>
+          <span class="season">2026-27</span>
+        </div>
+        <div class="feature-body">
+          <div class="feature-table">
+            <div class="frow head"><span>#</span><span></span><span>球队</span><span style="text-align:center">胜</span><span style="text-align:center">平</span><span style="text-align:center">负</span><span style="text-align:right">积分</span></div>
+            <div class="frow ucl-zone top"><span class="rk">1</span><img src="../../public/logos/sm/359.png" alt="" /><span class="tn">阿森纳</span><span class="wdl">10</span><span class="wdl">4</span><span class="wdl">1</span><span class="pts">34</span></div>
+            <div class="frow ucl-zone top"><span class="rk">2</span><img src="../../public/logos/sm/382.png" alt="" /><span class="tn">曼城</span><span class="wdl">8</span><span class="wdl">4</span><span class="wdl">3</span><span class="pts">28</span></div>
+            <div class="frow ucl-zone top"><span class="rk">3</span><img src="../../public/logos/sm/331.png" alt="" /><span class="tn">布莱顿</span><span class="wdl">8</span><span class="wdl">3</span><span class="wdl">4</span><span class="pts">27</span></div>
+            <div class="frow ucl-zone top"><span class="rk">4</span><img src="../../public/logos/sm/364.png" alt="" /><span class="tn">利物浦</span><span class="wdl">7</span><span class="wdl">5</span><span class="wdl">3</span><span class="pts">26</span></div>
+            <div class="frow"><span class="rk">5</span><img src="../../public/logos/sm/337.png" alt="" /><span class="tn">布伦特福德</span><span class="wdl">6</span><span class="wdl">7</span><span class="wdl">2</span><span class="pts">25</span></div>
+            <div class="frow"><span class="rk">6</span><img src="../../public/logos/sm/357.png" alt="" /><span class="tn">利兹联</span><span class="wdl">6</span><span class="wdl">6</span><span class="wdl">3</span><span class="pts">24</span></div>
+            <div class="frow"><span class="rk">7</span><img src="../../public/logos/sm/363.png" alt="" /><span class="tn">切尔西</span><span class="wdl">7</span><span class="wdl">2</span><span class="wdl">6</span><span class="pts">23</span></div>
+            <div class="frow"><span class="rk">8</span><img src="../../public/logos/sm/362.png" alt="" /><span class="tn">阿斯顿维拉</span><span class="wdl">5</span><span class="wdl">7</span><span class="wdl">3</span><span class="pts">22</span></div>
+          </div>
+          <div class="feature-side">
+            <span class="fl">焦点联赛</span>
+            <img class="big" src="../../public/leagues/sm/eng.1.png" alt="英超" />
+            <div class="fs">20 队 · 617 球员<br />已计 149 场</div>
+            <div class="legend">
+              <div class="li"><span class="sw" style="background:var(--epl-bright)"></span>欧冠区（前 4）</div>
+              <div class="li"><span class="sw" style="background:#f87171"></span>降级区（后 3）</div>
+            </div>
+          </div>
+        </div>
+        <div class="lcard-foot"><span>完整积分榜 · 赛程 · 球员</span><span class="go">→</span></div>
       </div>
-      <div class="lg-foot">20 队 · 500 球员</div>
-      <div class="lg-enter">进入英超 →</div>
-    </div>
-    <div class="lg-card">
-      <div class="lg-head"><span class="name">西甲</span><span class="full">LaLiga</span></div>
-      <div class="lg-body">
-        <div class="row ucl"><span class="pos">1</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#FEBE10;">RMA</span><span class="nm">皇家马德里</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">2</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#A50044;">BAR</span><span class="nm">巴塞罗那</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">3</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#CB3524;">ATM</span><span class="nm">马竞</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
+    </article>
+
+    <!-- 西甲 -->
+    <article class="lcard" style="--lc:var(--laliga)">
+      <div class="spine"></div>
+      <img class="wm" src="../../public/leagues/sm/esp.1.png" alt="" />
+      <div class="lcard-in">
+        <div class="lcard-head"><img src="../../public/leagues/sm/esp.1.png" alt="" /><span class="nm">西甲</span><span class="season">2026-27</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">1</span><img src="../../public/logos/sm/83.png" alt="" /><span class="tn">巴塞罗那</span><span class="pts">48</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">2</span><img src="../../public/logos/sm/86.png" alt="" /><span class="tn">皇家马德里</span><span class="pts">40</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">3</span><img src="../../public/logos/sm/1068.png" alt="" /><span class="tn">马德里竞技</span><span class="pts">35</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">4</span><img src="../../public/logos/sm/244.png" alt="" /><span class="tn">皇家贝蒂斯</span><span class="pts">31</span></div>
+        <div class="lrow"><span class="rk">5</span><img src="../../public/logos/sm/243.png" alt="" /><span class="tn">塞维利亚</span><span class="pts">26</span></div>
+        <div class="lrow"><span class="rk">6</span><img src="../../public/logos/sm/89.png" alt="" /><span class="tn">皇家社会</span><span class="pts">25</span></div>
+        <div class="lcard-foot"><span>20 队 · 658 球员</span><span class="go">→</span></div>
       </div>
-      <div class="lg-foot">20 队 · 480 球员</div>
-    </div>
-    <div class="lg-card">
-      <div class="lg-head"><span class="name">意甲</span><span class="full">Serie A</span></div>
-      <div class="lg-body">
-        <div class="row ucl"><span class="pos">1</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#0068A8;">INT</span><span class="nm">国际米兰</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">2</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#0A0A0A;">JUV</span><span class="nm">尤文图斯</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">3</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#FB090B;">MIL</span><span class="nm">AC米兰</span><span class="won">0</span><span class="drawn">1</span><span class="lost">0</span><span class="pts">1</span></div>
+    </article>
+
+    <!-- 意甲 -->
+    <article class="lcard" style="--lc:var(--seriea)">
+      <div class="spine"></div>
+      <img class="wm" src="../../public/leagues/sm/ita.1.png" alt="" />
+      <div class="lcard-in">
+        <div class="lcard-head"><img src="../../public/leagues/sm/ita.1.png" alt="" /><span class="nm">意甲</span><span class="season">2026-27</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">1</span><img src="../../public/logos/sm/112.png" alt="" /><span class="tn">拉齐奥</span><span class="pts">39</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">2</span><img src="../../public/logos/sm/110.png" alt="" /><span class="tn">国际米兰</span><span class="pts">34</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">3</span><img src="../../public/logos/sm/103.png" alt="" /><span class="tn">AC米兰</span><span class="pts">34</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">4</span><img src="../../public/logos/sm/104.png" alt="" /><span class="tn">罗马</span><span class="pts">33</span></div>
+        <div class="lrow"><span class="rk">5</span><img src="../../public/logos/sm/2572.png" alt="" /><span class="tn">科莫</span><span class="pts">32</span></div>
+        <div class="lrow"><span class="rk">6</span><img src="../../public/logos/sm/4057.png" alt="" /><span class="tn">弗罗西诺内</span><span class="pts">27</span></div>
+        <div class="lcard-foot"><span>20 队 · 666 球员</span><span class="go">→</span></div>
       </div>
-      <div class="lg-foot">20 队 · 520 球员</div>
-    </div>
-    <div class="lg-card">
-      <div class="lg-head"><span class="name">德甲</span><span class="full">Bundesliga</span></div>
-      <div class="lg-body">
-        <div class="row ucl"><span class="pos">1</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#DC052D;">FCB</span><span class="nm">拜仁慕尼黑</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">2</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#FDE100;">BVB</span><span class="nm">多特蒙德</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">3</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#E32221;">B04</span><span class="nm">勒沃库森</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
+    </article>
+
+    <!-- 德甲 -->
+    <article class="lcard" style="--lc:var(--buli)">
+      <div class="spine"></div>
+      <img class="wm" src="../../public/leagues/sm/ger.1.png" alt="" />
+      <div class="lcard-in">
+        <div class="lcard-head"><img src="../../public/leagues/sm/ger.1.png" alt="" /><span class="nm">德甲</span><span class="season">2026-27</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">1</span><img src="../../public/logos/sm/124.png" alt="" /><span class="tn">多特蒙德</span><span class="pts">30</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">2</span><img src="../../public/logos/sm/131.png" alt="" /><span class="tn">勒沃库森</span><span class="pts">28</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">3</span><img src="../../public/logos/sm/126.png" alt="" /><span class="tn">弗赖堡</span><span class="pts">27</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">4</span><img src="../../public/logos/sm/132.png" alt="" /><span class="tn">拜仁慕尼黑</span><span class="pts">26</span></div>
+        <div class="lrow"><span class="rk">5</span><img src="../../public/logos/sm/11420.png" alt="" /><span class="tn">RB莱比锡</span><span class="pts">22</span></div>
+        <div class="lrow"><span class="rk">6</span><img src="../../public/logos/sm/125.png" alt="" /><span class="tn">法兰克福</span><span class="pts">20</span></div>
+        <div class="lcard-foot"><span>18 队 · 549 球员</span><span class="go">→</span></div>
       </div>
-      <div class="lg-foot">18 队 · 460 球员</div>
-    </div>
-    <div class="lg-card">
-      <div class="lg-head"><span class="name">法甲</span><span class="full">Ligue 1</span></div>
-      <div class="lg-body">
-        <div class="row ucl"><span class="pos">1</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#004170;">PSG</span><span class="nm">巴黎圣日耳曼</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">2</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#EE1C23;">ASM</span><span class="nm">摩纳哥</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
-        <div class="row ucl"><span class="pos">3</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#2FAEE0;">OM</span><span class="nm">马赛</span><span class="won">1</span><span class="drawn">0</span><span class="lost">0</span><span class="pts">3</span></div>
+    </article>
+
+    <!-- 法甲 -->
+    <article class="lcard" style="--lc:var(--l1-bright)">
+      <div class="spine"></div>
+      <img class="wm" src="../../public/leagues/sm/fra.1.png" alt="" />
+      <div class="lcard-in">
+        <div class="lcard-head"><img src="../../public/leagues/sm/fra.1.png" alt="" /><span class="nm">法甲</span><span class="season">2026-27</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">1</span><img src="../../public/logos/sm/160.png" alt="" /><span class="tn">巴黎圣日耳曼</span><span class="pts">35</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">2</span><img src="../../public/logos/sm/176.png" alt="" /><span class="tn">马赛</span><span class="pts">27</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">3</span><img src="../../public/logos/sm/6851.png" alt="" /><span class="tn">巴黎FC</span><span class="pts">24</span></div>
+        <div class="lrow"><span class="rk">4</span><img src="../../public/logos/sm/167.png" alt="" /><span class="tn">里昂</span><span class="pts">23</span></div>
+        <div class="lrow"><span class="rk">5</span><img src="../../public/logos/sm/174.png" alt="" /><span class="tn">摩纳哥</span><span class="pts">23</span></div>
+        <div class="lrow"><span class="rk">6</span><img src="../../public/logos/sm/169.png" alt="" /><span class="tn">雷恩</span><span class="pts">23</span></div>
+        <div class="lcard-foot"><span>18 队 · 542 球员</span><span class="go">→</span></div>
       </div>
-      <div class="lg-foot">18 队 · 440 球员</div>
-    </div>
-    <div class="lg-card">
-      <div class="lg-head"><span class="name">中超</span><span class="full">CSL</span></div>
-      <div class="lg-body">
-        <div class="row ucl"><span class="pos">1</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#E60012;">SHP</span><span class="nm">上海海港</span><span class="won">13</span><span class="drawn">5</span><span class="lost">4</span><span class="pts">44</span></div>
-        <div class="row ucl"><span class="pos">2</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#003C8F;">SHS</span><span class="nm">上海申花</span><span class="won">12</span><span class="drawn">5</span><span class="lost">5</span><span class="pts">41</span></div>
-        <div class="row ucl"><span class="pos">3</span><span class="crest" style="width:16px;height:16px;font-size:6px;background:#B1001F;">CDR</span><span class="nm">成都蓉城</span><span class="won">11</span><span class="drawn">4</span><span class="lost">7</span><span class="pts">37</span></div>
+    </article>
+
+    <!-- 中超（赛季收官） -->
+    <article class="lcard" style="--lc:var(--csl)">
+      <div class="spine"></div>
+      <img class="wm" src="../../public/leagues/sm/chn.1.png" alt="" />
+      <div class="lcard-in">
+        <div class="lcard-head"><img src="../../public/leagues/sm/chn.1.png" alt="" /><span class="nm">中超</span><span class="badge-done">赛季收官</span><span class="season">2026</span></div>
+        <div class="lrow top"><span class="rk">1</span><img src="../../public/logos/sm/21355.png" alt="" /><span class="tn">成都蓉城</span><span class="pts">52</span></div>
+        <div class="lrow top"><span class="rk">2</span><img src="../../public/logos/sm/22537.png" alt="" /><span class="tn">大连英博</span><span class="pts">52</span></div>
+        <div class="lrow top"><span class="rk">3</span><img src="../../public/logos/sm/2052.png" alt="" /><span class="tn">北京国安</span><span class="pts">50<sup>-5</sup></span></div>
+        <div class="lrow"><span class="rk">4</span><img src="../../public/logos/sm/7521.png" alt="" /><span class="tn">山东泰山</span><span class="pts">47<sup>-6</sup></span></div>
+        <div class="lrow"><span class="rk">5</span><img src="../../public/logos/sm/15515.png" alt="" /><span class="tn">上海海港</span><span class="pts">46<sup>-5</sup></span></div>
+        <div class="lrow"><span class="rk">6</span><img src="../../public/logos/sm/22536.png" alt="" /><span class="tn">云南玉昆</span><span class="pts">43</span></div>
+        <div class="lcard-foot"><span>16 队 · 502 球员 · 含扣分</span><span class="go">→</span></div>
       </div>
-      <div class="lg-foot">16 队 · 430 球员</div>
-    </div>
+    </article>
+
+    <!-- 欧冠 -->
+    <article class="lcard" style="--lc:var(--ucl-bright)">
+      <div class="spine"></div>
+      <img class="wm" src="../../public/leagues/sm/uefa.champions.png" alt="" />
+      <div class="lcard-in">
+        <div class="lcard-head"><img src="../../public/leagues/sm/uefa.champions.png" alt="" /><span class="nm">欧冠</span><span class="season">联赛阶段</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">1</span><img src="../../public/logos/sm/86.png" alt="" /><span class="tn">皇家马德里</span><span class="pts">18</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">2</span><img src="../../public/logos/sm/83.png" alt="" /><span class="tn">巴塞罗那</span><span class="pts">15</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">3</span><img src="../../public/logos/sm/160.png" alt="" /><span class="tn">巴黎圣日耳曼</span><span class="pts">14</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">4</span><img src="../../public/logos/sm/2572.png" alt="" /><span class="tn">科莫</span><span class="pts">13</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">5</span><img src="../../public/logos/sm/244.png" alt="" /><span class="tn">皇家贝蒂斯</span><span class="pts">13</span></div>
+        <div class="lrow ucl-zone top"><span class="rk">6</span><img src="../../public/logos/sm/124.png" alt="" /><span class="tn">多特蒙德</span><span class="pts">13</span></div>
+        <div class="lcard-foot"><span>36 队 · 前 8 直接晋级</span><span class="go">→</span></div>
+      </div>
+    </article>
+
   </div>
 </div>
 
+<footer>
+  数据来源 ESPN · 仅供个人学习欣赏 · 与任何联赛/俱乐部无官方关联<br />
+  <span class="mono">样式稿 v6 · 我的主队左旗右数（左队色旗面 + 右深底数据区与联赛卡同风格）· 战报横排大徽 · 日期顺读 · 头像菜单 · 全部比分为 2026-12-14 真实数据 · 本页 tab 图标即候选 A 实装预览</span>
+</footer>
 <script>
-  const gcanvas = document.getElementById('gold-particles');
-  const gctx = gcanvas.getContext('2d');
-  function gresize() { gcanvas.width = innerWidth; gcanvas.height = innerHeight; }
-  gresize();
-  addEventListener('resize', gresize);
-  const N = innerWidth < 768 ? 55 : 120;
-  const gps = Array.from({ length: N }, () => ({
-    x: Math.random() * innerWidth, y: Math.random() * innerHeight,
-    r: Math.random() * 1.5 + 0.5,
-    vx: (Math.random() - 0.5) * 0.3, vy: (Math.random() - 0.5) * 0.3,
-    a: Math.random() * 0.4 + 0.2,
-    ph: Math.random() * Math.PI * 2,
-  }));
-  function gdraw() {
-    gctx.clearRect(0, 0, gcanvas.width, gcanvas.height);
-    for (const p of gps) {
-      p.x += p.vx; p.y += p.vy; p.ph += 0.02;
-      if (p.x < 0) p.x = gcanvas.width; else if (p.x > gcanvas.width) p.x = 0;
-      if (p.y < 0) p.y = gcanvas.height; else if (p.y > gcanvas.height) p.y = 0;
-      const al = Math.max(0, Math.min(1, p.a + Math.sin(p.ph) * 0.15));
-      gctx.beginPath();
-      gctx.arc(p.x, p.y, p.r, 0, 6.283);
-      gctx.fillStyle = 'rgba(255,215,0,' + al.toFixed(3) + ')';
-      gctx.fill();
-    }
-    requestAnimationFrame(gdraw);
+  function toggleUserMenu(e) {
+    e.stopPropagation();
+    document.getElementById('usermenu').classList.toggle('open');
   }
-  gdraw();
+  document.addEventListener('click', function (e) {
+    var um = document.getElementById('usermenu');
+    if (um && !um.contains(e.target)) um.classList.remove('open');
+  });
 </script>
 </body>
 </html>

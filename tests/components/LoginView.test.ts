@@ -73,15 +73,6 @@ describe('LoginView 门面（登录墙样式稿）', () => {
     expect(w.text()).toContain('七大联赛')
   })
 
-  it('redirect 提示条：带 redirect 参数时出现，无则不出现', async () => {
-    const auth = useAuthStore()
-    auth.backendAvailable = true
-    const { w: withQ } = await mountView('?redirect=/eng.1/standings')
-    expect(withQ.text()).toContain('登录后自动返回')
-    const { w: noQ } = await mountView()
-    expect(noQ.text()).not.toContain('登录后自动返回')
-  })
-
   it('客户端校验：坏用户名/短密码不发请求', async () => {
     const auth = useAuthStore()
     auth.backendAvailable = true
@@ -94,40 +85,16 @@ describe('LoginView 门面（登录墙样式稿）', () => {
     expect(w.text()).toContain('用户名须为')
   })
 
-  it('合法提交 → 调 login 成功后回首页', async () => {
+  it('合法提交 → 调 login 成功后一律进首页（即使带 redirect 参数）', async () => {
     const auth = useAuthStore()
     auth.backendAvailable = true
     const spy = vi.spyOn(auth, 'login').mockResolvedValue(true)
-    const { w, router } = await mountView()
-    await w.find('input[autocomplete="username"]').setValue('david_1024')
-    await w.find('input[type="password"]').setValue('password123')
-    await w.find('form').trigger('submit')
-    await flushPromises()
-    expect(spy).toHaveBeenCalledWith('david_1024', 'password123')
-    expect(router.currentRoute.value.path).toBe('/')
-  })
-
-  it('带 redirect 登录成功 → 直达原目标页', async () => {
-    const auth = useAuthStore()
-    auth.backendAvailable = true
-    vi.spyOn(auth, 'login').mockResolvedValue(true)
     const { w, router } = await mountView('?redirect=/eng.1/standings')
     await w.find('input[autocomplete="username"]').setValue('david_1024')
     await w.find('input[type="password"]').setValue('password123')
     await w.find('form').trigger('submit')
     await flushPromises()
-    expect(router.currentRoute.value.path).toBe('/eng.1/standings')
-  })
-
-  it('开放重定向防护：// 外部域 redirect 落回首页', async () => {
-    const auth = useAuthStore()
-    auth.backendAvailable = true
-    vi.spyOn(auth, 'login').mockResolvedValue(true)
-    const { w, router } = await mountView('?redirect=//evil.example')
-    await w.find('input[autocomplete="username"]').setValue('david_1024')
-    await w.find('input[type="password"]').setValue('password123')
-    await w.find('form').trigger('submit')
-    await flushPromises()
+    expect(spy).toHaveBeenCalledWith('david_1024', 'password123')
     expect(router.currentRoute.value.path).toBe('/')
   })
 

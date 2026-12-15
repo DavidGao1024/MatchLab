@@ -8,8 +8,8 @@ import { t, teamName } from '../../utils/i18n'
 import TeamLogo from '../common/TeamLogo.vue'
 
 const props = withDefaults(
-  defineProps<{ rows: StandingRow[]; league: LeagueSlug; limit?: number; header?: boolean }>(),
-  { limit: 5, header: false },
+  defineProps<{ rows: StandingRow[]; league: LeagueSlug; limit?: number; header?: boolean; accent?: string }>(),
+  { limit: 5, header: false, accent: '' },
 )
 const app = useAppStore()
 const teams = useTeamsStore()
@@ -34,7 +34,7 @@ const shown = computed(() => props.rows.slice(0, props.limit))
       :key="row.teamId"
       class="grid items-center gap-2 border-l-2 px-2 py-1.5 transition-colors hover:bg-white/[0.04]"
       :class="header ? 'grid-cols-[1.4rem_1fr_1.6rem_1.6rem_1.6rem_2.2rem]' : 'grid-cols-[1.4rem_1fr_2.2rem]'"
-      :style="{ borderColor: row.zone === 'ucl' ? 'var(--league-color)' : 'transparent' }"
+      :style="{ borderColor: row.zone === 'ucl' ? (accent || 'var(--league-color)') : 'transparent' }"
     >
       <span class="font-score text-sm" :class="row.rank === 1 ? 'text-white' : 'text-slate-400'">{{ row.rank }}</span>
       <span class="flex min-w-0 items-center gap-2">
@@ -44,7 +44,7 @@ const shown = computed(() => props.rows.slice(0, props.limit))
       <span v-if="header" class="tabular text-center text-[11px] text-slate-400">{{ row.won }}</span>
       <span v-if="header" class="tabular text-center text-[11px] text-slate-400">{{ row.drawn }}</span>
       <span v-if="header" class="tabular text-center text-[11px] text-slate-400">{{ row.lost }}</span>
-      <span class="font-score text-right text-base text-white">{{ row.points }}</span>
+      <span class="font-score text-right text-base text-white">{{ row.points }}<sup v-if="row.deduction" class="ml-0.5 font-mono-d text-[8px] text-amber-300">-{{ row.deduction }}</sup></span>
     </div>
   </div>
 </template>

@@ -121,7 +121,7 @@ describe('AppHeader 账号入口（子项目 3）', () => {
     expect(link.text()).toContain('登录')
   })
 
-  it('后端可用 + 已登录：用户名 + 退出按钮，点击调 logout', async () => {
+  it('后端可用 + 已登录：头像菜单，点开后见用户名 + 退出登录', async () => {
     const { useAuthStore } = await import('../../src/stores/auth')
     const { vi } = await import('vitest')
     const auth = useAuthStore()
@@ -134,12 +134,16 @@ describe('AppHeader 账号入口（子项目 3）', () => {
     const w = mount(AppHeader, { global: { plugins: [router] } })
     expect(w.text()).toContain('david_1024')
     expect(w.find('a[href="/login"]').exists()).toBe(false)
-    const outBtn = w.findAll('button').find((b) => b.text().includes('退出'))!
+    // 菜单默认收起
+    expect(w.find('[role="menu"]').exists()).toBe(false)
+    await w.find('button[aria-haspopup="menu"]').trigger('click')
+    expect(w.find('[role="menu"]').exists()).toBe(true)
+    const outBtn = w.findAll('[role="menuitem"]').find((b) => b.text().includes('退出登录'))!
     await outBtn.trigger('click')
     expect(spy).toHaveBeenCalled()
   })
 
-  it('管理员：出现「管理」入口；非管理员零出现', async () => {
+  it('管理员：菜单内含管理后台入口；非管理员零出现', async () => {
     const { useAuthStore } = await import('../../src/stores/auth')
     const auth = useAuthStore()
     auth.backendAvailable = true
@@ -149,12 +153,14 @@ describe('AppHeader 账号入口（子项目 3）', () => {
     router.push('/')
     await router.isReady()
     const w = mount(AppHeader, { global: { plugins: [router] } })
-    const adminLink = w.find('a[href="/admin"]')
+    await w.find('button[aria-haspopup="menu"]').trigger('click')
+    const adminLink = w.find('[role="menu"] a[href="/admin"]')
     expect(adminLink.exists()).toBe(true)
-    expect(adminLink.text()).toContain('管理')
+    expect(adminLink.text()).toContain('管理后台')
+    expect(w.text()).toContain('管理员')
 
     auth.isAdmin = false
     await nextTick()
-    expect(w.find('a[href="/admin"]').exists()).toBe(false)
+    expect(w.find('[role="menu"] a[href="/admin"]').exists()).toBe(false)
   })
 })

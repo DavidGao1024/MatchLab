@@ -26,6 +26,15 @@ onMounted(() => userStore.init())
 
 const focus = FOCUS_LEAGUE
 const others = LEAGUE_SLUGS.filter((l) => l !== focus)
+const zh = computed(() => app.lang === 'zh')
+
+// 联赛区头：焦点赛季标签（欧洲制跨年后两位）
+const seasonMeta = computed(() => {
+  const info = app.leagueInfo(focus)
+  const s = info?.season ?? ''
+  const label = info?.seasonType === 'calendar' ? s : `${s}-${String((Number(s) + 1) % 100).padStart(2, '0')}`
+  return zh.value ? `${label} 赛季 · 实时计算` : `${label} season · live computed`
+})
 
 // 订阅区网格列数：电脑端永远占满一行——1 队通栏、2 队对半、3 队三分（设计稿 §六）；
 // 三个类名均为静态字面量，保证 Tailwind 按需编译能扫到
@@ -99,14 +108,18 @@ const stripPicks = computed(() =>
     <DataLoading v-else-if="loading && !standings.rows[focus]" kind="cards" />
     <template v-else>
       <!-- ① 订阅主队卡片（无订阅 → 引导去积分榜订阅） -->
-      <section v-if="userStore.initialized" class="mb-4">
-        <div v-if="userStore.subscriptions.length === 0">
-          <EmptyState
-            :title="t('home.emptySubTitle', app.lang)"
-            :body="t('home.emptySubBody', app.lang)"
-          />
+      <section v-if="userStore.initialized">
+        <div class="mb-3 flex items-baseline gap-2.5">
+          <h2 class="font-cond text-[15px] font-medium tracking-wide text-white">{{ zh ? '我的主队' : 'My teams' }}</h2>
+          <span class="font-mono-d text-[10px] text-slate-600">{{ userStore.subscriptions.length }} / 3 {{ zh ? '订阅' : 'subs' }}</span>
+          <span class="h-px flex-1 bg-white/10"></span>
         </div>
-        <div class="grid gap-3" :class="subGridCols">
+        <EmptyState
+          v-if="userStore.subscriptions.length === 0"
+          :title="t('home.emptySubTitle', app.lang)"
+          :body="t('home.emptySubBody', app.lang)"
+        />
+        <div v-else class="grid gap-3" :class="subGridCols">
           <MyTeamCard
             v-for="sub in userStore.subscriptions"
             :key="sub.teamId"
@@ -116,11 +129,29 @@ const stripPicks = computed(() =>
       </section>
 
       <!-- ② 昨日战报转播带（回看窗内查不到完赛则不出，规格 v2.0） -->
-      <MatchdayStrip v-if="strip && stripPicks.length" :day="strip.day" :picks="stripPicks" />
+      <template v-if="strip && stripPicks.length">
+        <div class="mb-3 mt-6 flex items-baseline gap-2.5">
+          <h2 class="font-cond text-[15px] font-medium tracking-wide text-white">{{ zh ? '昨日战报' : 'Latest results' }}</h2>
+          <span class="font-mono-d text-[10px] text-slate-600">{{ zh ? '七联赛轮转 · 封顶 4 场' : 'cross-league · max 4' }}</span>
+          <span class="h-px flex-1 bg-white/10"></span>
+        </div>
+        <MatchdayStrip :day="strip.day" :picks="stripPicks" />
+      </template>
 
-      <!-- ② 联赛板块：七联赛等宽卡（3 列） -->
-      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 flex-1">
-        <LeagueCard v-for="l in LEAGUE_SLUGS" :key="l" :league="l" />
+      <!-- ③ 联赛板块：焦点联赛宽卡 + 六联赛卡（xl 四列 / lg 三列 / 移动单列，无孤儿卡） -->
+      <div class="mb-3 mt-6 flex items-baseline gap-2.5">
+        <h2 class="font-cond text-[15px] font-medium tracking-wide text-white">{{ zh ? '联赛积分榜' : 'League tables' }}</h2>
+        <span class="font-mono-d text-[10px] text-slate-600">{{ seasonMeta }}</span>
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+      <div class="grid flex-1 grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <LeagueCard
+          v-for="l in LEAGUE_SLUGS"
+          :key="l"
+          :league="l"
+          :feature="l === focus"
+          :class="l === focus ? 'sm:col-span-2 lg:col-span-3 xl:col-span-2' : ''"
+        />
       </div>
     </template>
   </div>

@@ -5,6 +5,7 @@ import { useAppStore } from '../../stores/app'
 import { useAuthStore } from '../../stores/auth'
 import { isLeagueSlug } from '../../utils/constants'
 import FavoritesDropdown from './FavoritesDropdown.vue'
+import UserMenu from './UserMenu.vue'
 import LeagueTabs from './LeagueTabs.vue'
 import LeagueSubNav from './LeagueSubNav.vue'
 import SearchBar from '../common/SearchBar.vue'
@@ -70,23 +71,8 @@ const hasActiveLeague = computed(() => {
         >
           {{ app.lang === 'zh' ? '登录' : 'Sign in' }}
         </router-link>
-        <div v-else class="shrink-0 flex items-center gap-1.5">
-          <router-link
-            v-if="auth.isAdmin"
-            to="/admin"
-            class="text-[11px] font-mono-d border border-amber-400/30 rounded-full px-2.5 py-1 text-amber-300 hover:text-amber-200 transition-colors"
-          >
-            {{ app.lang === 'zh' ? '管理' : 'Admin' }}
-          </router-link>
-          <span class="text-[11px] text-slate-300 max-w-[72px] truncate" :title="auth.user">{{ auth.user }}</span>
-          <button
-            type="button"
-            class="text-[11px] font-mono-d border border-white/15 rounded-full px-2.5 py-1 text-slate-400 hover:text-white transition-colors"
-            @click="auth.logout()"
-          >
-            {{ app.lang === 'zh' ? '退出' : 'Sign out' }}
-          </button>
-        </div>
+        <!-- 首页重设计：名字/管理/退出收进头像菜单 -->
+        <UserMenu v-else />
       </template>
       <button
         type="button"

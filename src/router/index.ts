@@ -36,13 +36,14 @@ const router = createRouter({
 // 登录墙（子项目 3 追加，2026-12-14）：仅后端可用线路（CF）生效；GH 无后端维持公开体验。
 // 守卫 await auth.init()（幂等 + 并发闸 + 8s 超时）：老访客会话验完直达，不闪登录页；
 // 探测失败暂时放行（可用性优先，网络抖动不把所有人锁死）。
+// 登录完一律进首页（总司令拍板 2026-12-15），不带 redirect 回原页。
 router.beforeEach(async (to) => {
   const league = to.params.league
   if (typeof league === 'string' && !isLeagueSlug(league)) return '/'
   const auth = useAuthStore()
   await auth.init()
   if (auth.backendAvailable && !auth.user && to.name !== 'login') {
-    return { path: '/login', query: { redirect: to.fullPath } }
+    return '/login'
   }
   return true
 })

@@ -24,10 +24,10 @@ const auth = useAuthStore()
 // 登录页自带极简顶栏/底栏，全站页头页脚让位（样式稿 login-wall）
 const isLoginRoute = computed(() => route.name === 'login')
 
-// 会话中途过期（API 401 清登录态）或退出登录 → 弹回登录页并带上原目标（登录墙）
+// 会话中途过期（API 401 清登录态）或退出登录 → 弹回登录页（登录墙；登录后一律进首页）
 watch(() => auth.user, (u, old) => {
   if (old && !u && route.name !== 'login') {
-    router.push({ path: '/login', query: { redirect: route.fullPath } })
+    router.push('/login')
   }
 })
 

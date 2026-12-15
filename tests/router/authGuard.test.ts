@@ -26,16 +26,15 @@ beforeEach(async () => {
 })
 
 describe('登录墙路由守卫（CF 线路）', () => {
-  it('未登录访问内容页 → 弹回登录页并带 redirect', async () => {
+  it('未登录访问内容页 → 弹回登录页（不带 redirect，登录后一律进首页）', async () => {
     await router.push('/eng.1/standings')
     expect(router.currentRoute.value.path).toBe('/login')
-    expect(router.currentRoute.value.query.redirect).toBe('/eng.1/standings')
+    expect(router.currentRoute.value.query.redirect).toBeUndefined()
   })
 
   it('未登录访问首页同样被拦', async () => {
     await router.push('/')
     expect(router.currentRoute.value.path).toBe('/login')
-    expect(router.currentRoute.value.query.redirect).toBe('/')
   })
 
   it('已登录 → 直达内容页', async () => {

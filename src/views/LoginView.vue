@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { useRoute, useRouter } from 'vue-router'
+import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
 import { useAppStore } from '../stores/app'
 import { LEAGUE_SLUGS } from '../utils/constants'
@@ -8,7 +8,6 @@ import LeagueLogo from '../components/common/LeagueLogo.vue'
 
 const auth = useAuthStore()
 const app = useAppStore()
-const route = useRoute()
 const router = useRouter()
 
 const mode = ref<'login' | 'invite'>('login')
@@ -18,13 +17,6 @@ const inviteCode = ref('')
 const localError = ref<string | null>(null)
 
 const zh = computed(() => app.lang === 'zh')
-
-/** redirect 只收站内路径（防开放重定向）：/ 开头且非 // 协议相对 */
-const redirectTarget = computed(() => {
-  const r = route.query.redirect
-  return typeof r === 'string' && r.startsWith('/') && !r.startsWith('//') ? r : '/'
-})
-const hasRedirect = computed(() => typeof route.query.redirect === 'string' && route.query.redirect !== '/')
 
 function switchMode(m: 'login' | 'invite') {
   mode.value = m
@@ -56,7 +48,8 @@ async function submit() {
     : await auth.register(username.value, password.value, inviteCode.value.trim())
   if (!ok) return
   await auth.resolveMigrationIfAny()
-  router.push(redirectTarget.value)
+  // 总司令拍板（2026-12-15）：登录完一律进首页，不做回原页
+  router.push('/')
 }
 
 async function doLogout() {
@@ -85,18 +78,6 @@ async function doLogout() {
     </div>
 
     <div class="flex-1 flex flex-col items-center px-4 py-10 md:py-12">
-      <!-- redirect 提示：从分享链接被拦时明示去向（锁为线图标，不用 emoji） -->
-      <div
-        v-if="hasRedirect && auth.backendAvailable && !auth.user"
-        class="flex items-center gap-2 text-xs text-slate-400 border border-white/10 rounded-full px-4 py-2 mb-6 bg-white/[0.03]"
-      >
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-amber-300 shrink-0" aria-hidden="true">
-          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-        </svg>
-        <span>{{ zh ? '您访问的页面需要登录，登录后自动返回' : 'The page you requested requires sign-in. You will return there after.' }}</span>
-      </div>
-
       <div class="w-full max-w-sm rounded-2xl border border-white/10 bg-[#11162a]/80 p-6 backdrop-blur">
         <!-- 后端不可用（GH 线路直达）：提示，无表单 -->
         <template v-if="!auth.backendAvailable">

@@ -105,13 +105,13 @@ async function mountCard() {
 }
 
 describe('队旗卡·结构', () => {
-  it('渲染队名 + 旗面 + 四格数据', async () => {
+  it('渲染队名 + 旗面 + 战绩六格（v5 整卡全铺）', async () => {
     injectStoreData()
     mockEmptyEvents()
     const w = await mountCard()
     expect(w.text()).toContain('Arsenal')
     expect(w.find('.flag').exists()).toBe(true)
-    expect(w.findAll('.stat-cell').length).toBe(4)
+    expect(w.findAll('.stat-cell').length).toBe(6)
   })
 
   it('球队主色上根节点：--flag-main 含 team.color，--accent 已收', async () => {
@@ -218,7 +218,7 @@ describe('队旗卡·交互与降级', () => {
     expect(pushSpy).toHaveBeenCalledWith('/eng.1/team/359')
   })
 
-  it('standings 未加载 → 四格占位不阻塞、无排名徽章', async () => {
+  it('standings 未加载 → 六格占位不阻塞、无排名徽章', async () => {
     injectStoreData({ standing: null })
     mockEmptyEvents()
     const w = await mountCard()
@@ -226,7 +226,7 @@ describe('队旗卡·交互与降级', () => {
     expect(w.text()).not.toContain('26')
     expect(w.find('.flag-rank').exists()).toBe(false)
     const vals = w.findAll('.stat-val')
-    expect(vals.length).toBe(4)
+    expect(vals.length).toBe(6)
     for (const v of vals) expect(v.text()).toBe('–')
   })
 })

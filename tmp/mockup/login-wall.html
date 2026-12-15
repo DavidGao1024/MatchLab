@@ -67,16 +67,7 @@
     flex: 1; display: flex; flex-direction: column; align-items: center;
     padding: 40px 16px 28px;
   }
-  /*  redirect 提示条：模拟从分享链接进来被拦 */
-  .redirect-note {
-    display: flex; align-items: center; gap: 8px;
-    font-size: 12px; color: var(--dim);
-    border: 1px solid var(--line); border-radius: 999px;
-    padding: 7px 16px; margin-bottom: 26px;
-    background: rgba(255,255,255,0.03);
-  }
-  .redirect-note .lock { color: var(--gold); }
-  .redirect-note b { color: var(--txt); font-weight: 600; }
+  /* redirect 提示条已按总司令拍板移除（2026-12-15）：登录完一律进首页 */
   /* 卡片 */
   .card {
     width: 100%; max-width: 400px;
@@ -146,13 +137,8 @@
   </header>
 
   <main>
-    <div class="redirect-note">
-      <span class="lock">🔒</span>
-      <span id="redirectText">您访问的 <b>英超 · 积分榜</b> 需要登录，登录后自动返回</span>
-    </div>
-
     <div class="card">
-      <h1 id="title">欢迎回来</h1>
+      <h1 id="title">登录 MatchLab</h1>
       <div class="sub" id="subtitle">私密站点 · 凭邀请码加入</div>
       <div class="tabs">
         <button id="tabLogin" class="on" onclick="setMode('login')">登录</button>
@@ -197,25 +183,23 @@
   let mode = 'login', lang = 'zh';
   const T = {
     zh: {
-      titleLogin: '欢迎回来', titleReg: '凭邀请加入',
+      titleLogin: '登录 MatchLab', titleReg: '凭邀请加入',
       sub: '私密站点 · 凭邀请码加入',
       login: '登录', reg: '邀请', submitLogin: '登录', submitReg: '接受邀请并登录',
       user: '用户名', pass: '密码', code: '邀请码',
       codeHint: '邀请码向站长获取，一码一号，用后即失效',
       privacy: '账号用于跨设备同步订阅与收藏<br />密码加盐哈希存储，不存明文',
-      redirect: '您访问的 <b>英超 · 积分榜</b> 需要登录，登录后自动返回',
       tagline: '七大联赛 · 数据尽览',
       footer: '数据来源 ESPN · 仅供个人学习欣赏 · 与本站无官方关联',
       langBtn: '中 / EN',
     },
     en: {
-      titleLogin: 'Welcome back', titleReg: 'Join by invitation',
+      titleLogin: 'Sign in to MatchLab', titleReg: 'Join by invitation',
       sub: 'Private site · invite code required',
       login: 'Sign in', reg: 'Invite', submitLogin: 'Sign in', submitReg: 'Accept invite & sign in',
       user: 'Username', pass: 'Password', code: 'Invite code',
       codeHint: 'Get an invite code from the owner. One code, one account.',
       privacy: 'Syncs subscriptions & favorites across devices<br />Passwords salted & hashed, never plain text',
-      redirect: '<b>EPL · Standings</b> requires sign-in. You will return there after.',
       tagline: 'SEVEN LEAGUES · ALL THE DATA',
       footer: 'Data from ESPN · For personal use only · Not affiliated',
       langBtn: 'EN / 中',
@@ -233,7 +217,6 @@
     document.getElementById('lblCode').textContent = t.code;
     document.getElementById('codeHint').textContent = t.codeHint;
     document.getElementById('privacy').innerHTML = t.privacy;
-    document.getElementById('redirectText').innerHTML = t.redirect;
     document.getElementById('tagline').textContent = t.tagline;
     document.getElementById('footer').textContent = t.footer;
     document.getElementById('langBtn').textContent = t.langBtn;

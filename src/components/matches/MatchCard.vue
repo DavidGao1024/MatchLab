@@ -11,7 +11,7 @@ import type { Team } from '../../types/models'
 import TeamLogo from '../common/TeamLogo.vue'
 import LeagueLogo from '../common/LeagueLogo.vue'
 
-const props = withDefaults(defineProps<{ match: Match; league: LeagueSlug; featured?: boolean; plain?: boolean; leagueTag?: string }>(), { featured: false, plain: false, leagueTag: undefined })
+const props = withDefaults(defineProps<{ match: Match; league: LeagueSlug; featured?: boolean; plain?: boolean; leagueTag?: string; scoreboard?: boolean }>(), { featured: false, plain: false, leagueTag: undefined, scoreboard: false })
 const app = useAppStore()
 const tz = useTimezone()
 const teams = useTeamsStore()
@@ -45,7 +45,48 @@ const scoreCls = computed(() => (tone.value.home === 'draw' && props.match.statu
 </script>
 
 <template>
+  <!-- 战报横排卡（首页重设计 2026-12-15）：比分居中，左右队徽 44px、队名压徽下；仅 scoreboard 变体走此支 -->
   <article
+    v-if="scoreboard"
+    :id="`match-${match.eventId}`"
+    class="group relative cursor-pointer rounded-xl border px-3 pb-3 pt-4 transition-colors"
+    :class="featured ? 'border-[var(--league-color)] bg-[#191036]' : 'border-white/10 bg-[#131a2b] hover:border-white/25'"
+    @click="open"
+  >
+    <LeagueLogo v-if="leagueTag" :league="league" :size="15" :label="leagueTag" class="absolute right-2.5 top-2" />
+    <div class="mt-1 grid grid-cols-[1fr_auto_1fr] items-center gap-2">
+      <div class="flex min-w-0 flex-col items-center gap-1.5">
+        <span :class="tone.home === 'lose' ? 'opacity-55' : ''"><TeamLogo :team="homeTeam" :size="44" /></span>
+        <span class="w-full truncate text-center font-cond text-[11px]" :class="NAME_CLS[tone.home]">{{ teamName(match.home.name, app.lang) }}</span>
+      </div>
+      <div class="px-0.5 text-center">
+        <template v-if="match.status === 'post'">
+          <div class="font-score text-3xl leading-none tracking-wide" :class="scoreCls">
+            {{ match.home.score }}<span class="mx-1 text-slate-600">–</span>{{ match.away.score }}
+          </div>
+          <div class="mt-1.5 font-mono-d text-[8px] tracking-[0.2em] text-slate-600">FT</div>
+        </template>
+        <template v-else-if="match.status === 'in'">
+          <span class="inline-flex items-center gap-1.5">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="font-score text-xl text-red-300">{{ match.clock ?? '—' }}</span>
+          </span>
+          <div class="font-score text-lg text-slate-300">{{ match.home.score }} - {{ match.away.score }}</div>
+        </template>
+        <template v-else>
+          <span class="font-score text-xl text-slate-400">{{ t('match.vs', app.lang) }}</span>
+        </template>
+      </div>
+      <div class="flex min-w-0 flex-col items-center gap-1.5">
+        <span :class="tone.away === 'lose' ? 'opacity-55' : ''"><TeamLogo :team="awayTeam" :size="44" /></span>
+        <span class="w-full truncate text-center font-cond text-[11px]" :class="NAME_CLS[tone.away]">{{ teamName(match.away.name, app.lang) }}</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- 默认横条卡（赛程页等）：字节级不动 -->
+  <article
+    v-else
     :id="`match-${match.eventId}`"
     class="group cursor-pointer rounded-lg border px-4 py-2.5 transition-all hover:translate-x-1"
     :class="featured ? 'border-[var(--league-color)] bg-[#191036]' : 'border-white/10 bg-[#131a2b] hover:border-[var(--league-color)] hover:bg-[#171f33]'"

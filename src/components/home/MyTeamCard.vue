@@ -23,6 +23,7 @@ const nextMatch = ref<Match | null>(null)
 const loading = ref(true)
 const error = ref('')
 
+const zh = computed(() => app.lang === 'zh')
 const team = computed<Team | undefined>(() => teams.teamById(props.subscription.league, props.subscription.teamId))
 // 球队数据未加载时的兜底身（队徽圆牌与旗色用联赛色顶着）
 const flagTeam = computed<Team>(() => team.value ?? {
@@ -35,7 +36,7 @@ const flagTeam = computed<Team>(() => team.value ?? {
   logo: '',
   logoDark: '',
 })
-// 真彩旗面主题（设计稿 2026-08-28，与详情页同一套 flagTheme）
+// 真彩旗面主题（v5 整卡全铺 2026-12-15：平光材料 + 淡针纹 + 发丝边框，与首页内容区同语言）
 const theme = computed(() => flagTheme(flagTeam.value.color, flagTeam.value.alternateColor))
 const themeVars = computed(() => ({
   '--flag-main': flagTeam.value.color,
@@ -49,9 +50,9 @@ const standing = computed<StandingRow | undefined>(() => {
 })
 const leagueLabel = computed(() => {
   const info = app.leagueInfo(props.subscription.league)
-  const zh = info?.nameZh
+  const zhName = info?.nameZh
   const en = info?.name ?? props.subscription.league.toUpperCase()
-  return app.lang === 'zh' && zh ? `${zh} · ${en}` : en
+  return app.lang === 'zh' && zhName ? `${zhName} · ${en}` : en
 })
 
 const live = computed<Match | null>(() =>
@@ -60,6 +61,19 @@ const heroMatch = computed<Match | null>(() => live.value ?? todayMatch.value ??
 const finalRankText = computed(() => standing.value
   ? t('card.finalRank', app.lang).replace('{n}', String(standing.value.rank))
   : '')
+
+// 对手侧（队徽 + 名 + 主客场标）：档案优先，缺档用比赛自带 logo 兜底
+const opponent = computed(() => {
+  const m = heroMatch.value
+  if (!m) return null
+  const isHome = m.home.id === props.subscription.teamId
+  const side = isHome ? m.away : m.home
+  const t2 = teams.teamById(props.subscription.league, side.id) ?? {
+    id: side.id, name: side.name, shortDisplayName: side.name, abbreviation: side.abbreviation,
+    color: '#1f2937', alternateColor: '', logo: side.logo, logoDark: '',
+  }
+  return { side, isHome, team: t2 }
+})
 
 function isToday(dateStr: string): boolean {
   const d = new Date(dateStr)
@@ -120,9 +134,9 @@ function formatDateLong(iso: string): string {
   const d = new Date(iso)
   const hh = String(d.getHours()).padStart(2, '0')
   const mm = String(d.getMinutes()).padStart(2, '0')
-  const zh = ['周日', '周一', '周二', '周三', '周四', '周五', '周六']
-  const en = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-  const wd = app.lang === 'zh' ? zh[d.getDay()] : en[d.getDay()]
+  const wdZh = ['周日', '周一', '周二', '周三', '周四', '周五', '周六']
+  const wdEn = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+  const wd = app.lang === 'zh' ? wdZh[d.getDay()] : wdEn[d.getDay()]
   return `${d.getMonth() + 1}/${d.getDate()} · ${wd} ${hh}:${mm}`
 }
 </script>
@@ -132,9 +146,9 @@ function formatDateLong(iso: string): string {
     <div v-if="loading" class="state-pad">{{ t('card.loading', app.lang) }}</div>
     <div v-else-if="error" class="state-pad state-err">{{ error }}</div>
     <div v-else class="card-inner">
+      <!-- 左：队色旗面（身份段，点击进球队详情） -->
       <div
         class="flag"
-        :class="{ 'is-light': theme.darkText }"
         role="button"
         tabindex="0"
         :aria-label="displayName(subscription.teamName)"
@@ -142,130 +156,132 @@ function formatDateLong(iso: string): string {
         @keydown.enter="goTeam"
         @keydown.space.prevent="goTeam"
       >
-        <TeamLogo :team="flagTeam" :size="52" />
+        <div class="stripes" aria-hidden="true"></div>
+        <TeamLogo :team="flagTeam" :size="48" />
         <div class="flag-id">
           <h3 class="flag-name">{{ displayName(subscription.teamName) }}</h3>
-          <div class="flag-sub flex items-center gap-1">
-            <LeagueLogo :league="subscription.league" :size="14" />
+          <div class="flag-sub">
+            <LeagueLogo :league="subscription.league" :size="12" />
             <span>{{ leagueLabel }}</span>
           </div>
         </div>
-        <div v-if="standing" class="flag-rank">
-          <span class="num">{{ standing.rank }}</span>
-          <span class="of">/ {{ (standings.rows[subscription.league] ?? []).length || 20 }}</span>
-        </div>
       </div>
+
+      <!-- 右：深底数据区（与联赛卡同风格 #131a2b） -->
       <div class="data">
-        <div class="stat-row">
+        <!-- 战绩六格：排名 / 积分 / 胜 / 平 / 负 / 场次 -->
+        <div class="record">
+          <div class="stat-cell"><div class="stat-label">{{ zh ? '排名' : 'Rank' }}</div><div class="stat-val">{{ standing ? standing.rank : '–' }}</div></div>
+          <div class="stat-cell"><div class="stat-label">{{ t('col.pts', app.lang) }}</div><div class="stat-val val-pts">{{ standing ? standing.points : '–' }}</div></div>
           <div class="stat-cell"><div class="stat-label">{{ t('col.won', app.lang) }}</div><div class="stat-val val-w">{{ standing ? standing.won : '–' }}</div></div>
           <div class="stat-cell"><div class="stat-label">{{ t('col.drawn', app.lang) }}</div><div class="stat-val val-d">{{ standing ? standing.drawn : '–' }}</div></div>
           <div class="stat-cell"><div class="stat-label">{{ t('col.lost', app.lang) }}</div><div class="stat-val val-l">{{ standing ? standing.lost : '–' }}</div></div>
-          <div class="stat-cell stat-pts"><div class="stat-label">{{ t('col.pts', app.lang) }}</div><div class="stat-val val-pts">{{ standing ? standing.points : '–' }}</div></div>
+          <div class="stat-cell"><div class="stat-label">{{ zh ? '场次' : 'P' }}</div><div class="stat-val">{{ standing ? standing.played : '–' }}</div></div>
         </div>
-        <section v-if="live" class="match-block">
-          <div class="match-label"><span class="live-dot"></span>{{ t('card.live', app.lang) }} · {{ live.clock ?? '—' }}</div>
-          <div class="score-line">
-            <span class="score-side">{{ displayName(live.home.name) }}</span>
-            <span class="score-num">{{ live.home.score ?? 0 }} - {{ live.away.score ?? 0 }}</span>
-            <span class="score-side">{{ displayName(live.away.name) }}</span>
+
+        <div class="data-bottom">
+          <!-- 进失球 + 净胜 -->
+          <div class="gd">
+            <div class="stat-label">{{ zh ? '进 / 失' : 'GF / GA' }}</div>
+            <div class="gd-val">{{ standing ? `${standing.goalsFor} / ${standing.goalsAgainst}` : '–' }}</div>
+            <div v-if="standing" class="gd-diff">{{ zh ? '净胜' : 'GD' }} {{ standing.goalDiff >= 0 ? '+' : '' }}{{ standing.goalDiff }}</div>
           </div>
-          <div class="match-venue">◉ {{ venueName(live.venue || '', app.lang) || '—' }}</div>
-        </section>
-        <section v-else-if="heroMatch" class="match-block">
-          <div class="match-label">{{ todayMatch ? t('card.today', app.lang) : t('card.next', app.lang) }} · {{ formatDateLong(heroMatch.date) }}</div>
-          <div class="matchup">
-            <span class="matchup-side">{{ displayName(heroMatch.home.name) }}</span>
-            <span class="matchup-vs">VS</span>
-            <span class="matchup-side">{{ displayName(heroMatch.away.name) }}</span>
+
+          <!-- 比赛段：直播 / 今日 / 下一场 / 赛季收官 -->
+          <div class="matchseg">
+            <template v-if="live">
+              <div class="m-label"><span class="live-dot"></span>{{ t('card.live', app.lang) }} · {{ live.clock ?? '—' }}</div>
+              <div class="score-line">
+                <span class="score-side">{{ displayName(live.home.name) }}</span>
+                <span class="score-num">{{ live.home.score ?? 0 }} - {{ live.away.score ?? 0 }}</span>
+                <span class="score-side">{{ displayName(live.away.name) }}</span>
+              </div>
+              <div class="m-venue">{{ venueName(live.venue || '', app.lang) || '—' }}</div>
+            </template>
+            <template v-else-if="heroMatch && opponent">
+              <div class="m-label">{{ todayMatch ? t('card.today', app.lang) : t('card.next', app.lang) }} · {{ formatDateLong(heroMatch.date) }}</div>
+              <div class="m-opp">
+                <TeamLogo :team="opponent.team" :size="20" />
+                <span class="m-opp-name">{{ displayName(opponent.side.name) }}</span>
+                <span class="m-ha">{{ opponent.isHome ? (zh ? '主场' : 'Home') : (zh ? '客场' : 'Away') }}</span>
+              </div>
+              <div class="m-venue">{{ venueName(heroMatch.venue || '', app.lang) || '—' }}</div>
+            </template>
+            <template v-else>
+              <div class="se-line">{{ t('card.seOver', app.lang) }}<template v-if="finalRankText"> · {{ finalRankText }}</template></div>
+            </template>
           </div>
-          <div class="match-venue">◉ {{ venueName(heroMatch.venue || '', app.lang) || '—' }}</div>
-        </section>
-        <section v-else class="match-block">
-          <div class="se-line">{{ t('card.seOver', app.lang) }}<template v-if="finalRankText"> · {{ finalRankText }}</template></div>
-        </section>
+        </div>
       </div>
     </div>
   </article>
 </template>
 
 <style scoped>
+/* v6（2026-12-15 总司令拍板）：左旗右数——左队色旗面立身份，右深底数据区与联赛卡同风格。
+   平光材料：无玻璃拟态/无重阴影，发丝边框 + 淡针纹 */
 .banner-card {
   container-type: inline-size;
-  border-radius: 14px;
+  position: relative;
+  border-radius: 12px;
   overflow: hidden;
-  background: linear-gradient(160deg, rgba(255,255,255,0.10), rgba(255,255,255,0.03) 55%);
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid rgba(255,255,255,0.16);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), 0 10px 34px rgba(0,0,0,0.32);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #131a2b;
 }
 .state-pad { padding: 16px; font-size: 14px; color: #64748b; }
 .state-err { color: #f87171; }
 
 .card-inner { display: flex; flex-direction: column; }
 
-/* ===== 旗面 ===== */
+/* ===== 左：旗面 ===== */
 .flag {
   position: relative;
-  display: flex; align-items: center; gap: 12px;
-  padding: 16px;
-  border-bottom: 2px solid var(--flag-border);
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px 16px;
   background: var(--flag-main);
   color: var(--flag-text);
   cursor: pointer;
+  overflow: hidden;
 }
-/* 副色细针纹：3px 宽 / 22px 周期 / 116deg */
-.flag::before {
-  content: '';
+.stripes {
   position: absolute; inset: 0;
-  background: repeating-linear-gradient(116deg, transparent 0 22px, var(--flag-stripe) 22px 25px);
+  background: repeating-linear-gradient(90deg, transparent 0 19px, var(--flag-stripe) 19px 22px);
+  opacity: 0.28;
   pointer-events: none;
 }
 .flag > * { position: relative; }
-.flag-id { flex: 1; min-width: 0; }
+.flag-id { min-width: 0; }
 .flag-name {
   font-family: var(--font-cond, sans-serif);
-  font-size: 22px; font-weight: 800; letter-spacing: 0.05em;
-  margin: 0; color: var(--flag-text);
-  -webkit-text-stroke: 0.8px rgba(0,0,0,0.55);
-  paint-order: stroke fill;
-  text-shadow: 0 1px 4px rgba(0,0,0,0.45);
-  overflow-wrap: anywhere;
+  font-size: 17px; font-weight: 600; letter-spacing: 0.03em;
+  margin: 0; overflow-wrap: anywhere;
 }
-.flag-sub {
-  font-size: 11px; letter-spacing: 0.14em; opacity: 0.85; margin-top: 2px;
-  -webkit-text-stroke: 0.6px rgba(0,0,0,0.5);
-  paint-order: stroke fill;
-}
-.flag.is-light .flag-name {
-  -webkit-text-stroke: 0.8px rgba(255,255,255,0.55);
-  text-shadow: 0 1px 3px rgba(255,255,255,0.5);
-}
-.flag.is-light .flag-sub { -webkit-text-stroke: 0.6px rgba(255,255,255,0.5); }
-.flag-rank {
-  background: rgba(0,0,0,0.34);
-  border: 1px solid rgba(255,255,255,0.28);
-  border-radius: 9px; padding: 5px 11px;
-  font-family: var(--font-cond, sans-serif);
-  display: flex; align-items: baseline; gap: 4px;
-}
-.flag-rank .num { font-size: 18px; font-weight: 800; color: #fff; }
-.flag-rank .of { font-size: 10px; color: rgba(255,255,255,0.75); }
-.flag.is-light .flag-rank { background: rgba(15,23,42,0.08); border-color: rgba(15,23,42,0.35); }
-.flag.is-light .flag-rank .num,
-.flag.is-light .flag-rank .of { color: #0f172a; }
+.flag-sub { display: flex; align-items: center; gap: 4px; font-size: 10px; opacity: 0.8; margin-top: 2px; }
 
-/* ===== 数据区 ===== */
-.data { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; }
-.match-block {
-  background: rgba(255,255,255,0.045);
-  border-radius: 8px; padding: 10px 13px;
-}
-.match-label {
+/* ===== 右：深底数据区 ===== */
+.data { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; background: #131a2b; }
+.record { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.stat-cell { text-align: center; background: rgba(255, 255, 255, 0.04); border-radius: 8px; padding: 6px 4px; }
+.stat-label { font-family: var(--font-mono-d, monospace); font-size: 9px; letter-spacing: 0.08em; color: #64748b; }
+.stat-val { font-family: var(--font-score, sans-serif); font-size: 17px; line-height: 1.15; color: #fff; margin-top: 1px; }
+.val-w { color: #34d399; }
+.val-d { color: #cbd5e1; }
+.val-l { color: #f87171; }
+.val-pts { color: #fff; }
+
+.data-bottom { display: flex; gap: 12px; align-items: center; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 10px; }
+/* 进失球：独立格提亮加大（2026-12-15 总司令反馈：不够明显） */
+.gd { text-align: center; background: rgba(255, 255, 255, 0.04); border-radius: 8px; padding: 8px 14px; }
+.gd .stat-label { color: #94a3b8; }
+.gd-val { font-family: var(--font-score, sans-serif); font-size: 24px; line-height: 1.15; color: #fff; }
+.gd-diff { font-family: var(--font-mono-d, monospace); font-size: 10px; color: #94a3b8; margin-top: 2px; }
+
+/* 比赛段：内容相对区块水平+垂直居中（赛季收官/下一场同等待遇，2026-12-15 反馈） */
+.matchseg { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.m-label {
   font-family: var(--font-mono-d, monospace);
-  font-size: 10px; letter-spacing: 0.26em; text-transform: uppercase;
-  color: #94a3b8;
-  display: flex; align-items: center; gap: 6px;
+  font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: #94a3b8; display: flex; align-items: center; justify-content: center; gap: 6px;
 }
 .live-dot {
   display: inline-block; width: 6px; height: 6px; border-radius: 50%;
@@ -273,45 +289,32 @@ function formatDateLong(iso: string): string {
   animation: pulse 1.2s ease-in-out infinite;
 }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
-.matchup { display: flex; align-items: center; gap: 9px; margin-top: 5px; flex-wrap: wrap; }
-.matchup-side {
-  font-family: var(--font-cond, sans-serif);
-  font-size: 17px; font-weight: 800; color: #fff;
-  overflow-wrap: anywhere;
-}
-.matchup-vs { font-size: 11px; color: #64748b; }
-.match-venue {
-  margin-top: 4px;
-  font-family: var(--font-mono-d, monospace);
-  font-size: 10px; letter-spacing: 0.12em; color: #64748b;
-}
-.score-line { display: flex; align-items: baseline; gap: 10px; margin-top: 5px; flex-wrap: wrap; }
-.score-side { font-family: var(--font-cond, sans-serif); font-size: 15px; font-weight: 700; color: #fff; }
-.score-num { font-family: var(--font-cond, sans-serif); font-size: 26px; font-weight: 800; color: #fff; }
-.se-line { font-family: var(--font-cond, sans-serif); font-size: 15px; color: #cbd5e1; }
+.score-line { display: flex; align-items: baseline; justify-content: center; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
+.score-side { font-family: var(--font-cond, sans-serif); font-size: 13px; font-weight: 600; color: #fff; }
+.score-num { font-family: var(--font-score, sans-serif); font-size: 24px; color: #fff; }
+.m-opp { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 4px; font-size: 12px; font-weight: 500; color: #e2e8f0; }
+.m-opp-name { overflow-wrap: anywhere; }
+.m-ha { font-size: 9px; padding: 1px 6px; border-radius: 4px; background: rgba(255, 255, 255, 0.06); color: #94a3b8; }
+.m-venue { font-family: var(--font-mono-d, monospace); font-size: 9px; color: #64748b; margin-top: 3px; }
+.se-line { font-family: var(--font-cond, sans-serif); font-size: 14px; color: #cbd5e1; }
 
-.stat-row { display: flex; gap: 6px; }
-.stat-cell {
-  flex: 1; background: rgba(255,255,255,0.045);
-  border-radius: 8px; padding: 7px 4px; text-align: center;
-}
-.stat-label { font-family: var(--font-mono-d, monospace); font-size: 9px; letter-spacing: 0.2em; color: #64748b; }
-.stat-val { font-family: var(--font-mono-d, monospace); font-size: 17px; font-weight: 800; color: #fff; margin-top: 1px; }
-.val-w { color: #10b981; }
-.val-d { color: #cbd5e1; }
-.val-l { color: #ef4444; }
-.val-pts { color: #fff; }
-
-/* ===== 宽形态：单卡通栏，左旗右数（设计稿 §3.2，断点 640px）===== */
-@container (min-width: 640px) {
+/* 宽形态（卡宽 ≥600px）：左旗右数，旗面纵向居中 */
+@container (min-width: 600px) {
   .card-inner { flex-direction: row; align-items: stretch; }
   .flag {
     width: 34%; min-width: 180px; max-width: 280px;
     flex-direction: column; justify-content: center; text-align: center;
-    padding: 20px 16px;
+    padding: 18px 16px;
+    border-right: 1px solid var(--flag-border);
   }
-  .flag-id { flex: none; width: 100%; }
-  .flag-rank { margin: 8px auto 0; }
-  .data { flex: 1; justify-content: center; padding: 16px 20px; }
+  .flag-id { width: 100%; }
+  .flag-sub { justify-content: center; }
+  .data { flex: 1; justify-content: center; padding: 14px 16px; }
+}
+/* 窄形态：数据底排纵堆 */
+@container (max-width: 599px) {
+  .data-bottom { flex-direction: column; align-items: stretch; gap: 8px; }
+  .gd { display: flex; align-items: baseline; justify-content: center; gap: 8px; padding: 8px 14px; }
+  .gd-diff { margin-top: 0; }
 }
 </style>

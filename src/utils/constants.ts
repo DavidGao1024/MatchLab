@@ -37,6 +37,17 @@ export const ZONE_CONFIG: Record<LeagueSlug, ZoneConfig> = {
 /** 分阶段联赛的积分榜过滤阶段（欧冠只计联赛阶段，淘汰赛只进赛程） */
 export const STANDINGS_STAGE: Partial<Record<LeagueSlug, string>> = { 'uefa.champions': 'league-phase' }
 
+/** 联赛强调色（首页卡脊柱/区带用）：深色联赛色提亮保辨识，其余用官方色（2026-12-15 首页重设计） */
+export const LEAGUE_ACCENT: Record<LeagueSlug, string> = {
+  'eng.1': '#9D4EDD',
+  'esp.1': '#EE8707',
+  'ita.1': '#008FD7',
+  'ger.1': '#D20100',
+  'fra.1': '#3B5BDB',
+  'chn.1': '#C8102E',
+  'uefa.champions': '#2E5BFF',
+}
+
 export type Zone = 'ucl' | 'uel' | 'playoff' | 'rel'
 
 /** 名次对应的区带，无区带返回 null */
