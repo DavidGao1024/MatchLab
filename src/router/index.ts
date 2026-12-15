@@ -33,18 +33,27 @@ const router = createRouter({
 })
 
 // 联赛参数非法 → 打回首页（规格规则 6）。月份格式校验在 ScheduleView 内做（回落默认月份）
-// 登录墙（子项目 3 追加，2026-12-14）：仅后端可用线路（CF）生效；GH 无后端维持公开体验。
-// 守卫 await auth.init()（幂等 + 并发闸 + 8s 超时）：老访客会话验完直达，不闪登录页；
-// 探测失败暂时放行（可用性优先，网络抖动不把所有人锁死）。
-// 登录完一律进首页（总司令拍板 2026-12-15），不带 redirect 回原页。
+// 登录墙（子项目 3 追加，2026-12-15）：仅后端可用线路（CF）生效；GH 无后端维持公开体验。
+// 放行前必验服务端（总司令拍板）：账号可能已失效，只信复检结果不信 pinia 旧态；
+// 日常浏览超 5 分钟未验则复验（节流，不每页都打）；探测失败暂时放行（可用性优先）。
+const REVERIFY_MS = 5 * 60 * 1000
 router.beforeEach(async (to) => {
   const league = to.params.league
   if (typeof league === 'string' && !isLeagueSlug(league)) return '/'
   const auth = useAuthStore()
   await auth.init()
-  if (auth.backendAvailable && !auth.user && to.name !== 'login') {
-    return '/login'
+  if (to.name === 'login') {
+    // 进登录页前必验：会话仍有效 → 直接回首页（不让输入）；失效/无会话 → 出表单
+    if (auth.backendAvailable && await auth.checkSession()) return '/'
+    return true
   }
+  if (auth.backendAvailable && auth.user) {
+    if (Date.now() - auth.lastVerifiedAt > REVERIFY_MS && !(await auth.checkSession())) {
+      return '/login'
+    }
+    return true
+  }
+  if (auth.backendAvailable && !auth.user) return '/login'
   return true
 })
 

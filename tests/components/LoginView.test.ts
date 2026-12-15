@@ -7,6 +7,9 @@ import { nextTick } from 'vue'
 import LoginView from '../../src/views/LoginView.vue'
 import { useAuthStore } from '../../src/stores/auth'
 
+const mockFetch = vi.fn()
+globalThis.fetch = mockFetch as any
+
 function makeRouter() {
   return createRouter({
     history: createMemoryHistory(),
@@ -21,6 +24,9 @@ function makeRouter() {
 beforeEach(() => {
   localStorage.clear()
   sessionStorage.clear()
+  mockFetch.mockReset()
+  // 默认会话复检 401（未登录），各用例自行覆写
+  mockFetch.mockImplementation(() => Promise.resolve({ ok: false, status: 401, json: async () => ({}) }))
   setActivePinia(createPinia())
 })
 
@@ -29,6 +35,7 @@ async function mountView(query = '') {
   router.push('/login' + query)
   await router.isReady()
   const w = mount(LoginView, { global: { plugins: [router] } })
+  await flushPromises()
   return { w, router }
 }
 
@@ -113,16 +120,11 @@ describe('LoginView 门面（登录墙样式稿）', () => {
     expect(w.find('[role="alert"]').text()).toBe('用户名或密码错误')
   })
 
-  it('已登录直达：身份面板 + 退出按钮', async () => {
+  it('无有效会话 → 出表单（会话验真归路由守卫，本页只管输入）', async () => {
     const auth = useAuthStore()
     auth.backendAvailable = true
-    auth.user = 'david_1024'
-    const spy = vi.spyOn(auth, 'logout').mockResolvedValue(undefined)
+    auth.user = null
     const { w } = await mountView()
-    expect(w.text()).toContain('david_1024')
-    expect(w.find('form').exists()).toBe(false)
-    const outBtn = w.findAll('button').find((b) => b.text().includes('退出登录'))!
-    await outBtn.trigger('click')
-    expect(spy).toHaveBeenCalled()
+    expect(w.find('form').exists()).toBe(true)
   })
 })

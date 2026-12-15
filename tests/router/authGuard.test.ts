@@ -16,12 +16,18 @@ beforeEach(async () => {
   mockFetch.mockReset()
   __resetAuthInitForTests()
   setActivePinia(createPinia())
-  // 默认：后端可用、已探测、未登录（各用例自行改）
+  // 默认：后端可用、已探测、未登录、刚验过（各用例自行改）
   const auth = useAuthStore()
   auth.probed = true
   auth.backendAvailable = true
   auth.user = null
-  mockFetch.mockImplementation(() => ok({ ok: true }))
+  auth.lastVerifiedAt = Date.now()
+  // 默认 me 401（未登录），其余端点 ok
+  mockFetch.mockImplementation((input: unknown) => {
+    const url = String(input)
+    if (url.includes('api/auth/me')) return Promise.resolve({ ok: false, status: 401, json: async () => ({}) })
+    return ok({ ok: true })
+  })
   await router.push('/login')
 })
 
@@ -46,6 +52,36 @@ describe('登录墙路由守卫（CF 线路）', () => {
 
   it('登录页自身豁免', async () => {
     await router.push('/login')
+    expect(router.currentRoute.value.path).toBe('/login')
+  })
+
+  it('已登录访问登录页 → 服务端验真后回首页（不让输入）', async () => {
+    const auth = useAuthStore()
+    auth.user = 'david_1024'
+    mockFetch.mockImplementation((input: unknown) => {
+      const url = String(input)
+      if (url.includes('api/auth/me')) return ok({ username: 'david_1024', isAdmin: false })
+      return ok({ ok: true })
+    })
+    await router.push('/') // 先离开 /login，避免重复导航被 vue-router 去重
+    await router.push('/login')
+    expect(router.currentRoute.value.path).toBe('/')
+  })
+
+  it('会话已失效（me 401）访问登录页 → 不放行，出登录页', async () => {
+    const auth = useAuthStore()
+    auth.user = 'david_1024' // pinia 旧态，但服务端 me 默认 401
+    await router.push('/')
+    await router.push('/login')
+    expect(router.currentRoute.value.path).toBe('/login')
+    expect(auth.user).toBeNull() // 复检 401 清态
+  })
+
+  it('超 5 分钟未验 + 复验失效 → 内容页弹回登录页', async () => {
+    const auth = useAuthStore()
+    auth.user = 'david_1024'
+    auth.lastVerifiedAt = Date.now() - 6 * 60 * 1000
+    await router.push('/eng.1/standings')
     expect(router.currentRoute.value.path).toBe('/login')
   })
 

@@ -24,6 +24,8 @@ interface AuthState {
   error: string | null
   pendingMigration: boolean
   pushing: boolean
+  /** 上次服务端验会话成功的时间戳（路由复验节流用） */
+  lastVerifiedAt: number
 }
 
 let pushTimer: ReturnType<typeof setTimeout> | null = null
@@ -52,6 +54,7 @@ export const useAuthStore = defineStore('auth', {
     error: null,
     pendingMigration: false,
     pushing: false,
+    lastVerifiedAt: 0,
   }),
   actions: {
     /** 启动初始化（幂等 + 并发闸）：探测后端 → 已登录则认会话 + 拉云端数据。路由守卫 await 它 */
@@ -87,6 +90,7 @@ export const useAuthStore = defineStore('auth', {
           const d = (await res.json()) as { username: string; isAdmin?: boolean }
           this.user = d.username
           this.isAdmin = d.isAdmin === true
+          this.lastVerifiedAt = Date.now()
           const ud = useUserDataStore()
           await ud.init() // 先 hydrate 本地，再拉云端，避免启动时序互相覆盖
           await this.pullCloudData()
@@ -99,6 +103,25 @@ export const useAuthStore = defineStore('auth', {
     handleUnauthorized() {
       this.user = null
       this.isAdmin = false
+    },
+
+    /** 放行前必验服务端（总司令拍板 2026-12-15）：账号可能已失效，只信 Cookie 复检结果，不信 pinia 旧态 */
+    async checkSession(): Promise<boolean> {
+      if (!this.backendAvailable) return false
+      try {
+        const res = await fetchTimeout(`${BASE}api/auth/me`)
+        if (res.ok) {
+          const d = (await res.json()) as { username: string; isAdmin?: boolean }
+          this.user = d.username
+          this.isAdmin = d.isAdmin === true
+          this.lastVerifiedAt = Date.now()
+          return true
+        }
+        if (res.status === 401) this.handleUnauthorized()
+        return false
+      } catch {
+        return false
+      }
     },
 
     async login(username: string, password: string): Promise<boolean> {
@@ -125,6 +148,7 @@ export const useAuthStore = defineStore('auth', {
         }
         this.user = data.username ?? null
         this.isAdmin = data.isAdmin === true
+        this.lastVerifiedAt = Date.now()
         const ud = useUserDataStore()
         await ud.init()
         await this.pullCloudData()

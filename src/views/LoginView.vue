@@ -17,6 +17,7 @@ const inviteCode = ref('')
 const localError = ref<string | null>(null)
 
 const zh = computed(() => app.lang === 'zh')
+// 会话验真归路由守卫（放行前必验服务端）：能渲染到本页即无有效会话，直接出表单
 
 function switchMode(m: 'login' | 'invite') {
   mode.value = m
@@ -51,10 +52,6 @@ async function submit() {
   // 总司令拍板（2026-12-15）：登录完一律进首页，不做回原页
   router.push('/')
 }
-
-async function doLogout() {
-  await auth.logout()
-}
 </script>
 
 <template>
@@ -88,19 +85,7 @@ async function doLogout() {
           <router-link to="/" class="inline-block mt-4 text-xs text-emerald-400 hover:text-emerald-300 transition-colors">← {{ zh ? '返回首页' : 'Back to home' }}</router-link>
         </template>
 
-        <!-- 已登录直达：身份 + 退出 -->
-        <template v-else-if="auth.user">
-          <h1 class="font-cond text-lg text-white mb-2">{{ zh ? '已登录' : 'Signed in' }}</h1>
-          <p class="text-sm text-slate-300 mb-4">{{ auth.user }}</p>
-          <div class="flex gap-2">
-            <router-link to="/" class="flex-1 text-center text-xs rounded-lg border border-white/15 px-3 py-2 text-slate-300 hover:text-white transition-colors">{{ zh ? '返回首页' : 'Home' }}</router-link>
-            <button type="button" class="flex-1 text-xs rounded-lg border border-white/15 px-3 py-2 text-slate-300 hover:text-white transition-colors" @click="doLogout">
-              {{ zh ? '退出登录' : 'Sign out' }}
-            </button>
-          </div>
-        </template>
-
-        <!-- 登录 / 邀请 -->
+        <!-- 登录 / 邀请（能渲染到此即无有效会话，守卫已验真） -->
         <template v-else>
           <h1 class="font-cond text-lg text-white text-center">
             {{ mode === 'login' ? (zh ? '登录 MatchLab' : 'Sign in to MatchLab') : (zh ? '凭邀请加入' : 'Join by invitation') }}
