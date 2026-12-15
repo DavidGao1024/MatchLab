@@ -471,9 +471,16 @@ export function t(key: string, lang: Lang): string {
   return UI[key]?.[lang] ?? key
 }
 
-/** 队名：中文查译名表，英文/未收录直接用数据原始 displayName */
+/** 队名：中文查译名表，英文/未收录直接用数据原始 displayName。
+ *  后缀容错（2026-12-15）：数据 displayName 带 FC/AFC/CF 等俱乐部后缀而译名表键不带时
+ *  （如 Shanghai Port FC vs 键 Shanghai Port），剥后缀再查一次，避免中文名掉回英文。 */
 export function teamName(name: string, lang: Lang): string {
-  return lang === 'zh' ? (TEAM_ZH[name] ?? name) : name
+  if (lang !== 'zh') return name
+  const hit = TEAM_ZH[name]
+  if (hit) return hit
+  const stripped = name.replace(/\s+(AFC|FC|CF|SC|AC|BC|FK|SK|NK|CD|UD|RC|RCD|CP|CA|AS|US|SS|SSC|Calcio|Club)\.?$/i, '').trim()
+  if (stripped !== name && TEAM_ZH[stripped]) return TEAM_ZH[stripped]
+  return name
 }
 
 /** 国名中英对照（球员 citizenship 英文国名 → 中文，108 个去重值） */

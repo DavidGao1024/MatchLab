@@ -20,6 +20,11 @@ describe('teamName()', () => {
     expect(teamName('Arsenal', 'en')).toBe('Arsenal')
     expect(teamName('Some Unknown FC', 'zh')).toBe('Some Unknown FC')
   })
+  it('俱乐部后缀容错：数据带 FC 而译名表键不带时剥后缀命中（2026-12-15 上海两队掉英文）', () => {
+    expect(teamName('Shanghai Port FC', 'zh')).toBe('上海海港')
+    expect(teamName('Shanghai Shenhua FC', 'zh')).toBe('上海申花')
+    expect(teamName('Shanghai Port', 'zh')).toBe('上海海港') // 不带后缀仍精确命中
+  })
 })
 
 describe('TEAM_ZH 覆盖 221 队', () => {
