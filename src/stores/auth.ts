@@ -2,6 +2,7 @@ import { defineStore } from 'pinia'
 import { useAppStore } from './app'
 import { useUserDataStore } from './userData'
 import { USER_DATA_VERSION } from '../types/user-data'
+import { fetchWithRetry, fetchJsonWithRetry, HttpStatusError } from '../utils/fetchRetry'
 
 /**
  * 子项目 3「用户账号 + 云端个人数据」前端中枢。
@@ -18,7 +19,6 @@ const BACKEND_KEY = 'matchlab:backend-available'
 // 仅本机便利填充，非账号个人数据；明文存本机属总司令知情拍板的取舍（私密邀请站）。
 const REMEMBER_KEY = 'matchlab:remembered-credentials'
 const PUSH_DEBOUNCE_MS = 1000
-const SESSION_COOKIE = 'ml_session'
 
 export interface RememberedCredentials { username: string; password: string }
 
@@ -57,7 +57,15 @@ interface AuthState {
 let pushTimer: ReturnType<typeof setTimeout> | null = null
 // init 并发闸：路由守卫与 App 启动可能同时调 init，共享同一 Promise；测试用重置器清闸
 let initPromise: Promise<void> | null = null
-export function __resetAuthInitForTests() { initPromise = null }
+// 探测代际号：retryProbe 递增以作废在飞旧探测结果，防并发 last-writer-wins 覆盖（审查 MEDIUM-3）
+let probeGen = 0
+export function __resetAuthInitForTests() { initPromise = null; probeGen = 0 }
+
+/** 线路判定：GH 镜像（github.io）明确无后端（公开）；其余线路（pages.dev/localhost/自定义域）应有后端。
+ *  用 hostname 而非探测响应判「无后端」——CF 故障/挑战返回的 5xx/403/200-HTML 不能被误判为无后端而放行（审查 HIGH-1）。 */
+function isGithubMirror(): boolean {
+  try { return location.hostname.endsWith('github.io') } catch { return false }
+}
 
 /** 带超时的 fetch（探测/验会话用：网络挂起不能把路由守卫吊死） */
 async function fetchTimeout(url: string, ms = 8000, init?: RequestInit): Promise<Response> {
@@ -93,50 +101,42 @@ export const useAuthStore = defineStore('auth', {
     },
 
     async doInit() {
-      // 只信「有后端」的正缓存（localStorage '1'，兼容旧 sessionStorage '1'）；
-      // 否定结果绝不写死 localStorage——一次跨境探测超时不能把登录永久判死（2026-12-16 总司令反馈）。
+      const gen = probeGen
+      // GH 镜像明确无后端 → 公开体验，无需探测（hostname 判定，不靠响应）
+      if (isGithubMirror()) {
+        this.backendAvailable = false
+        this.probeFailed = false
+        this.probed = true
+        return
+      }
+      // 正缓存：上次确认有后端 → 登录墙生效，不再探测。只信正缓存 '1'（兼容旧 sessionStorage 正存量）；
+      // 否定结果绝不写死——一次跨境探测失败不能把登录永久判死（2026-12-16 总司令反馈）。
       let pos: string | null = null
-      let neg: string | null = null
-      try { pos = localStorage.getItem(BACKEND_KEY) } catch { /* 隐私模式 */ }
-      try {
-        const s = sessionStorage.getItem(BACKEND_KEY)
-        if (pos !== '1' && s === '1') pos = '1' // 兼容旧 sessionStorage 正存量
-        if (s === '0') neg = '0' // GH 明确无后端：仅会话级缓存，刷新/重开仍会重探
-      } catch { /* 隐私模式 */ }
+      try { pos = localStorage.getItem(BACKEND_KEY) ?? sessionStorage.getItem(BACKEND_KEY) } catch { /* 隐私模式 */ }
       if (pos === '1') {
         this.backendAvailable = true
         this.probeFailed = false
         this.probed = true
         return
       }
-      if (neg === '0') {
-        this.backendAvailable = false
-        this.probeFailed = false
-        this.probed = true
-        return
-      }
-      // 探测后端：区分「拿到响应」（GH 回退 HTML/404 → 明确无后端）与「网络失败」（超时/断网 → 线路未确认）
+      // 探测：仅「health 返回 ok JSON」判有后端；任何失败（网络/5xx/403/挑战非 JSON）= 线路未确认 → fail-closed
       let ok = false
-      let gotResponse = false
       try {
         const res = await fetchTimeout(`${BASE}api/health`, 8000, { cache: 'no-store' })
-        gotResponse = true
-        try { ok = res.ok && ((await res.json()) as { ok?: boolean }).ok === true } catch { ok = false }
+        ok = res.ok && ((await res.json()) as { ok?: boolean }).ok === true
       } catch {
-        ok = false // 网络/超时：未拿到响应
+        ok = false
       }
+      if (gen !== probeGen) return // retryProbe 已起新代：丢弃过期结果，防覆盖
       this.backendAvailable = ok
-      this.probeFailed = !gotResponse // 没拿到响应 = 线路未确认（fail-closed 依据）
-      if (ok) {
-        try { localStorage.setItem(BACKEND_KEY, '1') } catch { /* 隐私模式 */ }
-      } else if (gotResponse) {
-        try { sessionStorage.setItem(BACKEND_KEY, '0') } catch { /* 隐私模式 */ } // GH 明确无后端，会话级
-      }
+      this.probeFailed = !ok
+      if (ok) { try { localStorage.setItem(BACKEND_KEY, '1') } catch { /* 隐私模式 */ } }
       this.probed = true
     },
 
-    /** 重试线路探测（登录页「网络不佳」时用户手动触发）：清探测闸再探一次 */
+    /** 重试线路探测（登录页「网络不佳」时用户手动触发）：起新代作废在飞旧探测，再探一次 */
     async retryProbe() {
+      probeGen++
       this.probed = false
       this.probeFailed = false
       initPromise = null
@@ -181,17 +181,17 @@ export const useAuthStore = defineStore('auth', {
       this.busy = true
       this.error = null
       try {
-        // 12s 超时：跨境连接卡死时 fetch 永不返回会让转圈无限挂起（2026-12-15 总司令反馈）
-        const res = await fetchTimeout(`${BASE}api/auth/${kind}`, 12000, {
-          method: 'POST',
-          headers: { 'content-type': 'application/json' },
-          body: JSON.stringify(body),
+        // 12s 全程超时（含正文）+ 网络失败换连接重试 1 次（2026-12-16）：跨境 TLS/正文卡死自动再试，
+        // 不让转圈无限挂起；HTTP 401（密码错）是明确响应不重试，透传服务端文案
+        const data = await fetchJsonWithRetry<{ username?: string; isAdmin?: boolean; error?: string }>(`${BASE}api/auth/${kind}`, {
+          timeoutMs: 12000,
+          retries: 1,
+          init: {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify(body),
+          },
         })
-        const data = (await res.json().catch(() => ({}))) as { username?: string; isAdmin?: boolean; error?: string }
-        if (!res.ok) {
-          this.error = data.error || (useAppStore().lang === 'zh' ? '请求失败，请稍后再试' : 'Request failed, please retry')
-          return false
-        }
         this.user = data.username ?? null
         this.isAdmin = data.isAdmin === true
         this.lastVerifiedAt = Date.now()
@@ -201,8 +201,14 @@ export const useAuthStore = defineStore('auth', {
         await ud.init()
         await this.pullCloudData()
         return true
-      } catch {
-        this.error = useAppStore().lang === 'zh' ? '网络错误，请稍后再试' : 'Network error, please retry'
+      } catch (e) {
+        const zh = useAppStore().lang === 'zh'
+        if (e instanceof HttpStatusError) {
+          const b = e.body as { error?: string } | undefined
+          this.error = b?.error || (zh ? '请求失败，请稍后再试' : 'Request failed, please retry')
+        } else {
+          this.error = zh ? '网络错误，请稍后再试' : 'Network error, please retry'
+        }
         return false
       } finally {
         this.busy = false
@@ -256,10 +262,10 @@ export const useAuthStore = defineStore('auth', {
     },
 
     async logout() {
-      // 12s 超时：连接卡死也要落定清态，不让退出转圈无限挂起
-      try { await fetchTimeout(`${BASE}api/auth/logout`, 12000, { method: 'POST' }) } catch { /* 离线/超时也清本地登录态 */ }
-      // 客户端也清会话 Cookie：即便服务端登出失败/超时，守卫复检也不会拿旧 Cookie 把人认回去（2026-12-15）
-      try { document.cookie = `${SESSION_COOKIE}=; Path=/; Max-Age=0` } catch { /* 非浏览器环境忽略 */ }
+      // 服务端吊销才是真退出：12s 超时 + 网络失败重试 2 次，尽量确保吊销成功（审查 M1）。
+      // ml_session 是 HttpOnly，JS 清不掉（document.cookie 对其空操作），故不依赖客户端清 Cookie；
+      // 服务端吊销后残留 Cookie 即失效，且启动不免登录，不会拿旧 Cookie 把人认回去。
+      try { await fetchWithRetry(`${BASE}api/auth/logout`, { timeoutMs: 12000, retries: 2, init: { method: 'POST' } }) } catch { /* 离线/超时也清本地登录态 */ }
       this.user = null
       this.isAdmin = false
       // 账号拥有数据：退出清空本机订阅/收藏，账号之间互不串（2026-12-15 总司令拍板）

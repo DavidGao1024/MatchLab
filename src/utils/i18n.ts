@@ -1,3 +1,5 @@
+import { fetchJsonWithRetry } from './fetchRetry'
+
 export type Lang = 'zh' | 'en'
 
 /** 96 队标准中文译名（键 = teams.json 的 displayName）+ 赛季交替升班马补录 */
@@ -740,15 +742,16 @@ export function loadPlayerNames(): Promise<void> {
     playerNamesPromise = (async () => {
       try {
         const base = import.meta.env.BASE_URL
-        const res = await fetch(`${base}data/mappings/players-zh.json`)
-        if (!res.ok) return
-        const data = await res.json()
+        // 跨境容错：全程超时 + 网络失败换连接重试（裸 fetch 卡死会永挂并占用每域连接配额）
+        const data = await fetchJsonWithRetry<{ players?: Record<string, string> }>(
+          `${base}data/mappings/players-zh.json`, { timeoutMs: 10000, retries: 2 },
+        )
         if (data?.players && typeof data.players === 'object') {
           PLAYER_ZH = { ...data.players, ...PLAYER_ZH }
           playerNameIndex = null
         }
       } catch {
-        // 静默失败，不影响应用启动
+        // 静默失败，不影响应用启动（网络失败已重试；HTTP 错误亦静默）
       }
     })()
   }
@@ -816,14 +819,14 @@ export function loadPlayerValues(): Promise<void> {
     playerValuesPromise = (async () => {
       try {
         const base = import.meta.env.BASE_URL
-        const res = await fetch(`${base}data/mappings/player-values.json`)
-        if (!res.ok) return
-        const data = await res.json()
+        const data = await fetchJsonWithRetry<{ players?: Record<string, number> }>(
+          `${base}data/mappings/player-values.json`, { timeoutMs: 10000, retries: 2 },
+        )
         if (data?.players && typeof data.players === 'object') {
           PLAYER_VALUE = { ...data.players }
         }
       } catch {
-        // 静默失败，不影响应用启动
+        // 静默失败，不影响应用启动（网络失败已重试；HTTP 错误亦静默）
       }
     })()
   }
@@ -836,14 +839,14 @@ export function loadTeamValues(): Promise<void> {
     teamValuesPromise = (async () => {
       try {
         const base = import.meta.env.BASE_URL
-        const res = await fetch(`${base}data/mappings/team-values.json`)
-        if (!res.ok) return
-        const data = await res.json()
+        const data = await fetchJsonWithRetry<{ teams?: Record<string, number> }>(
+          `${base}data/mappings/team-values.json`, { timeoutMs: 10000, retries: 2 },
+        )
         if (data?.teams && typeof data.teams === 'object') {
           TEAM_VALUE = { ...data.teams }
         }
       } catch {
-        // 静默失败，不影响应用启动
+        // 静默失败，不影响应用启动（网络失败已重试；HTTP 错误亦静默）
       }
     })()
   }

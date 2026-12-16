@@ -119,6 +119,7 @@ describe('fetchScoresRange 战报带日期区间', () => {
     expect(mockFetch).toHaveBeenCalledTimes(1)
     expect(mockFetch).toHaveBeenCalledWith(
       expect.stringContaining('scoreboard?dates=202609&limit=200'),
+      expect.objectContaining({ signal: expect.anything() }),
     )
     expect(list).toHaveLength(1)
     expect(list[0].eventId).toBe('e1')

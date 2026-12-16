@@ -1,4 +1,5 @@
 import { CACHE_PREFIX } from '../utils/constants'
+import { fetchJsonWithRetry } from '../utils/fetchRetry'
 
 interface CacheEntry<T> {
   data: T
@@ -57,9 +58,9 @@ export async function fetchJsonCached<T>(path: string, ttlMs: number, season = '
     : `${import.meta.env.BASE_URL}${path}`
   // cache:'no-cache' 让浏览器发条件请求验证（不直接复用磁盘缓存），微信浏览器 X5/TBS 内核支持度不确定，URL 时间戳是兜底
   const init: RequestInit | undefined = forceFresh ? { cache: 'no-cache' } : undefined
-  const res = await fetch(url, init)
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${path}`)
-  const data = (await res.json()) as T
+  // 超时 + 换连接重试（2026-12-16）：跨境卡死 10s 兜底、重试 2 次，正文停滞也能中断；
+  // HTTP 404 等明确响应不重试（抛错由调用方按「文件不存在」处理）
+  const data = await fetchJsonWithRetry<T>(url, { timeoutMs: 10000, retries: 2, init })
   try {
     localStorage.setItem(key, JSON.stringify({ data, ts: Date.now() } satisfies CacheEntry<T>))
   } catch {

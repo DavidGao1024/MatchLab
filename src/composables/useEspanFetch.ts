@@ -1,8 +1,19 @@
 import type { EspnCompetitor, EspnEvent, EspnH2HGame, EspnKeyEvent, EspnRoster, EspnRosterPlayer, EspnScoreboard, EspnSummary } from '../types/espn-site'
 import type { H2HEntry, LineupPlayer, Match, MatchEvent, MatchEventType, MatchLineup, MatchSummary, MatchTeam, StatRow } from '../types/models'
 import type { LeagueSlug } from '../utils/constants'
+import { fetchJsonWithRetry, HttpStatusError } from '../utils/fetchRetry'
 
 const SITE_API = 'https://site.api.espn.com/apis/site/v2/sports/soccer'
+
+/** ESPN JSON 取数：全程超时（含正文）+ 网络失败重试 1 次；HTTP 错误统一抛 `ESPN HTTP {status}`（保留原文案契约） */
+async function espnJson<T>(url: string): Promise<T> {
+  try {
+    return await fetchJsonWithRetry<T>(url, { timeoutMs: 12000, retries: 1 })
+  } catch (e) {
+    if (e instanceof HttpStatusError) throw new Error(`ESPN HTTP ${e.status}`)
+    throw e
+  }
+}
 
 interface ScoreCacheEntry { data: Match[]; ts: number }
 const scoreCache = new Map<string, ScoreCacheEntry>()
@@ -93,9 +104,7 @@ export async function fetchLiveScores(league: LeagueSlug, month: string): Promis
     const ttl = isMonthLive(hit.data) ? TTL_LIVE : TTL_DEFAULT
     if (age < ttl) return hit.data
   }
-  const res = await fetch(`${SITE_API}/${league}/scoreboard?dates=${monthToken(month)}&limit=200`)
-  if (!res.ok) throw new Error(`ESPN HTTP ${res.status}`)
-  const sb = (await res.json()) as EspnScoreboard
+  const sb = await espnJson<EspnScoreboard>(`${SITE_API}/${league}/scoreboard?dates=${monthToken(month)}&limit=200`)
   const data = (sb.events ?? []).map(normalizeEvent).filter((m): m is Match => m !== null)
   scoreCache.set(key, { data, ts: Date.now() })
   return data
@@ -550,9 +559,7 @@ export async function fetchMatchSummary(
   awayId: number,
   lang: 'zh' | 'en' = 'en',
 ): Promise<MatchSummary> {
-  const res = await fetch(`${SITE_API}/${league}/summary?event=${eventId}`)
-  if (!res.ok) throw new Error(`ESPN HTTP ${res.status}`)
-  const s = (await res.json()) as EspnSummary
+  const s = await espnJson<EspnSummary>(`${SITE_API}/${league}/summary?event=${eventId}`)
   return normalizeSummary(s, homeId, awayId, lang)
 }
 
@@ -578,9 +585,7 @@ export async function fetchTeamInjuries(league: LeagueSlug, teamId: number): Pro
   const key = `${league}:${teamId}`
   const hit = injuryCache.get(key)
   if (hit && Date.now() - hit.ts < INJURY_TTL) return hit.data
-  const res = await fetch(`${SITE_API}/${league}/injuries?team=${teamId}`)
-  if (!res.ok) throw new Error(`ESPN HTTP ${res.status}`)
-  const data = await res.json() as { injuries?: any[] }
+  const data = await espnJson<{ injuries?: any[] }>(`${SITE_API}/${league}/injuries?team=${teamId}`)
   const list: InjuryPlayer[] = (data.injuries ?? []).map((it) => ({
     athleteId: Number(it.athlete?.id ?? 0),
     name: it.athlete?.displayName ?? '',

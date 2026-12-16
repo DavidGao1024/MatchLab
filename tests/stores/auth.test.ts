@@ -57,14 +57,37 @@ describe('auth.init 后端探测', () => {
     expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
 
-  it('GH 线路：health 返回 HTML（json 解析失败）→ 明确无后端，仅会话级缓存 0', async () => {
-    mockFetch.mockImplementation(() => Promise.resolve({ ok: true, json: async () => { throw new Error('not json') } }))
+  it('GH 镜像（github.io）→ 明确无后端，公开，不探测不写缓存', async () => {
+    vi.stubGlobal('location', { hostname: 'davidgao1024.github.io' })
+    try {
+      const auth = useAuthStore()
+      await auth.init()
+      expect(auth.backendAvailable).toBe(false)
+      expect(auth.probeFailed).toBe(false)
+      expect(mockFetch).not.toHaveBeenCalled() // hostname 判定，无需探测
+      expect(localStorage.getItem('matchlab:backend-available')).toBeNull()
+      expect(sessionStorage.getItem('matchlab:backend-available')).toBeNull()
+    } finally {
+      vi.unstubAllGlobals()
+    }
+  })
+
+  it('CF 5xx 错误响应 → fail-closed（probeFailed），不误判无后端、不写死缓存', async () => {
+    mockFetch.mockResolvedValue({ ok: false, status: 500, json: async () => ({}) } as unknown as Response)
     const auth = useAuthStore()
     await auth.init()
     expect(auth.backendAvailable).toBe(false)
-    expect(auth.probeFailed).toBe(false) // 拿到响应 = 明确无后端，非网络失败
-    expect(sessionStorage.getItem('matchlab:backend-available')).toBe('0')
-    expect(localStorage.getItem('matchlab:backend-available')).toBeNull() // 否定结果不写死 localStorage
+    expect(auth.probeFailed).toBe(true)
+    expect(sessionStorage.getItem('matchlab:backend-available')).toBeNull()
+    expect(localStorage.getItem('matchlab:backend-available')).toBeNull()
+  })
+
+  it('CF 200 挑战 HTML（json 解析失败）→ fail-closed，不放行 bypass', async () => {
+    mockFetch.mockImplementation(() => Promise.resolve({ ok: true, json: async () => { throw new Error('html') } }))
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.backendAvailable).toBe(false)
+    expect(auth.probeFailed).toBe(true)
   })
 
   it('探测结果走缓存（兼容旧 sessionStorage 存量），不重复发 health', async () => {
@@ -307,40 +330,55 @@ describe('请求超时兜底（转圈不无限挂起，2026-12-15）', () => {
     }))
   }
 
-  it('登录请求卡死 → 12s 超时落定，busy 清除 + 报错', async () => {
+  it('登录请求卡死 → 12s 超时 + 重试 1 次（共 24s）落定，busy 清除 + 报错', async () => {
     vi.useFakeTimers()
     const auth = useAuthStore()
     auth.backendAvailable = true
     hangingFetch()
     const p = auth.login('david_1024', 'password123')
-    await vi.advanceTimersByTimeAsync(12000)
+    await vi.advanceTimersByTimeAsync(24000)
     const ok = await p
     expect(ok).toBe(false)
     expect(auth.busy).toBe(false)
     expect(auth.error).toBeTruthy()
   })
 
-  it('退出请求卡死 → 超时仍清登录态', async () => {
+  it('退出请求卡死 → 12s 超时 + 重试 2 次（共 36s）仍清登录态', async () => {
     vi.useFakeTimers()
     const auth = useAuthStore()
     auth.backendAvailable = true
     auth.user = 'david_1024'
     hangingFetch()
     const p = auth.logout()
-    await vi.advanceTimersByTimeAsync(12000)
+    await vi.advanceTimersByTimeAsync(36000)
     await p
     expect(auth.user).toBeNull()
   })
 
-  it('退出清客户端会话 Cookie（即便服务端登出失败）', async () => {
+  it('退出网络失败 → 重试吊销会话（最多 3 次尝试），仍清本地登录态', async () => {
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    auth.user = 'david_1024'
+    let calls = 0
+    mockFetch.mockImplementation(() => {
+      calls += 1
+      if (calls < 3) return Promise.reject(new Error('offline'))
+      return Promise.resolve({ ok: true, json: async () => ({ ok: true }) } as unknown as Response)
+    })
+    await auth.logout()
+    expect(calls).toBe(3) // 失败 2 次 + 成功 1 次
+    expect(auth.user).toBeNull()
+  })
+
+  it('退出以服务端吊销为准，不再用 JS 清 HttpOnly Cookie（空操作已移除）', async () => {
     const auth = useAuthStore()
     auth.backendAvailable = true
     auth.user = 'david_1024'
     document.cookie = 'ml_session=abc123; Path=/'
-    mockFetch.mockImplementation(() => Promise.reject(new Error('offline')))
+    routeFetch({ 'api/auth/logout': () => ok({ ok: true }) })
     await auth.logout()
     expect(auth.user).toBeNull()
-    expect(document.cookie).not.toContain('ml_session=abc123')
+    expect(document.cookie).toContain('ml_session=abc123') // JS 未清（HttpOnly 本就清不掉，靠服务端吊销）
   })
 })
 

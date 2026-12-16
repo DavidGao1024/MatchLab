@@ -134,7 +134,7 @@ describe('FavoritesView', () => {
     store.addFavorite('team', { league: 'eng.1', teamId: 359, name: 'Arsenal' })
     const { w } = mountWithRouter()
     await flushPromises()
-    expect(mockFetch).toHaveBeenCalledWith(expect.stringContaining('eng.1'), undefined)
+    expect(mockFetch).toHaveBeenCalledWith(expect.stringContaining('eng.1'), expect.objectContaining({ signal: expect.anything() }))
     expect(w.text()).toContain('阿森纳')
     expect(w.text()).toContain('英超')
     const badge = w.find('span[aria-hidden="true"]')

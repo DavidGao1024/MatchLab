@@ -20,12 +20,12 @@ describe('fetchJsonCached — forceFresh 选项', () => {
   beforeEach(() => {
     store.clear()
     __resetFreshGateForTests()
-    fetchMock = vi.fn(async (url: string, init?: RequestInit) => {
-      const body = JSON.stringify({ ok: 1, url, init: init ?? null })
+    fetchMock = vi.fn(async (url: string, _init?: RequestInit) => {
+      const body = JSON.stringify({ ok: 1, url })
       return {
         ok: true,
         status: 200,
-        json: async () => ({ ok: 1, url, init: init ?? null }),
+        json: async () => ({ ok: 1, url }),
         text: async () => body,
       } as unknown as Response
     })
@@ -52,10 +52,10 @@ describe('fetchJsonCached — forceFresh 选项', () => {
     expect(init?.cache).toBe('no-cache')
   })
 
-  it('默认（无 forceFresh）fetch 不带 init 参数，走浏览器默认 HTTP 缓存策略', async () => {
+  it('默认（无 forceFresh）不覆盖 HTTP 缓存策略（仅带超时 signal，无 cache:no-cache）', async () => {
     await fetchJsonCached('data/x.json', 60_000, 's1')
     const init = fetchMock.mock.calls[0][1] as RequestInit | undefined
-    expect(init).toBeUndefined()
+    expect(init?.cache).toBeUndefined()
   })
 
   it('forceFresh 跳过 localStorage 缓存：先填缓存再 forceFresh，会真发请求', async () => {
@@ -80,5 +80,41 @@ describe('fetchJsonCached — forceFresh 选项', () => {
     const url = fetchMock.mock.calls[0][0] as string
     expect(url).toMatch(/lang=zh&_t=\d+/)
     expect(url).not.toMatch(/\?_t=/)
+  })
+
+  it('网络失败自动重试：首次 reject、第二次成功 → 返回数据，发 2 次请求', async () => {
+    fetchMock
+      .mockRejectedValueOnce(new Error('offline'))
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ ok: 1 }) } as unknown as Response)
+    const data = await fetchJsonCached('data/r.json', 60_000, 's1')
+    expect(data).toEqual({ ok: 1 })
+    expect(fetchMock).toHaveBeenCalledTimes(2)
+  })
+
+  it('HTTP 404 不重试（明确响应）：抛错且只发 1 次', async () => {
+    fetchMock.mockResolvedValue({ ok: false, status: 404, json: async () => ({}) } as unknown as Response)
+    await expect(fetchJsonCached('data/missing.json', 60_000, 's1')).rejects.toThrow()
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+  })
+
+  it('超时兜底：fetch 挂起 → 10s 超时中断 → 换连接重试成功', async () => {
+    vi.useFakeTimers()
+    try {
+      let calls = 0
+      fetchMock.mockImplementation((_url: string, init?: RequestInit) => {
+        calls += 1
+        if (calls === 1) {
+          return new Promise((_res, rej) => { init?.signal?.addEventListener('abort', () => rej(new Error('aborted'))) })
+        }
+        return Promise.resolve({ ok: true, status: 200, json: async () => ({ ok: 2 }) } as unknown as Response)
+      })
+      const p = fetchJsonCached('data/t.json', 60_000, 's1')
+      await vi.advanceTimersByTimeAsync(10000)
+      const data = await p
+      expect(data).toEqual({ ok: 2 })
+      expect(calls).toBe(2)
+    } finally {
+      vi.useRealTimers()
+    }
   })
 })
