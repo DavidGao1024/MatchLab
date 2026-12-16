@@ -12,8 +12,21 @@ import { USER_DATA_VERSION } from '../types/user-data'
 
 const BASE = import.meta.env.BASE_URL
 const BACKEND_KEY = 'matchlab:backend-available'
+// 会话提示（仅路由用，非个人数据）：记住「上次是登录态」，让老访客启动先验真不闪登录页；
+// 无提示的访客直接进登录页，后台补验（2026-12-16 总司令：一上来就进登录页）。退出/失效即清。
+const HINT_KEY = 'matchlab:session-hint'
 const PUSH_DEBOUNCE_MS = 1000
 const SESSION_COOKIE = 'ml_session'
+
+function readHint(): boolean {
+  try { return localStorage.getItem(HINT_KEY) === '1' } catch { return false }
+}
+function writeHint() {
+  try { localStorage.setItem(HINT_KEY, '1') } catch { /* 隐私模式 */ }
+}
+function clearHint() {
+  try { localStorage.removeItem(HINT_KEY) } catch { /* 隐私模式 */ }
+}
 
 interface AuthState {
   backendAvailable: boolean
@@ -25,6 +38,8 @@ interface AuthState {
   pushing: boolean
   /** 上次服务端验会话成功的时间戳（路由复验节流用） */
   lastVerifiedAt: number
+  /** 本机会话提示：上次确认过登录态（路由启动决定是否先验真，非账号数据） */
+  sessionHint: boolean
 }
 
 let pushTimer: ReturnType<typeof setTimeout> | null = null
@@ -53,6 +68,7 @@ export const useAuthStore = defineStore('auth', {
     error: null,
     pushing: false,
     lastVerifiedAt: 0,
+    sessionHint: readHint(),
   }),
   actions: {
     /** 启动初始化（幂等 + 并发闸）：探测后端 → 已登录则认会话 + 拉云端数据。路由守卫 await 它 */
@@ -65,13 +81,24 @@ export const useAuthStore = defineStore('auth', {
     },
 
     async doInit() {
+      this.sessionHint = readHint()
       let cached: string | null = null
-      try { cached = sessionStorage.getItem(BACKEND_KEY) } catch { /* 隐私模式 */ }
+      try {
+        // 线路缓存改 localStorage（跨标签页/重开浏览器都认得，新标签页也不再干等探测）；
+        // 兼容读旧 sessionStorage 存量
+        cached = localStorage.getItem(BACKEND_KEY) ?? sessionStorage.getItem(BACKEND_KEY)
+      } catch { /* 隐私模式 */ }
       if (cached === '1' || cached === '0') {
         this.backendAvailable = cached === '1'
         this.probed = true
         if (!this.backendAvailable) return
-        await this.verifySessionOnBoot()
+        if (this.sessionHint) {
+          // 老访客（上次登录态）：先验真再放行，有效直达首页、失效落登录页，不闪登录表单
+          await this.verifySessionOnBoot()
+        } else {
+          // 无会话提示：不等网络，立即放行进登录页；后台补验，真有会话再弹回首页
+          void this.backgroundVerify()
+        }
         return
       }
       // 首次启动：探测后端 + 验会话「并行」发出，省一个跨境往返（2026-12-16 首屏提速）。
@@ -82,10 +109,18 @@ export const useAuthStore = defineStore('auth', {
       const meP = this.fetchMe()
       const [ok, me] = await Promise.all([healthP, meP])
       this.backendAvailable = ok
-      try { sessionStorage.setItem(BACKEND_KEY, ok ? '1' : '0') } catch { /* 隐私模式 */ }
+      try { localStorage.setItem(BACKEND_KEY, ok ? '1' : '0') } catch { /* 隐私模式 */ }
       this.probed = true
       if (!ok) return // 后端不可用：me 结果作废（GH 线路维持公开体验）
       if (me) await this.applyMe(me)
+    },
+
+    /** 后台补验（无会话提示的访客已先进登录页）：真有有效会话 → 认会话，App 监听弹回首页 */
+    async backgroundVerify() {
+      const me = await this.fetchMe()
+      if (!me) return // 401/网络失败：保持未登录，留在登录页
+      if (this.user) return // 补验期间用户已手动登录，勿覆盖
+      await this.applyMe(me)
     },
 
     /** 拉一次会话（me）：成功返回载荷，401/网络失败返回 null（按未登录处理） */
@@ -104,21 +139,31 @@ export const useAuthStore = defineStore('auth', {
       this.user = d.username
       this.isAdmin = d.isAdmin === true
       this.lastVerifiedAt = Date.now()
+      this.sessionHint = true
+      writeHint()
       const ud = useUserDataStore()
       await ud.init() // 先 hydrate 本地，再拉云端，避免启动时序互相覆盖
       await this.pullCloudData()
     },
 
-    /** 缓存命中后端可用时的启动验会话（只发 me，不再探测 health） */
+    /** 缓存命中后端可用 + 有会话提示时的启动验真：401 → 清提示清本机（会话失效），网络失败保留提示下次再验 */
     async verifySessionOnBoot() {
-      const me = await this.fetchMe()
-      if (me) await this.applyMe(me)
+      try {
+        const res = await fetchTimeout(`${BASE}api/auth/me`)
+        if (res.ok) {
+          await this.applyMe((await res.json()) as { username: string; isAdmin?: boolean })
+          return
+        }
+        if (res.status === 401) this.handleUnauthorized()
+      } catch { /* 网络失败保留提示，下次再验 */ }
     },
 
     /** 会话过期统一处理：任何 /api 调用收到 401 → 清登录态 + 清空本机个人数据（防账号间串数据） */
     handleUnauthorized() {
       this.user = null
       this.isAdmin = false
+      this.sessionHint = false
+      clearHint()
       useUserDataStore().clearAll()
     },
 
@@ -132,6 +177,8 @@ export const useAuthStore = defineStore('auth', {
           this.user = d.username
           this.isAdmin = d.isAdmin === true
           this.lastVerifiedAt = Date.now()
+          this.sessionHint = true
+          writeHint()
           return true
         }
         if (res.status === 401) this.handleUnauthorized()
@@ -167,6 +214,8 @@ export const useAuthStore = defineStore('auth', {
         this.user = data.username ?? null
         this.isAdmin = data.isAdmin === true
         this.lastVerifiedAt = Date.now()
+        this.sessionHint = true
+        writeHint()
         const ud = useUserDataStore()
         await ud.init()
         await this.pullCloudData()
@@ -232,6 +281,8 @@ export const useAuthStore = defineStore('auth', {
       try { document.cookie = `${SESSION_COOKIE}=; Path=/; Max-Age=0` } catch { /* 非浏览器环境忽略 */ }
       this.user = null
       this.isAdmin = false
+      this.sessionHint = false
+      clearHint()
       // 账号拥有数据：退出清空本机订阅/收藏，账号之间互不串（2026-12-15 总司令拍板）
       useUserDataStore().clearAll()
     },

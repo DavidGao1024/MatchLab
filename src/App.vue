@@ -43,9 +43,12 @@ watch(() => app.routeLoading, (loading) => {
 onBeforeUnmount(() => { if (barTimer) clearTimeout(barTimer) })
 
 // 会话中途过期（API 401 清登录态）或退出登录 → 弹回登录页（登录墙；登录后一律进首页）
+// 反向：无提示访客先进了登录页，后台补验发现有效会话 → 弹回首页（2026-12-16）
 watch(() => auth.user, (u, old) => {
   if (old && !u && route.name !== 'login') {
     router.push('/login')
+  } else if (!old && u && route.name === 'login') {
+    router.push('/')
   }
 })
 

@@ -43,7 +43,7 @@ beforeEach(() => {
 afterEach(() => { vi.useRealTimers() })
 
 describe('auth.init 后端探测', () => {
-  it('health ok → 可用并缓存 sessionStorage；me 401 → 未登录', async () => {
+  it('health ok → 可用并缓存 localStorage；me 401 → 未登录', async () => {
     routeFetch({
       'api/health': () => ok({ ok: true }),
       'api/auth/me': () => bad(401),
@@ -52,7 +52,7 @@ describe('auth.init 后端探测', () => {
     await auth.init()
     expect(auth.backendAvailable).toBe(true)
     expect(auth.user).toBeNull()
-    expect(sessionStorage.getItem('matchlab:backend-available')).toBe('1')
+    expect(localStorage.getItem('matchlab:backend-available')).toBe('1')
   })
 
   it('GH 线路：health 返回 HTML（json 解析失败）→ 不可用，登录 UI 隐藏', async () => {
@@ -60,10 +60,10 @@ describe('auth.init 后端探测', () => {
     const auth = useAuthStore()
     await auth.init()
     expect(auth.backendAvailable).toBe(false)
-    expect(sessionStorage.getItem('matchlab:backend-available')).toBe('0')
+    expect(localStorage.getItem('matchlab:backend-available')).toBe('0')
   })
 
-  it('探测结果走缓存，不重复发 health', async () => {
+  it('探测结果走缓存（兼容旧 sessionStorage 存量），不重复发 health', async () => {
     sessionStorage.setItem('matchlab:backend-available', '1')
     routeFetch({ 'api/auth/me': () => bad(401) })
     const auth = useAuthStore()
@@ -341,5 +341,92 @@ describe('请求超时兜底（转圈不无限挂起，2026-12-15）', () => {
     await auth.logout()
     expect(auth.user).toBeNull()
     expect(document.cookie).not.toContain('ml_session=abc123')
+  })
+})
+
+describe('会话提示：无提示访客一上来就进登录页（2026-12-16）', () => {
+  it('无提示 + 线路缓存：init 不等 me 立即落定（me 挂起不阻塞）', async () => {
+    localStorage.setItem('matchlab:backend-available', '1')
+    // me 永不返回：init 若等它，本用例将超时
+    mockFetch.mockImplementation(() => new Promise(() => {}))
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.probed).toBe(true)
+    expect(auth.backendAvailable).toBe(true)
+    expect(auth.user).toBeNull()
+    // 后台补验已发出（不阻塞放行）
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(true)
+  })
+
+  it('有提示：启动先验真，me 有效 → 认会话 + 写提示', async () => {
+    localStorage.setItem('matchlab:backend-available', '1')
+    localStorage.setItem('matchlab:session-hint', '1')
+    routeFetch({
+      'api/auth/me': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.user).toBe('david_1024')
+    expect(localStorage.getItem('matchlab:session-hint')).toBe('1')
+  })
+
+  it('有提示但 me 401：清提示 + 清本机（会话失效不串数据）', async () => {
+    localStorage.setItem('matchlab:backend-available', '1')
+    localStorage.setItem('matchlab:session-hint', '1')
+    localStorage.setItem('matchlab:subscriptions', JSON.stringify({ version: 1, items: [{ league: 'eng.1', teamId: 359, teamName: 'Arsenal', addedAt: 'x' }] }))
+    routeFetch({ 'api/auth/me': () => bad(401) })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.user).toBeNull()
+    expect(auth.sessionHint).toBe(false)
+    expect(localStorage.getItem('matchlab:session-hint')).toBeNull()
+    expect(localStorage.getItem('matchlab:subscriptions')).toBeNull()
+  })
+
+  it('无提示后台补验发现有效会话 → 认会话（App 监听弹回首页）', async () => {
+    localStorage.setItem('matchlab:backend-available', '1')
+    routeFetch({
+      'api/auth/me': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+    })
+    const auth = useAuthStore()
+    await auth.init()
+    // 后台补验异步认会话（me 即时返回时可能已落定），最终态必为已登录
+    await vi.waitFor(() => expect(auth.user).toBe('david_1024'))
+    expect(localStorage.getItem('matchlab:session-hint')).toBe('1')
+  })
+
+  it('后台补验不覆盖期间的手动登录', async () => {
+    localStorage.setItem('matchlab:backend-available', '1')
+    let resolveMe!: (v: unknown) => void
+    mockFetch.mockImplementation((input: unknown) => {
+      const url = String(input)
+      if (url.includes('api/auth/me')) return new Promise((r) => { resolveMe = r })
+      if (url.includes('api/auth/login')) return ok({ username: 'new_user' })
+      if (url.includes('api/user/data')) return ok(EMPTY_CLOUD)
+      return bad(404)
+    })
+    const auth = useAuthStore()
+    await auth.init() // 后台补验发出（me 挂起）
+    await auth.login('new_user', 'password123')
+    resolveMe({ ok: true, json: async () => ({ username: 'old_user' }) })
+    await new Promise((r) => setTimeout(r, 20))
+    expect(auth.user).toBe('new_user')
+  })
+
+  it('登录成功写提示；退出清提示', async () => {
+    routeFetch({
+      'api/auth/login': () => ok({ username: 'david_1024' }),
+      'api/user/data': () => ok(EMPTY_CLOUD),
+      'api/auth/logout': () => ok({ ok: true }),
+    })
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    await auth.login('david_1024', 'password123')
+    expect(localStorage.getItem('matchlab:session-hint')).toBe('1')
+    await auth.logout()
+    expect(localStorage.getItem('matchlab:session-hint')).toBeNull()
+    expect(auth.sessionHint).toBe(false)
   })
 })

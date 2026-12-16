@@ -113,4 +113,27 @@ describe('登录墙路由守卫（CF 线路）', () => {
     expect(router.currentRoute.value.path).toBe('/favorites')
     expect(auth.user).toBe('david_1024')
   })
+
+  it('无会话提示访客：访问首页立即弹登录页，登录页不等验真（me 挂起不阻塞）', async () => {
+    // me/health 全挂起：守卫若等验真，本用例将超时
+    mockFetch.mockImplementation(() => new Promise(() => {}))
+    await router.push('/')
+    expect(router.currentRoute.value.path).toBe('/login')
+  })
+
+  it('有会话提示访客进登录页：仍先验真（有效 → 回首页，不闪表单）', async () => {
+    const auth = useAuthStore()
+    // 先借 GH 态落到首页（避免「重定向到当前页」被 vue-router 去重），再切回 CF + 提示
+    auth.backendAvailable = false
+    await router.push('/')
+    auth.backendAvailable = true
+    auth.sessionHint = true
+    mockFetch.mockImplementation((input: unknown) => {
+      const url = String(input)
+      if (url.includes('api/auth/me')) return ok({ username: 'david_1024', isAdmin: false })
+      return ok({ ok: true })
+    })
+    await router.push('/login')
+    expect(router.currentRoute.value.path).toBe('/')
+  })
 })

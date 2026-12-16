@@ -45,8 +45,9 @@ router.beforeEach(async (to) => {
   const auth = useAuthStore()
   await auth.init()
   if (to.name === 'login') {
-    // 进登录页前必验：会话仍有效 → 直接回首页（不让输入）；失效/无会话 → 出表单
-    if (auth.backendAvailable && await auth.checkSession()) return '/'
+    // 有登录态/会话提示才先验真（有效 → 回首页，不让输入）；
+    // 无提示的访客直接出表单，不等网络（2026-12-16 总司令：一上来就进登录页），后台补验兜底
+    if ((auth.user || auth.sessionHint) && auth.backendAvailable && await auth.checkSession()) return '/'
     return true
   }
   if (auth.backendAvailable && auth.user) {
