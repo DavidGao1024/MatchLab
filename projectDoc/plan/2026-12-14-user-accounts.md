@@ -128,3 +128,16 @@ throttle(key TEXT PK, hits INTEGER, reset_at TEXT)                 -- 固定窗�
 - **队名译名后缀容错**：teamName 剥 FC/AFC 等后缀再查。
 - **遗留待办**：赛季聚合文件（`2026-12-14-season-aggregate.md`）待 Fetch Data 生成（周四定时或手动触发），期间前端回退逐月不破窗。
 - 经验教训详见 CLAUDE.md「近期经验教训（2026-12-15）」八条。
+
+## 十二、登录体验连环整改 + 跨境网络容错（2026-12-16）
+
+总司令 12-16 连环反馈，均已落地（commit `795e8d435`→`da9766391`→`7260a66e1`→`9ee5010c9`→`298429341`）：
+
+1. **启动门面**：首次导航落定前显示品牌加载页（不露首页壳）；探测/验会话曾改并行（后被下条取代）。
+2. **取消启动免登录**（总司令拍板）：一律先落登录页；以前登录过则**自动填充用户名/密码**（`matchlab:remembered-credentials` 明文存本机，知情取舍），用户自己点登录。`auth.init` 瘦身为只探测线路，不验会话/不认会话/不拉云端；移除 sessionHint/backgroundVerify/applyMe 等启动免登录机制。
+3. **登录墙 fail-closed**（堵 bypass）：未登录时 `backendAvailable || probeFailed` → 一律拦到登录页；仅明确无后端（GH 镜像）才公开。线路判定改 **hostname**（`github.io`=无后端公开；其余线路探测失败=线路未确认 fail-closed）——CF 故障/挑战返回的 5xx/403/200-HTML 不再被误判「无后端」而放行。**否定结果绝不写死缓存**（只信正缓存 '1'），一次跨境超时不再把登录永久判死；登录页「网络不佳」可重试（retryProbe 代际号防并发覆盖）。
+4. **跨境网络容错**（`utils/fetchRetry`）：实测 pages.dev 跨境约四成连接卡死（TCP 通但 TLS 握手或正文停滞），裸 fetch 无超时致首页 `Promise.all` 无限挂起。新增 `fetchWithRetry`/`fetchJsonWithRetry`（**全程超时含正文读取** + 网络失败换连接重试，HTTP 错误抛 `HttpStatusError` 带正文不重试）。静态数据 `fetchJsonCached`、ESPN live/summary/injuries、登录 POST、i18n 三映射加载全接入；`app.loadLeagues` 加在途去重。
+5. **退出登录修正**（安全复审 M1）：`ml_session` 是 HttpOnly，JS 清不掉（原 `document.cookie` 清空是空操作）→ 移除；退出改 `fetchWithRetry` 重试确保**服务端吊销**成功。
+6. **三 agent 并行复审**（正确性/性能/安全）后修复 HIGH-1（fail-closed 被 CF 错误响应击穿）、MEDIUM-2（登录/ESPN 正文超时）、MEDIUM-3（retryProbe 竞态）、M1（退出吊销）等。安全结论：无高危，服务端鉴权/隔离/邀请码原子性/CSRF 扎实。
+7. **性能事实纠正**（agent 核对真实代码）：① Fetch Data 定时实为 cron `0 23 * * 0,3,5,6` = 北京周一/四/六/日约 07:00 跑（非旧文档「UTC 06:00」），聚合大约周四上午 08:30–09:00 上线；② `standings.load` 的 `forceFresh` 是死参数（从未透传），首页积分榜暖访问本就走 60min 缓存，聚合主要救冷启动（CF 请求约 88→22）。
+- 全量回归 577 测全绿（75 文件），typecheck/build 过。经验教训详见 CLAUDE.md「近期经验教训（2026-12-16）」。
