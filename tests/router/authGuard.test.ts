@@ -79,6 +79,16 @@ describe('登录墙路由守卫（CF 线路）', () => {
     expect(router.currentRoute.value.path).toBe('/eng.1/standings')
   })
 
+  it('探测失败（线路未确认）→ fail-closed，未登录访问内容页仍拦到登录页（堵 bypass）', async () => {
+    const auth = useAuthStore()
+    auth.backendAvailable = false
+    auth.probeFailed = true
+    await router.push('/eng.1/standings')
+    expect(router.currentRoute.value.path).toBe('/login')
+    await router.push('/')
+    expect(router.currentRoute.value.path).toBe('/login')
+  })
+
   it('非法联赛参数仍打回首页（登录态下）', async () => {
     const auth = useAuthStore()
     auth.user = 'david_1024'

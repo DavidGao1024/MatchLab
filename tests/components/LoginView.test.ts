@@ -46,6 +46,17 @@ describe('LoginView 门面（登录墙样式稿）', () => {
     expect(w.find('form').exists()).toBe(false)
   })
 
+  it('探测失败（网络不佳）：重试提示 + 重试按钮，无表单，无「返回首页」死路', async () => {
+    const auth = useAuthStore()
+    auth.backendAvailable = false
+    auth.probeFailed = true
+    const { w } = await mountView()
+    expect(w.text()).toContain('网络不佳，未能确认线路')
+    expect(w.find('form').exists()).toBe(false)
+    expect(w.text()).toContain('重试')
+    expect(w.text()).not.toContain('返回首页')
+  })
+
   it('登录模式：标题/页签/输入齐全，无邀请码输入框，无「注册」字样', async () => {
     const auth = useAuthStore()
     auth.backendAvailable = true

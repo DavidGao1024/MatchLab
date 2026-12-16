@@ -37,6 +37,8 @@ const router = createRouter({
 // 登录墙（子项目 3 追加，2026-12-15）：仅后端可用线路（CF）生效；GH 无后端维持公开体验。
 // 启动策略（2026-12-16 总司令拍板）：不做启动免登录——init 只探测线路，未登录一律先落登录页，
 // 以前登录过由登录页自动填充凭据，用户自己点登录。浏览中放行仍走 5 分钟节流复验（账号可能失效）。
+// 探测失败 fail-closed（2026-12-16 总司令：点返回首页不登录也能进 → 堵死）：线路未确认时不放行，
+// 只有「明确无后端」（GH 镜像，探测拿到回退响应）才公开。
 const REVERIFY_MS = 5 * 60 * 1000
 router.beforeEach(async (to) => {
   useAppStore().routeLoading = true
@@ -55,7 +57,9 @@ router.beforeEach(async (to) => {
     }
     return true
   }
-  if (auth.backendAvailable && !auth.user) return '/login'
+  if (auth.user) return true
+  // 未登录：后端可用 或 线路未确认（探测失败）→ 一律拦到登录页；仅明确无后端（GH）才公开
+  if (auth.backendAvailable || auth.probeFailed) return '/login'
   return true
 })
 

@@ -57,12 +57,14 @@ describe('auth.init 后端探测', () => {
     expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
 
-  it('GH 线路：health 返回 HTML（json 解析失败）→ 不可用，登录 UI 隐藏', async () => {
+  it('GH 线路：health 返回 HTML（json 解析失败）→ 明确无后端，仅会话级缓存 0', async () => {
     mockFetch.mockImplementation(() => Promise.resolve({ ok: true, json: async () => { throw new Error('not json') } }))
     const auth = useAuthStore()
     await auth.init()
     expect(auth.backendAvailable).toBe(false)
-    expect(localStorage.getItem('matchlab:backend-available')).toBe('0')
+    expect(auth.probeFailed).toBe(false) // 拿到响应 = 明确无后端，非网络失败
+    expect(sessionStorage.getItem('matchlab:backend-available')).toBe('0')
+    expect(localStorage.getItem('matchlab:backend-available')).toBeNull() // 否定结果不写死 localStorage
   })
 
   it('探测结果走缓存（兼容旧 sessionStorage 存量），不重复发 health', async () => {
@@ -71,6 +73,32 @@ describe('auth.init 后端探测', () => {
     const auth = useAuthStore()
     await auth.init()
     expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/health'))).toBe(false)
+  })
+
+  it('网络探测失败 → probeFailed，不写死任何缓存（下次重探，可重试）', async () => {
+    mockFetch.mockImplementation(() => Promise.reject(new Error('offline')))
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.backendAvailable).toBe(false)
+    expect(auth.probeFailed).toBe(true)
+    expect(localStorage.getItem('matchlab:backend-available')).toBeNull()
+    expect(sessionStorage.getItem('matchlab:backend-available')).toBeNull()
+    // 重试：网络恢复 → 探测成功 → 可用 + 正缓存
+    routeFetch({ 'api/health': () => ok({ ok: true }) })
+    await auth.retryProbe()
+    expect(auth.backendAvailable).toBe(true)
+    expect(auth.probeFailed).toBe(false)
+    expect(localStorage.getItem('matchlab:backend-available')).toBe('1')
+  })
+
+  it('旧 localStorage 否定缓存 0 不被信任：重新探测（修复一次超时判死登录）', async () => {
+    localStorage.setItem('matchlab:backend-available', '0')
+    routeFetch({ 'api/health': () => ok({ ok: true }) })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.backendAvailable).toBe(true)
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/health'))).toBe(true)
+    expect(localStorage.getItem('matchlab:backend-available')).toBe('1')
   })
 })
 

@@ -43,6 +43,8 @@ function writeRemembered(username: string, password: string) {
 interface AuthState {
   backendAvailable: boolean
   probed: boolean
+  /** 探测因网络/超时失败（线路未确认，区别于 GH 明确无后端）：登录墙据此 fail-closed，不放行 bypass */
+  probeFailed: boolean
   user: string | null
   isAdmin: boolean
   busy: boolean
@@ -72,6 +74,7 @@ export const useAuthStore = defineStore('auth', {
   state: (): AuthState => ({
     backendAvailable: false,
     probed: false,
+    probeFailed: false,
     user: null,
     isAdmin: false,
     busy: false,
@@ -90,27 +93,54 @@ export const useAuthStore = defineStore('auth', {
     },
 
     async doInit() {
-      let cached: string | null = null
+      // 只信「有后端」的正缓存（localStorage '1'，兼容旧 sessionStorage '1'）；
+      // 否定结果绝不写死 localStorage——一次跨境探测超时不能把登录永久判死（2026-12-16 总司令反馈）。
+      let pos: string | null = null
+      let neg: string | null = null
+      try { pos = localStorage.getItem(BACKEND_KEY) } catch { /* 隐私模式 */ }
       try {
-        // 线路缓存存 localStorage（跨标签页/重开浏览器都认得）；兼容读旧 sessionStorage 存量
-        cached = localStorage.getItem(BACKEND_KEY) ?? sessionStorage.getItem(BACKEND_KEY)
+        const s = sessionStorage.getItem(BACKEND_KEY)
+        if (pos !== '1' && s === '1') pos = '1' // 兼容旧 sessionStorage 正存量
+        if (s === '0') neg = '0' // GH 明确无后端：仅会话级缓存，刷新/重开仍会重探
       } catch { /* 隐私模式 */ }
-      if (cached === '1' || cached === '0') {
-        this.backendAvailable = cached === '1'
+      if (pos === '1') {
+        this.backendAvailable = true
+        this.probeFailed = false
         this.probed = true
         return
       }
-      // 首次启动：只探测后端（GH Pages 无 Functions → /api/health 落 SPA 回退返回 HTML → json() 抛错 → 判不可用）
+      if (neg === '0') {
+        this.backendAvailable = false
+        this.probeFailed = false
+        this.probed = true
+        return
+      }
+      // 探测后端：区分「拿到响应」（GH 回退 HTML/404 → 明确无后端）与「网络失败」（超时/断网 → 线路未确认）
       let ok = false
+      let gotResponse = false
       try {
         const res = await fetchTimeout(`${BASE}api/health`, 8000, { cache: 'no-store' })
-        ok = res.ok && ((await res.json()) as { ok?: boolean }).ok === true
+        gotResponse = true
+        try { ok = res.ok && ((await res.json()) as { ok?: boolean }).ok === true } catch { ok = false }
       } catch {
-        ok = false
+        ok = false // 网络/超时：未拿到响应
       }
       this.backendAvailable = ok
-      try { localStorage.setItem(BACKEND_KEY, ok ? '1' : '0') } catch { /* 隐私模式 */ }
+      this.probeFailed = !gotResponse // 没拿到响应 = 线路未确认（fail-closed 依据）
+      if (ok) {
+        try { localStorage.setItem(BACKEND_KEY, '1') } catch { /* 隐私模式 */ }
+      } else if (gotResponse) {
+        try { sessionStorage.setItem(BACKEND_KEY, '0') } catch { /* 隐私模式 */ } // GH 明确无后端，会话级
+      }
       this.probed = true
+    },
+
+    /** 重试线路探测（登录页「网络不佳」时用户手动触发）：清探测闸再探一次 */
+    async retryProbe() {
+      this.probed = false
+      this.probeFailed = false
+      initPromise = null
+      await this.init()
     },
 
     /** 会话过期统一处理：任何 /api 调用收到 401 → 清登录态 + 清空本机个人数据（防账号间串数据） */

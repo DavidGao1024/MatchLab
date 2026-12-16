@@ -53,6 +53,14 @@ async function submit() {
   // 总司令拍板（2026-12-15）：登录完一律进首页，不做回原页
   router.push('/')
 }
+
+// 线路探测失败（网络不佳）→ 手动重试探测；成功后本页响应式切回登录表单
+const retrying = ref(false)
+async function retryProbe() {
+  if (retrying.value) return
+  retrying.value = true
+  try { await auth.retryProbe() } finally { retrying.value = false }
+}
 </script>
 
 <template>
@@ -77,8 +85,25 @@ async function submit() {
 
     <div class="flex-1 flex flex-col items-center px-4 py-10 md:py-12">
       <div class="w-full max-w-sm rounded-2xl border border-white/10 bg-[#11162a]/80 p-6 backdrop-blur">
-        <!-- 后端不可用（GH 线路直达）：提示，无表单 -->
-        <template v-if="!auth.backendAvailable">
+        <!-- 线路未确认（探测网络失败）：可重试，不放行 bypass（2026-12-16 fail-closed） -->
+        <template v-if="!auth.backendAvailable && auth.probeFailed">
+          <h1 class="font-cond text-lg text-white mb-2">{{ zh ? '网络不佳，未能确认线路' : 'Network issue — line unverified' }}</h1>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            {{ zh ? '连接后端超时，暂不能确认登录服务。请检查网络后重试；为保护账号，未确认前不开放浏览。' : 'Backend connection timed out. Check your network and retry. Browsing stays locked until the line is verified.' }}
+          </p>
+          <button
+            type="button"
+            :disabled="retrying"
+            class="mt-4 flex items-center gap-2 rounded-lg bg-emerald-500/90 hover:bg-emerald-400 disabled:opacity-60 text-black text-xs font-medium px-4 py-2 transition-colors"
+            @click="retryProbe"
+          >
+            <svg v-if="retrying" class="animate-spin" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.3"></circle><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+            {{ retrying ? (zh ? '重试中…' : 'Retrying…') : (zh ? '重试' : 'Retry') }}
+          </button>
+        </template>
+
+        <!-- 明确无后端（GH 镜像线路）：提示，无表单，可回公开首页 -->
+        <template v-else-if="!auth.backendAvailable">
           <h1 class="font-cond text-lg text-white mb-2">{{ zh ? '当前线路暂不支持登录' : 'Sign-in unavailable on this mirror' }}</h1>
           <p class="text-xs text-slate-400 leading-relaxed">
             {{ zh ? '请通过主站地址访问以使用账号与云同步功能；本线路订阅/收藏仍保存在本机。' : 'Please use the main site for accounts and cloud sync. Subscriptions/favorites on this mirror stay on this device.' }}
