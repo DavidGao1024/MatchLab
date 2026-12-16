@@ -127,4 +127,16 @@ describe('LoginView 门面（登录墙样式稿）', () => {
     const { w } = await mountView()
     expect(w.find('form').exists()).toBe(true)
   })
+
+  it('以前登录过 → 自动填充用户名/密码，仍由用户自己点登录（2026-12-16）', async () => {
+    localStorage.setItem('matchlab:remembered-credentials', JSON.stringify({ username: 'david_1024', password: 'password123' }))
+    const auth = useAuthStore()
+    auth.backendAvailable = true
+    const spy = vi.spyOn(auth, 'login')
+    const { w } = await mountView()
+    expect((w.find('input[autocomplete="username"]').element as HTMLInputElement).value).toBe('david_1024')
+    expect((w.find('input[type="password"]').element as HTMLInputElement).value).toBe('password123')
+    // 只填充不自动提交
+    expect(spy).not.toHaveBeenCalled()
+  })
 })

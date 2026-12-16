@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { useAuthStore } from '../stores/auth'
+import { useAuthStore, readRemembered } from '../stores/auth'
 import { useAppStore } from '../stores/app'
 import { LEAGUE_SLUGS } from '../utils/constants'
 import LeagueLogo from '../components/common/LeagueLogo.vue'
@@ -11,13 +11,15 @@ const app = useAppStore()
 const router = useRouter()
 
 const mode = ref<'login' | 'invite'>('login')
-const username = ref('')
-const password = ref('')
+// 以前登录过 → 自动填好用户名/密码，用户自己点登录（总司令 2026-12-16，不做启动免登录）
+const remembered = readRemembered()
+const username = ref(remembered?.username ?? '')
+const password = ref(remembered?.password ?? '')
 const inviteCode = ref('')
 const localError = ref<string | null>(null)
 
 const zh = computed(() => app.lang === 'zh')
-// 会话验真归路由守卫（放行前必验服务端）：能渲染到本页即无有效会话，直接出表单
+// 启动不免登录：未登录一律先落本页；以前登录过则凭据已自动填充，用户自己点登录（2026-12-16）
 
 function switchMode(m: 'login' | 'invite') {
   mode.value = m

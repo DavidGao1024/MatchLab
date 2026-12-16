@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import { setActivePinia, createPinia } from 'pinia'
-import { useAuthStore, __resetAuthInitForTests } from '../../src/stores/auth'
+import { useAuthStore, __resetAuthInitForTests, readRemembered } from '../../src/stores/auth'
 import { useUserDataStore } from '../../src/stores/userData'
 
 const mockFetch = vi.fn()
@@ -43,16 +43,18 @@ beforeEach(() => {
 afterEach(() => { vi.useRealTimers() })
 
 describe('auth.init 后端探测', () => {
-  it('health ok → 可用并缓存 localStorage；me 401 → 未登录', async () => {
+  it('health ok → 可用并缓存 localStorage；启动不验会话（未免登录）', async () => {
     routeFetch({
       'api/health': () => ok({ ok: true }),
-      'api/auth/me': () => bad(401),
+      'api/auth/me': () => ok({ username: 'david_1024' }),
     })
     const auth = useAuthStore()
     await auth.init()
     expect(auth.backendAvailable).toBe(true)
     expect(auth.user).toBeNull()
     expect(localStorage.getItem('matchlab:backend-available')).toBe('1')
+    // 启动只探测线路，不发 me（不做免登录）
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
 
   it('GH 线路：health 返回 HTML（json 解析失败）→ 不可用，登录 UI 隐藏', async () => {
@@ -69,25 +71,6 @@ describe('auth.init 后端探测', () => {
     const auth = useAuthStore()
     await auth.init()
     expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/health'))).toBe(false)
-  })
-
-  it('已登录启动：me 认会话 + 云端有货覆盖本地', async () => {
-    const cloud = {
-      subscriptions: { version: 1, items: [{ league: 'eng.1', teamId: 359, teamName: 'Arsenal', addedAt: 'x' }] },
-      favorites: { version: 1, teams: [], players: [] },
-      updatedAt: '2026-12-14T00:00:00Z',
-    }
-    routeFetch({
-      'api/health': () => ok({ ok: true }),
-      'api/auth/me': () => ok({ username: 'david_1024' }),
-      'api/user/data': () => ok(cloud),
-    })
-    const auth = useAuthStore()
-    await auth.init()
-    expect(auth.user).toBe('david_1024')
-    const ud = useUserDataStore()
-    expect(ud.subscriptions.map((s) => s.teamId)).toEqual([359])
-    expect(JSON.parse(localStorage.getItem('matchlab:subscriptions')!).items).toHaveLength(1)
   })
 })
 
@@ -246,17 +229,6 @@ describe('isAdmin 贯穿（管理后台追加）', () => {
     await auth.logout()
     expect(auth.isAdmin).toBe(false)
   })
-
-  it('启动 me 带 isAdmin → store 置位', async () => {
-    routeFetch({
-      'api/health': () => ok({ ok: true }),
-      'api/auth/me': () => ok({ username: 'admin', isAdmin: true }),
-      'api/user/data': () => ok(EMPTY_CLOUD),
-    })
-    const auth = useAuthStore()
-    await auth.init()
-    expect(auth.isAdmin).toBe(true)
-  })
 })
 
 describe('登录墙配套（401 处理 + init 并发闸）', () => {
@@ -344,78 +316,38 @@ describe('请求超时兜底（转圈不无限挂起，2026-12-15）', () => {
   })
 })
 
-describe('会话提示：无提示访客一上来就进登录页（2026-12-16）', () => {
-  it('无提示 + 线路缓存：init 不等 me 立即落定（me 挂起不阻塞）', async () => {
-    localStorage.setItem('matchlab:backend-available', '1')
-    // me 永不返回：init 若等它，本用例将超时
-    mockFetch.mockImplementation(() => new Promise(() => {}))
-    const auth = useAuthStore()
-    await auth.init()
-    expect(auth.probed).toBe(true)
-    expect(auth.backendAvailable).toBe(true)
-    expect(auth.user).toBeNull()
-    // 后台补验已发出（不阻塞放行）
-    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(true)
-  })
-
-  it('有提示：启动先验真，me 有效 → 认会话 + 写提示', async () => {
-    localStorage.setItem('matchlab:backend-available', '1')
-    localStorage.setItem('matchlab:session-hint', '1')
+describe('记住登录凭据：以前登录过自动填充，启动不免登录（2026-12-16）', () => {
+  it('登录成功 → 记住用户名/密码', async () => {
     routeFetch({
-      'api/auth/me': () => ok({ username: 'david_1024' }),
+      'api/auth/login': () => ok({ username: 'david_1024' }),
       'api/user/data': () => ok(EMPTY_CLOUD),
     })
     const auth = useAuthStore()
-    await auth.init()
-    expect(auth.user).toBe('david_1024')
-    expect(localStorage.getItem('matchlab:session-hint')).toBe('1')
+    auth.backendAvailable = true
+    await auth.login('david_1024', 'password123')
+    expect(readRemembered()).toEqual({ username: 'david_1024', password: 'password123' })
   })
 
-  it('有提示但 me 401：清提示 + 清本机（会话失效不串数据）', async () => {
-    localStorage.setItem('matchlab:backend-available', '1')
-    localStorage.setItem('matchlab:session-hint', '1')
-    localStorage.setItem('matchlab:subscriptions', JSON.stringify({ version: 1, items: [{ league: 'eng.1', teamId: 359, teamName: 'Arsenal', addedAt: 'x' }] }))
-    routeFetch({ 'api/auth/me': () => bad(401) })
-    const auth = useAuthStore()
-    await auth.init()
-    expect(auth.user).toBeNull()
-    expect(auth.sessionHint).toBe(false)
-    expect(localStorage.getItem('matchlab:session-hint')).toBeNull()
-    expect(localStorage.getItem('matchlab:subscriptions')).toBeNull()
-  })
-
-  it('无提示后台补验发现有效会话 → 认会话（App 监听弹回首页）', async () => {
-    localStorage.setItem('matchlab:backend-available', '1')
+  it('注册成功同样记住', async () => {
     routeFetch({
-      'api/auth/me': () => ok({ username: 'david_1024' }),
+      'api/auth/register': () => ok({ username: 'new_user' }),
       'api/user/data': () => ok(EMPTY_CLOUD),
     })
     const auth = useAuthStore()
-    await auth.init()
-    // 后台补验异步认会话（me 即时返回时可能已落定），最终态必为已登录
-    await vi.waitFor(() => expect(auth.user).toBe('david_1024'))
-    expect(localStorage.getItem('matchlab:session-hint')).toBe('1')
+    auth.backendAvailable = true
+    await auth.register('new_user', 'password123', 'ML-AB2D-EF3H')
+    expect(readRemembered()).toEqual({ username: 'new_user', password: 'password123' })
   })
 
-  it('后台补验不覆盖期间的手动登录', async () => {
-    localStorage.setItem('matchlab:backend-available', '1')
-    let resolveMe!: (v: unknown) => void
-    mockFetch.mockImplementation((input: unknown) => {
-      const url = String(input)
-      if (url.includes('api/auth/me')) return new Promise((r) => { resolveMe = r })
-      if (url.includes('api/auth/login')) return ok({ username: 'new_user' })
-      if (url.includes('api/user/data')) return ok(EMPTY_CLOUD)
-      return bad(404)
-    })
+  it('登录失败不记住', async () => {
+    routeFetch({ 'api/auth/login': () => bad(401, { error: '用户名或密码错误' }) })
     const auth = useAuthStore()
-    await auth.init() // 后台补验发出（me 挂起）
-    await auth.login('new_user', 'password123')
-    resolveMe({ ok: true, json: async () => ({ username: 'old_user' }) })
-    await new Promise((r) => setTimeout(r, 20))
-    expect(auth.user).toBe('new_user')
+    auth.backendAvailable = true
+    await auth.login('david_1024', 'wrongpass1')
+    expect(readRemembered()).toBeNull()
   })
 
-  it('登录成功写提示；退出清提示', async () => {
+  it('退出保留凭据（下次仍自动填充，用户自己点登录）', async () => {
     routeFetch({
       'api/auth/login': () => ok({ username: 'david_1024' }),
       'api/user/data': () => ok(EMPTY_CLOUD),
@@ -424,9 +356,27 @@ describe('会话提示：无提示访客一上来就进登录页（2026-12-16）
     const auth = useAuthStore()
     auth.backendAvailable = true
     await auth.login('david_1024', 'password123')
-    expect(localStorage.getItem('matchlab:session-hint')).toBe('1')
     await auth.logout()
-    expect(localStorage.getItem('matchlab:session-hint')).toBeNull()
-    expect(auth.sessionHint).toBe(false)
+    expect(readRemembered()).toEqual({ username: 'david_1024', password: 'password123' })
+  })
+
+  it('readRemembered 损坏/缺字段载荷 → null', () => {
+    localStorage.setItem('matchlab:remembered-credentials', '{bad json')
+    expect(readRemembered()).toBeNull()
+    localStorage.setItem('matchlab:remembered-credentials', JSON.stringify({ username: 1 }))
+    expect(readRemembered()).toBeNull()
+    expect(readRemembered()).toBeNull() // 无存储亦 null
+  })
+
+  it('启动 init 不认会话：me 有效也不免登录（一律先落登录页）', async () => {
+    routeFetch({
+      'api/health': () => ok({ ok: true }),
+      'api/auth/me': () => ok({ username: 'david_1024' }),
+    })
+    const auth = useAuthStore()
+    await auth.init()
+    expect(auth.backendAvailable).toBe(true)
+    expect(auth.user).toBeNull()
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
 })

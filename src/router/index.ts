@@ -35,8 +35,8 @@ const router = createRouter({
 
 // 联赛参数非法 → 打回首页（规格规则 6）。月份格式校验在 ScheduleView 内做（回落默认月份）
 // 登录墙（子项目 3 追加，2026-12-15）：仅后端可用线路（CF）生效；GH 无后端维持公开体验。
-// 放行前必验服务端（总司令拍板）：账号可能已失效，只信复检结果不信 pinia 旧态；
-// 日常浏览超 5 分钟未验则复验（节流，不每页都打）；探测失败暂时放行（可用性优先）。
+// 启动策略（2026-12-16 总司令拍板）：不做启动免登录——init 只探测线路，未登录一律先落登录页，
+// 以前登录过由登录页自动填充凭据，用户自己点登录。浏览中放行仍走 5 分钟节流复验（账号可能失效）。
 const REVERIFY_MS = 5 * 60 * 1000
 router.beforeEach(async (to) => {
   useAppStore().routeLoading = true
@@ -45,9 +45,8 @@ router.beforeEach(async (to) => {
   const auth = useAuthStore()
   await auth.init()
   if (to.name === 'login') {
-    // 有登录态/会话提示才先验真（有效 → 回首页，不让输入）；
-    // 无提示的访客直接出表单，不等网络（2026-12-16 总司令：一上来就进登录页），后台补验兜底
-    if ((auth.user || auth.sessionHint) && auth.backendAvailable && await auth.checkSession()) return '/'
+    // SPA 内已登录又访问登录页 → 回首页；未登录直接出表单（自动填充凭据），不等网络
+    if (auth.user) return '/'
     return true
   }
   if (auth.backendAvailable && auth.user) {

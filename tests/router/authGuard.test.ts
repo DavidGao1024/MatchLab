@@ -55,26 +55,13 @@ describe('登录墙路由守卫（CF 线路）', () => {
     expect(router.currentRoute.value.path).toBe('/login')
   })
 
-  it('已登录访问登录页 → 服务端验真后回首页（不让输入）', async () => {
+  it('SPA 内已登录访问登录页 → 回首页（不再网络验真）', async () => {
     const auth = useAuthStore()
     auth.user = 'david_1024'
-    mockFetch.mockImplementation((input: unknown) => {
-      const url = String(input)
-      if (url.includes('api/auth/me')) return ok({ username: 'david_1024', isAdmin: false })
-      return ok({ ok: true })
-    })
     await router.push('/') // 先离开 /login，避免重复导航被 vue-router 去重
     await router.push('/login')
     expect(router.currentRoute.value.path).toBe('/')
-  })
-
-  it('会话已失效（me 401）访问登录页 → 不放行，出登录页', async () => {
-    const auth = useAuthStore()
-    auth.user = 'david_1024' // pinia 旧态，但服务端 me 默认 401
-    await router.push('/')
-    await router.push('/login')
-    expect(router.currentRoute.value.path).toBe('/login')
-    expect(auth.user).toBeNull() // 复检 401 清态
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
 
   it('超 5 分钟未验 + 复验失效 → 内容页弹回登录页', async () => {
@@ -99,41 +86,31 @@ describe('登录墙路由守卫（CF 线路）', () => {
     expect(router.currentRoute.value.path).toBe('/')
   })
 
-  it('守卫等待 init：未探测时先验会话再放行（老访客不闪登录页）', async () => {
+  it('未探测时 init 只探测线路：未登录仍落登录页，不免登录不验会话', async () => {
     const auth = useAuthStore()
     auth.probed = false
     mockFetch.mockImplementation((input: unknown) => {
       const url = String(input)
       if (url.includes('api/health')) return ok({ ok: true })
       if (url.includes('api/auth/me')) return ok({ username: 'david_1024', isAdmin: false })
-      if (url.includes('api/user/data')) return ok({ subscriptions: { version: 1, items: [] }, favorites: { version: 1, teams: [], players: [] }, updatedAt: null })
-      return Promise.resolve({ ok: false, status: 404, json: async () => ({}) })
+      return ok({ ok: true })
     })
     await router.push('/favorites')
-    expect(router.currentRoute.value.path).toBe('/favorites')
-    expect(auth.user).toBe('david_1024')
+    expect(router.currentRoute.value.path).toBe('/login')
+    expect(auth.user).toBeNull()
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
 
-  it('无会话提示访客：访问首页立即弹登录页，登录页不等验真（me 挂起不阻塞）', async () => {
-    // me/health 全挂起：守卫若等验真，本用例将超时
+  it('线路已缓存：未登录访问首页立即弹登录页，零网络等待', async () => {
+    // probed=true（beforeEach，相当于线路已缓存）；fetch 全挂起也不挡
     mockFetch.mockImplementation(() => new Promise(() => {}))
     await router.push('/')
     expect(router.currentRoute.value.path).toBe('/login')
   })
 
-  it('有会话提示访客进登录页：仍先验真（有效 → 回首页，不闪表单）', async () => {
-    const auth = useAuthStore()
-    // 先借 GH 态落到首页（避免「重定向到当前页」被 vue-router 去重），再切回 CF + 提示
-    auth.backendAvailable = false
-    await router.push('/')
-    auth.backendAvailable = true
-    auth.sessionHint = true
-    mockFetch.mockImplementation((input: unknown) => {
-      const url = String(input)
-      if (url.includes('api/auth/me')) return ok({ username: 'david_1024', isAdmin: false })
-      return ok({ ok: true })
-    })
-    await router.push('/login')
-    expect(router.currentRoute.value.path).toBe('/')
+  it('未登录进登录页直接出表单：不触发 me 验真（无启动免登录）', async () => {
+    await router.push('/') // 未登录 → 弹到 /login
+    expect(router.currentRoute.value.path).toBe('/login')
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
 })

@@ -24,8 +24,8 @@ const auth = useAuthStore()
 // 登录页自带极简顶栏/底栏，全站页头页脚让位（样式稿 login-wall）
 const isLoginRoute = computed(() => route.name === 'login')
 
-// 启动确认期（首次导航未落定：后端探测 + 会话验真 + 云端拉取都在守卫里等齐）：
-// 统一加载门面，不露首页壳——未登录访客不该「在首页等一会儿才到登录页」（2026-12-16 总司令反馈）
+// 启动门面（首次导航未落定：仅首次访问需探测线路，缓存后瞬时）：统一加载页，不露首页壳。
+// 启动不做免登录——一律先落登录页，以前登录过自动填充凭据（2026-12-16 总司令拍板）
 const booting = ref(true)
 router.isReady().then(() => { booting.value = false }).catch(() => { booting.value = false })
 
@@ -43,12 +43,9 @@ watch(() => app.routeLoading, (loading) => {
 onBeforeUnmount(() => { if (barTimer) clearTimeout(barTimer) })
 
 // 会话中途过期（API 401 清登录态）或退出登录 → 弹回登录页（登录墙；登录后一律进首页）
-// 反向：无提示访客先进了登录页，后台补验发现有效会话 → 弹回首页（2026-12-16）
 watch(() => auth.user, (u, old) => {
   if (old && !u && route.name !== 'login') {
     router.push('/login')
-  } else if (!old && u && route.name === 'login') {
-    router.push('/')
   }
 })
 
@@ -104,7 +101,7 @@ watchEffect(() => {
         <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.2"></circle>
         <path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
       </svg>
-      <span class="text-xs text-slate-500">{{ app.lang === 'zh' ? '正在确认登录状态…' : 'Checking session…' }}</span>
+      <span class="text-xs text-slate-500">{{ app.lang === 'zh' ? '正在加载…' : 'Loading…' }}</span>
     </div>
     <template v-else>
       <AppHeader v-if="!isLoginRoute" />
