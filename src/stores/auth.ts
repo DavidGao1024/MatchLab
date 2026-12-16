@@ -69,31 +69,50 @@ export const useAuthStore = defineStore('auth', {
       try { cached = sessionStorage.getItem(BACKEND_KEY) } catch { /* 隐私模式 */ }
       if (cached === '1' || cached === '0') {
         this.backendAvailable = cached === '1'
-      } else {
-        try {
-          // GH Pages 无 Functions：/api/health 落 SPA 回退返回 HTML → json() 抛错 → 判不可用
-          const res = await fetchTimeout(`${BASE}api/health`, 8000, { cache: 'no-store' })
-          const ok = res.ok && ((await res.json()) as { ok?: boolean }).ok === true
-          this.backendAvailable = ok
-        } catch {
-          this.backendAvailable = false
-        }
-        try { sessionStorage.setItem(BACKEND_KEY, this.backendAvailable ? '1' : '0') } catch { /* 隐私模式 */ }
+        this.probed = true
+        if (!this.backendAvailable) return
+        await this.verifySessionOnBoot()
+        return
       }
+      // 首次启动：探测后端 + 验会话「并行」发出，省一个跨境往返（2026-12-16 首屏提速）。
+      // 之前串行 health→me，未登录访客要在首页壳干等两段网络；并行后只等较慢的一段。
+      const healthP = fetchTimeout(`${BASE}api/health`, 8000, { cache: 'no-store' })
+        .then(async (res) => res.ok && ((await res.json()) as { ok?: boolean }).ok === true)
+        .catch(() => false) // GH Pages 无 Functions：落 SPA 回退返回 HTML → json() 抛错 → 判不可用
+      const meP = this.fetchMe()
+      const [ok, me] = await Promise.all([healthP, meP])
+      this.backendAvailable = ok
+      try { sessionStorage.setItem(BACKEND_KEY, ok ? '1' : '0') } catch { /* 隐私模式 */ }
       this.probed = true
-      if (!this.backendAvailable) return
+      if (!ok) return // 后端不可用：me 结果作废（GH 线路维持公开体验）
+      if (me) await this.applyMe(me)
+    },
+
+    /** 拉一次会话（me）：成功返回载荷，401/网络失败返回 null（按未登录处理） */
+    async fetchMe(): Promise<{ username: string; isAdmin?: boolean } | null> {
       try {
         const res = await fetchTimeout(`${BASE}api/auth/me`)
-        if (res.ok) {
-          const d = (await res.json()) as { username: string; isAdmin?: boolean }
-          this.user = d.username
-          this.isAdmin = d.isAdmin === true
-          this.lastVerifiedAt = Date.now()
-          const ud = useUserDataStore()
-          await ud.init() // 先 hydrate 本地，再拉云端，避免启动时序互相覆盖
-          await this.pullCloudData()
-        }
-      } catch { /* 会话校验失败按未登录处理 */ }
+        if (!res.ok) return null
+        return (await res.json()) as { username: string; isAdmin?: boolean }
+      } catch {
+        return null
+      }
+    },
+
+    /** 认会话 + 拉云端数据（启动已登录路径） */
+    async applyMe(d: { username: string; isAdmin?: boolean }) {
+      this.user = d.username
+      this.isAdmin = d.isAdmin === true
+      this.lastVerifiedAt = Date.now()
+      const ud = useUserDataStore()
+      await ud.init() // 先 hydrate 本地，再拉云端，避免启动时序互相覆盖
+      await this.pullCloudData()
+    },
+
+    /** 缓存命中后端可用时的启动验会话（只发 me，不再探测 health） */
+    async verifySessionOnBoot() {
+      const me = await this.fetchMe()
+      if (me) await this.applyMe(me)
     },
 
     /** 会话过期统一处理：任何 /api 调用收到 401 → 清登录态 + 清空本机个人数据（防账号间串数据） */

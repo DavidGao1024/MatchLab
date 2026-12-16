@@ -24,6 +24,11 @@ const auth = useAuthStore()
 // 登录页自带极简顶栏/底栏，全站页头页脚让位（样式稿 login-wall）
 const isLoginRoute = computed(() => route.name === 'login')
 
+// 启动确认期（首次导航未落定：后端探测 + 会话验真 + 云端拉取都在守卫里等齐）：
+// 统一加载门面，不露首页壳——未登录访客不该「在首页等一会儿才到登录页」（2026-12-16 总司令反馈）
+const booting = ref(true)
+router.isReady().then(() => { booting.value = false }).catch(() => { booting.value = false })
+
 // 路由加载条：守卫异步验真期间显示；延迟 120ms 出现，避免瞬时导航闪条（2026-12-15）
 const showRouteBar = ref(false)
 let barTimer: ReturnType<typeof setTimeout> | null = null
@@ -73,8 +78,8 @@ watchEffect(() => {
 
 <template>
   <div class="relative min-h-screen flex flex-col">
-    <!-- 路由加载条：守卫异步验真/慢请求期间的顶部反馈 -->
-    <div v-if="showRouteBar" class="route-bar" role="progressbar" :aria-label="app.lang === 'zh' ? '加载中' : 'Loading'"></div>
+    <!-- 路由加载条：守卫异步验真/慢请求期间的顶部反馈（启动门面期不叠加，避免双转圈） -->
+    <div v-if="showRouteBar && !booting" class="route-bar" role="progressbar" :aria-label="app.lang === 'zh' ? '加载中' : 'Loading'"></div>
     <div class="pitch-texture" aria-hidden="true"></div>
     <div class="bg-glow-field" aria-hidden="true">
       <span class="glow-blob glow-green"></span>
@@ -83,14 +88,31 @@ watchEffect(() => {
       <span class="flood flood-r"></span>
     </div>
     <BackgroundParticles />
-    <AppHeader v-if="!isLoginRoute" />
-    <main
-      class="relative z-10 flex-1 flex flex-col"
-      :class="isLoginRoute ? 'w-full' : 'w-full max-w-[1600px] mx-auto px-4'"
-    >
-      <router-view class="flex flex-col flex-1" />
-    </main>
-    <AppFooter v-if="!isLoginRoute" />
+    <!-- 启动确认期：品牌加载门面（探测后端 + 验会话），落定后才露出首页/登录页 -->
+    <div v-if="booting" class="relative z-10 flex-1 flex flex-col items-center justify-center gap-4" role="status">
+      <div class="font-score text-xl tracking-[0.14em] text-white flex items-center gap-2">
+        <span
+          class="w-2.5 h-2.5 rounded-full"
+          :style="{ background: 'var(--league-color)', boxShadow: '0 0 12px var(--league-color)' }"
+        ></span>
+        MATCHLAB
+      </div>
+      <svg class="animate-spin text-emerald-400" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.2"></circle>
+        <path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+      </svg>
+      <span class="text-xs text-slate-500">{{ app.lang === 'zh' ? '正在确认登录状态…' : 'Checking session…' }}</span>
+    </div>
+    <template v-else>
+      <AppHeader v-if="!isLoginRoute" />
+      <main
+        class="relative z-10 flex-1 flex flex-col"
+        :class="isLoginRoute ? 'w-full' : 'w-full max-w-[1600px] mx-auto px-4'"
+      >
+        <router-view class="flex flex-col flex-1" />
+      </main>
+      <AppFooter v-if="!isLoginRoute" />
+    </template>
     <!-- Phase 3：全局比赛详情弹窗 -->
     <MatchModal
       v-if="matches.activeMatch"
