@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-14T11:02:41.709Z",
+  "updateTime": "2026-12-17T03:33:44.163Z",
   "league": "eng.1",
   "season": "2026",
-  "matchesCounted": 149,
+  "matchesCounted": 150,
   "count": 20,
   "standings": [
     {
@@ -73,6 +73,19 @@
     },
     {
       "rank": 6,
+      "teamId": 306,
+      "team": "Hull City",
+      "played": 15,
+      "won": 6,
+      "drawn": 6,
+      "lost": 3,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "goalDiff": 7,
+      "points": 24
+    },
+    {
+      "rank": 7,
       "teamId": 357,
       "team": "Leeds United",
       "played": 15,
@@ -85,7 +98,7 @@
       "points": 24
     },
     {
-      "rank": 7,
+      "rank": 8,
       "teamId": 363,
       "team": "Chelsea",
       "played": 15,
@@ -98,7 +111,7 @@
       "points": 23
     },
     {
-      "rank": 8,
+      "rank": 9,
       "teamId": 362,
       "team": "Aston Villa",
       "played": 15,
@@ -111,7 +124,7 @@
       "points": 22
     },
     {
-      "rank": 9,
+      "rank": 10,
       "teamId": 361,
       "team": "Newcastle United",
       "played": 15,
@@ -124,7 +137,7 @@
       "points": 22
     },
     {
-      "rank": 10,
+      "rank": 11,
       "teamId": 349,
       "team": "AFC Bournemouth",
       "played": 15,
@@ -137,29 +150,16 @@
       "points": 22
     },
     {
-      "rank": 11,
-      "teamId": 306,
-      "team": "Hull City",
-      "played": 14,
-      "won": 5,
-      "drawn": 6,
-      "lost": 3,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
-      "goalDiff": 5,
-      "points": 21
-    },
-    {
       "rank": 12,
       "teamId": 367,
       "team": "Tottenham Hotspur",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 5,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 16,
-      "goalsAgainst": 13,
-      "goalDiff": 3,
+      "goalsAgainst": 15,
+      "goalDiff": 1,
       "points": 20
     },
     {

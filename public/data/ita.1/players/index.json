@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-14T10:38:44.182Z",
+  "updateTime": "2026-12-17T03:11:43.292Z",
   "league": "ita.1",
   "season": "2026",
   "count": 666,
@@ -32,6 +32,19 @@
       "team": "Monza"
     },
     {
+      "id": 258158,
+      "name": "Nikola Krstovic",
+      "teamId": 105,
+      "position": "F",
+      "age": 26,
+      "goals": 10,
+      "assists": 2,
+      "citizenship": "Montenegro",
+      "flag": "flags/me.png",
+      "jersey": 90,
+      "team": "Atalanta"
+    },
+    {
       "id": 217331,
       "name": "Marcus Thuram",
       "teamId": 110,
@@ -43,19 +56,6 @@
       "flag": "flags/fr.png",
       "jersey": 9,
       "team": "Internazionale"
-    },
-    {
-      "id": 258158,
-      "name": "Nikola Krstovic",
-      "teamId": 105,
-      "position": "F",
-      "age": 26,
-      "goals": 9,
-      "assists": 2,
-      "citizenship": "Montenegro",
-      "flag": "flags/me.png",
-      "jersey": 90,
-      "team": "Atalanta"
     },
     {
       "id": 319265,
@@ -292,6 +292,19 @@
       "team": "AC Milan"
     },
     {
+      "id": 237435,
+      "name": "Eljif Elmas",
+      "teamId": 105,
+      "position": "M",
+      "age": 27,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "North Macedonia",
+      "flag": "flags/mk.png",
+      "jersey": 99,
+      "team": "Atalanta"
+    },
+    {
       "id": 376473,
       "name": "Franco Mastantuono",
       "teamId": 109,
@@ -342,6 +355,19 @@
       "flag": "flags/it.png",
       "jersey": 10,
       "team": "Lazio"
+    },
+    {
+      "id": 298349,
+      "name": "Nick Woltemade",
+      "teamId": 111,
+      "position": "F",
+      "age": 24,
+      "goals": 4,
+      "assists": 1,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 27,
+      "team": "Juventus"
     },
     {
       "id": 337970,
@@ -419,19 +445,6 @@
       "citizenship": "Belgium",
       "flag": "flags/be.png",
       "jersey": 17,
-      "team": "Atalanta"
-    },
-    {
-      "id": 237435,
-      "name": "Eljif Elmas",
-      "teamId": 105,
-      "position": "M",
-      "age": 27,
-      "goals": 3,
-      "assists": 1,
-      "citizenship": "North Macedonia",
-      "flag": "flags/mk.png",
-      "jersey": 99,
       "team": "Atalanta"
     },
     {
@@ -589,19 +602,6 @@
       "flag": "flags/it.png",
       "jersey": 61,
       "team": "AS Roma"
-    },
-    {
-      "id": 298349,
-      "name": "Nick Woltemade",
-      "teamId": 111,
-      "position": "F",
-      "age": 24,
-      "goals": 3,
-      "assists": 1,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 27,
-      "team": "Juventus"
     },
     {
       "id": 251388,
@@ -914,6 +914,19 @@
       "flag": "flags/it.png",
       "jersey": 77,
       "team": "AS Roma"
+    },
+    {
+      "id": 233140,
+      "name": "Gianluca Scamacca",
+      "teamId": 105,
+      "position": "F",
+      "age": 27,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 9,
+      "team": "Atalanta"
     },
     {
       "id": 193919,
@@ -1722,19 +1735,6 @@
       "team": "Atalanta"
     },
     {
-      "id": 233140,
-      "name": "Gianluca Scamacca",
-      "teamId": 105,
-      "position": "F",
-      "age": 27,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 9,
-      "team": "Atalanta"
-    },
-    {
       "id": 323118,
       "name": "Giovanni Fabbian",
       "teamId": 115,
@@ -1772,6 +1772,19 @@
       "flag": "flags/sn.png",
       "jersey": 7,
       "team": "Udinese"
+    },
+    {
+      "id": 234951,
+      "name": "Idrissa Touré",
+      "teamId": 4007,
+      "position": "M",
+      "age": 28,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 27,
+      "team": "Monza"
     },
     {
       "id": 300001,
@@ -1840,14 +1853,14 @@
     },
     {
       "id": 139008,
-      "name": "João Mário",
+      "name": "Joao Victor",
       "teamId": 109,
       "position": "D",
-      "age": 26,
+      "age": 31,
       "goals": 1,
       "assists": 0,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
       "jersey": 17,
       "team": "Fiorentina"
     },
@@ -2443,7 +2456,7 @@
       "position": "M",
       "age": 28,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "USA",
       "flag": "flags/us.png",
       "jersey": 22,
@@ -2688,7 +2701,7 @@
       "name": "Alen Sherri",
       "teamId": 2925,
       "position": "G",
-      "age": 28,
+      "age": 29,
       "goals": 0,
       "assists": 0,
       "citizenship": "Albania",
@@ -2950,7 +2963,7 @@
       "position": "D",
       "age": 25,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 44,
@@ -4712,19 +4725,6 @@
       "team": "Lecce"
     },
     {
-      "id": 234951,
-      "name": "Idrissa Touré",
-      "teamId": 4007,
-      "position": "M",
-      "age": 28,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 27,
-      "team": "Monza"
-    },
-    {
       "id": 292199,
       "name": "Ignace van der Brempt",
       "teamId": 3997,
@@ -4978,7 +4978,7 @@
       "position": "F",
       "age": 23,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 11,
@@ -6678,7 +6678,7 @@
       "id": 5327645,
       "name": "Nikita Melnyk",
       "teamId": 114,
-      "position": "M",
+      "position": "D",
       "age": null,
       "goals": 0,
       "assists": 0,

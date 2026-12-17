@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-12-14T11:02:40.220Z",
+  "updateTime": "2026-12-17T03:33:42.555Z",
   "league": "eng.1",
   "month": "2026-12",
   "count": 60,
@@ -763,17 +763,18 @@
       "eventId": "401879205",
       "date": "2026-12-14T20:00Z",
       "name": "Tottenham Hotspur at Hull City",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+7'",
+      "period": 2,
       "venue": "The MKM Stadium",
       "home": {
         "id": 306,
         "name": "Hull City",
         "abbreviation": "HUL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "score": 0,
-        "winner": null
+        "score": 2,
+        "winner": true
       },
       "away": {
         "id": 367,

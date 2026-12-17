@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-14T10:33:05.126Z",
+  "updateTime": "2026-12-17T03:06:29.226Z",
   "league": "esp.1",
   "season": "2026",
   "categories": [
@@ -67,19 +67,19 @@
           "rank": 7,
           "value": 8,
           "displayValue": "Matches: 16, Goals: 8",
-          "athleteId": 166396,
-          "athleteName": "Alejandro Grimaldo",
-          "teamId": 1068,
-          "teamName": "Atlético Madrid"
-        },
-        {
-          "rank": 8,
-          "value": 8,
-          "displayValue": "Matches: 15, Goals: 8",
           "athleteId": 318773,
           "athleteName": "Roberto Fernández",
           "teamId": 88,
           "teamName": "Espanyol"
+        },
+        {
+          "rank": 8,
+          "value": 8,
+          "displayValue": "Matches: 16, Goals: 8",
+          "athleteId": 166396,
+          "athleteName": "Alejandro Grimaldo",
+          "teamId": 1068,
+          "teamName": "Atlético Madrid"
         },
         {
           "rank": 9,
@@ -263,19 +263,19 @@
           "rank": 3,
           "value": 7,
           "displayValue": "Matches: 16, Assists: 7",
-          "athleteId": 307390,
-          "athleteName": "Alberto Moleiro",
-          "teamId": 102,
-          "teamName": "Villarreal"
-        },
-        {
-          "rank": 4,
-          "value": 7,
-          "displayValue": "Matches: 15, Assists: 7",
           "athleteId": 367946,
           "athleteName": "Javi Hernandez",
           "teamId": 88,
           "teamName": "Espanyol"
+        },
+        {
+          "rank": 4,
+          "value": 7,
+          "displayValue": "Matches: 16, Assists: 7",
+          "athleteId": 307390,
+          "athleteName": "Alberto Moleiro",
+          "teamId": 102,
+          "teamName": "Villarreal"
         },
         {
           "rank": 5,
@@ -327,7 +327,7 @@
           "value": 5,
           "displayValue": "Matches: 16, Assists: 5",
           "athleteId": 16340,
-          "athleteName": "Javier Guerra",
+          "athleteName": "Javi Guerra",
           "teamId": 94,
           "teamName": "Valencia"
         },
@@ -531,19 +531,19 @@
           "rank": 7,
           "value": 8,
           "displayValue": "8",
-          "athleteId": 166396,
-          "athleteName": "Alejandro Grimaldo",
-          "teamId": 1068,
-          "teamName": "Atlético Madrid"
+          "athleteId": 318773,
+          "athleteName": "Roberto Fernández",
+          "teamId": 88,
+          "teamName": "Espanyol"
         },
         {
           "rank": 8,
           "value": 8,
           "displayValue": "8",
-          "athleteId": 318773,
-          "athleteName": "Roberto Fernández",
-          "teamId": 88,
-          "teamName": "Espanyol"
+          "athleteId": 166396,
+          "athleteName": "Alejandro Grimaldo",
+          "teamId": 1068,
+          "teamName": "Atlético Madrid"
         },
         {
           "rank": 9,
@@ -727,19 +727,19 @@
           "rank": 3,
           "value": 7,
           "displayValue": "7",
-          "athleteId": 307390,
-          "athleteName": "Alberto Moleiro",
-          "teamId": 102,
-          "teamName": "Villarreal"
+          "athleteId": 367946,
+          "athleteName": "Javi Hernandez",
+          "teamId": 88,
+          "teamName": "Espanyol"
         },
         {
           "rank": 4,
           "value": 7,
           "displayValue": "7",
-          "athleteId": 367946,
-          "athleteName": "Javi Hernandez",
-          "teamId": 88,
-          "teamName": "Espanyol"
+          "athleteId": 307390,
+          "athleteName": "Alberto Moleiro",
+          "teamId": 102,
+          "teamName": "Villarreal"
         },
         {
           "rank": 5,
@@ -791,7 +791,7 @@
           "value": 5,
           "displayValue": "5",
           "athleteId": 16340,
-          "athleteName": "Javier Guerra",
+          "athleteName": "Javi Guerra",
           "teamId": 94,
           "teamName": "Valencia"
         },
@@ -1049,13 +1049,22 @@
           "rank": 13,
           "value": 16,
           "displayValue": "16",
+          "athleteId": 318773,
+          "athleteName": "Roberto Fernández",
+          "teamId": 88,
+          "teamName": "Espanyol"
+        },
+        {
+          "rank": 14,
+          "value": 16,
+          "displayValue": "16",
           "athleteId": 276652,
           "athleteName": "Sergio Camello",
           "teamId": 101,
           "teamName": "Rayo Vallecano"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 16,
           "displayValue": "16",
           "athleteId": 207236,
@@ -1064,22 +1073,13 @@
           "teamName": "Alavés"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "value": 15,
           "displayValue": "15",
           "athleteId": 297373,
           "athleteName": "Álex Baena",
           "teamId": 1068,
           "teamName": "Atlético Madrid"
-        },
-        {
-          "rank": 16,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 318773,
-          "athleteName": "Roberto Fernández",
-          "teamId": 88,
-          "teamName": "Espanyol"
         },
         {
           "rank": 17,
@@ -1094,13 +1094,22 @@
           "rank": 18,
           "value": 15,
           "displayValue": "15",
+          "athleteId": 138448,
+          "athleteName": "Pablo Durán",
+          "teamId": 85,
+          "teamName": "Celta Vigo"
+        },
+        {
+          "rank": 19,
+          "value": 15,
+          "displayValue": "15",
           "athleteId": 373542,
           "athleteName": "Adrián Niño",
           "teamId": 99,
           "teamName": "Málaga"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "value": 14,
           "displayValue": "14",
           "athleteId": 291281,
@@ -1109,7 +1118,7 @@
           "teamName": "Real Madrid"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "value": 14,
           "displayValue": "14",
           "athleteId": 214412,
@@ -1118,22 +1127,13 @@
           "teamName": "Athletic Club"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "value": 14,
           "displayValue": "14",
           "athleteId": 311054,
           "athleteName": "Iván Romero",
           "teamId": 1538,
           "teamName": "Levante"
-        },
-        {
-          "rank": 22,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 138448,
-          "athleteName": "Pablo Durán",
-          "teamId": 85,
-          "teamName": "Celta Vigo"
         },
         {
           "rank": 23,
@@ -1308,13 +1308,22 @@
           "rank": 16,
           "value": 5,
           "displayValue": "5",
+          "athleteId": 384643,
+          "athleteName": "Yoel Lago",
+          "teamId": 85,
+          "teamName": "Celta Vigo"
+        },
+        {
+          "rank": 17,
+          "value": 5,
+          "displayValue": "5",
           "athleteId": 332613,
           "athleteName": "Marc Pubill",
           "teamId": 1068,
           "teamName": "Atlético Madrid"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "value": 5,
           "displayValue": "5",
           "athleteId": 318181,
@@ -1323,34 +1332,7 @@
           "teamName": "Elche"
         },
         {
-          "rank": 18,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 362752,
-          "athleteName": "Dani Requena",
-          "teamId": 1538,
-          "teamName": "Levante"
-        },
-        {
           "rank": 19,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 157708,
-          "athleteName": "Iñigo Ruiz de Galarreta",
-          "teamId": 93,
-          "teamName": "Athletic Club"
-        },
-        {
-          "rank": 20,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 384643,
-          "athleteName": "Yoel Lago",
-          "teamId": 85,
-          "teamName": "Celta Vigo"
-        },
-        {
-          "rank": 21,
           "value": 5,
           "displayValue": "5",
           "athleteId": 401377,
@@ -1359,22 +1341,40 @@
           "teamName": "Espanyol"
         },
         {
-          "rank": 22,
+          "rank": 20,
           "value": 5,
           "displayValue": "5",
-          "athleteId": 235693,
-          "athleteName": "Igor Zubeldia",
-          "teamId": 89,
-          "teamName": "Real Sociedad"
+          "athleteId": 362752,
+          "athleteName": "Dani Requena",
+          "teamId": 1538,
+          "teamName": "Levante"
         },
         {
-          "rank": 23,
+          "rank": 21,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 157708,
+          "athleteName": "Iñigo Ruiz de Galarreta",
+          "teamId": 93,
+          "teamName": "Athletic Club"
+        },
+        {
+          "rank": 22,
           "value": 5,
           "displayValue": "5",
           "athleteId": 323737,
           "athleteName": "Clemens Riedel",
           "teamId": 88,
           "teamName": "Espanyol"
+        },
+        {
+          "rank": 23,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 235693,
+          "athleteName": "Igor Zubeldia",
+          "teamId": 89,
+          "teamName": "Real Sociedad"
         },
         {
           "rank": 24,
@@ -1594,28 +1594,28 @@
           "rank": 22,
           "value": 1,
           "displayValue": "1",
+          "athleteId": 146127,
+          "athleteName": "Marcos Alonso",
+          "teamId": 85,
+          "teamName": "Celta Vigo"
+        },
+        {
+          "rank": 23,
+          "value": 1,
+          "displayValue": "1",
           "athleteId": 318181,
           "athleteName": "Federico Redondo",
           "teamId": 3751,
           "teamName": "Elche"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "value": 1,
           "displayValue": "1",
           "athleteId": 252107,
           "athleteName": "Vinícius Júnior",
           "teamId": 86,
           "teamName": "Real Madrid"
-        },
-        {
-          "rank": 24,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 146127,
-          "athleteName": "Marcos Alonso",
-          "teamId": 85,
-          "teamName": "Celta Vigo"
         },
         {
           "rank": 25,
@@ -1646,13 +1646,22 @@
           "rank": 2,
           "value": 31,
           "displayValue": "31",
+          "athleteId": 367946,
+          "athleteName": "Javi Hernandez",
+          "teamId": 88,
+          "teamName": "Espanyol"
+        },
+        {
+          "rank": 3,
+          "value": 31,
+          "displayValue": "31",
           "athleteId": 207236,
           "athleteName": "Lucas Boyé",
           "teamId": 96,
           "teamName": "Alavés"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 29,
           "displayValue": "29",
           "athleteId": 282289,
@@ -1661,20 +1670,11 @@
           "teamName": "Sevilla"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 28,
           "displayValue": "28",
           "athleteId": 318773,
           "athleteName": "Roberto Fernández",
-          "teamId": 88,
-          "teamName": "Espanyol"
-        },
-        {
-          "rank": 5,
-          "value": 28,
-          "displayValue": "28",
-          "athleteId": 367946,
-          "athleteName": "Javi Hernandez",
           "teamId": 88,
           "teamName": "Espanyol"
         },
@@ -2002,6 +2002,15 @@
         },
         {
           "rank": 16,
+          "value": 24,
+          "displayValue": "24",
+          "athleteId": 367946,
+          "athleteName": "Javi Hernandez",
+          "teamId": 88,
+          "teamName": "Espanyol"
+        },
+        {
+          "rank": 17,
           "value": 23,
           "displayValue": "23",
           "athleteId": 274913,
@@ -2010,7 +2019,7 @@
           "teamName": "Barcelona"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "value": 23,
           "displayValue": "23",
           "athleteId": 279738,
@@ -2019,7 +2028,7 @@
           "teamName": "Sevilla"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "value": 23,
           "displayValue": "23",
           "athleteId": 218122,
@@ -2028,22 +2037,13 @@
           "teamName": "Getafe"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "value": 23,
           "displayValue": "23",
           "athleteId": 276652,
           "athleteName": "Sergio Camello",
           "teamId": 101,
           "teamName": "Rayo Vallecano"
-        },
-        {
-          "rank": 20,
-          "value": 23,
-          "displayValue": "23",
-          "athleteId": 367946,
-          "athleteName": "Javi Hernandez",
-          "teamId": 88,
-          "teamName": "Espanyol"
         },
         {
           "rank": 21,
@@ -2085,10 +2085,10 @@
           "rank": 25,
           "value": 22,
           "displayValue": "22",
-          "athleteId": 207288,
-          "athleteName": "Ante Budimir",
-          "teamId": 97,
-          "teamName": "Osasuna"
+          "athleteId": 318773,
+          "athleteName": "Roberto Fernández",
+          "teamId": 88,
+          "teamName": "Espanyol"
         }
       ]
     },
@@ -2189,6 +2189,15 @@
         },
         {
           "rank": 11,
+          "value": 37,
+          "displayValue": "37",
+          "athleteId": 318773,
+          "athleteName": "Roberto Fernández",
+          "teamId": 88,
+          "teamName": "Espanyol"
+        },
+        {
+          "rank": 12,
           "value": 36,
           "displayValue": "36",
           "athleteId": 125383,
@@ -2197,7 +2206,7 @@
           "teamName": "Racing Santander"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "value": 36,
           "displayValue": "36",
           "athleteId": 268782,
@@ -2206,7 +2215,7 @@
           "teamName": "Barcelona"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 35,
           "displayValue": "35",
           "athleteId": 274197,
@@ -2215,22 +2224,13 @@
           "teamName": "Atlético Madrid"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 35,
           "displayValue": "35",
           "athleteId": 214412,
           "athleteName": "Iñaki Williams",
           "teamId": 93,
           "teamName": "Athletic Club"
-        },
-        {
-          "rank": 15,
-          "value": 35,
-          "displayValue": "35",
-          "athleteId": 318773,
-          "athleteName": "Roberto Fernández",
-          "teamId": 88,
-          "teamName": "Espanyol"
         },
         {
           "rank": 16,
@@ -2448,21 +2448,21 @@
         },
         {
           "rank": 14,
+          "value": 783,
+          "displayValue": "783",
+          "athleteId": 146127,
+          "athleteName": "Marcos Alonso",
+          "teamId": 85,
+          "teamName": "Celta Vigo"
+        },
+        {
+          "rank": 15,
           "value": 781,
           "displayValue": "781",
           "athleteId": 203711,
           "athleteName": "Unai López",
           "teamId": 101,
           "teamName": "Rayo Vallecano"
-        },
-        {
-          "rank": 15,
-          "value": 746,
-          "displayValue": "746",
-          "athleteId": 146127,
-          "athleteName": "Marcos Alonso",
-          "teamId": 85,
-          "teamName": "Celta Vigo"
         },
         {
           "rank": 16,
@@ -2635,6 +2635,15 @@
         },
         {
           "rank": 9,
+          "value": 51,
+          "displayValue": "51",
+          "athleteId": 144720,
+          "athleteName": "Andrei Radu",
+          "teamId": 85,
+          "teamName": "Celta Vigo"
+        },
+        {
+          "rank": 10,
           "value": 46,
           "displayValue": "46",
           "athleteId": 222375,
@@ -2643,22 +2652,13 @@
           "teamName": "Athletic Club"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "value": 46,
           "displayValue": "46",
           "athleteId": 159135,
           "athleteName": "Odisseas Vlachodimos",
           "teamId": 243,
           "teamName": "Sevilla"
-        },
-        {
-          "rank": 11,
-          "value": 46,
-          "displayValue": "46",
-          "athleteId": 144720,
-          "athleteName": "Andrei Radu",
-          "teamId": 85,
-          "teamName": "Celta Vigo"
         },
         {
           "rank": 12,
@@ -2698,6 +2698,15 @@
         },
         {
           "rank": 16,
+          "value": 39,
+          "displayValue": "39",
+          "athleteId": 307419,
+          "athleteName": "Ángel Fortuño",
+          "teamId": 88,
+          "teamName": "Espanyol"
+        },
+        {
+          "rank": 17,
           "value": 37,
           "displayValue": "37",
           "athleteId": 297362,
@@ -2706,22 +2715,13 @@
           "teamName": "Barcelona"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "value": 37,
           "displayValue": "37",
           "athleteId": 207834,
           "athleteName": "Emil Audero",
           "teamId": 101,
           "teamName": "Rayo Vallecano"
-        },
-        {
-          "rank": 18,
-          "value": 36,
-          "displayValue": "36",
-          "athleteId": 307419,
-          "athleteName": "Ángel Fortuño",
-          "teamId": 88,
-          "teamName": "Espanyol"
         },
         {
           "rank": 19,

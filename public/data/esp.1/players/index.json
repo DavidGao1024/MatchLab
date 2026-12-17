@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-14T10:33:04.750Z",
+  "updateTime": "2026-12-17T03:06:29.007Z",
   "league": "esp.1",
   "season": "2026",
-  "count": 658,
+  "count": 660,
   "players": [
     {
       "id": 231050,
@@ -103,7 +103,7 @@
       "position": "F",
       "age": 24,
       "goals": 8,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 9,
@@ -1033,6 +1033,19 @@
       "team": "Elche"
     },
     {
+      "id": 297829,
+      "name": "Ilaix Moriba",
+      "teamId": 85,
+      "position": "M",
+      "age": 23,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Guinea",
+      "flag": "flags/gn.png",
+      "jersey": 6,
+      "team": "Celta Vigo"
+    },
+    {
       "id": 277206,
       "name": "Julián Álvarez",
       "teamId": 1068,
@@ -1800,19 +1813,6 @@
       "team": "Racing Santander"
     },
     {
-      "id": 297829,
-      "name": "Ilaix Moriba",
-      "teamId": 85,
-      "position": "M",
-      "age": 23,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Guinea",
-      "flag": "flags/gn.png",
-      "jersey": 6,
-      "team": "Celta Vigo"
-    },
-    {
       "id": 157708,
       "name": "Iñigo Ruiz de Galarreta",
       "teamId": 93,
@@ -1850,6 +1850,19 @@
       "flag": "flags/es.png",
       "jersey": 23,
       "team": "Racing Santander"
+    },
+    {
+      "id": 367946,
+      "name": "Javi Hernandez",
+      "teamId": 88,
+      "position": "M",
+      "age": 22,
+      "goals": 1,
+      "assists": 7,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 28,
+      "team": "Espanyol"
     },
     {
       "id": 376147,
@@ -2456,7 +2469,7 @@
       "position": "F",
       "age": 22,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Sweden",
       "flag": "flags/se.png",
       "jersey": 19,
@@ -2645,19 +2658,6 @@
       "team": "Deportivo"
     },
     {
-      "id": 5335050,
-      "name": "Adrián Francisco Pérez Monreal",
-      "teamId": 243,
-      "position": "F",
-      "age": null,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 48,
-      "team": "Sevilla"
-    },
-    {
       "id": 300878,
       "name": "Adrián Molina",
       "teamId": 101,
@@ -2669,6 +2669,19 @@
       "flag": "flags/es.png",
       "jersey": 30,
       "team": "Rayo Vallecano"
+    },
+    {
+      "id": 5335050,
+      "name": "Adrián Pérez",
+      "teamId": 243,
+      "position": "F",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 48,
+      "team": "Sevilla"
     },
     {
       "id": 150374,
@@ -2999,7 +3012,7 @@
       "id": 3117407,
       "name": "Alexis Ciria",
       "teamId": 86,
-      "position": "M",
+      "position": "F",
       "age": null,
       "goals": 0,
       "assists": 0,
@@ -5063,17 +5076,17 @@
       "team": "Celta Vigo"
     },
     {
-      "id": 367946,
-      "name": "Javi Hernandez",
-      "teamId": 88,
+      "id": 16340,
+      "name": "Javi Guerra",
+      "teamId": 94,
       "position": "M",
-      "age": 22,
+      "age": 23,
       "goals": 0,
-      "assists": 7,
+      "assists": 5,
       "citizenship": "Spain",
       "flag": "flags/es.png",
-      "jersey": 28,
-      "team": "Espanyol"
+      "jersey": 8,
+      "team": "Valencia"
     },
     {
       "id": 331586,
@@ -5100,19 +5113,6 @@
       "flag": "flags/es.png",
       "jersey": 45,
       "team": "Atlético Madrid"
-    },
-    {
-      "id": 16340,
-      "name": "Javier Guerra",
-      "teamId": 94,
-      "position": "D",
-      "age": 22,
-      "goals": 0,
-      "assists": 5,
-      "citizenship": "Bolivia",
-      "flag": "flags/bo.png",
-      "jersey": 8,
-      "team": "Valencia"
     },
     {
       "id": 421310,
@@ -5457,11 +5457,11 @@
       "name": "Jorge Cabello",
       "teamId": 1538,
       "position": "D",
-      "age": 23,
+      "age": 22,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
       "jersey": 14,
       "team": "Levante"
     },
@@ -5482,12 +5482,12 @@
       "id": 184757,
       "name": "Jorge Castillo",
       "teamId": 1068,
-      "position": "M",
+      "position": "D",
       "age": 20,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
+      "citizenship": "Uruguay",
+      "flag": "flags/uy.png",
       "jersey": 46,
       "team": "Atlético Madrid"
     },
@@ -5870,14 +5870,14 @@
     },
     {
       "id": 331530,
-      "name": "Kevin Sanchez",
+      "name": "Kevin Sánchez",
       "teamId": 90,
-      "position": "M",
-      "age": 19,
+      "position": "F",
+      "age": 21,
       "goals": 0,
       "assists": 0,
-      "citizenship": "USA",
-      "flag": "flags/us.png",
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
       "jersey": 33,
       "team": "Deportivo"
     },
@@ -6689,7 +6689,7 @@
     },
     {
       "id": 3101324,
-      "name": "Nizar El Jmili Ben Hamou",
+      "name": "Nizar El Jmili",
       "teamId": 102,
       "position": "F",
       "age": null,
@@ -6975,7 +6975,7 @@
     },
     {
       "id": 361455,
-      "name": "Pedro Felipe ",
+      "name": "Pedro Felipe",
       "teamId": 87,
       "position": "D",
       "age": 22,
@@ -7628,11 +7628,11 @@
       "name": "Thiago Fernández",
       "teamId": 1538,
       "position": "F",
-      "age": 22,
+      "age": 19,
       "goals": 0,
       "assists": 1,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
+      "citizenship": "Uruguay",
+      "flag": "flags/uy.png",
       "jersey": 24,
       "team": "Levante"
     },
@@ -7914,7 +7914,7 @@
       "name": "Zaid Romero",
       "teamId": 2922,
       "position": "D",
-      "age": 26,
+      "age": 27,
       "goals": 0,
       "assists": 0,
       "citizenship": "Argentina",
@@ -8194,6 +8194,19 @@
       "flag": "flags/es.png",
       "jersey": 28,
       "team": "Racing Santander"
+    },
+    {
+      "id": 3136427,
+      "name": "Hugo Guijarro Parreño",
+      "teamId": 94,
+      "position": "M",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": null,
+      "team": "Valencia"
     },
     {
       "id": 3127521,
@@ -8519,6 +8532,19 @@
       "flag": "flags/ua.png",
       "jersey": 38,
       "team": "Getafe"
+    },
+    {
+      "id": 3119347,
+      "name": "Xabi Campos Pinilla",
+      "teamId": 90,
+      "position": "D",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": null,
+      "team": "Deportivo"
     },
     {
       "id": 326234,

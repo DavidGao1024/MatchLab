@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-14T10:27:26.596Z",
+  "updateTime": "2026-12-17T03:01:16.605Z",
   "league": "eng.1",
   "season": "2026",
   "count": 617,
@@ -56,6 +56,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 9,
       "team": "Leeds United"
+    },
+    {
+      "id": 193010,
+      "name": "Oliver McBurnie",
+      "teamId": 306,
+      "position": "F",
+      "age": 30,
+      "goals": 7,
+      "assists": 3,
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
+      "jersey": 9,
+      "team": "Hull City"
     },
     {
       "id": 301166,
@@ -134,19 +147,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 17,
       "team": "Chelsea"
-    },
-    {
-      "id": 193010,
-      "name": "Oliver McBurnie",
-      "teamId": 306,
-      "position": "F",
-      "age": 30,
-      "goals": 6,
-      "assists": 3,
-      "citizenship": "Scotland",
-      "flag": "flags/gb-sct.png",
-      "jersey": 9,
-      "team": "Hull City"
     },
     {
       "id": 124091,
@@ -1829,12 +1829,12 @@
       "id": 106139,
       "name": "Lewis Hall",
       "teamId": 361,
-      "position": "D",
-      "age": 22,
+      "position": "M",
+      "age": 27,
       "goals": 1,
       "assists": 1,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
       "jersey": 3,
       "team": "Newcastle United"
     },
@@ -2207,7 +2207,7 @@
       "name": "Sidiki Cherif",
       "teamId": 388,
       "position": "F",
-      "age": 19,
+      "age": 20,
       "goals": 1,
       "assists": 0,
       "citizenship": "France",
@@ -7797,7 +7797,7 @@
       "name": "Reece Munro",
       "teamId": 360,
       "position": "D",
-      "age": 19,
+      "age": 20,
       "goals": null,
       "assists": null,
       "citizenship": "England",

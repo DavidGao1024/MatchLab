@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-14T11:02:47.781Z",
+  "updateTime": "2026-12-17T03:33:50.964Z",
   "league": "ita.1",
   "season": "2026",
-  "matchesCounted": 148,
+  "matchesCounted": 150,
   "count": 20,
   "standings": [
     {
@@ -88,13 +88,13 @@
       "rank": 7,
       "teamId": 111,
       "team": "Juventus",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "drawn": 3,
-      "lost": 4,
-      "goalsFor": 23,
-      "goalsAgainst": 15,
-      "goalDiff": 8,
+      "lost": 5,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
+      "goalDiff": 7,
       "points": 24
     },
     {
@@ -112,6 +112,19 @@
     },
     {
       "rank": 9,
+      "teamId": 105,
+      "team": "Atalanta",
+      "played": 15,
+      "won": 6,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 28,
+      "goalsAgainst": 27,
+      "goalDiff": 1,
+      "points": 22
+    },
+    {
+      "rank": 10,
       "teamId": 114,
       "team": "Napoli",
       "played": 15,
@@ -124,29 +137,16 @@
       "points": 20
     },
     {
-      "rank": 10,
-      "teamId": 105,
-      "team": "Atalanta",
-      "played": 14,
-      "won": 5,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 25,
-      "goalsAgainst": 27,
-      "goalDiff": -2,
-      "points": 19
-    },
-    {
       "rank": 11,
       "teamId": 3263,
       "team": "Genoa",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 2,
-      "lost": 7,
+      "lost": 8,
       "goalsFor": 15,
-      "goalsAgainst": 22,
-      "goalDiff": -7,
+      "goalsAgainst": 25,
+      "goalDiff": -10,
       "points": 17
     },
     {
@@ -179,14 +179,14 @@
       "rank": 14,
       "teamId": 4007,
       "team": "Monza",
-      "played": 14,
-      "won": 4,
+      "played": 15,
+      "won": 5,
       "drawn": 1,
       "lost": 9,
-      "goalsFor": 22,
-      "goalsAgainst": 29,
-      "goalDiff": -7,
-      "points": 13
+      "goalsFor": 24,
+      "goalsAgainst": 30,
+      "goalDiff": -6,
+      "points": 16
     },
     {
       "rank": 15,
