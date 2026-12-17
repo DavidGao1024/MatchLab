@@ -82,6 +82,8 @@ export interface Match {
   away: MatchTeam
   /** 赛事阶段（取 ESPN season.slug）：实时归一化对每个联赛都会写入（六联赛为其赛季 slug，如 2026-27-english-premier-league；欧冠为 league-phase / round-of-16）；静态月文件中仅欧冠写入，六联赛静态文件不带此字段 */
   stage?: string | null
+  /** 来源赛事（球队赛程跨联赛合并时标注，如欧冠并入国内联赛队赛程）；静态月文件/实时归一化不带此字段，缺省按页面联赛 */
+  league?: LeagueSlug
 }
 
 export interface XgRow {

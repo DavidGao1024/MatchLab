@@ -18,6 +18,15 @@ const weekday = (utcDate: string) => {
   const names = app.lang === 'zh' ? ['周日', '周一', '周二', '周三', '周四', '周五', '周六'] : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
   return names[d.getUTCDay()]
 }
+
+// 跨联赛合并的赛程（球队页含欧冠）：每场按来源赛事取 league；与页面联赛不同者挂赛事徽章。
+// 主赛程页的比赛不带 match.league → 徽章为空、league 回落页面联赛，字节级零影响。
+const compLeague = (m: Match): LeagueSlug => m.league ?? props.league
+const compTag = (m: Match): string | undefined => {
+  if (!m.league || m.league === props.league) return undefined
+  const info = app.leagueInfo(m.league)
+  return app.lang === 'zh' ? (info?.nameZh ?? m.league) : (info?.name ?? m.league)
+}
 </script>
 
 <template>
@@ -35,7 +44,8 @@ const weekday = (utcDate: string) => {
         v-for="(m, mi) in g.matches"
         :key="m.eventId"
         :match="m"
-        :league="league"
+        :league="compLeague(m)"
+        :league-tag="compTag(m)"
         :plain="plain"
         class="rise-in"
         :style="{ animationDelay: `${Math.min(gi * 60 + mi * 40, 400)}ms` }"

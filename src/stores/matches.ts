@@ -2,15 +2,60 @@ import { defineStore } from 'pinia'
 import { fetchJsonCached } from '../composables/useJsonFetch'
 import { fetchLiveScores } from '../composables/useEspanFetch'
 import type { Match } from '../types/models'
-import type { MatchesFile } from '../types/static'
+import type { MatchesFile, SeasonMatchesFile } from '../types/static'
 import { currentMonth, seasonMonths, type LeagueSlug } from '../utils/constants'
 
 const STATIC_TTL = 60 * 60 * 1000
 const POLL_MS = 60 * 1000 // 有进行中比赛时每 60s 刷新（规格规则 1）
+// 欧洲国内联赛：其球队可能兼踢欧冠，球队赛程并入欧冠（中超 chn.1 无欧冠数据，不并）
+const EURO_DOMESTIC: LeagueSlug[] = ['eng.1', 'esp.1', 'ita.1', 'ger.1', 'fra.1']
 // 代际计数：连续切月时丢弃过期请求的后续状态写入（规格 v1.5 过期响应防护的 store 层）
 let loadGen = 0
 // 团队赛程代际计数：深链二次调用（fallback 赛季→正确赛季）时丢弃过期写入
 let teamLoadGen = 0
+
+/** 某月静态快照（不存在/失败 → 空，休赛期当月等） */
+async function fetchMonthStatic(league: LeagueSlug, month: string, season: string): Promise<Match[]> {
+  try {
+    const f = await fetchJsonCached<MatchesFile>(`data/${league}/matches/${month}.json`, STATIC_TTL, season)
+    return f.matches
+  } catch {
+    return []
+  }
+}
+/** 当月直播直连，失败回落同月静态快照 */
+async function fetchMonthLive(league: LeagueSlug, month: string, season: string): Promise<Match[]> {
+  try {
+    return await fetchLiveScores(league, month)
+  } catch {
+    return fetchMonthStatic(league, month, season)
+  }
+}
+/** 某赛事整赛季比赛：聚合优先（1 请求）+ 缺口月补拉 + 当月直播；聚合缺失整体回退逐月（与积分榜同口径） */
+async function fetchCompSeason(league: LeagueSlug, season: string, seasonType: 'european' | 'calendar'): Promise<Match[]> {
+  const cur = currentMonth()
+  const months = seasonMonths(season, seasonType, league)
+  const past = months.filter((m) => m !== cur)
+  const hasCur = months.includes(cur)
+  let agg: SeasonMatchesFile | null = null
+  try {
+    const f = await fetchJsonCached<SeasonMatchesFile>(`data/${league}/matches/season-${season}.json`, STATIC_TTL, season)
+    agg = f && f.byMonth && typeof f.byMonth === 'object' ? f : null
+  } catch {
+    agg = null
+  }
+  const files: Match[][] = []
+  if (agg) {
+    const byMonth = agg.byMonth
+    const missing = past.filter((m) => !(m in byMonth))
+    for (const m of past) if (m in byMonth) files.push(byMonth[m])
+    files.push(...(await Promise.all(missing.map((m) => fetchMonthStatic(league, m, season)))))
+  } else {
+    files.push(...(await Promise.all(past.map((m) => fetchMonthStatic(league, m, season)))))
+  }
+  if (hasCur) files.push(await fetchMonthLive(league, cur, season))
+  return files.flat()
+}
 
 export const useMatchesStore = defineStore('matches', {
   state: () => ({
@@ -67,29 +112,31 @@ export const useMatchesStore = defineStore('matches', {
       }
     },
     /**
-     * 加载某队整赛季赛程：跨赛季月窗口（欧洲制 10 个月、欧冠 11 个月 Aug–Jun / 自然年 12 个月）并行拉取，过滤出该队主/客场，按开球时间正序。
-     * 不复用 loadMonth——它内置单月串行防过期计数（loadGen），并行调 10 次会互相丢数据。
-     * 当月走直播直连（失败回落静态快照），其余月走静态 JSON；单月失败不连坐其余月。
-     * 内置团队代际防护：并发调用时旧请求不覆盖新请求。
+     * 加载某队整赛季赛程：跨赛季月窗口并行拉取，过滤出该队主/客场，按开球时间正序。
+     * 欧洲国内联赛队并入欧冠赛程（同赛季年，2026-12-17 总司令：赛程应含欧冠）；每场标注来源赛事 league。
+     * 每赛事聚合优先（1 请求）+ 缺口月补拉 + 当月直播（失败回落静态）；单月/单赛事失败不连坐其余。
+     * 多赛事按 eventId 去重再排序。内置团队代际防护：并发调用时旧请求不覆盖新请求。
      */
     async loadTeamSchedule(league: LeagueSlug, teamId: number, season: string, seasonType: 'european' | 'calendar' = 'european') {
       const gen = ++teamLoadGen
       const k = `${league}/${teamId}`
-      const months = seasonMonths(season, seasonType, league)
-      const results = await Promise.all(months.map(async (m) => {
-        if (m === currentMonth()) {
-          try { return await fetchLiveScores(league, m) }
-          catch { /* 直播失败 → 回落下面的静态快照 */ }
-        }
-        try {
-          const f = await fetchJsonCached<MatchesFile>(`data/${league}/matches/${m}.json`, STATIC_TTL, season)
-          return f.matches
-        } catch { return [] } // 月文件不存在（休赛期当月等）→ 空
+      const comps: { league: LeagueSlug; season: string; seasonType: 'european' | 'calendar' }[] = [{ league, season, seasonType }]
+      if (EURO_DOMESTIC.includes(league)) comps.push({ league: 'uefa.champions', season, seasonType: 'european' })
+      const perComp = await Promise.all(comps.map(async (c) => {
+        const ms = await fetchCompSeason(c.league, c.season, c.seasonType)
+        return ms
+          .filter((m) => m.home.id === teamId || m.away.id === teamId)
+          .map((m) => ({ ...m, league: c.league }))
       }))
       if (gen !== teamLoadGen) return // 过期请求：期间有新调用接管，丢弃本次结果
-      this.teamSchedules[k] = results
+      const seen = new Set<string>()
+      this.teamSchedules[k] = perComp
         .flat()
-        .filter((m) => m.home.id === teamId || m.away.id === teamId)
+        .filter((m) => {
+          if (seen.has(m.eventId)) return false
+          seen.add(m.eventId)
+          return true
+        })
         .sort((a, b) => a.date.localeCompare(b.date))
     },
     /** 手动刷新：直播态才生效（MonthStrip 的刷新按钮用） */

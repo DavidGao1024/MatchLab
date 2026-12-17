@@ -19,11 +19,11 @@ function makeMatch(over: Record<string, unknown> = {}) {
   }
 }
 
-/** 让某个月的静态 JSON 返回指定 matches，其余月份返回空 */
+/** 让 eng.1 某月静态 JSON 返回指定 matches，其余（含欧冠）返回空（联赛感知，避免跨联赛串月） */
 function mockMonth(month: string, matches: unknown[]) {
   mockFetch.mockImplementation((input) => {
     const url = String(input)
-    if (url.includes(`matches/${month}.json`)) return ok({ matches })
+    if (url.includes(`eng.1/matches/${month}.json`)) return ok({ matches })
     return ok({ matches: [] })
   })
 }
@@ -65,8 +65,8 @@ describe('loadTeamSchedule', () => {
     const store = useMatchesStore()
     mockFetch.mockImplementation((input) => {
       const url = String(input)
-      if (url.includes('matches/2025-08.json')) return Promise.reject(new Error('boom'))
-      if (url.includes('matches/2025-09.json')) return ok({ matches: [makeMatch({ eventId: 'sep', home: { id: 359, name: 'Arsenal' } })] })
+      if (url.includes('eng.1/matches/2025-08.json')) return Promise.reject(new Error('boom'))
+      if (url.includes('eng.1/matches/2025-09.json')) return ok({ matches: [makeMatch({ eventId: 'sep', home: { id: 359, name: 'Arsenal' } })] })
       return ok({ matches: [] })
     })
     await store.loadTeamSchedule('eng.1', 359, '2025', 'european')
@@ -81,10 +81,10 @@ describe('loadTeamSchedule', () => {
     let releaseOld: (() => void) | null = null
     mockFetch.mockImplementation((input) => {
       const url = String(input)
-      if (url.includes('matches/2025-08.json')) {
+      if (url.includes('eng.1/matches/2025-08.json')) {
         return new Promise((resolve) => { releaseOld = () => resolve(ok({ matches: [makeMatch({ eventId: 'old', home: { id: 359, name: 'Arsenal' } })] })) })
       }
-      if (url.includes('matches/2026-08.json')) {
+      if (url.includes('eng.1/matches/2026-08.json')) {
         return ok({ matches: [makeMatch({ eventId: 'new', home: { id: 359, name: 'Arsenal' } })] })
       }
       return ok({ matches: [] })
@@ -98,6 +98,51 @@ describe('loadTeamSchedule', () => {
 
     const ids = store.teamSchedules['eng.1/359'].map((m) => m.eventId)
     expect(ids).toEqual(['new']) // 不被旧请求覆盖为 'old'
+  })
+})
+
+describe('loadTeamSchedule 并入欧冠（2026-12-17）', () => {
+  afterEach(() => { vi.useRealTimers() })
+
+  it('欧洲国内联赛队：欧冠赛程并入，标注来源赛事、按时间排序', async () => {
+    const store = useMatchesStore()
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      if (url.includes('eng.1/matches/2025-08.json')) return ok({ matches: [makeMatch({ eventId: 'epl', date: '2025-08-16T14:00Z' })] })
+      if (url.includes('uefa.champions/matches/2025-09.json')) return ok({ matches: [makeMatch({ eventId: 'ucl', date: '2025-09-17T14:00Z', home: { id: 500, name: 'Bayern' }, away: { id: 359, name: 'Arsenal' } })] })
+      return ok({ matches: [] })
+    })
+    await store.loadTeamSchedule('eng.1', 359, '2025', 'european')
+    const sch = store.teamSchedules['eng.1/359']
+    expect(sch.map((m) => m.eventId)).toEqual(['epl', 'ucl'])
+    expect(sch.find((m) => m.eventId === 'epl')?.league).toBe('eng.1')
+    expect(sch.find((m) => m.eventId === 'ucl')?.league).toBe('uefa.champions')
+  })
+
+  it('中超队不请求欧冠（无欧冠数据）', async () => {
+    const store = useMatchesStore()
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      if (url.includes('chn.1/matches/2025-08.json')) return ok({ matches: [makeMatch({ eventId: 'csl', home: { id: 359, name: 'Shanghai Port' } })] })
+      return ok({ matches: [] })
+    })
+    await store.loadTeamSchedule('chn.1', 359, '2025', 'calendar')
+    expect(store.teamSchedules['chn.1/359'].map((m) => m.eventId)).toEqual(['csl'])
+    expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('uefa.champions'))).toBe(false)
+  })
+
+  it('同 eventId 跨联赛去重（保留先出现者）', async () => {
+    const store = useMatchesStore()
+    mockFetch.mockImplementation((input) => {
+      const url = String(input)
+      if (url.includes('eng.1/matches/2025-08.json')) return ok({ matches: [makeMatch({ eventId: 'dup', date: '2025-08-16T14:00Z' })] })
+      if (url.includes('uefa.champions/matches/2025-08.json')) return ok({ matches: [makeMatch({ eventId: 'dup', date: '2025-08-16T14:00Z' })] })
+      return ok({ matches: [] })
+    })
+    await store.loadTeamSchedule('eng.1', 359, '2025', 'european')
+    const sch = store.teamSchedules['eng.1/359']
+    expect(sch.map((m) => m.eventId)).toEqual(['dup'])
+    expect(sch[0].league).toBe('eng.1')
   })
 })
 
@@ -123,7 +168,8 @@ describe('loadTeamSchedule 直播分支', () => {
     const store = useMatchesStore()
     mockFetch.mockImplementation((input) => {
       const url = String(input)
-      if (url.includes('espn')) return ok({ events: [espnEvent('live1')] })
+      if (url.includes('espn') && url.includes('eng.1')) return ok({ events: [espnEvent('live1')] })
+      if (url.includes('espn')) return ok({ events: [] }) // 欧冠当月无该队比赛
       return ok({ matches: [] })
     })
     await store.loadTeamSchedule('eng.1', 359, '2025', 'european')
@@ -138,7 +184,7 @@ describe('loadTeamSchedule 直播分支', () => {
     mockFetch.mockImplementation((input) => {
       const url = String(input)
       if (url.includes('espn')) return Promise.reject(new Error('espn down'))
-      if (url.includes('matches/2025-09.json')) return ok({ matches: [makeMatch({ eventId: 'snap', home: { id: 359, name: 'Arsenal' } })] })
+      if (url.includes('eng.1/matches/2025-09.json')) return ok({ matches: [makeMatch({ eventId: 'snap', home: { id: 359, name: 'Arsenal' } })] })
       return ok({ matches: [] })
     })
     await store.loadTeamSchedule('eng.1', 359, '2025', 'european')
