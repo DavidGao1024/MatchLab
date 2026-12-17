@@ -150,7 +150,10 @@ export const useAuthStore = defineStore('auth', {
       useUserDataStore().clearAll()
     },
 
-    /** 浏览中放行前必验服务端（总司令拍板 2026-12-15）：账号可能已失效，只信 Cookie 复检结果，不信 pinia 旧态 */
+    /** 浏览中放行前必验服务端（总司令拍板 2026-12-15）：账号可能已失效，只信 Cookie 复检结果，不信 pinia 旧态。
+     *  但「网络失败/服务器错误」≠会话失效——复验失败时放行（fail-open），否则「弹登录→已登录又弹回首页」
+     *  会形成 / ↔ /login 死循环致 vue-router 中止导航、整站点击失效（2026-12-17 总司令反馈）。
+     *  真失效（401）才吊销；其余情况更新节流时间防反复重试，真失效会在后续 /api 401 时兜底。 */
     async checkSession(): Promise<boolean> {
       if (!this.backendAvailable) return false
       try {
@@ -162,10 +165,17 @@ export const useAuthStore = defineStore('auth', {
           this.lastVerifiedAt = Date.now()
           return true
         }
-        if (res.status === 401) this.handleUnauthorized()
-        return false
+        if (res.status === 401) {
+          this.handleUnauthorized()
+          return false
+        }
+        // 其它 HTTP 错误（5xx 等）：服务器故障≠会话失效，放行
+        this.lastVerifiedAt = Date.now()
+        return true
       } catch {
-        return false
+        // 网络失败/超时：无法确认失效，放行（fail-open）
+        this.lastVerifiedAt = Date.now()
+        return true
       }
     },
 

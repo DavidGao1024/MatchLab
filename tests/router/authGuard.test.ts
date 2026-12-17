@@ -123,4 +123,23 @@ describe('登录墙路由守卫（CF 线路）', () => {
     expect(router.currentRoute.value.path).toBe('/login')
     expect(mockFetch.mock.calls.some((c) => String(c[0]).includes('api/auth/me'))).toBe(false)
   })
+
+  it('浏览超5分钟 + 复验网络失败 → 仍放行内容页（不弹登录死循环，2026-12-17）', async () => {
+    const auth = useAuthStore()
+    auth.user = 'david_1024'
+    auth.lastVerifiedAt = Date.now() - 6 * 60 * 1000
+    mockFetch.mockImplementation(() => Promise.reject(new Error('network'))) // 复验网络失败，非 401
+    await router.push('/eng.1/standings').catch(() => {})
+    expect(router.currentRoute.value.path).toBe('/eng.1/standings')
+    expect(auth.user).toBe('david_1024') // 网络失败不清登录态
+  })
+
+  it('浏览超5分钟 + 复验 5xx → 仍放行内容页（服务器错误≠会话失效）', async () => {
+    const auth = useAuthStore()
+    auth.user = 'david_1024'
+    auth.lastVerifiedAt = Date.now() - 6 * 60 * 1000
+    mockFetch.mockImplementation(() => Promise.resolve({ ok: false, status: 503, json: async () => ({}) }))
+    await router.push('/eng.1/standings').catch(() => {})
+    expect(router.currentRoute.value.path).toBe('/eng.1/standings')
+  })
 })

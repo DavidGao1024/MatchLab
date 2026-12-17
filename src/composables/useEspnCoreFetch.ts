@@ -1,4 +1,5 @@
 import { CACHE_PREFIX } from '../utils/constants'
+import { fetchJsonWithRetry } from '../utils/fetchRetry'
 
 /**
  * ESPN core API 浏览器直连（CORS 已验证 2026-07-24，CLAUDE.md 批准 Phase 6 历史赛季按需直连）
@@ -24,9 +25,8 @@ export async function fetchCoreJsonCached<T>(path: string, ttlMs: number): Promi
   } catch {
     // localStorage 损坏 → 视未命中
   }
-  const res = await fetch(url)
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${url}`)
-  const data = (await res.json()) as T
+  // 全程超时 + 网络失败换连接重试（裸 fetch 卡死会吊住球员详情页）；HTTP 错误抛错由调用方兜底
+  const data = await fetchJsonWithRetry<T>(url, { timeoutMs: 12000, retries: 1 })
   try {
     localStorage.setItem(key, JSON.stringify({ data, ts: Date.now() } satisfies CacheEntry<T>))
   } catch {
