@@ -1,6 +1,6 @@
 {
   "source": "site.api.espn.com",
-  "updateTime": "2026-12-17T03:33:53.088Z",
+  "updateTime": "2026-12-19T02:27:19.905Z",
   "league": "ger.1",
   "month": "2026-12",
   "count": 27,
@@ -477,17 +477,18 @@
       "eventId": "401884700",
       "date": "2026-12-18T19:30Z",
       "name": "Werder Bremen at Bayern Munich",
-      "status": "pre",
-      "completed": false,
-      "clock": "0'",
+      "status": "post",
+      "completed": true,
+      "clock": "90'+3'",
+      "period": 2,
       "venue": "Allianz Arena",
       "home": {
         "id": 132,
         "name": "Bayern Munich",
         "abbreviation": "MUN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-        "score": 0,
-        "winner": null
+        "score": 2,
+        "winner": true
       },
       "away": {
         "id": 137,

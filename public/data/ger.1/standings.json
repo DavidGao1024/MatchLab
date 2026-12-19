@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-17T03:33:54.753Z",
+  "updateTime": "2026-12-19T02:27:21.760Z",
   "league": "ger.1",
   "season": "2026",
-  "matchesCounted": 117,
+  "matchesCounted": 118,
   "count": 18,
   "standings": [
     {
@@ -21,6 +21,19 @@
     },
     {
       "rank": 2,
+      "teamId": 132,
+      "team": "Bayern Munich",
+      "played": 14,
+      "won": 8,
+      "drawn": 5,
+      "lost": 1,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
+      "goalDiff": 21,
+      "points": 29
+    },
+    {
+      "rank": 3,
       "teamId": 131,
       "team": "Bayer Leverkusen",
       "played": 13,
@@ -33,7 +46,7 @@
       "points": 28
     },
     {
-      "rank": 3,
+      "rank": 4,
       "teamId": 126,
       "team": "SC Freiburg",
       "played": 13,
@@ -44,19 +57,6 @@
       "goalsAgainst": 14,
       "goalDiff": 14,
       "points": 27
-    },
-    {
-      "rank": 4,
-      "teamId": 132,
-      "team": "Bayern Munich",
-      "played": 13,
-      "won": 7,
-      "drawn": 5,
-      "lost": 1,
-      "goalsFor": 32,
-      "goalsAgainst": 13,
-      "goalDiff": 19,
-      "points": 26
     },
     {
       "rank": 5,
@@ -88,13 +88,13 @@
       "rank": 7,
       "teamId": 137,
       "team": "Werder Bremen",
-      "played": 13,
+      "played": 14,
       "won": 5,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 25,
-      "goalsAgainst": 23,
-      "goalDiff": 2,
+      "goalsAgainst": 25,
+      "goalDiff": 0,
       "points": 19
     },
     {
