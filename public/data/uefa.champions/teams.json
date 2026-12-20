@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-19T02:18:01.566Z",
+  "updateTime": "2026-12-20T02:03:42.785Z",
   "league": "uefa.champions",
   "season": "2026",
   "count": 36,
@@ -140,7 +140,7 @@
       "logo": "logos/1068.png",
       "logoDark": "logos/1068-dark.png",
       "venue": {
-        "name": "Riyadh Air Metropolitano",
+        "name": "Cerro del Espino",
         "city": "Madrid",
         "country": "Spain"
       },
@@ -201,9 +201,9 @@
       "logo": "logos/132.png",
       "logoDark": "logos/132-dark.png",
       "venue": {
-        "name": "Talanta Sports Stadium",
-        "city": "Nairobi",
-        "country": "Kenya"
+        "name": "Kai Tak Sports Park",
+        "city": "Mongkok, Kowloon",
+        "country": "Hong Kong"
       },
       "isActive": true,
       "record": {
@@ -290,11 +290,7 @@
       "alternateColor": "#ffffff",
       "logo": "logos/570.png",
       "logoDark": "logos/570-dark.png",
-      "venue": {
-        "name": "Jan Breydel Stadium",
-        "city": "Brugge",
-        "country": "Belgium"
-      },
+      "venue": null,
       "isActive": true,
       "record": {
         "wins": 3,
@@ -380,11 +376,7 @@
       "alternateColor": "#ffffff",
       "logo": "logos/436.png",
       "logoDark": null,
-      "venue": {
-        "name": "Şükrü Saracoğlu Stadium",
-        "city": "Istanbul",
-        "country": "Türkiye"
-      },
+      "venue": null,
       "isActive": true,
       "record": {
         "wins": 2,
@@ -470,11 +462,7 @@
       "alternateColor": "#000000",
       "logo": "logos/110.png",
       "logoDark": "logos/110-dark.png",
-      "venue": {
-        "name": "San Siro",
-        "city": "Milano",
-        "country": "Italy"
-      },
+      "venue": null,
       "isActive": true,
       "record": {
         "wins": 3,
@@ -500,7 +488,11 @@
       "alternateColor": "#000000",
       "logo": "logos/4411.png",
       "logoDark": "logos/4411-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Raiffeisen Arena (Linz)",
+        "city": "Linz",
+        "country": "Austria"
+      },
       "isActive": true,
       "record": {
         "wins": 2,
@@ -680,8 +672,8 @@
       "logo": "logos/114.png",
       "logoDark": "logos/114-dark.png",
       "venue": {
-        "name": "Stadio Diego Armando Maradona",
-        "city": "Napoli",
+        "name": "Stadio Teofilo Patini",
+        "city": "Castel di Sangro",
         "country": "Italy"
       },
       "isActive": true,
@@ -829,11 +821,7 @@
       "alternateColor": "#FEBE10",
       "logo": "logos/86.png",
       "logoDark": "logos/86-dark.png",
-      "venue": {
-        "name": "Santiago Bernabéu",
-        "city": "Madrid",
-        "country": "Spain"
-      },
+      "venue": null,
       "isActive": true,
       "record": {
         "wins": 6,

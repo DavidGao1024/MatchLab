@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-19T02:04:48.555Z",
+  "updateTime": "2026-12-20T01:50:22.036Z",
   "league": "ita.1",
   "season": "2026",
   "count": 666,
@@ -32,6 +32,19 @@
       "team": "Monza"
     },
     {
+      "id": 217331,
+      "name": "Marcus Thuram",
+      "teamId": 110,
+      "position": "F",
+      "age": 29,
+      "goals": 10,
+      "assists": 3,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 9,
+      "team": "Internazionale"
+    },
+    {
       "id": 258158,
       "name": "Nikola Krstovic",
       "teamId": 105,
@@ -45,25 +58,12 @@
       "team": "Atalanta"
     },
     {
-      "id": 217331,
-      "name": "Marcus Thuram",
-      "teamId": 110,
-      "position": "F",
-      "age": 29,
-      "goals": 9,
-      "assists": 3,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 9,
-      "team": "Internazionale"
-    },
-    {
       "id": 319265,
       "name": "Antonio Raimondo",
       "teamId": 4057,
       "position": "F",
       "age": 22,
-      "goals": 8,
+      "goals": 9,
       "assists": 0,
       "citizenship": "Italy",
       "flag": "flags/it.png",
@@ -76,8 +76,8 @@
       "teamId": 110,
       "position": "F",
       "age": 21,
-      "goals": 8,
-      "assists": 1,
+      "goals": 9,
+      "assists": 2,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 94,
@@ -90,7 +90,7 @@
       "position": "F",
       "age": 29,
       "goals": 7,
-      "assists": 3,
+      "assists": 5,
       "citizenship": "Argentina",
       "flag": "flags/ar.png",
       "jersey": 10,
@@ -175,6 +175,32 @@
       "team": "AC Milan"
     },
     {
+      "id": 250850,
+      "name": "Davide Frattesi",
+      "teamId": 112,
+      "position": "M",
+      "age": 27,
+      "goals": 6,
+      "assists": 1,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 16,
+      "team": "Lazio"
+    },
+    {
+      "id": 291550,
+      "name": "Gustav Isaksen",
+      "teamId": 112,
+      "position": "F",
+      "age": 25,
+      "goals": 6,
+      "assists": 4,
+      "citizenship": "Denmark",
+      "flag": "flags/dk.png",
+      "jersey": 11,
+      "team": "Lazio"
+    },
+    {
       "id": 312757,
       "name": "Mateo Pellegrino",
       "teamId": 109,
@@ -214,19 +240,6 @@
       "team": "Cagliari"
     },
     {
-      "id": 250850,
-      "name": "Davide Frattesi",
-      "teamId": 112,
-      "position": "M",
-      "age": 27,
-      "goals": 5,
-      "assists": 0,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 16,
-      "team": "Lazio"
-    },
-    {
       "id": 236038,
       "name": "Giacomo Calo",
       "teamId": 4057,
@@ -240,19 +253,6 @@
       "team": "Frosinone"
     },
     {
-      "id": 291550,
-      "name": "Gustav Isaksen",
-      "teamId": 112,
-      "position": "F",
-      "age": 25,
-      "goals": 5,
-      "assists": 3,
-      "citizenship": "Denmark",
-      "flag": "flags/dk.png",
-      "jersey": 11,
-      "team": "Lazio"
-    },
-    {
       "id": 323974,
       "name": "Matìas Soulè",
       "teamId": 104,
@@ -264,6 +264,19 @@
       "flag": "flags/ar.png",
       "jersey": 18,
       "team": "AS Roma"
+    },
+    {
+      "id": 204669,
+      "name": "Mattia Zaccagni",
+      "teamId": 112,
+      "position": "M",
+      "age": 31,
+      "goals": 5,
+      "assists": 7,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 10,
+      "team": "Lazio"
     },
     {
       "id": 387204,
@@ -344,19 +357,6 @@
       "team": "Napoli"
     },
     {
-      "id": 204669,
-      "name": "Mattia Zaccagni",
-      "teamId": 112,
-      "position": "M",
-      "age": 31,
-      "goals": 4,
-      "assists": 7,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 10,
-      "team": "Lazio"
-    },
-    {
       "id": 298349,
       "name": "Nick Woltemade",
       "teamId": 111,
@@ -381,6 +381,32 @@
       "flag": "flags/ar.png",
       "jersey": 10,
       "team": "Como"
+    },
+    {
+      "id": 204441,
+      "name": "Nicolò Barella",
+      "teamId": 110,
+      "position": "M",
+      "age": 29,
+      "goals": 4,
+      "assists": 3,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 23,
+      "team": "Internazionale"
+    },
+    {
+      "id": 238296,
+      "name": "Romano Schmid",
+      "teamId": 4057,
+      "position": "M",
+      "age": 26,
+      "goals": 4,
+      "assists": 4,
+      "citizenship": "Austria",
+      "flag": "flags/at.png",
+      "jersey": 10,
+      "team": "Frosinone"
     },
     {
       "id": 255850,
@@ -420,6 +446,19 @@
       "flag": "flags/se.png",
       "jersey": 25,
       "team": "Fiorentina"
+    },
+    {
+      "id": 309185,
+      "name": "Ange-Yoan Bonny",
+      "teamId": 110,
+      "position": "F",
+      "age": 23,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Ivory Coast",
+      "flag": "flags/ci.png",
+      "jersey": 14,
+      "team": "Internazionale"
     },
     {
       "id": 258307,
@@ -478,7 +517,7 @@
       "name": "Franck Kessié",
       "teamId": 105,
       "position": "M",
-      "age": 29,
+      "age": 30,
       "goals": 3,
       "assists": 0,
       "citizenship": "Ivory Coast",
@@ -643,19 +682,6 @@
       "team": "Napoli"
     },
     {
-      "id": 238296,
-      "name": "Romano Schmid",
-      "teamId": 4057,
-      "position": "M",
-      "age": 26,
-      "goals": 3,
-      "assists": 4,
-      "citizenship": "Austria",
-      "flag": "flags/at.png",
-      "jersey": 10,
-      "team": "Frosinone"
-    },
-    {
       "id": 355997,
       "name": "Samuel Mbangula",
       "teamId": 107,
@@ -758,19 +784,6 @@
       "flag": "flags/it.png",
       "jersey": 9,
       "team": "Lazio"
-    },
-    {
-      "id": 309185,
-      "name": "Ange-Yoan Bonny",
-      "teamId": 110,
-      "position": "F",
-      "age": 23,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Ivory Coast",
-      "flag": "flags/ci.png",
-      "jersey": 14,
-      "team": "Internazionale"
     },
     {
       "id": 346916,
@@ -914,6 +927,19 @@
       "flag": "flags/it.png",
       "jersey": 77,
       "team": "AS Roma"
+    },
+    {
+      "id": 295515,
+      "name": "Fisayo Dele-Bashiru",
+      "teamId": 112,
+      "position": "M",
+      "age": 25,
+      "goals": 2,
+      "assists": 3,
+      "citizenship": "Nigeria",
+      "flag": "flags/ng.png",
+      "jersey": 7,
+      "team": "Lazio"
     },
     {
       "id": 233140,
@@ -1163,17 +1189,17 @@
       "team": "Parma"
     },
     {
-      "id": 204441,
-      "name": "Nicolò Barella",
-      "teamId": 110,
+      "id": 285969,
+      "name": "Nicolò Rovella",
+      "teamId": 112,
       "position": "M",
-      "age": 29,
+      "age": 25,
       "goals": 2,
-      "assists": 3,
+      "assists": 0,
       "citizenship": "Italy",
       "flag": "flags/it.png",
-      "jersey": 23,
-      "team": "Internazionale"
+      "jersey": 6,
+      "team": "Lazio"
     },
     {
       "id": 333311,
@@ -1332,6 +1358,19 @@
       "team": "Lecce"
     },
     {
+      "id": 259744,
+      "name": "Willem Geubbels",
+      "teamId": 113,
+      "position": "F",
+      "age": 25,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 69,
+      "team": "Lecce"
+    },
+    {
       "id": 224044,
       "name": "Albert Gudmundsson",
       "teamId": 112,
@@ -1390,7 +1429,7 @@
       "position": "F",
       "age": 27,
       "goals": 1,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 24,
@@ -1657,19 +1696,6 @@
       "team": "Juventus"
     },
     {
-      "id": 295515,
-      "name": "Fisayo Dele-Bashiru",
-      "teamId": 112,
-      "position": "M",
-      "age": 25,
-      "goals": 1,
-      "assists": 2,
-      "citizenship": "Nigeria",
-      "flag": "flags/ng.png",
-      "jersey": 7,
-      "team": "Lazio"
-    },
-    {
       "id": 312659,
       "name": "Francisco Conceição",
       "teamId": 111,
@@ -1791,7 +1817,7 @@
       "name": "Ilario Monterisi",
       "teamId": 4057,
       "position": "D",
-      "age": 24,
+      "age": 25,
       "goals": 1,
       "assists": 0,
       "citizenship": "Italy",
@@ -1853,14 +1879,14 @@
     },
     {
       "id": 139008,
-      "name": "João Mário",
+      "name": "Joao Victor",
       "teamId": 109,
       "position": "D",
-      "age": 26,
+      "age": 31,
       "goals": 1,
       "assists": 0,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
       "jersey": 17,
       "team": "Fiorentina"
     },
@@ -1988,7 +2014,7 @@
       "position": "F",
       "age": 26,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Ivory Coast",
       "flag": "flags/ci.png",
       "jersey": 11,
@@ -2209,7 +2235,7 @@
       "position": "D",
       "age": 26,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 17,
@@ -2461,19 +2487,6 @@
       "flag": "flags/us.png",
       "jersey": 22,
       "team": "Juventus"
-    },
-    {
-      "id": 259744,
-      "name": "Willem Geubbels",
-      "teamId": 113,
-      "position": "F",
-      "age": 25,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 69,
-      "team": "Lecce"
     },
     {
       "id": 266660,
@@ -4224,7 +4237,7 @@
       "position": "D",
       "age": 29,
       "goals": 0,
-      "assists": 3,
+      "assists": 5,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 32,
@@ -4248,7 +4261,7 @@
       "name": "Fikayo Tomori",
       "teamId": 103,
       "position": "D",
-      "age": 28,
+      "age": 29,
       "goals": 0,
       "assists": 1,
       "citizenship": "England",
@@ -4260,7 +4273,7 @@
       "id": 289560,
       "name": "Filip Stankovic",
       "teamId": 17530,
-      "position": "D",
+      "position": "G",
       "age": 24,
       "goals": 0,
       "assists": 0,
@@ -5401,6 +5414,19 @@
       "team": "Internazionale"
     },
     {
+      "id": 409052,
+      "name": "Leonardo Bovo",
+      "teamId": 110,
+      "position": "M",
+      "age": 21,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 44,
+      "team": "Internazionale"
+    },
+    {
       "id": 353013,
       "name": "Leonardo Colombo",
       "teamId": 4007,
@@ -6324,6 +6350,19 @@
       "team": "Cagliari"
     },
     {
+      "id": 412245,
+      "name": "Mattia Marello",
+      "teamId": 110,
+      "position": "D",
+      "age": 18,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 54,
+      "team": "Internazionale"
+    },
+    {
       "id": 409051,
       "name": "Mattia Mosconi",
       "teamId": 110,
@@ -6647,19 +6686,6 @@
       "flag": "flags/it.png",
       "jersey": 44,
       "team": "Fiorentina"
-    },
-    {
-      "id": 285969,
-      "name": "Nicolò Rovella",
-      "teamId": 112,
-      "position": "M",
-      "age": 25,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 6,
-      "team": "Lazio"
     },
     {
       "id": 198082,
@@ -8508,19 +8534,6 @@
       "team": "Monza"
     },
     {
-      "id": 409052,
-      "name": "Leonardo Bovo",
-      "teamId": 110,
-      "position": "M",
-      "age": 21,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 44,
-      "team": "Internazionale"
-    },
-    {
       "id": 3140451,
       "name": "Lorenzo Luigi Ginelli",
       "teamId": 2572,
@@ -8558,19 +8571,6 @@
       "flag": null,
       "jersey": 36,
       "team": "Lecce"
-    },
-    {
-      "id": 412245,
-      "name": "Mattia Marello",
-      "teamId": 110,
-      "position": "D",
-      "age": 18,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 54,
-      "team": "Internazionale"
     },
     {
       "id": 3111599,
