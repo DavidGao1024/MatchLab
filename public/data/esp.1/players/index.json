@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-20T01:45:12.123Z",
+  "updateTime": "2026-12-21T01:55:45.604Z",
   "league": "esp.1",
   "season": "2026",
   "count": 663,
@@ -11,8 +11,8 @@
       "teamId": 83,
       "position": "F",
       "age": 30,
-      "goals": 22,
-      "assists": 4,
+      "goals": 24,
+      "assists": 5,
       "citizenship": "Brazil",
       "flag": "flags/br.png",
       "jersey": 11,
@@ -23,7 +23,7 @@
       "name": "Kylian Mbappé",
       "teamId": 86,
       "position": "F",
-      "age": 27,
+      "age": 28,
       "goals": 15,
       "assists": 3,
       "citizenship": "France",
@@ -84,6 +84,19 @@
       "team": "Barcelona"
     },
     {
+      "id": 318773,
+      "name": "Roberto Fernández",
+      "teamId": 88,
+      "position": "F",
+      "age": 24,
+      "goals": 9,
+      "assists": 1,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 9,
+      "team": "Espanyol"
+    },
+    {
       "id": 166396,
       "name": "Alejandro Grimaldo",
       "teamId": 1068,
@@ -97,17 +110,17 @@
       "team": "Atlético Madrid"
     },
     {
-      "id": 318773,
-      "name": "Roberto Fernández",
-      "teamId": 88,
+      "id": 300002,
+      "name": "Georges Mikautadze",
+      "teamId": 102,
       "position": "F",
-      "age": 24,
+      "age": 26,
       "goals": 8,
       "assists": 1,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
+      "citizenship": "Georgia",
+      "flag": "flags/ge.png",
       "jersey": 9,
-      "team": "Espanyol"
+      "team": "Villarreal"
     },
     {
       "id": 373542,
@@ -199,19 +212,6 @@
       "flag": "flags/es.png",
       "jersey": 14,
       "team": "Elche"
-    },
-    {
-      "id": 300002,
-      "name": "Georges Mikautadze",
-      "teamId": 102,
-      "position": "F",
-      "age": 26,
-      "goals": 6,
-      "assists": 1,
-      "citizenship": "Georgia",
-      "flag": "flags/ge.png",
-      "jersey": 9,
-      "team": "Villarreal"
     },
     {
       "id": 306263,
@@ -461,6 +461,19 @@
       "team": "Villarreal"
     },
     {
+      "id": 259513,
+      "name": "Rubén Vargas",
+      "teamId": 243,
+      "position": "M",
+      "age": 28,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "Switzerland",
+      "flag": "flags/ch.png",
+      "jersey": 11,
+      "team": "Sevilla"
+    },
+    {
       "id": 268782,
       "name": "Anthony Gordon",
       "teamId": 83,
@@ -498,6 +511,19 @@
       "flag": "flags/cm.png",
       "jersey": 32,
       "team": "Deportivo"
+    },
+    {
+      "id": 271904,
+      "name": "Carlos Romero",
+      "teamId": 102,
+      "position": "D",
+      "age": 25,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 20,
+      "team": "Villarreal"
     },
     {
       "id": 336809,
@@ -636,7 +662,7 @@
       "position": "F",
       "age": 31,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Ivory Coast",
       "flag": "flags/ci.png",
       "jersey": 19,
@@ -706,19 +732,6 @@
       "flag": "flags/es.png",
       "jersey": 17,
       "team": "Real Betis"
-    },
-    {
-      "id": 259513,
-      "name": "Rubén Vargas",
-      "teamId": 243,
-      "position": "M",
-      "age": 28,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "Switzerland",
-      "flag": "flags/ch.png",
-      "jersey": 11,
-      "team": "Sevilla"
     },
     {
       "id": 125383,
@@ -797,6 +810,19 @@
       "flag": "flags/es.png",
       "jersey": 4,
       "team": "Levante"
+    },
+    {
+      "id": 288760,
+      "name": "Aimar Oroz",
+      "teamId": 97,
+      "position": "M",
+      "age": 25,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
+      "jersey": 10,
+      "team": "Osasuna"
     },
     {
       "id": 308254,
@@ -916,19 +942,6 @@
       "team": "Málaga"
     },
     {
-      "id": 271904,
-      "name": "Carlos Romero",
-      "teamId": 102,
-      "position": "D",
-      "age": 25,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 20,
-      "team": "Villarreal"
-    },
-    {
       "id": 235072,
       "name": "Carlos Soler",
       "teamId": 89,
@@ -1046,6 +1059,19 @@
       "team": "Celta Vigo"
     },
     {
+      "id": 176399,
+      "name": "João Cancelo",
+      "teamId": 83,
+      "position": "D",
+      "age": 32,
+      "goals": 2,
+      "assists": 3,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 2,
+      "team": "Barcelona"
+    },
+    {
       "id": 277206,
       "name": "Julián Álvarez",
       "teamId": 1068,
@@ -1121,6 +1147,19 @@
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 10,
+      "team": "Sevilla"
+    },
+    {
+      "id": 322993,
+      "name": "Robbie Ure",
+      "teamId": 243,
+      "position": "F",
+      "age": 22,
+      "goals": 2,
+      "assists": 2,
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
+      "jersey": 9,
       "team": "Sevilla"
     },
     {
@@ -1213,19 +1252,6 @@
       "flag": "flags/es.png",
       "jersey": 17,
       "team": "Rayo Vallecano"
-    },
-    {
-      "id": 288760,
-      "name": "Aimar Oroz",
-      "teamId": 97,
-      "position": "M",
-      "age": 25,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
-      "jersey": 10,
-      "team": "Osasuna"
     },
     {
       "id": 379231,
@@ -1390,7 +1416,7 @@
       "position": "F",
       "age": 25,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 15,
@@ -1429,7 +1455,7 @@
       "position": "F",
       "age": 28,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Nigeria",
       "flag": "flags/ng.png",
       "jersey": 21,
@@ -1722,6 +1748,19 @@
       "team": "Deportivo"
     },
     {
+      "id": 258923,
+      "name": "Giorgi Kochorashvili",
+      "teamId": 243,
+      "position": "M",
+      "age": 27,
+      "goals": 1,
+      "assists": 2,
+      "citizenship": "Georgia",
+      "flag": "flags/ge.png",
+      "jersey": 8,
+      "team": "Sevilla"
+    },
+    {
       "id": 267477,
       "name": "Hugo Duro",
       "teamId": 94,
@@ -1904,19 +1943,6 @@
       "team": "Málaga"
     },
     {
-      "id": 176399,
-      "name": "João Cancelo",
-      "teamId": 83,
-      "position": "D",
-      "age": 32,
-      "goals": 1,
-      "assists": 3,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 2,
-      "team": "Barcelona"
-    },
-    {
       "id": 406379,
       "name": "Job Ochieng",
       "teamId": 89,
@@ -1962,7 +1988,7 @@
       "position": "M",
       "age": 31,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 18,
@@ -2110,6 +2136,19 @@
       "flag": "flags/es.png",
       "jersey": 8,
       "team": "Elche"
+    },
+    {
+      "id": 5334099,
+      "name": "Marc Scuri",
+      "teamId": 243,
+      "position": "F",
+      "age": 21,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 46,
+      "team": "Sevilla"
     },
     {
       "id": 354621,
@@ -2307,19 +2346,6 @@
       "team": "Osasuna"
     },
     {
-      "id": 322993,
-      "name": "Robbie Ure",
-      "teamId": 243,
-      "position": "F",
-      "age": 22,
-      "goals": 1,
-      "assists": 2,
-      "citizenship": "Scotland",
-      "flag": "flags/gb-sct.png",
-      "jersey": 9,
-      "team": "Sevilla"
-    },
-    {
       "id": 214888,
       "name": "Robin Le Normand",
       "teamId": 1068,
@@ -2339,7 +2365,7 @@
       "position": "M",
       "age": 30,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 16,
@@ -4439,19 +4465,6 @@
       "team": "Racing Santander"
     },
     {
-      "id": 258923,
-      "name": "Giorgi Kochorashvili",
-      "teamId": 243,
-      "position": "M",
-      "age": 27,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Georgia",
-      "flag": "flags/ge.png",
-      "jersey": 8,
-      "team": "Sevilla"
-    },
-    {
       "id": 276067,
       "name": "Giorgi Tsitaishvili",
       "teamId": 101,
@@ -5482,12 +5495,12 @@
       "id": 184757,
       "name": "Jorge Castillo",
       "teamId": 1068,
-      "position": "M",
+      "position": "D",
       "age": 20,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
+      "citizenship": "Uruguay",
+      "flag": "flags/uy.png",
       "jersey": 46,
       "team": "Atlético Madrid"
     },
@@ -6259,19 +6272,6 @@
       "team": "Levante"
     },
     {
-      "id": 5334099,
-      "name": "Marc Scuri",
-      "teamId": 243,
-      "position": "F",
-      "age": 21,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": null,
-      "flag": null,
-      "jersey": 46,
-      "team": "Sevilla"
-    },
-    {
       "id": 203112,
       "name": "Marcão",
       "teamId": 243,
@@ -6406,7 +6406,7 @@
       "name": "Martín Ochoa",
       "teamId": 90,
       "position": "F",
-      "age": 21,
+      "age": 22,
       "goals": 0,
       "assists": 0,
       "citizenship": "Spain",
@@ -7487,7 +7487,7 @@
       "position": "D",
       "age": 27,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Spain",
       "flag": "flags/es.png",
       "jersey": 23,

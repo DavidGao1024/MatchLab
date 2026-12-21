@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-17T03:01:17.050Z",
+  "updateTime": "2026-12-21T01:50:00.521Z",
   "league": "eng.1",
   "season": "2026",
   "categories": [
@@ -11,8 +11,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 13,
-          "displayValue": "Matches: 15, Goals: 13",
+          "value": 15,
+          "displayValue": "Matches: 16, Goals: 15",
           "athleteId": 253989,
           "athleteName": "Erling Haaland",
           "teamId": 382,
@@ -21,6 +21,15 @@
         {
           "rank": 2,
           "value": 9,
+          "displayValue": "Matches: 16, Goals: 9",
+          "athleteId": 197717,
+          "athleteName": "Dominic Calvert-Lewin",
+          "teamId": 357,
+          "teamName": "Leeds United"
+        },
+        {
+          "rank": 3,
+          "value": 9,
           "displayValue": "Matches: 14, Goals: 9",
           "athleteId": 308524,
           "athleteName": "Nicolas Jackson",
@@ -28,16 +37,16 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 3,
-          "value": 7,
-          "displayValue": "Matches: 15, Goals: 7",
-          "athleteId": 197717,
-          "athleteName": "Dominic Calvert-Lewin",
-          "teamId": 357,
-          "teamName": "Leeds United"
+          "rank": 4,
+          "value": 8,
+          "displayValue": "Matches: 16, Goals: 8",
+          "athleteId": 243386,
+          "athleteName": "Harvey Barnes",
+          "teamId": 361,
+          "teamName": "Newcastle United"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 7,
           "displayValue": "Matches: 15, Goals: 7",
           "athleteId": 301166,
@@ -46,7 +55,16 @@
           "teamName": "Everton"
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "value": 7,
+          "displayValue": "Matches: 15, Goals: 7",
+          "athleteId": 235662,
+          "athleteName": "Alexander Isak",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 7,
           "value": 7,
           "displayValue": "Matches: 14, Goals: 7",
           "athleteId": 193010,
@@ -55,38 +73,20 @@
           "teamName": "Hull City"
         },
         {
-          "rank": 6,
-          "value": 7,
-          "displayValue": "Matches: 14, Goals: 7",
-          "athleteId": 235662,
-          "athleteName": "Alexander Isak",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 7,
-          "value": 6,
-          "displayValue": "Matches: 15, Goals: 6",
-          "athleteId": 265653,
-          "athleteName": "Morgan Rogers",
-          "teamId": 363,
-          "teamName": "Chelsea"
-        },
-        {
           "rank": 8,
           "value": 6,
-          "displayValue": "Matches: 15, Goals: 6",
-          "athleteId": 243386,
-          "athleteName": "Harvey Barnes",
-          "teamId": 361,
-          "teamName": "Newcastle United"
+          "displayValue": "Matches: 16, Goals: 6",
+          "athleteId": 102368,
+          "athleteName": "Evanilson",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
         },
         {
           "rank": 9,
           "value": 6,
-          "displayValue": "Matches: 15, Goals: 6",
-          "athleteId": 102368,
-          "athleteName": "Evanilson",
+          "displayValue": "Matches: 16, Goals: 6",
+          "athleteId": 243364,
+          "athleteName": "Marcus Tavernier",
           "teamId": 349,
           "teamName": "AFC Bournemouth"
         },
@@ -94,10 +94,10 @@
           "rank": 10,
           "value": 6,
           "displayValue": "Matches: 15, Goals: 6",
-          "athleteId": 243364,
-          "athleteName": "Marcus Tavernier",
-          "teamId": 349,
-          "teamName": "AFC Bournemouth"
+          "athleteId": 265653,
+          "athleteName": "Morgan Rogers",
+          "teamId": 363,
+          "teamName": "Chelsea"
         },
         {
           "rank": 11,
@@ -111,6 +111,15 @@
         {
           "rank": 12,
           "value": 5,
+          "displayValue": "Matches: 16, Goals: 5",
+          "athleteId": 284490,
+          "athleteName": "Keane Lewis-Potter",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 13,
+          "value": 5,
           "displayValue": "Matches: 15, Goals: 5",
           "athleteId": 132659,
           "athleteName": "Pascal Gross",
@@ -118,7 +127,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 5,
           "displayValue": "Matches: 15, Goals: 5",
           "athleteId": 203669,
@@ -127,22 +136,13 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 5,
           "displayValue": "Matches: 15, Goals: 5",
           "athleteId": 271170,
           "athleteName": "Bryan Mbeumo",
           "teamId": 360,
           "teamName": "Manchester United"
-        },
-        {
-          "rank": 15,
-          "value": 5,
-          "displayValue": "Matches: 15, Goals: 5",
-          "athleteId": 284490,
-          "athleteName": "Keane Lewis-Potter",
-          "teamId": 337,
-          "teamName": "Brentford"
         },
         {
           "rank": 16,
@@ -165,7 +165,7 @@
         {
           "rank": 18,
           "value": 5,
-          "displayValue": "Matches: 12, Goals: 5",
+          "displayValue": "Matches: 13, Goals: 5",
           "athleteId": 298008,
           "athleteName": "Rayan Cherki",
           "teamId": 382,
@@ -192,6 +192,24 @@
         {
           "rank": 21,
           "value": 4,
+          "displayValue": "Matches: 16, Goals: 4",
+          "athleteId": 286967,
+          "athleteName": "Jack Rudoni",
+          "teamId": 388,
+          "teamName": "Coventry City"
+        },
+        {
+          "rank": 22,
+          "value": 4,
+          "displayValue": "Matches: 16, Goals: 4",
+          "athleteId": 310958,
+          "athleteName": "Kevin Schade",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 23,
+          "value": 4,
           "displayValue": "Matches: 15, Goals: 4",
           "athleteId": 296395,
           "athleteName": "Cole Palmer",
@@ -199,7 +217,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 4,
           "displayValue": "Matches: 15, Goals: 4",
           "athleteId": 252389,
@@ -208,31 +226,13 @@
           "teamName": "Everton"
         },
         {
-          "rank": 23,
-          "value": 4,
-          "displayValue": "Matches: 15, Goals: 4",
-          "athleteId": 286967,
-          "athleteName": "Jack Rudoni",
-          "teamId": 388,
-          "teamName": "Coventry City"
-        },
-        {
-          "rank": 24,
-          "value": 4,
-          "displayValue": "Matches: 15, Goals: 4",
-          "athleteId": 310958,
-          "athleteName": "Kevin Schade",
-          "teamId": 337,
-          "teamName": "Brentford"
-        },
-        {
           "rank": 25,
           "value": 4,
           "displayValue": "Matches: 15, Goals: 4",
-          "athleteId": 387655,
-          "athleteName": "Charalambos Kostoulas",
-          "teamId": 331,
-          "teamName": "Brighton & Hove Albion"
+          "athleteId": 320417,
+          "athleteName": "Mohamed Belloumi",
+          "teamId": 306,
+          "teamName": "Hull City"
         }
       ]
     },
@@ -244,6 +244,15 @@
         {
           "rank": 1,
           "value": 6,
+          "displayValue": "Matches: 16, Assists: 6",
+          "athleteId": 303748,
+          "athleteName": "Florian Wirtz",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 2,
+          "value": 6,
           "displayValue": "Matches: 14, Assists: 6",
           "athleteId": 238262,
           "athleteName": "Declan Rice",
@@ -251,25 +260,25 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 5,
-          "displayValue": "Matches: 15, Assists: 5",
+          "displayValue": "Matches: 16, Assists: 5",
           "athleteId": 102368,
           "athleteName": "Evanilson",
           "teamId": 349,
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 5,
-          "displayValue": "Matches: 15, Assists: 5",
-          "athleteId": 303748,
-          "athleteName": "Florian Wirtz",
-          "teamId": 364,
-          "teamName": "Liverpool"
+          "displayValue": "Matches: 16, Assists: 5",
+          "athleteId": 299910,
+          "athleteName": "Josko Gvardiol",
+          "teamId": 382,
+          "teamName": "Manchester City"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 5,
           "displayValue": "Matches: 15, Assists: 5",
           "athleteId": 162843,
@@ -278,7 +287,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 5,
           "displayValue": "Matches: 15, Assists: 5",
           "athleteId": 256115,
@@ -287,7 +296,16 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "value": 5,
+          "displayValue": "Matches: 13, Assists: 5",
+          "athleteId": 328238,
+          "athleteName": "Bradley Barcola",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 8,
           "value": 5,
           "displayValue": "Matches: 12, Assists: 5",
           "athleteId": 386992,
@@ -296,7 +314,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "value": 4,
           "displayValue": "Matches: 15, Assists: 4",
           "athleteId": 132659,
@@ -305,7 +323,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 4,
           "displayValue": "Matches: 15, Assists: 4",
           "athleteId": 192278,
@@ -314,36 +332,18 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 9,
-          "value": 4,
-          "displayValue": "Matches: 15, Assists: 4",
-          "athleteId": 299910,
-          "athleteName": "Josko Gvardiol",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 10,
-          "value": 4,
-          "displayValue": "Matches: 14, Assists: 4",
-          "athleteId": 243396,
-          "athleteName": "Morgan Gibbs-White",
-          "teamId": 393,
-          "teamName": "Nottingham Forest"
-        },
-        {
           "rank": 11,
           "value": 4,
-          "displayValue": "Matches: 14, Assists: 4",
-          "athleteId": 124091,
-          "athleteName": "Bruno Fernandes",
-          "teamId": 360,
-          "teamName": "Manchester United"
+          "displayValue": "Matches: 15, Assists: 4",
+          "athleteId": 266599,
+          "athleteName": "Mohammed Kudus",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
         },
         {
           "rank": 12,
           "value": 4,
-          "displayValue": "Matches: 14, Assists: 4",
+          "displayValue": "Matches: 15, Assists: 4",
           "athleteId": 104943,
           "athleteName": "Andy Robertson",
           "teamId": 367,
@@ -352,7 +352,7 @@
         {
           "rank": 13,
           "value": 4,
-          "displayValue": "Matches: 14, Assists: 4",
+          "displayValue": "Matches: 15, Assists: 4",
           "athleteId": 307657,
           "athleteName": "Jaidon Anthony",
           "teamId": 337,
@@ -361,14 +361,59 @@
         {
           "rank": 14,
           "value": 4,
-          "displayValue": "Matches: 12, Assists: 4",
-          "athleteId": 328238,
-          "athleteName": "Bradley Barcola",
-          "teamId": 364,
-          "teamName": "Liverpool"
+          "displayValue": "Matches: 15, Assists: 4",
+          "athleteId": 172836,
+          "athleteName": "Jacob Murphy",
+          "teamId": 361,
+          "teamName": "Newcastle United"
         },
         {
           "rank": 15,
+          "value": 4,
+          "displayValue": "Matches: 14, Assists: 4",
+          "athleteId": 243396,
+          "athleteName": "Morgan Gibbs-White",
+          "teamId": 393,
+          "teamName": "Nottingham Forest"
+        },
+        {
+          "rank": 16,
+          "value": 4,
+          "displayValue": "Matches: 14, Assists: 4",
+          "athleteId": 124091,
+          "athleteName": "Bruno Fernandes",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
+          "rank": 17,
+          "value": 3,
+          "displayValue": "Matches: 16, Assists: 3",
+          "athleteId": 243386,
+          "athleteName": "Harvey Barnes",
+          "teamId": 361,
+          "teamName": "Newcastle United"
+        },
+        {
+          "rank": 18,
+          "value": 3,
+          "displayValue": "Matches: 16, Assists: 3",
+          "athleteId": 286967,
+          "athleteName": "Jack Rudoni",
+          "teamId": 388,
+          "teamName": "Coventry City"
+        },
+        {
+          "rank": 19,
+          "value": 3,
+          "displayValue": "Matches: 16, Assists: 3",
+          "athleteId": 315530,
+          "athleteName": "Dango Ouattara",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 20,
           "value": 3,
           "displayValue": "Matches: 15, Assists: 3",
           "athleteId": 296395,
@@ -377,7 +422,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 16,
+          "rank": 21,
           "value": 3,
           "displayValue": "Matches: 15, Assists: 3",
           "athleteId": 219362,
@@ -386,7 +431,7 @@
           "teamName": "Crystal Palace"
         },
         {
-          "rank": 17,
+          "rank": 22,
           "value": 3,
           "displayValue": "Matches: 15, Assists: 3",
           "athleteId": 20975,
@@ -395,7 +440,7 @@
           "teamName": "Ipswich Town"
         },
         {
-          "rank": 18,
+          "rank": 23,
           "value": 3,
           "displayValue": "Matches: 15, Assists: 3",
           "athleteId": 301327,
@@ -404,67 +449,22 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 19,
+          "rank": 24,
           "value": 3,
           "displayValue": "Matches: 15, Assists: 3",
-          "athleteId": 286967,
-          "athleteName": "Jack Rudoni",
-          "teamId": 388,
-          "teamName": "Coventry City"
-        },
-        {
-          "rank": 20,
-          "value": 3,
-          "displayValue": "Matches: 15, Assists: 3",
-          "athleteId": 315530,
-          "athleteName": "Dango Ouattara",
-          "teamId": 337,
-          "teamName": "Brentford"
-        },
-        {
-          "rank": 21,
-          "value": 3,
-          "displayValue": "Matches: 14, Assists: 3",
-          "athleteId": 193010,
-          "athleteName": "Oliver McBurnie",
-          "teamId": 306,
-          "teamName": "Hull City"
-        },
-        {
-          "rank": 22,
-          "value": 3,
-          "displayValue": "Matches: 14, Assists: 3",
           "athleteId": 320417,
           "athleteName": "Mohamed Belloumi",
           "teamId": 306,
           "teamName": "Hull City"
         },
         {
-          "rank": 23,
-          "value": 3,
-          "displayValue": "Matches: 14, Assists: 3",
-          "athleteId": 266599,
-          "athleteName": "Mohammed Kudus",
-          "teamId": 367,
-          "teamName": "Tottenham Hotspur"
-        },
-        {
-          "rank": 24,
-          "value": 3,
-          "displayValue": "Matches: 14, Assists: 3",
-          "athleteId": 172836,
-          "athleteName": "Jacob Murphy",
-          "teamId": 361,
-          "teamName": "Newcastle United"
-        },
-        {
           "rank": 25,
           "value": 3,
-          "displayValue": "Matches: 13, Assists: 3",
-          "athleteId": 268641,
-          "athleteName": "Iliman Ndiaye",
-          "teamId": 382,
-          "teamName": "Manchester City"
+          "displayValue": "Matches: 14, Assists: 3",
+          "athleteId": 193010,
+          "athleteName": "Oliver McBurnie",
+          "teamId": 306,
+          "teamName": "Hull City"
         }
       ]
     },
@@ -475,8 +475,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 13,
-          "displayValue": "13",
+          "value": 15,
+          "displayValue": "15",
           "athleteId": 253989,
           "athleteName": "Erling Haaland",
           "teamId": 382,
@@ -486,37 +486,37 @@
           "rank": 2,
           "value": 9,
           "displayValue": "9",
-          "athleteId": 308524,
-          "athleteName": "Nicolas Jackson",
-          "teamId": 362,
-          "teamName": "Aston Villa"
-        },
-        {
-          "rank": 3,
-          "value": 7,
-          "displayValue": "7",
           "athleteId": 197717,
           "athleteName": "Dominic Calvert-Lewin",
           "teamId": 357,
           "teamName": "Leeds United"
         },
         {
+          "rank": 3,
+          "value": 9,
+          "displayValue": "9",
+          "athleteId": 308524,
+          "athleteName": "Nicolas Jackson",
+          "teamId": 362,
+          "teamName": "Aston Villa"
+        },
+        {
           "rank": 4,
+          "value": 8,
+          "displayValue": "8",
+          "athleteId": 243386,
+          "athleteName": "Harvey Barnes",
+          "teamId": 361,
+          "teamName": "Newcastle United"
+        },
+        {
+          "rank": 5,
           "value": 7,
           "displayValue": "7",
           "athleteId": 301166,
           "athleteName": "Thierno Barry",
           "teamId": 368,
           "teamName": "Everton"
-        },
-        {
-          "rank": 5,
-          "value": 7,
-          "displayValue": "7",
-          "athleteId": 193010,
-          "athleteName": "Oliver McBurnie",
-          "teamId": 306,
-          "teamName": "Hull City"
         },
         {
           "rank": 6,
@@ -529,24 +529,15 @@
         },
         {
           "rank": 7,
-          "value": 6,
-          "displayValue": "6",
-          "athleteId": 265653,
-          "athleteName": "Morgan Rogers",
-          "teamId": 363,
-          "teamName": "Chelsea"
+          "value": 7,
+          "displayValue": "7",
+          "athleteId": 193010,
+          "athleteName": "Oliver McBurnie",
+          "teamId": 306,
+          "teamName": "Hull City"
         },
         {
           "rank": 8,
-          "value": 6,
-          "displayValue": "6",
-          "athleteId": 243386,
-          "athleteName": "Harvey Barnes",
-          "teamId": 361,
-          "teamName": "Newcastle United"
-        },
-        {
-          "rank": 9,
           "value": 6,
           "displayValue": "6",
           "athleteId": 102368,
@@ -555,13 +546,22 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "value": 6,
           "displayValue": "6",
           "athleteId": 243364,
           "athleteName": "Marcus Tavernier",
           "teamId": 349,
           "teamName": "AFC Bournemouth"
+        },
+        {
+          "rank": 10,
+          "value": 6,
+          "displayValue": "6",
+          "athleteId": 265653,
+          "athleteName": "Morgan Rogers",
+          "teamId": 363,
+          "teamName": "Chelsea"
         },
         {
           "rank": 11,
@@ -576,13 +576,22 @@
           "rank": 12,
           "value": 5,
           "displayValue": "5",
+          "athleteId": 284490,
+          "athleteName": "Keane Lewis-Potter",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 13,
+          "value": 5,
+          "displayValue": "5",
           "athleteId": 132659,
           "athleteName": "Pascal Gross",
           "teamId": 331,
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 5,
           "displayValue": "5",
           "athleteId": 203669,
@@ -591,22 +600,13 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 5,
           "displayValue": "5",
           "athleteId": 271170,
           "athleteName": "Bryan Mbeumo",
           "teamId": 360,
           "teamName": "Manchester United"
-        },
-        {
-          "rank": 15,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 284490,
-          "athleteName": "Keane Lewis-Potter",
-          "teamId": 337,
-          "teamName": "Brentford"
         },
         {
           "rank": 16,
@@ -657,31 +657,13 @@
           "rank": 21,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 296395,
-          "athleteName": "Cole Palmer",
-          "teamId": 363,
-          "teamName": "Chelsea"
-        },
-        {
-          "rank": 22,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 252389,
-          "athleteName": "Kiernan Dewsbury-Hall",
-          "teamId": 368,
-          "teamName": "Everton"
-        },
-        {
-          "rank": 23,
-          "value": 4,
-          "displayValue": "4",
           "athleteId": 286967,
           "athleteName": "Jack Rudoni",
           "teamId": 388,
           "teamName": "Coventry City"
         },
         {
-          "rank": 24,
+          "rank": 22,
           "value": 4,
           "displayValue": "4",
           "athleteId": 310958,
@@ -690,13 +672,31 @@
           "teamName": "Brentford"
         },
         {
+          "rank": 23,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 296395,
+          "athleteName": "Cole Palmer",
+          "teamId": 363,
+          "teamName": "Chelsea"
+        },
+        {
+          "rank": 24,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 252389,
+          "athleteName": "Kiernan Dewsbury-Hall",
+          "teamId": 368,
+          "teamName": "Everton"
+        },
+        {
           "rank": 25,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 387655,
-          "athleteName": "Charalambos Kostoulas",
-          "teamId": 331,
-          "teamName": "Brighton & Hove Albion"
+          "athleteId": 320417,
+          "athleteName": "Mohamed Belloumi",
+          "teamId": 306,
+          "teamName": "Hull City"
         }
       ]
     },
@@ -709,13 +709,22 @@
           "rank": 1,
           "value": 6,
           "displayValue": "6",
+          "athleteId": 303748,
+          "athleteName": "Florian Wirtz",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 2,
+          "value": 6,
+          "displayValue": "6",
           "athleteId": 238262,
           "athleteName": "Declan Rice",
           "teamId": 359,
           "teamName": "Arsenal"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 5,
           "displayValue": "5",
           "athleteId": 102368,
@@ -724,16 +733,16 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 5,
           "displayValue": "5",
-          "athleteId": 303748,
-          "athleteName": "Florian Wirtz",
-          "teamId": 364,
-          "teamName": "Liverpool"
+          "athleteId": 299910,
+          "athleteName": "Josko Gvardiol",
+          "teamId": 382,
+          "teamName": "Manchester City"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 5,
           "displayValue": "5",
           "athleteId": 162843,
@@ -742,7 +751,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "value": 5,
           "displayValue": "5",
           "athleteId": 256115,
@@ -751,7 +760,16 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 328238,
+          "athleteName": "Bradley Barcola",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 8,
           "value": 5,
           "displayValue": "5",
           "athleteId": 386992,
@@ -760,7 +778,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "value": 4,
           "displayValue": "4",
           "athleteId": 132659,
@@ -769,7 +787,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 4,
           "displayValue": "4",
           "athleteId": 192278,
@@ -778,31 +796,13 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 9,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 299910,
-          "athleteName": "Josko Gvardiol",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 10,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 243396,
-          "athleteName": "Morgan Gibbs-White",
-          "teamId": 393,
-          "teamName": "Nottingham Forest"
-        },
-        {
           "rank": 11,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 124091,
-          "athleteName": "Bruno Fernandes",
-          "teamId": 360,
-          "teamName": "Manchester United"
+          "athleteId": 266599,
+          "athleteName": "Mohammed Kudus",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
         },
         {
           "rank": 12,
@@ -826,49 +826,40 @@
           "rank": 14,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 328238,
-          "athleteName": "Bradley Barcola",
-          "teamId": 364,
-          "teamName": "Liverpool"
+          "athleteId": 172836,
+          "athleteName": "Jacob Murphy",
+          "teamId": 361,
+          "teamName": "Newcastle United"
         },
         {
           "rank": 15,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 296395,
-          "athleteName": "Cole Palmer",
-          "teamId": 363,
-          "teamName": "Chelsea"
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 243396,
+          "athleteName": "Morgan Gibbs-White",
+          "teamId": 393,
+          "teamName": "Nottingham Forest"
         },
         {
           "rank": 16,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 219362,
-          "athleteName": "Daichi Kamada",
-          "teamId": 384,
-          "teamName": "Crystal Palace"
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 124091,
+          "athleteName": "Bruno Fernandes",
+          "teamId": 360,
+          "teamName": "Manchester United"
         },
         {
           "rank": 17,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 20975,
-          "athleteName": "Julio Enciso",
-          "teamId": 373,
-          "teamName": "Ipswich Town"
+          "athleteId": 243386,
+          "athleteName": "Harvey Barnes",
+          "teamId": 361,
+          "teamName": "Newcastle United"
         },
         {
           "rank": 18,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 301327,
-          "athleteName": "Maxim De Cuyper",
-          "teamId": 331,
-          "teamName": "Brighton & Hove Albion"
-        },
-        {
-          "rank": 19,
           "value": 3,
           "displayValue": "3",
           "athleteId": 286967,
@@ -877,7 +868,7 @@
           "teamName": "Coventry City"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "value": 3,
           "displayValue": "3",
           "athleteId": 315530,
@@ -886,16 +877,43 @@
           "teamName": "Brentford"
         },
         {
+          "rank": 20,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 296395,
+          "athleteName": "Cole Palmer",
+          "teamId": 363,
+          "teamName": "Chelsea"
+        },
+        {
           "rank": 21,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 193010,
-          "athleteName": "Oliver McBurnie",
-          "teamId": 306,
-          "teamName": "Hull City"
+          "athleteId": 219362,
+          "athleteName": "Daichi Kamada",
+          "teamId": 384,
+          "teamName": "Crystal Palace"
         },
         {
           "rank": 22,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 20975,
+          "athleteName": "Julio Enciso",
+          "teamId": 373,
+          "teamName": "Ipswich Town"
+        },
+        {
+          "rank": 23,
+          "value": 3,
+          "displayValue": "3",
+          "athleteId": 301327,
+          "athleteName": "Maxim De Cuyper",
+          "teamId": 331,
+          "teamName": "Brighton & Hove Albion"
+        },
+        {
+          "rank": 24,
           "value": 3,
           "displayValue": "3",
           "athleteId": 320417,
@@ -904,31 +922,13 @@
           "teamName": "Hull City"
         },
         {
-          "rank": 23,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 266599,
-          "athleteName": "Mohammed Kudus",
-          "teamId": 367,
-          "teamName": "Tottenham Hotspur"
-        },
-        {
-          "rank": 24,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 172836,
-          "athleteName": "Jacob Murphy",
-          "teamId": 361,
-          "teamName": "Newcastle United"
-        },
-        {
           "rank": 25,
           "value": 3,
           "displayValue": "3",
-          "athleteId": 268641,
-          "athleteName": "Iliman Ndiaye",
-          "teamId": 382,
-          "teamName": "Manchester City"
+          "athleteId": 193010,
+          "athleteName": "Oliver McBurnie",
+          "teamId": 306,
+          "teamName": "Hull City"
         }
       ]
     },
@@ -939,8 +939,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 26,
-          "displayValue": "26",
+          "value": 28,
+          "displayValue": "28",
           "athleteId": 253989,
           "athleteName": "Erling Haaland",
           "teamId": 382,
@@ -948,15 +948,42 @@
         },
         {
           "rank": 2,
-          "value": 19,
-          "displayValue": "19",
+          "value": 20,
+          "displayValue": "20",
+          "athleteId": 197717,
+          "athleteName": "Dominic Calvert-Lewin",
+          "teamId": 357,
+          "teamName": "Leeds United"
+        },
+        {
+          "rank": 3,
+          "value": 20,
+          "displayValue": "20",
           "athleteId": 243364,
           "athleteName": "Marcus Tavernier",
           "teamId": 349,
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "value": 18,
+          "displayValue": "18",
+          "athleteId": 235662,
+          "athleteName": "Alexander Isak",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 5,
+          "value": 17,
+          "displayValue": "17",
+          "athleteId": 243386,
+          "athleteName": "Harvey Barnes",
+          "teamId": 361,
+          "teamName": "Newcastle United"
+        },
+        {
+          "rank": 6,
           "value": 17,
           "displayValue": "17",
           "athleteId": 301166,
@@ -965,7 +992,7 @@
           "teamName": "Everton"
         },
         {
-          "rank": 4,
+          "rank": 7,
           "value": 17,
           "displayValue": "17",
           "athleteId": 271170,
@@ -974,16 +1001,7 @@
           "teamName": "Manchester United"
         },
         {
-          "rank": 5,
-          "value": 16,
-          "displayValue": "16",
-          "athleteId": 197717,
-          "athleteName": "Dominic Calvert-Lewin",
-          "teamId": 357,
-          "teamName": "Leeds United"
-        },
-        {
-          "rank": 6,
+          "rank": 8,
           "value": 15,
           "displayValue": "15",
           "athleteId": 265653,
@@ -992,16 +1010,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 7,
-          "value": 15,
-          "displayValue": "15",
-          "athleteId": 235662,
-          "athleteName": "Alexander Isak",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "value": 15,
           "displayValue": "15",
           "athleteId": 308524,
@@ -1010,22 +1019,13 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 9,
-          "value": 14,
-          "displayValue": "14",
-          "athleteId": 252389,
-          "athleteName": "Kiernan Dewsbury-Hall",
-          "teamId": 368,
-          "teamName": "Everton"
-        },
-        {
           "rank": 10,
           "value": 14,
           "displayValue": "14",
-          "athleteId": 243386,
-          "athleteName": "Harvey Barnes",
-          "teamId": 361,
-          "teamName": "Newcastle United"
+          "athleteId": 303748,
+          "athleteName": "Florian Wirtz",
+          "teamId": 364,
+          "teamName": "Liverpool"
         },
         {
           "rank": 11,
@@ -1040,13 +1040,31 @@
           "rank": 12,
           "value": 14,
           "displayValue": "14",
+          "athleteId": 252389,
+          "athleteName": "Kiernan Dewsbury-Hall",
+          "teamId": 368,
+          "teamName": "Everton"
+        },
+        {
+          "rank": 13,
+          "value": 14,
+          "displayValue": "14",
+          "athleteId": 320417,
+          "athleteName": "Mohamed Belloumi",
+          "teamId": 306,
+          "teamName": "Hull City"
+        },
+        {
+          "rank": 14,
+          "value": 14,
+          "displayValue": "14",
           "athleteId": 124091,
           "athleteName": "Bruno Fernandes",
           "teamId": 360,
           "teamName": "Manchester United"
         },
         {
-          "rank": 13,
+          "rank": 15,
           "value": 13,
           "displayValue": "13",
           "athleteId": 296395,
@@ -1055,16 +1073,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 14,
-          "value": 13,
-          "displayValue": "13",
-          "athleteId": 303748,
-          "athleteName": "Florian Wirtz",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 15,
+          "rank": 16,
           "value": 13,
           "displayValue": "13",
           "athleteId": 20975,
@@ -1073,7 +1082,7 @@
           "teamName": "Ipswich Town"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "value": 13,
           "displayValue": "13",
           "athleteId": 256115,
@@ -1082,7 +1091,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "value": 13,
           "displayValue": "13",
           "athleteId": 387655,
@@ -1091,7 +1100,16 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 18,
+          "rank": 19,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 240495,
+          "athleteName": "Brandon Thomas-Asante",
+          "teamId": 388,
+          "teamName": "Coventry City"
+        },
+        {
+          "rank": 20,
           "value": 12,
           "displayValue": "12",
           "athleteId": 192278,
@@ -1100,16 +1118,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 19,
-          "value": 12,
-          "displayValue": "12",
-          "athleteId": 409541,
-          "athleteName": "Josh King",
-          "teamId": 370,
-          "teamName": "Fulham"
-        },
-        {
-          "rank": 20,
+          "rank": 21,
           "value": 12,
           "displayValue": "12",
           "athleteId": 257206,
@@ -1118,7 +1127,16 @@
           "teamName": "Liverpool"
         },
         {
-          "rank": 21,
+          "rank": 22,
+          "value": 12,
+          "displayValue": "12",
+          "athleteId": 409541,
+          "athleteName": "Josh King",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 23,
           "value": 11,
           "displayValue": "11",
           "athleteId": 102368,
@@ -1127,40 +1145,22 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 11,
           "displayValue": "11",
-          "athleteId": 240495,
-          "athleteName": "Brandon Thomas-Asante",
-          "teamId": 388,
-          "teamName": "Coventry City"
+          "athleteId": 194115,
+          "athleteName": "Dominic Solanke",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "value": 11,
           "displayValue": "11",
           "athleteId": 304242,
           "athleteName": "Yasin Ayari",
           "teamId": 331,
           "teamName": "Brighton & Hove Albion"
-        },
-        {
-          "rank": 24,
-          "value": 11,
-          "displayValue": "11",
-          "athleteId": 320417,
-          "athleteName": "Mohamed Belloumi",
-          "teamId": 306,
-          "teamName": "Hull City"
-        },
-        {
-          "rank": 25,
-          "value": 11,
-          "displayValue": "11",
-          "athleteId": 259902,
-          "athleteName": "Matheus Cunha",
-          "teamId": 360,
-          "teamName": "Manchester United"
         }
       ]
     },
@@ -1200,13 +1200,31 @@
           "rank": 4,
           "value": 5,
           "displayValue": "5",
-          "athleteId": 338894,
-          "athleteName": "Murillo",
-          "teamId": 393,
-          "teamName": "Nottingham Forest"
+          "athleteId": 241317,
+          "athleteName": "Ethan Ampadu",
+          "teamId": 357,
+          "teamName": "Leeds United"
         },
         {
           "rank": 5,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 324164,
+          "athleteName": "Shea Charles",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 6,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 270821,
+          "athleteName": "Ronald Araujo",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 7,
           "value": 5,
           "displayValue": "5",
           "athleteId": 263110,
@@ -1215,25 +1233,16 @@
           "teamName": "Fulham"
         },
         {
-          "rank": 6,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 193010,
-          "athleteName": "Oliver McBurnie",
-          "teamId": 306,
-          "teamName": "Hull City"
-        },
-        {
-          "rank": 7,
-          "value": 5,
-          "displayValue": "5",
-          "athleteId": 157073,
-          "athleteName": "Harry Maguire",
-          "teamId": 360,
-          "teamName": "Manchester United"
-        },
-        {
           "rank": 8,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 338894,
+          "athleteName": "Murillo",
+          "teamId": 393,
+          "teamName": "Nottingham Forest"
+        },
+        {
+          "rank": 9,
           "value": 5,
           "displayValue": "5",
           "athleteId": 243408,
@@ -1242,7 +1251,7 @@
           "teamName": "Leeds United"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "value": 5,
           "displayValue": "5",
           "athleteId": 249299,
@@ -1251,7 +1260,34 @@
           "teamName": "Liverpool"
         },
         {
-          "rank": 10,
+          "rank": 11,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 224077,
+          "athleteName": "Yoane Wissa",
+          "teamId": 361,
+          "teamName": "Newcastle United"
+        },
+        {
+          "rank": 12,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 193010,
+          "athleteName": "Oliver McBurnie",
+          "teamId": 306,
+          "teamName": "Hull City"
+        },
+        {
+          "rank": 13,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 157073,
+          "athleteName": "Harry Maguire",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
+          "rank": 14,
           "value": 5,
           "displayValue": "5",
           "athleteId": 307114,
@@ -1260,7 +1296,7 @@
           "teamName": "Nottingham Forest"
         },
         {
-          "rank": 11,
+          "rank": 15,
           "value": 5,
           "displayValue": "5",
           "athleteId": 216017,
@@ -1269,7 +1305,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 12,
+          "rank": 16,
           "value": 5,
           "displayValue": "5",
           "athleteId": 387489,
@@ -1278,7 +1314,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 13,
+          "rank": 17,
           "value": 4,
           "displayValue": "4",
           "athleteId": 346588,
@@ -1287,16 +1323,7 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 14,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 241317,
-          "athleteName": "Ethan Ampadu",
-          "teamId": 357,
-          "teamName": "Leeds United"
-        },
-        {
-          "rank": 15,
+          "rank": 18,
           "value": 4,
           "displayValue": "4",
           "athleteId": 305684,
@@ -1305,25 +1332,7 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 16,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 132659,
-          "athleteName": "Pascal Gross",
-          "teamId": 331,
-          "teamName": "Brighton & Hove Albion"
-        },
-        {
-          "rank": 17,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 230963,
-          "athleteName": "Issa Diop",
-          "teamId": 373,
-          "teamName": "Ipswich Town"
-        },
-        {
-          "rank": 18,
+          "rank": 19,
           "value": 4,
           "displayValue": "4",
           "athleteId": 122268,
@@ -1332,34 +1341,16 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 19,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 20975,
-          "athleteName": "Julio Enciso",
-          "teamId": 373,
-          "teamName": "Ipswich Town"
-        },
-        {
           "rank": 20,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 301327,
-          "athleteName": "Maxim De Cuyper",
-          "teamId": 331,
-          "teamName": "Brighton & Hove Albion"
+          "athleteId": 323110,
+          "athleteName": "Milos Kerkez",
+          "teamId": 364,
+          "teamName": "Liverpool"
         },
         {
           "rank": 21,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 276220,
-          "athleteName": "James Garner",
-          "teamId": 368,
-          "teamName": "Everton"
-        },
-        {
-          "rank": 22,
           "value": 4,
           "displayValue": "4",
           "athleteId": 243364,
@@ -1368,16 +1359,7 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 23,
-          "value": 4,
-          "displayValue": "4",
-          "athleteId": 324164,
-          "athleteName": "Shea Charles",
-          "teamId": 370,
-          "teamName": "Fulham"
-        },
-        {
-          "rank": 24,
+          "rank": 22,
           "value": 4,
           "displayValue": "4",
           "athleteId": 222776,
@@ -1386,13 +1368,31 @@
           "teamName": "AFC Bournemouth"
         },
         {
+          "rank": 23,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 225564,
+          "athleteName": "Vitaly Janelt",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 24,
+          "value": 4,
+          "displayValue": "4",
+          "athleteId": 132659,
+          "athleteName": "Pascal Gross",
+          "teamId": 331,
+          "teamName": "Brighton & Hove Albion"
+        },
+        {
           "rank": 25,
           "value": 4,
           "displayValue": "4",
-          "athleteId": 256115,
-          "athleteName": "Pedro Neto",
-          "teamId": 363,
-          "teamName": "Chelsea"
+          "athleteId": 230963,
+          "athleteName": "Issa Diop",
+          "teamId": 373,
+          "teamName": "Ipswich Town"
         }
       ]
     },
@@ -1405,22 +1405,13 @@
           "rank": 1,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 296395,
-          "athleteName": "Cole Palmer",
-          "teamId": 363,
-          "teamName": "Chelsea"
+          "athleteId": 275599,
+          "athleteName": "Caoimhín Kelleher",
+          "teamId": 337,
+          "teamName": "Brentford"
         },
         {
           "rank": 2,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 230081,
-          "athleteName": "Reinildo Mandava",
-          "teamId": 366,
-          "teamName": "Sunderland"
-        },
-        {
-          "rank": 3,
           "value": 1,
           "displayValue": "1",
           "athleteId": 225564,
@@ -1429,31 +1420,40 @@
           "teamName": "Brentford"
         },
         {
+          "rank": 3,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 296395,
+          "athleteName": "Cole Palmer",
+          "teamId": 363,
+          "teamName": "Chelsea"
+        },
+        {
           "rank": 4,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 222396,
+          "athleteName": "Antonee Robinson",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 5,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 230081,
+          "athleteName": "Reinildo Mandava",
+          "teamId": 366,
+          "teamName": "Sunderland"
+        },
+        {
+          "rank": 6,
           "value": 1,
           "displayValue": "1",
           "athleteId": 318680,
           "athleteName": "Fatawu Issahaku",
           "teamId": 373,
           "teamName": "Ipswich Town"
-        },
-        {
-          "rank": 5,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 274285,
-          "athleteName": "Costinha",
-          "teamId": 331,
-          "teamName": "Brighton & Hove Albion"
-        },
-        {
-          "rank": 6,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 155226,
-          "athleteName": "James Tarkowski",
-          "teamId": 368,
-          "teamName": "Everton"
         },
         {
           "rank": 7,
@@ -1477,19 +1477,19 @@
           "rank": 9,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 308979,
-          "athleteName": "Amar Dedic",
-          "teamId": 361,
-          "teamName": "Newcastle United"
+          "athleteId": 245916,
+          "athleteName": "Justin Kluivert",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
         },
         {
           "rank": 10,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 245916,
-          "athleteName": "Justin Kluivert",
-          "teamId": 349,
-          "teamName": "AFC Bournemouth"
+          "athleteId": 274285,
+          "athleteName": "Costinha",
+          "teamId": 331,
+          "teamName": "Brighton & Hove Albion"
         },
         {
           "rank": 11,
@@ -1504,31 +1504,22 @@
           "rank": 12,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 233937,
-          "athleteName": "Lisandro Martínez",
-          "teamId": 360,
-          "teamName": "Manchester United"
+          "athleteId": 155226,
+          "athleteName": "James Tarkowski",
+          "teamId": 368,
+          "teamName": "Everton"
         },
         {
           "rank": 13,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 301524,
-          "athleteName": "João Gomes",
-          "teamId": 362,
-          "teamName": "Aston Villa"
+          "athleteId": 308979,
+          "athleteName": "Amar Dedic",
+          "teamId": 361,
+          "teamName": "Newcastle United"
         },
         {
           "rank": 14,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 340206,
-          "athleteName": "Leny Yoro",
-          "teamId": 360,
-          "teamName": "Manchester United"
-        },
-        {
-          "rank": 15,
           "value": 1,
           "displayValue": "1",
           "athleteId": 250787,
@@ -1537,34 +1528,34 @@
           "teamName": "Manchester City"
         },
         {
+          "rank": 15,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 233937,
+          "athleteName": "Lisandro Martínez",
+          "teamId": 360,
+          "teamName": "Manchester United"
+        },
+        {
           "rank": 16,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 231718,
-          "athleteName": "Axel Disasi",
-          "teamId": 384,
-          "teamName": "Crystal Palace"
+          "athleteId": 301524,
+          "athleteName": "João Gomes",
+          "teamId": 362,
+          "teamName": "Aston Villa"
         },
         {
           "rank": 17,
           "value": 1,
           "displayValue": "1",
-          "athleteId": 215772,
-          "athleteName": "Rodrigo Bentancur",
-          "teamId": 367,
-          "teamName": "Tottenham Hotspur"
+          "athleteId": 340206,
+          "athleteName": "Leny Yoro",
+          "teamId": 360,
+          "teamName": "Manchester United"
         },
         {
           "rank": 18,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 166473,
-          "athleteName": "Thomas Meunier",
-          "teamId": 366,
-          "teamName": "Sunderland"
-        },
-        {
-          "rank": 19,
           "value": 1,
           "displayValue": "1",
           "athleteId": 286090,
@@ -1573,7 +1564,34 @@
           "teamName": "Newcastle United"
         },
         {
+          "rank": 19,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 231718,
+          "athleteName": "Axel Disasi",
+          "teamId": 384,
+          "teamName": "Crystal Palace"
+        },
+        {
           "rank": 20,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 215772,
+          "athleteName": "Rodrigo Bentancur",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
+        },
+        {
+          "rank": 21,
+          "value": 1,
+          "displayValue": "1",
+          "athleteId": 166473,
+          "athleteName": "Thomas Meunier",
+          "teamId": 366,
+          "teamName": "Sunderland"
+        },
+        {
+          "rank": 22,
           "value": 1,
           "displayValue": "1",
           "athleteId": 241328,
@@ -1582,7 +1600,7 @@
           "teamName": "Fulham"
         },
         {
-          "rank": 21,
+          "rank": 23,
           "value": 1,
           "displayValue": "1",
           "athleteId": 194686,
@@ -1591,7 +1609,7 @@
           "teamName": "Coventry City"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 1,
           "displayValue": "1",
           "athleteId": 250543,
@@ -1600,31 +1618,13 @@
           "teamName": "Sunderland"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "value": 1,
           "displayValue": "1",
           "athleteId": 246771,
           "athleteName": "Pascal Struijk",
           "teamId": 331,
           "teamName": "Brighton & Hove Albion"
-        },
-        {
-          "rank": 24,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 241187,
-          "athleteName": "Jean-Philippe Mateta",
-          "teamId": 384,
-          "teamName": "Crystal Palace"
-        },
-        {
-          "rank": 25,
-          "value": 1,
-          "displayValue": "1",
-          "athleteId": 274632,
-          "athleteName": "Ryan Gravenberch",
-          "teamId": 364,
-          "teamName": "Liverpool"
         }
       ]
     },
@@ -1653,6 +1653,15 @@
         },
         {
           "rank": 3,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 303748,
+          "athleteName": "Florian Wirtz",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 4,
           "value": 26,
           "displayValue": "26",
           "athleteId": 243408,
@@ -1661,7 +1670,16 @@
           "teamName": "Leeds United"
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "value": 25,
+          "displayValue": "25",
+          "athleteId": 241317,
+          "athleteName": "Ethan Ampadu",
+          "teamId": 357,
+          "teamName": "Leeds United"
+        },
+        {
+          "rank": 6,
           "value": 25,
           "displayValue": "25",
           "athleteId": 197717,
@@ -1670,25 +1688,16 @@
           "teamName": "Leeds United"
         },
         {
-          "rank": 5,
+          "rank": 7,
           "value": 25,
           "displayValue": "25",
-          "athleteId": 303748,
-          "athleteName": "Florian Wirtz",
+          "athleteId": 323110,
+          "athleteName": "Milos Kerkez",
           "teamId": 364,
           "teamName": "Liverpool"
         },
         {
-          "rank": 6,
-          "value": 24,
-          "displayValue": "24",
-          "athleteId": 241317,
-          "athleteName": "Ethan Ampadu",
-          "teamId": 357,
-          "teamName": "Leeds United"
-        },
-        {
-          "rank": 7,
+          "rank": 8,
           "value": 24,
           "displayValue": "24",
           "athleteId": 305684,
@@ -1697,31 +1706,22 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "value": 24,
+          "displayValue": "24",
+          "athleteId": 222776,
+          "athleteName": "Tyler Adams",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
+        },
+        {
+          "rank": 10,
           "value": 24,
           "displayValue": "24",
           "athleteId": 132659,
           "athleteName": "Pascal Gross",
           "teamId": 331,
           "teamName": "Brighton & Hove Albion"
-        },
-        {
-          "rank": 9,
-          "value": 24,
-          "displayValue": "24",
-          "athleteId": 323110,
-          "athleteName": "Milos Kerkez",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 10,
-          "value": 23,
-          "displayValue": "23",
-          "athleteId": 222776,
-          "athleteName": "Tyler Adams",
-          "teamId": 349,
-          "teamName": "AFC Bournemouth"
         },
         {
           "rank": 11,
@@ -1736,13 +1736,22 @@
           "rank": 12,
           "value": 23,
           "displayValue": "23",
+          "athleteId": 301894,
+          "athleteName": "Igor Thiago",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 13,
+          "value": 23,
+          "displayValue": "23",
           "athleteId": 387489,
           "athleteName": "Chema Andrés",
           "teamId": 331,
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 22,
           "displayValue": "22",
           "athleteId": 364962,
@@ -1751,7 +1760,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 22,
           "displayValue": "22",
           "athleteId": 192278,
@@ -1760,7 +1769,16 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 15,
+          "rank": 16,
+          "value": 22,
+          "displayValue": "22",
+          "athleteId": 346820,
+          "athleteName": "Mateus Fernandes",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
+        },
+        {
+          "rank": 17,
           "value": 22,
           "displayValue": "22",
           "athleteId": 245916,
@@ -1769,7 +1787,52 @@
           "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 16,
+          "rank": 18,
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 102368,
+          "athleteName": "Evanilson",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
+        },
+        {
+          "rank": 19,
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 238472,
+          "athleteName": "Elliot Anderson",
+          "teamId": 382,
+          "teamName": "Manchester City"
+        },
+        {
+          "rank": 20,
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 313230,
+          "athleteName": "David Affengruber",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 21,
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 153613,
+          "athleteName": "Matt Crooks",
+          "teamId": 306,
+          "teamName": "Hull City"
+        },
+        {
+          "rank": 22,
+          "value": 21,
+          "displayValue": "21",
+          "athleteId": 387659,
+          "athleteName": "Caleb Yirenkyi",
+          "teamId": 388,
+          "teamName": "Coventry City"
+        },
+        {
+          "rank": 23,
           "value": 21,
           "displayValue": "21",
           "athleteId": 222300,
@@ -1778,7 +1841,7 @@
           "teamName": "Ipswich Town"
         },
         {
-          "rank": 17,
+          "rank": 24,
           "value": 20,
           "displayValue": "20",
           "athleteId": 338894,
@@ -1787,76 +1850,13 @@
           "teamName": "Nottingham Forest"
         },
         {
-          "rank": 18,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 102368,
-          "athleteName": "Evanilson",
-          "teamId": 349,
-          "teamName": "AFC Bournemouth"
-        },
-        {
-          "rank": 19,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 238472,
-          "athleteName": "Elliot Anderson",
-          "teamId": 382,
-          "teamName": "Manchester City"
-        },
-        {
-          "rank": 20,
+          "rank": 25,
           "value": 20,
           "displayValue": "20",
           "athleteId": 253173,
           "athleteName": "Ao Tanaka",
           "teamId": 357,
           "teamName": "Leeds United"
-        },
-        {
-          "rank": 21,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 318680,
-          "athleteName": "Fatawu Issahaku",
-          "teamId": 373,
-          "teamName": "Ipswich Town"
-        },
-        {
-          "rank": 22,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 346820,
-          "athleteName": "Mateus Fernandes",
-          "teamId": 367,
-          "teamName": "Tottenham Hotspur"
-        },
-        {
-          "rank": 23,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 301894,
-          "athleteName": "Igor Thiago",
-          "teamId": 337,
-          "teamName": "Brentford"
-        },
-        {
-          "rank": 24,
-          "value": 20,
-          "displayValue": "20",
-          "athleteId": 153613,
-          "athleteName": "Matt Crooks",
-          "teamId": 306,
-          "teamName": "Hull City"
-        },
-        {
-          "rank": 25,
-          "value": 19,
-          "displayValue": "19",
-          "athleteId": 234878,
-          "athleteName": "Rúben Dias",
-          "teamId": 382,
-          "teamName": "Manchester City"
         }
       ]
     },
@@ -1867,8 +1867,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 41,
-          "displayValue": "41",
+          "value": 42,
+          "displayValue": "42",
           "athleteId": 238472,
           "athleteName": "Elliot Anderson",
           "teamId": 382,
@@ -1885,8 +1885,8 @@
         },
         {
           "rank": 3,
-          "value": 30,
-          "displayValue": "30",
+          "value": 32,
+          "displayValue": "32",
           "athleteId": 314790,
           "athleteName": "Alex Scott",
           "teamId": 349,
@@ -1896,15 +1896,15 @@
           "rank": 4,
           "value": 29,
           "displayValue": "29",
-          "athleteId": 250936,
-          "athleteName": "Boubacar Kamara",
-          "teamId": 362,
-          "teamName": "Aston Villa"
+          "athleteId": 106139,
+          "athleteName": "Lewis Hall",
+          "teamId": 361,
+          "teamName": "Newcastle United"
         },
         {
           "rank": 5,
-          "value": 28,
-          "displayValue": "28",
+          "value": 29,
+          "displayValue": "29",
           "athleteId": 102368,
           "athleteName": "Evanilson",
           "teamId": 349,
@@ -1912,6 +1912,24 @@
         },
         {
           "rank": 6,
+          "value": 29,
+          "displayValue": "29",
+          "athleteId": 263110,
+          "athleteName": "Calvin Bassey",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 7,
+          "value": 29,
+          "displayValue": "29",
+          "athleteId": 250936,
+          "athleteName": "Boubacar Kamara",
+          "teamId": 362,
+          "teamName": "Aston Villa"
+        },
+        {
+          "rank": 8,
           "value": 28,
           "displayValue": "28",
           "athleteId": 386992,
@@ -1920,25 +1938,25 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 7,
-          "value": 27,
-          "displayValue": "27",
-          "athleteId": 106139,
-          "athleteName": "Lewis Hall",
-          "teamId": 361,
-          "teamName": "Newcastle United"
-        },
-        {
-          "rank": 8,
-          "value": 27,
-          "displayValue": "27",
-          "athleteId": 263110,
-          "athleteName": "Calvin Bassey",
-          "teamId": 370,
-          "teamName": "Fulham"
-        },
-        {
           "rank": 9,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 323110,
+          "athleteName": "Milos Kerkez",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 10,
+          "value": 27,
+          "displayValue": "27",
+          "athleteId": 243408,
+          "athleteName": "Jayden Bogle",
+          "teamId": 357,
+          "teamName": "Leeds United"
+        },
+        {
+          "rank": 11,
           "value": 27,
           "displayValue": "27",
           "athleteId": 172850,
@@ -1947,7 +1965,7 @@
           "teamName": "Everton"
         },
         {
-          "rank": 10,
+          "rank": 12,
           "value": 26,
           "displayValue": "26",
           "athleteId": 20975,
@@ -1956,16 +1974,7 @@
           "teamName": "Ipswich Town"
         },
         {
-          "rank": 11,
-          "value": 26,
-          "displayValue": "26",
-          "athleteId": 323110,
-          "athleteName": "Milos Kerkez",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 12,
+          "rank": 13,
           "value": 26,
           "displayValue": "26",
           "athleteId": 193010,
@@ -1974,31 +1983,22 @@
           "teamName": "Hull City"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "value": 26,
           "displayValue": "26",
-          "athleteId": 243408,
-          "athleteName": "Jayden Bogle",
-          "teamId": 357,
-          "teamName": "Leeds United"
+          "athleteId": 285450,
+          "athleteName": "Enzo Fernández",
+          "teamId": 382,
+          "teamName": "Manchester City"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "value": 25,
           "displayValue": "25",
           "athleteId": 193297,
           "athleteName": "Youri Tielemans",
           "teamId": 360,
           "teamName": "Manchester United"
-        },
-        {
-          "rank": 15,
-          "value": 25,
-          "displayValue": "25",
-          "athleteId": 285450,
-          "athleteName": "Enzo Fernández",
-          "teamId": 382,
-          "teamName": "Manchester City"
         },
         {
           "rank": 16,
@@ -2013,13 +2013,22 @@
           "rank": 17,
           "value": 24,
           "displayValue": "24",
+          "athleteId": 240495,
+          "athleteName": "Brandon Thomas-Asante",
+          "teamId": 388,
+          "teamName": "Coventry City"
+        },
+        {
+          "rank": 18,
+          "value": 24,
+          "displayValue": "24",
           "athleteId": 265653,
           "athleteName": "Morgan Rogers",
           "teamId": 363,
           "teamName": "Chelsea"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "value": 24,
           "displayValue": "24",
           "athleteId": 296395,
@@ -2028,7 +2037,16 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 19,
+          "rank": 20,
+          "value": 24,
+          "displayValue": "24",
+          "athleteId": 266599,
+          "athleteName": "Mohammed Kudus",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
+        },
+        {
+          "rank": 21,
           "value": 24,
           "displayValue": "24",
           "athleteId": 308217,
@@ -2037,7 +2055,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 20,
+          "rank": 22,
           "value": 24,
           "displayValue": "24",
           "athleteId": 288340,
@@ -2046,16 +2064,16 @@
           "teamName": "Sunderland"
         },
         {
-          "rank": 21,
-          "value": 23,
-          "displayValue": "23",
-          "athleteId": 240495,
-          "athleteName": "Brandon Thomas-Asante",
-          "teamId": 388,
-          "teamName": "Coventry City"
+          "rank": 23,
+          "value": 24,
+          "displayValue": "24",
+          "athleteId": 283672,
+          "athleteName": "Jérémy Doku",
+          "teamId": 382,
+          "teamName": "Manchester City"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 22,
           "displayValue": "22",
           "athleteId": 219362,
@@ -2064,31 +2082,13 @@
           "teamName": "Crystal Palace"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "value": 22,
           "displayValue": "22",
           "athleteId": 409541,
           "athleteName": "Josh King",
           "teamId": 370,
           "teamName": "Fulham"
-        },
-        {
-          "rank": 24,
-          "value": 22,
-          "displayValue": "22",
-          "athleteId": 266599,
-          "athleteName": "Mohammed Kudus",
-          "teamId": 367,
-          "teamName": "Tottenham Hotspur"
-        },
-        {
-          "rank": 25,
-          "value": 22,
-          "displayValue": "22",
-          "athleteId": 259902,
-          "athleteName": "Matheus Cunha",
-          "teamId": 360,
-          "teamName": "Manchester United"
         }
       ]
     },
@@ -2099,8 +2099,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 54,
-          "displayValue": "54",
+          "value": 59,
+          "displayValue": "59",
           "athleteId": 253989,
           "athleteName": "Erling Haaland",
           "teamId": 382,
@@ -2153,6 +2153,24 @@
         },
         {
           "rank": 7,
+          "value": 42,
+          "displayValue": "42",
+          "athleteId": 235662,
+          "athleteName": "Alexander Isak",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 8,
+          "value": 41,
+          "displayValue": "41",
+          "athleteId": 243386,
+          "athleteName": "Harvey Barnes",
+          "teamId": 361,
+          "teamName": "Newcastle United"
+        },
+        {
+          "rank": 9,
           "value": 41,
           "displayValue": "41",
           "athleteId": 271170,
@@ -2161,7 +2179,7 @@
           "teamName": "Manchester United"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 40,
           "displayValue": "40",
           "athleteId": 296395,
@@ -2170,7 +2188,25 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 9,
+          "rank": 11,
+          "value": 39,
+          "displayValue": "39",
+          "athleteId": 303748,
+          "athleteName": "Florian Wirtz",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 12,
+          "value": 38,
+          "displayValue": "38",
+          "athleteId": 197717,
+          "athleteName": "Dominic Calvert-Lewin",
+          "teamId": 357,
+          "teamName": "Leeds United"
+        },
+        {
+          "rank": 13,
           "value": 38,
           "displayValue": "38",
           "athleteId": 265653,
@@ -2179,7 +2215,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 10,
+          "rank": 14,
           "value": 38,
           "displayValue": "38",
           "athleteId": 252389,
@@ -2188,16 +2224,25 @@
           "teamName": "Everton"
         },
         {
-          "rank": 11,
+          "rank": 15,
           "value": 38,
           "displayValue": "38",
-          "athleteId": 235662,
-          "athleteName": "Alexander Isak",
-          "teamId": 364,
-          "teamName": "Liverpool"
+          "athleteId": 320417,
+          "athleteName": "Mohamed Belloumi",
+          "teamId": 306,
+          "teamName": "Hull City"
         },
         {
-          "rank": 12,
+          "rank": 16,
+          "value": 37,
+          "displayValue": "37",
+          "athleteId": 102368,
+          "athleteName": "Evanilson",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
+        },
+        {
+          "rank": 17,
           "value": 37,
           "displayValue": "37",
           "athleteId": 308524,
@@ -2206,52 +2251,16 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 13,
-          "value": 36,
-          "displayValue": "36",
-          "athleteId": 243386,
-          "athleteName": "Harvey Barnes",
-          "teamId": 361,
-          "teamName": "Newcastle United"
-        },
-        {
-          "rank": 14,
-          "value": 36,
-          "displayValue": "36",
-          "athleteId": 102368,
-          "athleteName": "Evanilson",
-          "teamId": 349,
-          "teamName": "AFC Bournemouth"
-        },
-        {
-          "rank": 15,
-          "value": 36,
-          "displayValue": "36",
-          "athleteId": 303748,
-          "athleteName": "Florian Wirtz",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 16,
-          "value": 34,
-          "displayValue": "34",
-          "athleteId": 320417,
-          "athleteName": "Mohamed Belloumi",
-          "teamId": 306,
-          "teamName": "Hull City"
-        },
-        {
-          "rank": 17,
-          "value": 34,
-          "displayValue": "34",
+          "rank": 18,
+          "value": 35,
+          "displayValue": "35",
           "athleteId": 257206,
           "athleteName": "Dominik Szoboszlai",
           "teamId": 364,
           "teamName": "Liverpool"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "value": 34,
           "displayValue": "34",
           "athleteId": 386992,
@@ -2260,16 +2269,16 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "value": 33,
           "displayValue": "33",
-          "athleteId": 197717,
-          "athleteName": "Dominic Calvert-Lewin",
-          "teamId": 357,
-          "teamName": "Leeds United"
+          "athleteId": 243364,
+          "athleteName": "Marcus Tavernier",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "value": 33,
           "displayValue": "33",
           "athleteId": 243396,
@@ -2278,7 +2287,16 @@
           "teamName": "Nottingham Forest"
         },
         {
-          "rank": 21,
+          "rank": 22,
+          "value": 32,
+          "displayValue": "32",
+          "athleteId": 284490,
+          "athleteName": "Keane Lewis-Potter",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 23,
           "value": 32,
           "displayValue": "32",
           "athleteId": 387655,
@@ -2287,7 +2305,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "value": 32,
           "displayValue": "32",
           "athleteId": 304242,
@@ -2296,31 +2314,13 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "value": 32,
           "displayValue": "32",
           "athleteId": 307114,
           "athleteName": "Liam Delap",
           "teamId": 393,
           "teamName": "Nottingham Forest"
-        },
-        {
-          "rank": 24,
-          "value": 30,
-          "displayValue": "30",
-          "athleteId": 243364,
-          "athleteName": "Marcus Tavernier",
-          "teamId": 349,
-          "teamName": "AFC Bournemouth"
-        },
-        {
-          "rank": 25,
-          "value": 29,
-          "displayValue": "29",
-          "athleteId": 284490,
-          "athleteName": "Keane Lewis-Potter",
-          "teamId": 337,
-          "teamName": "Brentford"
         }
       ]
     },
@@ -2331,44 +2331,44 @@
       "entries": [
         {
           "rank": 1,
-          "value": 1090,
-          "displayValue": "1090",
-          "athleteId": 282583,
-          "athleteName": "Jan Paul van Hecke",
-          "teamId": 367,
-          "teamName": "Tottenham Hotspur"
-        },
-        {
-          "rank": 2,
-          "value": 1073,
-          "displayValue": "1073",
+          "value": 1154,
+          "displayValue": "1154",
           "athleteId": 234878,
           "athleteName": "Rúben Dias",
           "teamId": 382,
           "teamName": "Manchester City"
         },
         {
-          "rank": 3,
-          "value": 965,
-          "displayValue": "965",
-          "athleteId": 296512,
-          "athleteName": "Micky van de Ven",
+          "rank": 2,
+          "value": 1130,
+          "displayValue": "1130",
+          "athleteId": 282583,
+          "athleteName": "Jan Paul van Hecke",
           "teamId": 367,
           "teamName": "Tottenham Hotspur"
         },
         {
-          "rank": 4,
-          "value": 956,
-          "displayValue": "956",
+          "rank": 3,
+          "value": 1073,
+          "displayValue": "1073",
           "athleteId": 238472,
           "athleteName": "Elliot Anderson",
           "teamId": 382,
           "teamName": "Manchester City"
         },
         {
+          "rank": 4,
+          "value": 1036,
+          "displayValue": "1036",
+          "athleteId": 296512,
+          "athleteName": "Micky van de Ven",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
+        },
+        {
           "rank": 5,
-          "value": 922,
-          "displayValue": "922",
+          "value": 1024,
+          "displayValue": "1024",
           "athleteId": 265907,
           "athleteName": "Marc Guéhi",
           "teamId": 382,
@@ -2376,6 +2376,24 @@
         },
         {
           "rank": 6,
+          "value": 867,
+          "displayValue": "867",
+          "athleteId": 263110,
+          "athleteName": "Calvin Bassey",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 7,
+          "value": 849,
+          "displayValue": "849",
+          "athleteId": 318390,
+          "athleteName": "Tarik Muharemovic",
+          "teamId": 357,
+          "teamName": "Leeds United"
+        },
+        {
+          "rank": 8,
           "value": 843,
           "displayValue": "843",
           "athleteId": 364962,
@@ -2384,16 +2402,16 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 7,
-          "value": 831,
-          "displayValue": "831",
-          "athleteId": 263110,
-          "athleteName": "Calvin Bassey",
+          "rank": 9,
+          "value": 841,
+          "displayValue": "841",
+          "athleteId": 218998,
+          "athleteName": "Sander Berge",
           "teamId": 370,
           "teamName": "Fulham"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "value": 823,
           "displayValue": "823",
           "athleteId": 157892,
@@ -2402,16 +2420,16 @@
           "teamName": "Liverpool"
         },
         {
-          "rank": 9,
-          "value": 797,
-          "displayValue": "797",
-          "athleteId": 218998,
-          "athleteName": "Sander Berge",
-          "teamId": 370,
-          "teamName": "Fulham"
+          "rank": 11,
+          "value": 813,
+          "displayValue": "813",
+          "athleteId": 346588,
+          "athleteName": "António Silva",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 10,
+          "rank": 12,
           "value": 795,
           "displayValue": "795",
           "athleteId": 238262,
@@ -2420,16 +2438,16 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 11,
-          "value": 779,
-          "displayValue": "779",
-          "athleteId": 318390,
-          "athleteName": "Tarik Muharemovic",
-          "teamId": 357,
-          "teamName": "Leeds United"
+          "rank": 13,
+          "value": 783,
+          "displayValue": "783",
+          "athleteId": 355980,
+          "athleteName": "Jérémy Jacquet",
+          "teamId": 364,
+          "teamName": "Liverpool"
         },
         {
-          "rank": 12,
+          "rank": 14,
           "value": 769,
           "displayValue": "769",
           "athleteId": 132659,
@@ -2438,7 +2456,7 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 13,
+          "rank": 15,
           "value": 768,
           "displayValue": "768",
           "athleteId": 236322,
@@ -2447,25 +2465,34 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 14,
-          "value": 750,
-          "displayValue": "750",
-          "athleteId": 346588,
-          "athleteName": "António Silva",
-          "teamId": 349,
-          "teamName": "AFC Bournemouth"
-        },
-        {
-          "rank": 15,
-          "value": 740,
-          "displayValue": "740",
-          "athleteId": 355980,
-          "athleteName": "Jérémy Jacquet",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
           "rank": 16,
+          "value": 763,
+          "displayValue": "763",
+          "athleteId": 241317,
+          "athleteName": "Ethan Ampadu",
+          "teamId": 357,
+          "teamName": "Leeds United"
+        },
+        {
+          "rank": 17,
+          "value": 759,
+          "displayValue": "759",
+          "athleteId": 362211,
+          "athleteName": "Abdukodir Khusanov",
+          "teamId": 382,
+          "teamName": "Manchester City"
+        },
+        {
+          "rank": 18,
+          "value": 742,
+          "displayValue": "742",
+          "athleteId": 313230,
+          "athleteName": "David Affengruber",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 19,
           "value": 740,
           "displayValue": "740",
           "athleteId": 203669,
@@ -2474,7 +2501,7 @@
           "teamName": "Arsenal"
         },
         {
-          "rank": 17,
+          "rank": 20,
           "value": 734,
           "displayValue": "734",
           "athleteId": 204679,
@@ -2483,7 +2510,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 18,
+          "rank": 21,
           "value": 714,
           "displayValue": "714",
           "athleteId": 296410,
@@ -2492,25 +2519,7 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 19,
-          "value": 704,
-          "displayValue": "704",
-          "athleteId": 313230,
-          "athleteName": "David Affengruber",
-          "teamId": 370,
-          "teamName": "Fulham"
-        },
-        {
-          "rank": 20,
-          "value": 693,
-          "displayValue": "693",
-          "athleteId": 241317,
-          "athleteName": "Ethan Ampadu",
-          "teamId": 357,
-          "teamName": "Leeds United"
-        },
-        {
-          "rank": 21,
+          "rank": 22,
           "value": 685,
           "displayValue": "685",
           "athleteId": 147106,
@@ -2519,40 +2528,31 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 22,
-          "value": 681,
-          "displayValue": "681",
-          "athleteId": 362211,
-          "athleteName": "Abdukodir Khusanov",
-          "teamId": 382,
-          "teamName": "Manchester City"
+          "rank": 23,
+          "value": 674,
+          "displayValue": "674",
+          "athleteId": 279155,
+          "athleteName": "James Hill",
+          "teamId": 349,
+          "teamName": "AFC Bournemouth"
         },
         {
-          "rank": 23,
+          "rank": 24,
+          "value": 669,
+          "displayValue": "669",
+          "athleteId": 261047,
+          "athleteName": "Sandro Tonali",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
+        },
+        {
+          "rank": 25,
           "value": 664,
           "displayValue": "664",
           "athleteId": 230963,
           "athleteName": "Issa Diop",
           "teamId": 373,
           "teamName": "Ipswich Town"
-        },
-        {
-          "rank": 24,
-          "value": 638,
-          "displayValue": "638",
-          "athleteId": 124091,
-          "athleteName": "Bruno Fernandes",
-          "teamId": 360,
-          "teamName": "Manchester United"
-        },
-        {
-          "rank": 25,
-          "value": 636,
-          "displayValue": "636",
-          "athleteId": 276220,
-          "athleteName": "James Garner",
-          "teamId": 368,
-          "teamName": "Everton"
         }
       ]
     },
@@ -2563,8 +2563,8 @@
       "entries": [
         {
           "rank": 1,
-          "value": 66,
-          "displayValue": "66",
+          "value": 68,
+          "displayValue": "68",
           "athleteId": 284199,
           "athleteName": "Konstantinos Tzolakis",
           "teamId": 306,
@@ -2572,8 +2572,8 @@
         },
         {
           "rank": 2,
-          "value": 55,
-          "displayValue": "55",
+          "value": 56,
+          "displayValue": "56",
           "athleteId": 275599,
           "athleteName": "Caoimhín Kelleher",
           "teamId": 337,
@@ -2581,8 +2581,8 @@
         },
         {
           "rank": 3,
-          "value": 52,
-          "displayValue": "52",
+          "value": 54,
+          "displayValue": "54",
           "athleteId": 319267,
           "athleteName": "Lukás Hornícek",
           "teamId": 361,
@@ -2590,8 +2590,8 @@
         },
         {
           "rank": 4,
-          "value": 49,
-          "displayValue": "49",
+          "value": 51,
+          "displayValue": "51",
           "athleteId": 307118,
           "athleteName": "James Trafford",
           "teamId": 357,
@@ -2617,6 +2617,42 @@
         },
         {
           "rank": 7,
+          "value": 47,
+          "displayValue": "47",
+          "athleteId": 196876,
+          "athleteName": "Alisson Becker",
+          "teamId": 364,
+          "teamName": "Liverpool"
+        },
+        {
+          "rank": 8,
+          "value": 46,
+          "displayValue": "46",
+          "athleteId": 307069,
+          "athleteName": "Carl Rushworth",
+          "teamId": 388,
+          "teamName": "Coventry City"
+        },
+        {
+          "rank": 9,
+          "value": 43,
+          "displayValue": "43",
+          "athleteId": 153765,
+          "athleteName": "Bernd Leno",
+          "teamId": 370,
+          "teamName": "Fulham"
+        },
+        {
+          "rank": 10,
+          "value": 42,
+          "displayValue": "42",
+          "athleteId": 324393,
+          "athleteName": "Antonín Kinsky",
+          "teamId": 367,
+          "teamName": "Tottenham Hotspur"
+        },
+        {
+          "rank": 11,
           "value": 42,
           "displayValue": "42",
           "athleteId": 159443,
@@ -2625,16 +2661,7 @@
           "teamName": "Everton"
         },
         {
-          "rank": 8,
-          "value": 41,
-          "displayValue": "41",
-          "athleteId": 196876,
-          "athleteName": "Alisson Becker",
-          "teamId": 364,
-          "teamName": "Liverpool"
-        },
-        {
-          "rank": 9,
+          "rank": 12,
           "value": 41,
           "displayValue": "41",
           "athleteId": 265958,
@@ -2643,16 +2670,7 @@
           "teamName": "Aston Villa"
         },
         {
-          "rank": 10,
-          "value": 40,
-          "displayValue": "40",
-          "athleteId": 307069,
-          "athleteName": "Carl Rushworth",
-          "teamId": 388,
-          "teamName": "Coventry City"
-        },
-        {
-          "rank": 11,
+          "rank": 13,
           "value": 40,
           "displayValue": "40",
           "athleteId": 158626,
@@ -2661,7 +2679,16 @@
           "teamName": "Chelsea"
         },
         {
-          "rank": 12,
+          "rank": 14,
+          "value": 39,
+          "displayValue": "39",
+          "athleteId": 217092,
+          "athleteName": "Gianluigi Donnarumma",
+          "teamId": 382,
+          "teamName": "Manchester City"
+        },
+        {
+          "rank": 15,
           "value": 39,
           "displayValue": "39",
           "athleteId": 301449,
@@ -2670,16 +2697,7 @@
           "teamName": "Sunderland"
         },
         {
-          "rank": 13,
-          "value": 39,
-          "displayValue": "39",
-          "athleteId": 153765,
-          "athleteName": "Bernd Leno",
-          "teamId": 370,
-          "teamName": "Fulham"
-        },
-        {
-          "rank": 14,
+          "rank": 16,
           "value": 38,
           "displayValue": "38",
           "athleteId": 291609,
@@ -2688,31 +2706,13 @@
           "teamName": "Brighton & Hove Albion"
         },
         {
-          "rank": 15,
+          "rank": 17,
           "value": 38,
           "displayValue": "38",
           "athleteId": 168746,
           "athleteName": "Christian Walton",
           "teamId": 373,
           "teamName": "Ipswich Town"
-        },
-        {
-          "rank": 16,
-          "value": 37,
-          "displayValue": "37",
-          "athleteId": 324393,
-          "athleteName": "Antonín Kinsky",
-          "teamId": 367,
-          "teamName": "Tottenham Hotspur"
-        },
-        {
-          "rank": 17,
-          "value": 36,
-          "displayValue": "36",
-          "athleteId": 217092,
-          "athleteName": "Gianluigi Donnarumma",
-          "teamId": 382,
-          "teamName": "Manchester City"
         },
         {
           "rank": 18,
@@ -2734,8 +2734,8 @@
         },
         {
           "rank": 20,
-          "value": 29,
-          "displayValue": "29",
+          "value": 31,
+          "displayValue": "31",
           "athleteId": 289824,
           "athleteName": "Djordje Petrovic",
           "teamId": 349,
@@ -2770,21 +2770,21 @@
         },
         {
           "rank": 24,
+          "value": 5,
+          "displayValue": "5",
+          "athleteId": 311527,
+          "athleteName": "Hákon Valdimarsson",
+          "teamId": 337,
+          "teamName": "Brentford"
+        },
+        {
+          "rank": 25,
           "value": 4,
           "displayValue": "4",
           "athleteId": 108662,
           "athleteName": "Robert Sánchez",
           "teamId": 363,
           "teamName": "Chelsea"
-        },
-        {
-          "rank": 25,
-          "value": 3,
-          "displayValue": "3",
-          "athleteId": 132233,
-          "athleteName": "Marco Bizot",
-          "teamId": 362,
-          "teamName": "Aston Villa"
         }
       ]
     }

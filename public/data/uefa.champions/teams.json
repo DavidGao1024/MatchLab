@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-20T02:03:42.785Z",
+  "updateTime": "2026-12-21T02:16:17.306Z",
   "league": "uefa.champions",
   "season": "2026",
   "count": 36,
@@ -140,7 +140,7 @@
       "logo": "logos/1068.png",
       "logoDark": "logos/1068-dark.png",
       "venue": {
-        "name": "Cerro del Espino",
+        "name": "Riyadh Air Metropolitano",
         "city": "Madrid",
         "country": "Spain"
       },
@@ -376,7 +376,11 @@
       "alternateColor": "#ffffff",
       "logo": "logos/436.png",
       "logoDark": null,
-      "venue": null,
+      "venue": {
+        "name": "Şükrü Saracoğlu Stadium",
+        "city": "Istanbul",
+        "country": "Türkiye"
+      },
       "isActive": true,
       "record": {
         "wins": 2,
@@ -821,7 +825,11 @@
       "alternateColor": "#FEBE10",
       "logo": "logos/86.png",
       "logoDark": "logos/86-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Santiago Bernabéu",
+        "city": "Madrid",
+        "country": "Spain"
+      },
       "isActive": true,
       "record": {
         "wins": 6,

@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-20T01:50:22.036Z",
+  "updateTime": "2026-12-21T02:01:36.150Z",
   "league": "ita.1",
   "season": "2026",
-  "count": 666,
+  "count": 668,
   "players": [
     {
       "id": 259481,
@@ -84,6 +84,19 @@
       "team": "Internazionale"
     },
     {
+      "id": 225607,
+      "name": "Christian Pulisic",
+      "teamId": 103,
+      "position": "M",
+      "age": 28,
+      "goals": 7,
+      "assists": 1,
+      "citizenship": "USA",
+      "flag": "flags/us.png",
+      "jersey": 11,
+      "team": "AC Milan"
+    },
+    {
       "id": 219713,
       "name": "Lautaro Martínez",
       "teamId": 110,
@@ -160,19 +173,6 @@
       "flag": "flags/gb-sct.png",
       "jersey": 19,
       "team": "Torino"
-    },
-    {
-      "id": 225607,
-      "name": "Christian Pulisic",
-      "teamId": 103,
-      "position": "M",
-      "age": 28,
-      "goals": 6,
-      "assists": 1,
-      "citizenship": "USA",
-      "flag": "flags/us.png",
-      "jersey": 11,
-      "team": "AC Milan"
     },
     {
       "id": 250850,
@@ -279,6 +279,32 @@
       "team": "Lazio"
     },
     {
+      "id": 298349,
+      "name": "Nick Woltemade",
+      "teamId": 111,
+      "position": "F",
+      "age": 24,
+      "goals": 5,
+      "assists": 1,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 27,
+      "team": "Juventus"
+    },
+    {
+      "id": 337970,
+      "name": "Nico Paz",
+      "teamId": 2572,
+      "position": "M",
+      "age": 22,
+      "goals": 5,
+      "assists": 5,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 10,
+      "team": "Como"
+    },
+    {
       "id": 387204,
       "name": "Rodrigo Mora",
       "teamId": 104,
@@ -355,32 +381,6 @@
       "flag": "flags/be.png",
       "jersey": 11,
       "team": "Napoli"
-    },
-    {
-      "id": 298349,
-      "name": "Nick Woltemade",
-      "teamId": 111,
-      "position": "F",
-      "age": 24,
-      "goals": 4,
-      "assists": 1,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 27,
-      "team": "Juventus"
-    },
-    {
-      "id": 337970,
-      "name": "Nico Paz",
-      "teamId": 2572,
-      "position": "M",
-      "age": 22,
-      "goals": 4,
-      "assists": 5,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 10,
-      "team": "Como"
     },
     {
       "id": 204441,
@@ -617,6 +617,19 @@
       "team": "Udinese"
     },
     {
+      "id": 284212,
+      "name": "Kristian Thorstvedt",
+      "teamId": 3997,
+      "position": "M",
+      "age": 27,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Norway",
+      "flag": "flags/no.png",
+      "jersey": 42,
+      "team": "Sassuolo"
+    },
+    {
       "id": 311475,
       "name": "Martin Baturina",
       "teamId": 2572,
@@ -669,6 +682,19 @@
       "team": "Internazionale"
     },
     {
+      "id": 252971,
+      "name": "Randal Kolo Muani",
+      "teamId": 111,
+      "position": "F",
+      "age": 28,
+      "goals": 3,
+      "assists": 2,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 9,
+      "team": "Juventus"
+    },
+    {
       "id": 309273,
       "name": "Rasmus Højlund",
       "teamId": 114,
@@ -693,6 +719,19 @@
       "flag": "flags/be.png",
       "jersey": 11,
       "team": "Bologna"
+    },
+    {
+      "id": 286929,
+      "name": "Sebastiano Esposito",
+      "teamId": 3997,
+      "position": "F",
+      "age": 24,
+      "goals": 3,
+      "assists": 1,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 94,
+      "team": "Sassuolo"
     },
     {
       "id": 413818,
@@ -942,6 +981,19 @@
       "team": "Lazio"
     },
     {
+      "id": 312659,
+      "name": "Francisco Conceição",
+      "teamId": 111,
+      "position": "F",
+      "age": 24,
+      "goals": 2,
+      "assists": 2,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 7,
+      "team": "Juventus"
+    },
+    {
       "id": 233140,
       "name": "Gianluca Scamacca",
       "teamId": 105,
@@ -1039,23 +1091,10 @@
       "position": "F",
       "age": 24,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Scotland",
       "flag": "flags/gb-sct.png",
       "jersey": 9,
-      "team": "Sassuolo"
-    },
-    {
-      "id": 284212,
-      "name": "Kristian Thorstvedt",
-      "teamId": 3997,
-      "position": "M",
-      "age": 27,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Norway",
-      "flag": "flags/no.png",
-      "jersey": 42,
       "team": "Sassuolo"
     },
     {
@@ -1228,19 +1267,6 @@
       "team": "Internazionale"
     },
     {
-      "id": 252971,
-      "name": "Randal Kolo Muani",
-      "teamId": 111,
-      "position": "F",
-      "age": 28,
-      "goals": 2,
-      "assists": 2,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 9,
-      "team": "Juventus"
-    },
-    {
       "id": 259871,
       "name": "Ricardo Mangas",
       "teamId": 4007,
@@ -1317,19 +1343,6 @@
       "flag": "flags/ar.png",
       "jersey": 9,
       "team": "AS Roma"
-    },
-    {
-      "id": 286929,
-      "name": "Sebastiano Esposito",
-      "teamId": 3997,
-      "position": "F",
-      "age": 24,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 94,
-      "team": "Sassuolo"
     },
     {
       "id": 258968,
@@ -1527,6 +1540,19 @@
       "team": "Bologna"
     },
     {
+      "id": 331231,
+      "name": "Benjamín Domínguez",
+      "teamId": 3997,
+      "position": "F",
+      "age": 23,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 25,
+      "team": "Sassuolo"
+    },
+    {
       "id": 274217,
       "name": "Billy Gilmour",
       "teamId": 114,
@@ -1644,6 +1670,19 @@
       "team": "Monza"
     },
     {
+      "id": 261274,
+      "name": "Emanuele Valeri",
+      "teamId": 115,
+      "position": "D",
+      "age": 28,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 14,
+      "team": "Parma"
+    },
+    {
       "id": 276636,
       "name": "Enrique Perez",
       "teamId": 17530,
@@ -1693,19 +1732,6 @@
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 4,
-      "team": "Juventus"
-    },
-    {
-      "id": 312659,
-      "name": "Francisco Conceição",
-      "teamId": 111,
-      "position": "F",
-      "age": 24,
-      "goals": 1,
-      "assists": 2,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 7,
       "team": "Juventus"
     },
     {
@@ -3230,19 +3256,6 @@
       "team": "Parma"
     },
     {
-      "id": 331231,
-      "name": "Benjamín Domínguez",
-      "teamId": 3997,
-      "position": "F",
-      "age": 23,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Argentina",
-      "flag": "flags/ar.png",
-      "jersey": 25,
-      "team": "Sassuolo"
-    },
-    {
       "id": 215378,
       "name": "Benjamin Pavard",
       "teamId": 110,
@@ -4075,19 +4088,6 @@
       "team": "AC Milan"
     },
     {
-      "id": 261274,
-      "name": "Emanuele Valeri",
-      "teamId": 115,
-      "position": "D",
-      "age": 28,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 14,
-      "team": "Parma"
-    },
-    {
       "id": 286814,
       "name": "Emil Holm",
       "teamId": 107,
@@ -4120,7 +4120,7 @@
       "position": "D",
       "age": 27,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Italy",
       "flag": "flags/it.png",
       "jersey": 15,
@@ -4263,7 +4263,7 @@
       "position": "D",
       "age": 29,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 23,
@@ -4874,7 +4874,7 @@
       "position": "D",
       "age": 26,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Indonesia",
       "flag": "flags/id.png",
       "jersey": 21,
@@ -4952,7 +4952,7 @@
       "position": "D",
       "age": 28,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Colombia",
       "flag": "flags/co.png",
       "jersey": 26,
@@ -5776,6 +5776,19 @@
       "flag": "flags/br.png",
       "jersey": 20,
       "team": "Torino"
+    },
+    {
+      "id": 422971,
+      "name": "Ludovico Varali",
+      "teamId": 115,
+      "position": "D",
+      "age": 17,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 73,
+      "team": "Parma"
     },
     {
       "id": 364685,
@@ -6873,12 +6886,12 @@
       "id": 194718,
       "name": "Ousmane Diallo",
       "teamId": 115,
-      "position": "D",
-      "age": 27,
+      "position": "F",
+      "age": 19,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Mali",
-      "flag": "flags/ml.png",
+      "citizenship": "Spain",
+      "flag": "flags/es.png",
       "jersey": 7,
       "team": "Parma"
     },
@@ -7193,6 +7206,19 @@
       "flag": "flags/ch.png",
       "jersey": 13,
       "team": "Torino"
+    },
+    {
+      "id": 422244,
+      "name": "Riccardo Cassano",
+      "teamId": 2572,
+      "position": "M",
+      "age": 17,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Italy",
+      "flag": "flags/it.png",
+      "jersey": 49,
+      "team": "Como"
     },
     {
       "id": 307860,

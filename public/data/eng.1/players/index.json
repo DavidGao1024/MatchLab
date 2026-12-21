@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-20T01:40:02.009Z",
+  "updateTime": "2026-12-21T01:50:00.030Z",
   "league": "eng.1",
   "season": "2026",
   "count": 618,
@@ -11,12 +11,25 @@
       "teamId": 382,
       "position": "F",
       "age": 26,
-      "goals": 13,
+      "goals": 15,
       "assists": 0,
       "citizenship": "Norway",
       "flag": "flags/no.png",
       "jersey": 9,
       "team": "Manchester City"
+    },
+    {
+      "id": 197717,
+      "name": "Dominic Calvert-Lewin",
+      "teamId": 357,
+      "position": "F",
+      "age": 29,
+      "goals": 9,
+      "assists": 2,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 9,
+      "team": "Leeds United"
     },
     {
       "id": 308524,
@@ -32,6 +45,19 @@
       "team": "Aston Villa"
     },
     {
+      "id": 243386,
+      "name": "Harvey Barnes",
+      "teamId": 361,
+      "position": "M",
+      "age": 29,
+      "goals": 8,
+      "assists": 3,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 11,
+      "team": "Newcastle United"
+    },
+    {
       "id": 235662,
       "name": "Alexander Isak",
       "teamId": 364,
@@ -43,19 +69,6 @@
       "flag": "flags/se.png",
       "jersey": 9,
       "team": "Liverpool"
-    },
-    {
-      "id": 197717,
-      "name": "Dominic Calvert-Lewin",
-      "teamId": 357,
-      "position": "F",
-      "age": 29,
-      "goals": 7,
-      "assists": 2,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 9,
-      "team": "Leeds United"
     },
     {
       "id": 193010,
@@ -108,19 +121,6 @@
       "flag": "flags/br.png",
       "jersey": 9,
       "team": "AFC Bournemouth"
-    },
-    {
-      "id": 243386,
-      "name": "Harvey Barnes",
-      "teamId": 361,
-      "position": "M",
-      "age": 29,
-      "goals": 6,
-      "assists": 2,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 11,
-      "team": "Newcastle United"
     },
     {
       "id": 243364,
@@ -318,6 +318,19 @@
       "team": "Coventry City"
     },
     {
+      "id": 194450,
+      "name": "James Maddison",
+      "teamId": 367,
+      "position": "M",
+      "age": 30,
+      "goals": 4,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 10,
+      "team": "Tottenham Hotspur"
+    },
+    {
       "id": 310958,
       "name": "Kevin Schade",
       "teamId": 337,
@@ -435,6 +448,19 @@
       "team": "Arsenal"
     },
     {
+      "id": 249524,
+      "name": "Cody Gakpo",
+      "teamId": 364,
+      "position": "F",
+      "age": 27,
+      "goals": 3,
+      "assists": 3,
+      "citizenship": "Netherlands",
+      "flag": "flags/nl.png",
+      "jersey": 18,
+      "team": "Liverpool"
+    },
+    {
       "id": 275842,
       "name": "Dan Ndoye",
       "teamId": 393,
@@ -446,6 +472,19 @@
       "flag": "flags/ch.png",
       "jersey": 14,
       "team": "Nottingham Forest"
+    },
+    {
+      "id": 315530,
+      "name": "Dango Ouattara",
+      "teamId": 337,
+      "position": "F",
+      "age": 24,
+      "goals": 3,
+      "assists": 3,
+      "citizenship": "Burkina Faso",
+      "flag": "flags/bf.png",
+      "jersey": 11,
+      "team": "Brentford"
     },
     {
       "id": 257206,
@@ -480,7 +519,7 @@
       "position": "M",
       "age": 25,
       "goals": 3,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Argentina",
       "flag": "flags/ar.png",
       "jersey": 17,
@@ -506,7 +545,7 @@
       "position": "M",
       "age": 23,
       "goals": 3,
-      "assists": 5,
+      "assists": 6,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 7,
@@ -519,7 +558,7 @@
       "position": "F",
       "age": 25,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Brazil",
       "flag": "flags/br.png",
       "jersey": 9,
@@ -537,19 +576,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 8,
       "team": "Brighton & Hove Albion"
-    },
-    {
-      "id": 194450,
-      "name": "James Maddison",
-      "teamId": 367,
-      "position": "M",
-      "age": 30,
-      "goals": 3,
-      "assists": 0,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 10,
-      "team": "Tottenham Hotspur"
     },
     {
       "id": 386992,
@@ -617,6 +643,19 @@
       "team": "Manchester United"
     },
     {
+      "id": 359651,
+      "name": "Matias Fernandez-Pardo",
+      "teamId": 361,
+      "position": "F",
+      "age": 21,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Belgium",
+      "flag": "flags/be.png",
+      "jersey": 20,
+      "team": "Newcastle United"
+    },
+    {
       "id": 243396,
       "name": "Morgan Gibbs-White",
       "teamId": 393,
@@ -641,6 +680,19 @@
       "flag": "flags/pt.png",
       "jersey": 7,
       "team": "Chelsea"
+    },
+    {
+      "id": 302002,
+      "name": "Tatsuhiro Sakamoto",
+      "teamId": 388,
+      "position": "M",
+      "age": 30,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
+      "jersey": 7,
+      "team": "Coventry City"
     },
     {
       "id": 397545,
@@ -770,19 +822,6 @@
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 13,
-      "team": "Brentford"
-    },
-    {
-      "id": 315530,
-      "name": "Dango Ouattara",
-      "teamId": 337,
-      "position": "F",
-      "age": 24,
-      "goals": 2,
-      "assists": 3,
-      "citizenship": "Burkina Faso",
-      "flag": "flags/bf.png",
-      "jersey": 11,
       "team": "Brentford"
     },
     {
@@ -1059,19 +1098,6 @@
       "team": "Brighton & Hove Albion"
     },
     {
-      "id": 359651,
-      "name": "Matias Fernandez-Pardo",
-      "teamId": 361,
-      "position": "F",
-      "age": 21,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Belgium",
-      "flag": "flags/be.png",
-      "jersey": 20,
-      "team": "Newcastle United"
-    },
-    {
       "id": 301327,
       "name": "Maxim De Cuyper",
       "teamId": 331,
@@ -1121,19 +1147,6 @@
       "citizenship": "Nigeria",
       "flag": "flags/ng.png",
       "jersey": 14,
-      "team": "Coventry City"
-    },
-    {
-      "id": 302002,
-      "name": "Tatsuhiro Sakamoto",
-      "teamId": 388,
-      "position": "M",
-      "age": 30,
-      "goals": 2,
-      "assists": 0,
-      "citizenship": "Japan",
-      "flag": "flags/jp.png",
-      "jersey": 7,
       "team": "Coventry City"
     },
     {
@@ -1280,6 +1293,19 @@
       "team": "Leeds United"
     },
     {
+      "id": 346588,
+      "name": "António Silva",
+      "teamId": 349,
+      "position": "D",
+      "age": 23,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Portugal",
+      "flag": "flags/pt.png",
+      "jersey": 14,
+      "team": "AFC Bournemouth"
+    },
+    {
       "id": 328050,
       "name": "Archie Gray",
       "teamId": 367,
@@ -1351,7 +1377,7 @@
       "position": "F",
       "age": 24,
       "goals": 1,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 29,
@@ -1410,19 +1436,6 @@
       "team": "Ipswich Town"
     },
     {
-      "id": 249524,
-      "name": "Cody Gakpo",
-      "teamId": 364,
-      "position": "F",
-      "age": 27,
-      "goals": 1,
-      "assists": 3,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 18,
-      "team": "Liverpool"
-    },
-    {
       "id": 266696,
       "name": "Conor Gallagher",
       "teamId": 367,
@@ -1460,6 +1473,19 @@
       "flag": "flags/jp.png",
       "jersey": 38,
       "team": "Ipswich Town"
+    },
+    {
+      "id": 203072,
+      "name": "Daniel James",
+      "teamId": 357,
+      "position": "F",
+      "age": 29,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Wales",
+      "flag": "flags/gb-wls.png",
+      "jersey": 7,
+      "team": "Leeds United"
     },
     {
       "id": 243440,
@@ -1592,13 +1618,26 @@
       "team": "Manchester City"
     },
     {
+      "id": 366363,
+      "name": "Ilyas Ansah",
+      "teamId": 306,
+      "position": "F",
+      "age": 22,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 28,
+      "team": "Hull City"
+    },
+    {
       "id": 172836,
       "name": "Jacob Murphy",
       "teamId": 361,
       "position": "M",
       "age": 31,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 23,
@@ -1611,7 +1650,7 @@
       "position": "M",
       "age": 25,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 41,
@@ -1650,7 +1689,7 @@
       "position": "D",
       "age": 24,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 5,
@@ -1748,6 +1787,19 @@
       "team": "Hull City"
     },
     {
+      "id": 202232,
+      "name": "Joelinton",
+      "teamId": 361,
+      "position": "M",
+      "age": 30,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 7,
+      "team": "Newcastle United"
+    },
+    {
       "id": 276327,
       "name": "Joshua Zirkzee",
       "teamId": 360,
@@ -1767,7 +1819,7 @@
       "position": "D",
       "age": 24,
       "goals": 1,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "Croatia",
       "flag": "flags/hr.png",
       "jersey": 24,
@@ -1832,7 +1884,7 @@
       "position": "M",
       "age": 27,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Scotland",
       "flag": "flags/gb-sct.png",
       "jersey": 3,
@@ -1907,7 +1959,7 @@
       "id": 167127,
       "name": "Luke Shaw",
       "teamId": 360,
-      "position": "D",
+      "position": "M",
       "age": 31,
       "goals": 1,
       "assists": 1,
@@ -1988,7 +2040,7 @@
       "position": "M",
       "age": 26,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Ghana",
       "flag": "flags/gh.png",
       "jersey": 20,
@@ -2671,19 +2723,6 @@
       "team": "Tottenham Hotspur"
     },
     {
-      "id": 346588,
-      "name": "António Silva",
-      "teamId": 349,
-      "position": "D",
-      "age": 23,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Portugal",
-      "flag": "flags/pt.png",
-      "jersey": 14,
-      "team": "AFC Bournemouth"
-    },
-    {
       "id": 253173,
       "name": "Ao Tanaka",
       "teamId": 357,
@@ -3282,19 +3321,6 @@
       "team": "Coventry City"
     },
     {
-      "id": 203072,
-      "name": "Daniel James",
-      "teamId": 357,
-      "position": "F",
-      "age": 29,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Wales",
-      "flag": "flags/gb-wls.png",
-      "jersey": 7,
-      "team": "Leeds United"
-    },
-    {
       "id": 312182,
       "name": "Daniel Jebbison",
       "teamId": 349,
@@ -3689,7 +3715,7 @@
       "name": "Fabian Schär",
       "teamId": 361,
       "position": "D",
-      "age": 34,
+      "age": 35,
       "goals": 0,
       "assists": 0,
       "citizenship": "Switzerland",
@@ -3899,7 +3925,7 @@
       "position": "M",
       "age": 29,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Netherlands",
       "flag": "flags/nl.png",
       "jersey": 38,
@@ -4003,7 +4029,7 @@
       "position": "F",
       "age": 29,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Wales",
       "flag": "flags/gb-wls.png",
       "jersey": 10,
@@ -4112,19 +4138,6 @@
       "flag": "flags/fr.png",
       "jersey": 30,
       "team": "Arsenal"
-    },
-    {
-      "id": 366363,
-      "name": "Ilyas Ansah",
-      "teamId": 306,
-      "position": "F",
-      "age": 22,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 28,
-      "team": "Hull City"
     },
     {
       "id": 241012,
@@ -4502,19 +4515,6 @@
       "flag": "flags/jm.png",
       "jersey": 22,
       "team": "Coventry City"
-    },
-    {
-      "id": 202232,
-      "name": "Joelinton",
-      "teamId": 361,
-      "position": "M",
-      "age": 30,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 7,
-      "team": "Newcastle United"
     },
     {
       "id": 168424,
@@ -6341,7 +6341,7 @@
       "name": "Sepp van den Berg",
       "teamId": 337,
       "position": "D",
-      "age": 24,
+      "age": 25,
       "goals": 0,
       "assists": 0,
       "citizenship": "Netherlands",
@@ -7276,7 +7276,7 @@
       "id": 380082,
       "name": "Giovanni Leoni",
       "teamId": 364,
-      "position": "G",
+      "position": "D",
       "age": 19,
       "goals": null,
       "assists": null,
@@ -7446,7 +7446,7 @@
       "name": "Jim Thwaites",
       "teamId": 360,
       "position": "M",
-      "age": 18,
+      "age": 19,
       "goals": null,
       "assists": null,
       "citizenship": "England",
