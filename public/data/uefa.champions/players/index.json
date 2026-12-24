@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-21T02:26:12.562Z",
+  "updateTime": "2026-12-24T03:42:55.912Z",
   "league": "uefa.champions",
   "season": "2026",
-  "count": 1213,
+  "count": 1217,
   "players": [
     {
       "id": 231388,
@@ -1726,7 +1726,7 @@
       "name": "Guus Til",
       "teamId": 148,
       "position": "M",
-      "age": 28,
+      "age": 29,
       "goals": 1,
       "assists": 0,
       "citizenship": "Netherlands",
@@ -2246,7 +2246,7 @@
       "name": "Luka Jovic",
       "teamId": 887,
       "position": "F",
-      "age": 28,
+      "age": 29,
       "goals": 1,
       "assists": 1,
       "citizenship": "Serbia",
@@ -3688,12 +3688,12 @@
       "id": 189775,
       "name": "Andrés Andrade",
       "teamId": 4411,
-      "position": "M",
-      "age": 37,
+      "position": "D",
+      "age": 28,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Colombia",
-      "flag": "flags/co.png",
+      "citizenship": "Panama",
+      "flag": null,
       "jersey": 16,
       "team": "LASK Linz"
     },
@@ -7238,7 +7238,7 @@
       "name": "Jorge Domínguez",
       "teamId": 1068,
       "position": "D",
-      "age": 16,
+      "age": 17,
       "goals": 0,
       "assists": 0,
       "citizenship": "Spain",
@@ -7498,7 +7498,7 @@
       "name": "Kaan Kairinen",
       "teamId": 887,
       "position": "M",
-      "age": 27,
+      "age": 28,
       "goals": 0,
       "assists": 0,
       "citizenship": "Finland",
@@ -9682,7 +9682,7 @@
       "name": "Nene Dorgeles",
       "teamId": 436,
       "position": "F",
-      "age": 23,
+      "age": 24,
       "goals": 0,
       "assists": 0,
       "citizenship": "Mali",
@@ -10293,7 +10293,7 @@
       "name": "Paul Wanner",
       "teamId": 148,
       "position": "M",
-      "age": 20,
+      "age": 21,
       "goals": 0,
       "assists": 0,
       "citizenship": "Austria",
@@ -12461,7 +12461,7 @@
     },
     {
       "id": 340186,
-      "name": "Yiğit Demir",
+      "name": "Yigit Demir",
       "teamId": 436,
       "position": "D",
       "age": 22,
@@ -12601,6 +12601,19 @@
       "flag": "flags/sk.png",
       "jersey": null,
       "team": "Slavia Prague"
+    },
+    {
+      "id": 422255,
+      "name": "Adnan Fettahoglu",
+      "teamId": 436,
+      "position": "M",
+      "age": 17,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": null,
+      "team": "Fenerbahce"
     },
     {
       "id": 3098598,
@@ -12772,6 +12785,19 @@
       "team": "Real Madrid"
     },
     {
+      "id": 404647,
+      "name": "Ali Demirbilek",
+      "teamId": 436,
+      "position": "F",
+      "age": 17,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": null,
+      "team": "Fenerbahce"
+    },
+    {
       "id": 394885,
       "name": "Álvaro De Pablo",
       "teamId": 244,
@@ -12796,6 +12822,19 @@
       "flag": "flags/be.png",
       "jersey": 24,
       "team": "Aston Villa"
+    },
+    {
+      "id": 370414,
+      "name": "Amara Diouf",
+      "teamId": 436,
+      "position": "F",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Senegal",
+      "flag": "flags/sn.png",
+      "jersey": null,
+      "team": "Fenerbahce"
     },
     {
       "id": 108977,
@@ -13043,6 +13082,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 39,
       "team": "Aston Villa"
+    },
+    {
+      "id": 399781,
+      "name": "Çagri Balta",
+      "teamId": 436,
+      "position": "F",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": 99,
+      "team": "Fenerbahce"
     },
     {
       "id": 403895,
@@ -13487,19 +13539,6 @@
       "team": "Galatasaray"
     },
     {
-      "id": 415122,
-      "name": "Eyüp Karasu",
-      "teamId": 432,
-      "position": "M",
-      "age": 19,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Türkiye",
-      "flag": "flags/tr.png",
-      "jersey": null,
-      "team": "Galatasaray"
-    },
-    {
       "id": 234306,
       "name": "Federico Chiesa",
       "teamId": 364,
@@ -13565,19 +13604,6 @@
       "team": "AEK Athens"
     },
     {
-      "id": 400113,
-      "name": "Furkan Koçak",
-      "teamId": 432,
-      "position": "M",
-      "age": 18,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Türkiye",
-      "flag": "flags/tr.png",
-      "jersey": null,
-      "team": "Galatasaray"
-    },
-    {
       "id": 399421,
       "name": "Gabriel Mec",
       "teamId": 437,
@@ -13634,7 +13660,7 @@
       "name": "Giovanni Leoni",
       "teamId": 364,
       "position": "D",
-      "age": 19,
+      "age": 20,
       "goals": null,
       "assists": null,
       "citizenship": "Italy",
@@ -15047,6 +15073,19 @@
       "team": "VfB Stuttgart"
     },
     {
+      "id": 5339084,
+      "name": "Ömer Yiğit Tiryakigil",
+      "teamId": 436,
+      "position": "D",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": null,
+      "team": "Fenerbahce"
+    },
+    {
       "id": 159130,
       "name": "Ondrej Kolar",
       "teamId": 494,
@@ -15095,7 +15134,7 @@
       "assists": null,
       "citizenship": null,
       "flag": null,
-      "jersey": null,
+      "jersey": 40,
       "team": "LASK Linz"
     },
     {
@@ -15525,6 +15564,19 @@
       "citizenship": "Netherlands",
       "flag": "flags/nl.png",
       "jersey": 3,
+      "team": "Feyenoord Rotterdam"
+    },
+    {
+      "id": 5338400,
+      "name": "Tim Haksteeg",
+      "teamId": 142,
+      "position": "G",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 61,
       "team": "Feyenoord Rotterdam"
     },
     {

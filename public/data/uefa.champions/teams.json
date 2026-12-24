@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-21T02:16:17.306Z",
+  "updateTime": "2026-12-24T03:32:08.346Z",
   "league": "uefa.champions",
   "season": "2026",
   "count": 36,
@@ -290,7 +290,11 @@
       "alternateColor": "#ffffff",
       "logo": "logos/570.png",
       "logoDark": "logos/570-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Jan Breydel Stadium",
+        "city": "Brugge",
+        "country": "Belgium"
+      },
       "isActive": true,
       "record": {
         "wins": 3,
@@ -466,7 +470,11 @@
       "alternateColor": "#000000",
       "logo": "logos/110.png",
       "logoDark": "logos/110-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "San Siro",
+        "city": "Milano",
+        "country": "Italy"
+      },
       "isActive": true,
       "record": {
         "wins": 3,
@@ -676,8 +684,8 @@
       "logo": "logos/114.png",
       "logoDark": "logos/114-dark.png",
       "venue": {
-        "name": "Stadio Teofilo Patini",
-        "city": "Castel di Sangro",
+        "name": "Stadio Diego Armando Maradona",
+        "city": "Napoli",
         "country": "Italy"
       },
       "isActive": true,
@@ -989,11 +997,7 @@
       "alternateColor": "#DA0308",
       "logo": "logos/134.png",
       "logoDark": "logos/134-dark.png",
-      "venue": {
-        "name": "MHPArena",
-        "city": "Stuttgart",
-        "country": "Germany"
-      },
+      "venue": null,
       "isActive": true,
       "record": {
         "wins": 2,

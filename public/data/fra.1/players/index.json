@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-21T02:11:19.283Z",
+  "updateTime": "2026-12-24T03:26:56.831Z",
   "league": "fra.1",
   "season": "2026",
-  "count": 559,
+  "count": 560,
   "players": [
     {
       "id": 323850,
@@ -816,7 +816,7 @@
       "name": "Mbwana Samatta",
       "teamId": 3236,
       "position": "F",
-      "age": 33,
+      "age": 34,
       "goals": 2,
       "assists": 0,
       "citizenship": "Tanzania",
@@ -1336,7 +1336,7 @@
       "name": "Isak Jensen",
       "teamId": 273,
       "position": "F",
-      "age": 22,
+      "age": 23,
       "goals": 1,
       "assists": 0,
       "citizenship": "Denmark",
@@ -2428,11 +2428,11 @@
       "name": "Ansu Fati",
       "teamId": 174,
       "position": "F",
-      "age": 24,
+      "age": 23,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Spain",
-      "flag": "flags/es.png",
+      "citizenship": "Guinea-Bissau",
+      "flag": "flags/gw.png",
       "jersey": 31,
       "team": "AS Monaco"
     },
@@ -2710,19 +2710,6 @@
       "team": "Lille"
     },
     {
-      "id": 279137,
-      "name": "Bilal Brahimi",
-      "teamId": 2697,
-      "position": "F",
-      "age": 26,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Algeria",
-      "flag": "flags/dz.png",
-      "jersey": 7,
-      "team": "Le Mans"
-    },
-    {
       "id": 207369,
       "name": "Bingourou Kamara",
       "teamId": 273,
@@ -2762,11 +2749,24 @@
       "team": "Brest"
     },
     {
+      "id": 279137,
+      "name": "Brahimi Bilal",
+      "teamId": 2697,
+      "position": "M",
+      "age": 26,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 7,
+      "team": "Le Mans"
+    },
+    {
       "id": 186408,
       "name": "Brendan Chardonnet",
       "teamId": 6997,
       "position": "D",
-      "age": 31,
+      "age": 32,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -6907,6 +6907,19 @@
       "flag": "flags/pt.png",
       "jersey": 35,
       "team": "Lyon"
+    },
+    {
+      "id": 5338401,
+      "name": "Melvin Jambry",
+      "teamId": 169,
+      "position": "F",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 20,
+      "team": "Stade Rennais"
     },
     {
       "id": 5337913,

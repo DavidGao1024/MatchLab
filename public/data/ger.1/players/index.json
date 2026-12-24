@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-21T02:06:25.211Z",
+  "updateTime": "2026-12-24T03:21:48.563Z",
   "league": "ger.1",
   "season": "2026",
   "count": 549,
@@ -136,6 +136,19 @@
       "team": "FC Cologne"
     },
     {
+      "id": 303031,
+      "name": "Yuito Suzuki",
+      "teamId": 126,
+      "position": "M",
+      "age": 25,
+      "goals": 7,
+      "assists": 0,
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
+      "jersey": 14,
+      "team": "SC Freiburg"
+    },
+    {
       "id": 274887,
       "name": "Jonathan Burkardt",
       "teamId": 125,
@@ -162,17 +175,30 @@
       "team": "RB Leipzig"
     },
     {
-      "id": 303031,
-      "name": "Yuito Suzuki",
-      "teamId": 126,
-      "position": "M",
-      "age": 25,
-      "goals": 6,
-      "assists": 0,
-      "citizenship": "Japan",
-      "flag": "flags/jp.png",
+      "id": 338854,
+      "name": "Adam Daghim",
+      "teamId": 7911,
+      "position": "F",
+      "age": 21,
+      "goals": 5,
+      "assists": 2,
+      "citizenship": "Denmark",
+      "flag": "flags/dk.png",
       "jersey": 14,
-      "team": "SC Freiburg"
+      "team": "TSG Hoffenheim"
+    },
+    {
+      "id": 292169,
+      "name": "Adam Hlozek",
+      "teamId": 7911,
+      "position": "F",
+      "age": 24,
+      "goals": 5,
+      "assists": 1,
+      "citizenship": "Czechia",
+      "flag": "flags/cz.png",
+      "jersey": 10,
+      "team": "TSG Hoffenheim"
     },
     {
       "id": 361258,
@@ -277,19 +303,6 @@
       "flag": "flags/de.png",
       "jersey": 30,
       "team": "SC Paderborn 07"
-    },
-    {
-      "id": 292169,
-      "name": "Adam Hlozek",
-      "teamId": 7911,
-      "position": "F",
-      "age": 24,
-      "goals": 4,
-      "assists": 1,
-      "citizenship": "Czechia",
-      "flag": "flags/cz.png",
-      "jersey": 10,
-      "team": "TSG Hoffenheim"
     },
     {
       "id": 241297,
@@ -448,19 +461,6 @@
       "team": "Borussia Mönchengladbach"
     },
     {
-      "id": 338854,
-      "name": "Adam Daghim",
-      "teamId": 7911,
-      "position": "F",
-      "age": 21,
-      "goals": 3,
-      "assists": 2,
-      "citizenship": "Denmark",
-      "flag": "flags/dk.png",
-      "jersey": 14,
-      "team": "TSG Hoffenheim"
-    },
-    {
       "id": 333837,
       "name": "Anton Kade",
       "teamId": 3841,
@@ -563,6 +563,19 @@
       "flag": "flags/bg.png",
       "jersey": 25,
       "team": "SV Elversberg"
+    },
+    {
+      "id": 216225,
+      "name": "Maximilian Mittelstädt",
+      "teamId": 134,
+      "position": "D",
+      "age": 29,
+      "goals": 3,
+      "assists": 1,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 7,
+      "team": "VfB Stuttgart"
     },
     {
       "id": 365332,
@@ -675,7 +688,7 @@
       "position": "M",
       "age": 24,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Algeria",
       "flag": "flags/dz.png",
       "jersey": 24,
@@ -779,7 +792,7 @@
       "position": "M",
       "age": 28,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 10,
@@ -870,7 +883,7 @@
       "position": "F",
       "age": 24,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Kosovo",
       "flag": "flags/xk.png",
       "jersey": 11,
@@ -929,6 +942,19 @@
       "team": "Borussia Mönchengladbach"
     },
     {
+      "id": 237224,
+      "name": "Hwang Hee-Chan",
+      "teamId": 133,
+      "position": "F",
+      "age": 30,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "South Korea",
+      "flag": "flags/kr.png",
+      "jersey": 7,
+      "team": "Schalke 04"
+    },
+    {
       "id": 304572,
       "name": "Ismael Saibari",
       "teamId": 132,
@@ -979,6 +1005,19 @@
       "flag": "flags/de.png",
       "jersey": 11,
       "team": "Werder Bremen"
+    },
+    {
+      "id": 346208,
+      "name": "Keisuke Goto",
+      "teamId": 126,
+      "position": "F",
+      "age": 21,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
+      "jersey": 42,
+      "team": "SC Freiburg"
     },
     {
       "id": 188057,
@@ -1033,6 +1072,19 @@
       "team": "Bayern Munich"
     },
     {
+      "id": 330455,
+      "name": "Leopold Querfeld",
+      "teamId": 598,
+      "position": "D",
+      "age": 23,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "Austria",
+      "flag": "flags/at.png",
+      "jersey": 14,
+      "team": "1. FC Union Berlin"
+    },
+    {
       "id": 261363,
       "name": "Ludovit Reis",
       "teamId": 137,
@@ -1083,19 +1135,6 @@
       "flag": "flags/de.png",
       "jersey": 14,
       "team": "Borussia Dortmund"
-    },
-    {
-      "id": 216225,
-      "name": "Maximilian Mittelstädt",
-      "teamId": 134,
-      "position": "D",
-      "age": 29,
-      "goals": 2,
-      "assists": 1,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 7,
-      "team": "VfB Stuttgart"
     },
     {
       "id": 284835,
@@ -1221,7 +1260,7 @@
       "position": "M",
       "age": 25,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 16,
@@ -1273,7 +1312,7 @@
       "position": "F",
       "age": 35,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Croatia",
       "flag": "flags/hr.png",
       "jersey": 27,
@@ -1505,7 +1544,7 @@
       "name": "Frederik Schmahl",
       "teamId": 10388,
       "position": "M",
-      "age": 23,
+      "age": 24,
       "goals": 1,
       "assists": 0,
       "citizenship": "Germany",
@@ -1538,19 +1577,6 @@
       "flag": "flags/fr.png",
       "jersey": 4,
       "team": "FC Augsburg"
-    },
-    {
-      "id": 237224,
-      "name": "Hwang Hee-Chan",
-      "teamId": 133,
-      "position": "F",
-      "age": 30,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "South Korea",
-      "flag": "flags/kr.png",
-      "jersey": 7,
-      "team": "Schalke 04"
     },
     {
       "id": 221690,
@@ -1683,19 +1709,6 @@
       "team": "Schalke 04"
     },
     {
-      "id": 346208,
-      "name": "Keisuke Goto",
-      "teamId": 126,
-      "position": "F",
-      "age": 21,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Japan",
-      "flag": "flags/jp.png",
-      "jersey": 42,
-      "team": "SC Freiburg"
-    },
-    {
       "id": 206863,
       "name": "Kevin Diks",
       "teamId": 268,
@@ -1735,19 +1748,6 @@
       "team": "TSG Hoffenheim"
     },
     {
-      "id": 330455,
-      "name": "Leopold Querfeld",
-      "teamId": 598,
-      "position": "D",
-      "age": 23,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "Austria",
-      "flag": "flags/at.png",
-      "jersey": 14,
-      "team": "1. FC Union Berlin"
-    },
-    {
       "id": 231173,
       "name": "Linton Maina",
       "teamId": 122,
@@ -1767,7 +1767,7 @@
       "position": "F",
       "age": 22,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Türkiye",
       "flag": "flags/tr.png",
       "jersey": 9,
@@ -1888,6 +1888,19 @@
       "citizenship": "Austria",
       "flag": "flags/at.png",
       "jersey": 39,
+      "team": "Schalke 04"
+    },
+    {
+      "id": 403400,
+      "name": "Mert Can Ayhan",
+      "teamId": 133,
+      "position": "D",
+      "age": 20,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": 43,
       "team": "Schalke 04"
     },
     {
@@ -2118,7 +2131,7 @@
       "position": "M",
       "age": 28,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 25,
@@ -2203,6 +2216,19 @@
       "team": "Mainz"
     },
     {
+      "id": 185906,
+      "name": "Tim Kleindienst",
+      "teamId": 268,
+      "position": "F",
+      "age": 31,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 11,
+      "team": "Borussia Mönchengladbach"
+    },
+    {
       "id": 324269,
       "name": "Tom Rothe",
       "teamId": 598,
@@ -2229,6 +2255,19 @@
       "team": "FC Augsburg"
     },
     {
+      "id": 418789,
+      "name": "Valentin Lässig",
+      "teamId": 7911,
+      "position": "D",
+      "age": 23,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 47,
+      "team": "TSG Hoffenheim"
+    },
+    {
       "id": 179571,
       "name": "Vincenzo Grifo",
       "teamId": 126,
@@ -2240,6 +2279,19 @@
       "flag": "flags/it.png",
       "jersey": 32,
       "team": "SC Freiburg"
+    },
+    {
+      "id": 191209,
+      "name": "Vladimír Coufal",
+      "teamId": 7911,
+      "position": "D",
+      "age": 34,
+      "goals": 1,
+      "assists": 2,
+      "citizenship": "Czechia",
+      "flag": "flags/cz.png",
+      "jersey": 34,
+      "team": "TSG Hoffenheim"
     },
     {
       "id": 162162,
@@ -3325,7 +3377,7 @@
       "name": "Gideon Mensah",
       "teamId": 122,
       "position": "D",
-      "age": 26,
+      "age": 28,
       "goals": 0,
       "assists": 0,
       "citizenship": "Ghana",
@@ -3767,7 +3819,7 @@
       "name": "Jonas Hofmann",
       "teamId": 131,
       "position": "M",
-      "age": 29,
+      "age": 34,
       "goals": 0,
       "assists": 1,
       "citizenship": "Germany",
@@ -4465,6 +4517,19 @@
       "team": "Bayer Leverkusen"
     },
     {
+      "id": 383188,
+      "name": "Luis Engelns",
+      "teamId": 7911,
+      "position": "M",
+      "age": 19,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 16,
+      "team": "TSG Hoffenheim"
+    },
+    {
       "id": 3099648,
       "name": "Luis Magnus Stapelmann",
       "teamId": 122,
@@ -4536,7 +4601,7 @@
       "position": "D",
       "age": 34,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 17,
@@ -4957,19 +5022,6 @@
       "flag": null,
       "jersey": 32,
       "team": "1. FC Union Berlin"
-    },
-    {
-      "id": 403400,
-      "name": "Mert Can Ayhan",
-      "teamId": 133,
-      "position": "D",
-      "age": 20,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Türkiye",
-      "flag": "flags/tr.png",
-      "jersey": 43,
-      "team": "Schalke 04"
     },
     {
       "id": 414521,
@@ -6090,19 +6142,6 @@
       "team": "FC Augsburg"
     },
     {
-      "id": 185906,
-      "name": "Tim Kleindienst",
-      "teamId": 268,
-      "position": "F",
-      "age": 31,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 11,
-      "team": "Borussia Mönchengladbach"
-    },
-    {
       "id": 346376,
       "name": "Tim Oermann",
       "teamId": 131,
@@ -6233,24 +6272,11 @@
       "team": "TSG Hoffenheim"
     },
     {
-      "id": 418789,
-      "name": "Valentin Lässig",
-      "teamId": 7911,
-      "position": "D",
-      "age": 23,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 47,
-      "team": "TSG Hoffenheim"
-    },
-    {
       "id": 287276,
       "name": "Victor Boniface",
       "teamId": 131,
       "position": "F",
-      "age": 25,
+      "age": 26,
       "goals": 0,
       "assists": 0,
       "citizenship": "Nigeria",
@@ -6270,19 +6296,6 @@
       "flag": "flags/de.png",
       "jersey": 33,
       "team": "Schalke 04"
-    },
-    {
-      "id": 191209,
-      "name": "Vladimír Coufal",
-      "teamId": 7911,
-      "position": "D",
-      "age": 34,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "Czechia",
-      "flag": "flags/cz.png",
-      "jersey": 34,
-      "team": "TSG Hoffenheim"
     },
     {
       "id": 220714,
@@ -6790,19 +6803,6 @@
       "flag": "flags/de.png",
       "jersey": 16,
       "team": "SV Elversberg"
-    },
-    {
-      "id": 383188,
-      "name": "Luis Engelns",
-      "teamId": 7911,
-      "position": "M",
-      "age": 19,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 16,
-      "team": "TSG Hoffenheim"
     },
     {
       "id": 377481,

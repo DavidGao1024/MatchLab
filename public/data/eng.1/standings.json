@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-21T02:26:17.411Z",
+  "updateTime": "2026-12-24T03:43:01.364Z",
   "league": "eng.1",
   "season": "2026",
-  "matchesCounted": 159,
+  "matchesCounted": 160,
   "count": 20,
   "standings": [
     {
@@ -86,6 +86,19 @@
     },
     {
       "rank": 7,
+      "teamId": 362,
+      "team": "Aston Villa",
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 23,
+      "goalDiff": 6,
+      "points": 25
+    },
+    {
+      "rank": 8,
       "teamId": 361,
       "team": "Newcastle United",
       "played": 16,
@@ -98,7 +111,7 @@
       "points": 25
     },
     {
-      "rank": 8,
+      "rank": 9,
       "teamId": 306,
       "team": "Hull City",
       "played": 16,
@@ -111,20 +124,20 @@
       "points": 24
     },
     {
-      "rank": 9,
+      "rank": 10,
       "teamId": 363,
       "team": "Chelsea",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "drawn": 2,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 30,
-      "goalsAgainst": 27,
-      "goalDiff": 3,
+      "goalsAgainst": 29,
+      "goalDiff": 1,
       "points": 23
     },
     {
-      "rank": 10,
+      "rank": 11,
       "teamId": 349,
       "team": "AFC Bournemouth",
       "played": 16,
@@ -135,19 +148,6 @@
       "goalsAgainst": 22,
       "goalDiff": 0,
       "points": 23
-    },
-    {
-      "rank": 11,
-      "teamId": 362,
-      "team": "Aston Villa",
-      "played": 15,
-      "won": 5,
-      "drawn": 7,
-      "lost": 3,
-      "goalsFor": 27,
-      "goalsAgainst": 23,
-      "goalDiff": 4,
-      "points": 22
     },
     {
       "rank": 12,
