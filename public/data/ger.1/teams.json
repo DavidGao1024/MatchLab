@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-24T03:17:07.082Z",
+  "updateTime": "2026-12-26T02:58:11.493Z",
   "league": "ger.1",
   "season": "2026",
   "count": 18,
@@ -477,7 +477,11 @@
       "alternateColor": "#DA0308",
       "logo": "logos/134.png",
       "logoDark": "logos/134-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Robert-Schlienz-Stadion",
+        "city": "Stuttgart",
+        "country": "Germany"
+      },
       "isActive": true,
       "record": {
         "wins": 5,
