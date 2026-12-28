@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-21T01:45:19.991Z",
+  "updateTime": "2026-12-28T02:34:54.290Z",
   "league": "eng.1",
   "season": "2026",
   "id": 277531,
@@ -22,17 +22,17 @@
     "defensive": {
       "blockedShots": 2,
       "effectiveClearance": 3,
-      "effectiveTackles": 1,
+      "effectiveTackles": 2,
       "inneffectiveTackles": 4,
       "interceptions": 0,
-      "tacklePct": 0.2,
+      "tacklePct": 0.333,
       "totalClearance": 3,
-      "totalTackles": 5,
+      "totalTackles": 6,
       "tacklesLost": 4,
-      "recoveries": 11
+      "recoveries": 14
     },
     "general": {
-      "appearances": 7,
+      "appearances": 8,
       "avgRatingFromCorrespondent": 0,
       "avgRatingFromDataFeed": 0,
       "avgRatingFromEditor": 0,
@@ -45,12 +45,12 @@
       "handBalls": 0,
       "losses": 0,
       "lostCorners": 0,
-      "minutes": 135,
+      "minutes": 138,
       "ownGoals": 0,
-      "passPct": 0.623,
+      "passPct": 0.618,
       "redCards": 0,
       "starts": 1,
-      "subIns": 6,
+      "subIns": 7,
       "subOuts": 1,
       "suspensions": 0,
       "timeEnded": 0,
@@ -60,10 +60,10 @@
       "wonCorners": 0,
       "yellowCards": 0,
       "duelsLost": 16,
-      "duelsWon": 10,
-      "duels": 26,
+      "duelsWon": 12,
+      "duels": 28,
       "secondYellow": 0,
-      "touches": 100
+      "touches": 106
     },
     "goalKeeping": {
       "cleanSheet": 0,
@@ -87,10 +87,10 @@
     "offensive": {
       "accurateCrosses": 0,
       "accurateLongBalls": 3,
-      "accuratePasses": 33,
+      "accuratePasses": 34,
       "accurateThroughBalls": 0,
-      "attemptsInBox": 22,
-      "attemptsOutBox": 12,
+      "attemptsInBox": 23,
+      "attemptsOutBox": 14,
       "crossPct": 0,
       "freeKickGoals": 0,
       "freeKickPct": 0,
@@ -101,7 +101,7 @@
       "headedGoals": 0,
       "inaccurateCrosses": 0,
       "inaccurateLongBalls": 0,
-      "inaccuratePasses": 20,
+      "inaccuratePasses": 21,
       "inaccurateThroughBalls": 0,
       "leftFootedShots": 7,
       "longballPct": 0.5,
@@ -125,12 +125,12 @@
       "totalCrosses": 4,
       "totalGoals": 1,
       "totalLongBalls": 6,
-      "totalPasses": 53,
+      "totalPasses": 55,
       "totalShots": 9,
       "totalThroughBalls": 0,
       "bigChanceCreated": 0,
       "bigChanceMissed": 1,
-      "progressiveCarries": 9,
+      "progressiveCarries": 10,
       "touchesInOppBox": 14
     }
   }
