@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-28T02:39:56.504Z",
+  "updateTime": "2026-12-31T03:22:10.381Z",
   "league": "eng.1",
   "season": "2026",
-  "count": 620,
+  "count": 623,
   "players": [
     {
       "id": 253989,
@@ -19,6 +19,19 @@
       "team": "Manchester City"
     },
     {
+      "id": 197717,
+      "name": "Dominic Calvert-Lewin",
+      "teamId": 357,
+      "position": "F",
+      "age": 29,
+      "goals": 10,
+      "assists": 2,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 9,
+      "team": "Leeds United"
+    },
+    {
       "id": 308524,
       "name": "Nicolas Jackson",
       "teamId": 362,
@@ -30,19 +43,6 @@
       "flag": "flags/sn.png",
       "jersey": 11,
       "team": "Aston Villa"
-    },
-    {
-      "id": 197717,
-      "name": "Dominic Calvert-Lewin",
-      "teamId": 357,
-      "position": "F",
-      "age": 29,
-      "goals": 9,
-      "assists": 2,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 9,
-      "team": "Leeds United"
     },
     {
       "id": 382839,
@@ -71,6 +71,19 @@
       "team": "Newcastle United"
     },
     {
+      "id": 284960,
+      "name": "João Pedro",
+      "teamId": 363,
+      "position": "F",
+      "age": 25,
+      "goals": 8,
+      "assists": 3,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": 9,
+      "team": "Chelsea"
+    },
+    {
       "id": 235662,
       "name": "Alexander Isak",
       "teamId": 364,
@@ -90,11 +103,24 @@
       "position": "M",
       "age": 32,
       "goals": 7,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "Portugal",
       "flag": "flags/pt.png",
       "jersey": 8,
       "team": "Manchester United"
+    },
+    {
+      "id": 231182,
+      "name": "Kai Havertz",
+      "teamId": 359,
+      "position": "F",
+      "age": 27,
+      "goals": 7,
+      "assists": 1,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 29,
+      "team": "Arsenal"
     },
     {
       "id": 193010,
@@ -123,6 +149,19 @@
       "team": "Everton"
     },
     {
+      "id": 387655,
+      "name": "Charalambos Kostoulas",
+      "teamId": 331,
+      "position": "F",
+      "age": 19,
+      "goals": 6,
+      "assists": 2,
+      "citizenship": "Greece",
+      "flag": "flags/gr.png",
+      "jersey": 19,
+      "team": "Brighton & Hove Albion"
+    },
+    {
       "id": 102368,
       "name": "Evanilson",
       "teamId": 349,
@@ -134,19 +173,6 @@
       "flag": "flags/br.png",
       "jersey": 9,
       "team": "AFC Bournemouth"
-    },
-    {
-      "id": 231182,
-      "name": "Kai Havertz",
-      "teamId": 359,
-      "position": "F",
-      "age": 27,
-      "goals": 6,
-      "assists": 1,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 29,
-      "team": "Arsenal"
     },
     {
       "id": 243364,
@@ -168,7 +194,7 @@
       "position": "M",
       "age": 24,
       "goals": 6,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 17,
@@ -181,7 +207,7 @@
       "position": "M",
       "age": 35,
       "goals": 6,
-      "assists": 4,
+      "assists": 5,
       "citizenship": "Germany",
       "flag": "flags/de.png",
       "jersey": 13,
@@ -199,19 +225,6 @@
       "flag": "flags/cm.png",
       "jersey": 19,
       "team": "Manchester United"
-    },
-    {
-      "id": 387655,
-      "name": "Charalambos Kostoulas",
-      "teamId": 331,
-      "position": "F",
-      "age": 19,
-      "goals": 5,
-      "assists": 2,
-      "citizenship": "Greece",
-      "flag": "flags/gr.png",
-      "jersey": 19,
-      "team": "Brighton & Hove Albion"
     },
     {
       "id": 328011,
@@ -253,19 +266,6 @@
       "team": "Crystal Palace"
     },
     {
-      "id": 284960,
-      "name": "João Pedro",
-      "teamId": 363,
-      "position": "F",
-      "age": 25,
-      "goals": 5,
-      "assists": 3,
-      "citizenship": "Brazil",
-      "flag": "flags/br.png",
-      "jersey": 9,
-      "team": "Chelsea"
-    },
-    {
       "id": 284490,
       "name": "Keane Lewis-Potter",
       "teamId": 337,
@@ -298,7 +298,7 @@
       "position": "M",
       "age": 28,
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "citizenship": "Norway",
       "flag": "flags/no.png",
       "jersey": 8,
@@ -324,7 +324,7 @@
       "position": "M",
       "age": 24,
       "goals": 4,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 10,
@@ -459,6 +459,19 @@
       "flag": "flags/se.png",
       "jersey": 26,
       "team": "Brighton & Hove Albion"
+    },
+    {
+      "id": 304802,
+      "name": "Anton Stach",
+      "teamId": 357,
+      "position": "M",
+      "age": 28,
+      "goals": 3,
+      "assists": 0,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": 18,
+      "team": "Leeds United"
     },
     {
       "id": 282229,
@@ -816,9 +829,9 @@
       "name": "Brandon Thomas-Asante",
       "teamId": 388,
       "position": "F",
-      "age": 27,
+      "age": 28,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Ghana",
       "flag": "flags/gh.png",
       "jersey": 23,
@@ -992,6 +1005,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 19,
       "team": "Brentford"
+    },
+    {
+      "id": 231863,
+      "name": "James Justin",
+      "teamId": 357,
+      "position": "D",
+      "age": 28,
+      "goals": 2,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 24,
+      "team": "Leeds United"
     },
     {
       "id": 282583,
@@ -1189,13 +1215,26 @@
       "team": "Arsenal"
     },
     {
+      "id": 303745,
+      "name": "Omar Marmoush",
+      "teamId": 367,
+      "position": "F",
+      "age": 27,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "Egypt",
+      "flag": "flags/eg.png",
+      "jersey": 22,
+      "team": "Tottenham Hotspur"
+    },
+    {
       "id": 251658,
       "name": "Sean Longstaff",
       "teamId": 357,
       "position": "M",
       "age": 29,
       "goals": 2,
-      "assists": 1,
+      "assists": 3,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
       "jersey": 8,
@@ -1226,6 +1265,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 3,
       "team": "Crystal Palace"
+    },
+    {
+      "id": 193297,
+      "name": "Youri Tielemans",
+      "teamId": 360,
+      "position": "M",
+      "age": 29,
+      "goals": 2,
+      "assists": 1,
+      "citizenship": "Belgium",
+      "flag": "flags/be.png",
+      "jersey": 18,
+      "team": "Manchester United"
     },
     {
       "id": 261598,
@@ -1332,19 +1384,6 @@
       "team": "Crystal Palace"
     },
     {
-      "id": 304802,
-      "name": "Anton Stach",
-      "teamId": 357,
-      "position": "M",
-      "age": 28,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "Germany",
-      "flag": "flags/de.png",
-      "jersey": 18,
-      "team": "Leeds United"
-    },
-    {
       "id": 346588,
       "name": "António Silva",
       "teamId": 349,
@@ -1369,6 +1408,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 14,
       "team": "Tottenham Hotspur"
+    },
+    {
+      "id": 231718,
+      "name": "Axel Disasi",
+      "teamId": 384,
+      "position": "D",
+      "age": 28,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": 5,
+      "team": "Crystal Palace"
     },
     {
       "id": 359108,
@@ -1520,7 +1572,7 @@
       "position": "M",
       "age": 30,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "citizenship": "Japan",
       "flag": "flags/jp.png",
       "jersey": 18,
@@ -1616,6 +1668,19 @@
       "flag": "flags/ar.png",
       "jersey": 10,
       "team": "Aston Villa"
+    },
+    {
+      "id": 246954,
+      "name": "Ephron Mason-Clark",
+      "teamId": 388,
+      "position": "M",
+      "age": 27,
+      "goals": 1,
+      "assists": 0,
+      "citizenship": "Jamaica",
+      "flag": "flags/jm.png",
+      "jersey": 10,
+      "team": "Coventry City"
     },
     {
       "id": 231859,
@@ -1759,19 +1824,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 5,
       "team": "AFC Bournemouth"
-    },
-    {
-      "id": 231863,
-      "name": "James Justin",
-      "teamId": 357,
-      "position": "D",
-      "age": 28,
-      "goals": 1,
-      "assists": 0,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 24,
-      "team": "Leeds United"
     },
     {
       "id": 155226,
@@ -1959,12 +2011,12 @@
       "id": 106139,
       "name": "Lewis Hall",
       "teamId": 361,
-      "position": "D",
-      "age": 22,
+      "position": "M",
+      "age": 27,
       "goals": 1,
       "assists": 2,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
+      "citizenship": "Scotland",
+      "flag": "flags/gb-sct.png",
       "jersey": 3,
       "team": "Newcastle United"
     },
@@ -2037,7 +2089,7 @@
       "id": 167127,
       "name": "Luke Shaw",
       "teamId": 360,
-      "position": "M",
+      "position": "D",
       "age": 31,
       "goals": 1,
       "assists": 1,
@@ -2073,13 +2125,26 @@
       "team": "Manchester City"
     },
     {
+      "id": 230945,
+      "name": "Marcus Rashford",
+      "teamId": 360,
+      "position": "F",
+      "age": 29,
+      "goals": 1,
+      "assists": 2,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 9,
+      "team": "Manchester United"
+    },
+    {
       "id": 325042,
       "name": "Mathys Tel",
       "teamId": 367,
       "position": "F",
       "age": 21,
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 11,
@@ -2151,6 +2216,19 @@
       "team": "Nottingham Forest"
     },
     {
+      "id": 212237,
+      "name": "Nico Elvedi",
+      "teamId": 357,
+      "position": "D",
+      "age": 30,
+      "goals": 1,
+      "assists": 1,
+      "citizenship": "Switzerland",
+      "flag": "flags/ch.png",
+      "jersey": 30,
+      "team": "Leeds United"
+    },
+    {
       "id": 340240,
       "name": "Noah Sadiki",
       "teamId": 366,
@@ -2188,19 +2266,6 @@
       "flag": "flags/fr.png",
       "jersey": 20,
       "team": "Sunderland"
-    },
-    {
-      "id": 303745,
-      "name": "Omar Marmoush",
-      "teamId": 367,
-      "position": "F",
-      "age": 27,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "Egypt",
-      "flag": "flags/eg.png",
-      "jersey": 22,
-      "team": "Tottenham Hotspur"
     },
     {
       "id": 307111,
@@ -2528,19 +2593,6 @@
       "team": "Newcastle United"
     },
     {
-      "id": 193297,
-      "name": "Youri Tielemans",
-      "teamId": 360,
-      "position": "M",
-      "age": 29,
-      "goals": 1,
-      "assists": 1,
-      "citizenship": "Belgium",
-      "flag": "flags/be.png",
-      "jersey": 18,
-      "team": "Manchester United"
-    },
-    {
       "id": 363218,
       "name": "Aaron Anselmino",
       "teamId": 363,
@@ -2591,6 +2643,19 @@
       "flag": "flags/uz.png",
       "jersey": 45,
       "team": "Manchester City"
+    },
+    {
+      "id": 239750,
+      "name": "Abdülkadir Ömür",
+      "teamId": 306,
+      "position": "M",
+      "age": 27,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "Türkiye",
+      "flag": "flags/tr.png",
+      "jersey": 33,
+      "team": "Hull City"
     },
     {
       "id": 122268,
@@ -2892,19 +2957,6 @@
       "team": "Coventry City"
     },
     {
-      "id": 231718,
-      "name": "Axel Disasi",
-      "teamId": 384,
-      "position": "D",
-      "age": 28,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "France",
-      "flag": "flags/fr.png",
-      "jersey": 5,
-      "team": "Crystal Palace"
-    },
-    {
       "id": 356044,
       "name": "Ayden Heaven",
       "teamId": 360,
@@ -2981,6 +3033,19 @@
       "flag": "flags/gb-sct.png",
       "jersey": 11,
       "team": "AFC Bournemouth"
+    },
+    {
+      "id": 5339539,
+      "name": "Ben Robinson",
+      "teamId": 306,
+      "position": "D",
+      "age": null,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 52,
+      "team": "Hull City"
     },
     {
       "id": 241077,
@@ -3568,6 +3633,19 @@
       "team": "Sunderland"
     },
     {
+      "id": 403867,
+      "name": "Dean Benamar",
+      "teamId": 384,
+      "position": "D",
+      "age": 18,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 54,
+      "team": "Crystal Palace"
+    },
+    {
       "id": 234172,
       "name": "Dean Henderson",
       "teamId": 384,
@@ -3662,8 +3740,8 @@
       "id": 289824,
       "name": "Djordje Petrovic",
       "teamId": 349,
-      "position": "G",
-      "age": 27,
+      "position": "D",
+      "age": 20,
       "goals": 0,
       "assists": 0,
       "citizenship": "Serbia",
@@ -3689,7 +3767,7 @@
       "name": "El Hadji Malick Diouf",
       "teamId": 337,
       "position": "D",
-      "age": 21,
+      "age": 22,
       "goals": 0,
       "assists": 0,
       "citizenship": "Senegal",
@@ -3750,19 +3828,6 @@
       "team": "Chelsea"
     },
     {
-      "id": 246954,
-      "name": "Ephron Mason-Clark",
-      "teamId": 388,
-      "position": "M",
-      "age": 27,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Jamaica",
-      "flag": "flags/jm.png",
-      "jersey": 10,
-      "team": "Coventry City"
-    },
-    {
       "id": 241317,
       "name": "Ethan Ampadu",
       "teamId": 357,
@@ -3806,7 +3871,7 @@
       "name": "Ewen Jaouen",
       "teamId": 361,
       "position": "G",
-      "age": 20,
+      "age": 21,
       "goals": 0,
       "assists": 0,
       "citizenship": "France",
@@ -4146,7 +4211,7 @@
       "position": "F",
       "age": 29,
       "goals": 0,
-      "assists": 2,
+      "assists": 3,
       "citizenship": "Wales",
       "flag": "flags/gb-wls.png",
       "jersey": 10,
@@ -4754,12 +4819,12 @@
       "id": 48106,
       "name": "Juan Angulo",
       "teamId": 366,
-      "position": "F",
-      "age": 18,
+      "position": "D",
+      "age": 38,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Ecuador",
-      "flag": "flags/ec.png",
+      "citizenship": "Colombia",
+      "flag": "flags/co.png",
       "jersey": 50,
       "team": "Sunderland"
     },
@@ -5209,12 +5274,12 @@
       "id": 340645,
       "name": "Malick Fofana",
       "teamId": 366,
-      "position": "F",
-      "age": 21,
+      "position": "D",
+      "age": 26,
       "goals": 0,
       "assists": 0,
-      "citizenship": "Belgium",
-      "flag": "flags/be.png",
+      "citizenship": "Japan",
+      "flag": "flags/jp.png",
       "jersey": 39,
       "team": "Sunderland"
     },
@@ -5225,7 +5290,7 @@
       "position": "D",
       "age": 23,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "citizenship": "France",
       "flag": "flags/fr.png",
       "jersey": 27,
@@ -5308,19 +5373,6 @@
       "flag": "flags/ar.png",
       "jersey": 5,
       "team": "Tottenham Hotspur"
-    },
-    {
-      "id": 230945,
-      "name": "Marcus Rashford",
-      "teamId": 360,
-      "position": "F",
-      "age": 29,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 9,
-      "team": "Manchester United"
     },
     {
       "id": 7441,
@@ -5869,19 +5921,6 @@
       "team": "Newcastle United"
     },
     {
-      "id": 212237,
-      "name": "Nico Elvedi",
-      "teamId": 357,
-      "position": "D",
-      "age": 30,
-      "goals": 0,
-      "assists": 1,
-      "citizenship": "Switzerland",
-      "flag": "flags/ch.png",
-      "jersey": 30,
-      "team": "Leeds United"
-    },
-    {
       "id": 323986,
       "name": "Nico González",
       "teamId": 361,
@@ -6153,6 +6192,19 @@
       "flag": "flags/gb-eng.png",
       "jersey": 65,
       "team": "Manchester United"
+    },
+    {
+      "id": 399564,
+      "name": "Reggie Watson",
+      "teamId": 363,
+      "position": "M",
+      "age": 16,
+      "goals": 0,
+      "assists": 0,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 31,
+      "team": "Chelsea"
     },
     {
       "id": 230081,
@@ -7000,19 +7052,6 @@
       "team": "Aston Villa"
     },
     {
-      "id": 239750,
-      "name": "Abdülkadir Ömür",
-      "teamId": 306,
-      "position": "M",
-      "age": 27,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Türkiye",
-      "flag": "flags/tr.png",
-      "jersey": 33,
-      "team": "Hull City"
-    },
-    {
       "id": 362553,
       "name": "Alex Borto",
       "teamId": 370,
@@ -7056,7 +7095,7 @@
       "name": "Andre Annous",
       "teamId": 359,
       "position": "F",
-      "age": 18,
+      "age": 19,
       "goals": null,
       "assists": null,
       "citizenship": "England",
@@ -7088,6 +7127,19 @@
       "citizenship": null,
       "flag": null,
       "jersey": 59,
+      "team": "Sunderland"
+    },
+    {
+      "id": 3111012,
+      "name": "Ben Kindon",
+      "teamId": 366,
+      "position": "D",
+      "age": null,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": 58,
       "team": "Sunderland"
     },
     {
@@ -7169,6 +7221,19 @@
       "team": "Fulham"
     },
     {
+      "id": 401213,
+      "name": "Chizaram Ezenwata",
+      "teamId": 363,
+      "position": "F",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "England",
+      "flag": "flags/gb-eng.png",
+      "jersey": 62,
+      "team": "Chelsea"
+    },
+    {
       "id": 250183,
       "name": "Conor Bradley",
       "teamId": 364,
@@ -7219,19 +7284,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 27,
       "team": "Ipswich Town"
-    },
-    {
-      "id": 403867,
-      "name": "Dean Benamar",
-      "teamId": 384,
-      "position": "D",
-      "age": 18,
-      "goals": null,
-      "assists": null,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 54,
-      "team": "Crystal Palace"
     },
     {
       "id": 325550,
@@ -7503,7 +7555,7 @@
       "assists": null,
       "citizenship": "England",
       "flag": "flags/gb-eng.png",
-      "jersey": 0,
+      "jersey": 51,
       "team": "Manchester United"
     },
     {
@@ -7830,19 +7882,6 @@
       "flag": "flags/gb-eng.png",
       "jersey": 60,
       "team": "Aston Villa"
-    },
-    {
-      "id": 399564,
-      "name": "Reggie Watson",
-      "teamId": 363,
-      "position": "M",
-      "age": 16,
-      "goals": null,
-      "assists": null,
-      "citizenship": "England",
-      "flag": "flags/gb-eng.png",
-      "jersey": 31,
-      "team": "Chelsea"
     },
     {
       "id": 407584,
