@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-31T03:46:17.426Z",
+  "updateTime": "2027-01-02T03:30:18.460Z",
   "league": "uefa.champions",
   "season": "2026",
   "count": 36,
@@ -889,11 +889,7 @@
       "alternateColor": "#1a1a1a",
       "logo": "logos/493.png",
       "logoDark": "logos/493-dark.png",
-      "venue": {
-        "name": "Cullinan Hotel",
-        "city": "Antalya",
-        "country": "Türkiye"
-      },
+      "venue": null,
       "isActive": true,
       "record": {
         "wins": 2,
@@ -919,7 +915,11 @@
       "alternateColor": "#81c0ff",
       "logo": "logos/494.png",
       "logoDark": "logos/494-dark.png",
-      "venue": null,
+      "venue": {
+        "name": "Marbella Football Center",
+        "city": "Malaga",
+        "country": "Spain"
+      },
       "isActive": true,
       "record": {
         "wins": 1,

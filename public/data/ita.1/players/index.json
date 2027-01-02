@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-31T03:32:51.090Z",
+  "updateTime": "2027-01-02T03:16:30.785Z",
   "league": "ita.1",
   "season": "2026",
-  "count": 669,
+  "count": 674,
   "players": [
     {
       "id": 259481,
@@ -1011,7 +1011,7 @@
       "name": "Gianluca Scamacca",
       "teamId": 105,
       "position": "F",
-      "age": 27,
+      "age": 28,
       "goals": 2,
       "assists": 0,
       "citizenship": "Italy",
@@ -2376,7 +2376,7 @@
       "name": "Paul Mendy",
       "teamId": 2925,
       "position": "F",
-      "age": 19,
+      "age": 20,
       "goals": 1,
       "assists": 2,
       "citizenship": "Senegal",
@@ -2593,19 +2593,6 @@
       "team": "Lecce"
     },
     {
-      "id": 371539,
-      "name": "Abdou-Salam Konate",
-      "teamId": 115,
-      "position": "M",
-      "age": 20,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Senegal",
-      "flag": "flags/sn.png",
-      "jersey": 47,
-      "team": "Parma"
-    },
-    {
       "id": 288540,
       "name": "Abdoulaye Ndiaye",
       "teamId": 115,
@@ -2701,7 +2688,7 @@
       "name": "Adrian Przyborek",
       "teamId": 112,
       "position": "M",
-      "age": 19,
+      "age": 20,
       "goals": 0,
       "assists": 0,
       "citizenship": "Poland",
@@ -4312,7 +4299,7 @@
       "id": 289560,
       "name": "Filip Stankovic",
       "teamId": 17530,
-      "position": "D",
+      "position": "G",
       "age": 24,
       "goals": 0,
       "assists": 0,
@@ -4404,7 +4391,7 @@
       "name": "Francisco Baridó",
       "teamId": 114,
       "position": "M",
-      "age": 18,
+      "age": 19,
       "goals": 0,
       "assists": 0,
       "citizenship": "Argentina",
@@ -5572,15 +5559,15 @@
     {
       "id": 282564,
       "name": "Lorenzo Lucca",
-      "teamId": 114,
+      "teamId": 3263,
       "position": "F",
       "age": 26,
       "goals": 0,
       "assists": 0,
       "citizenship": "Italy",
       "flag": "flags/it.png",
-      "jersey": 20,
-      "team": "Napoli"
+      "jersey": null,
+      "team": "Genoa"
     },
     {
       "id": 367635,
@@ -6210,8 +6197,8 @@
       "id": 186457,
       "name": "Matías Moreno",
       "teamId": 17530,
-      "position": "F",
-      "age": 20,
+      "position": "D",
+      "age": 23,
       "goals": 0,
       "assists": 0,
       "citizenship": "Argentina",
@@ -7108,7 +7095,7 @@
       "name": "Rahim Alhassane",
       "teamId": 107,
       "position": "D",
-      "age": 24,
+      "age": 25,
       "goals": 0,
       "assists": 0,
       "citizenship": "Niger",
@@ -7624,19 +7611,6 @@
       "team": "Parma"
     },
     {
-      "id": 297233,
-      "name": "Simone Panada",
-      "teamId": 17530,
-      "position": "M",
-      "age": 24,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 55,
-      "team": "Venezia"
-    },
-    {
       "id": 177862,
       "name": "Stefano Sabelli",
       "teamId": 3263,
@@ -8144,6 +8118,19 @@
       "team": "Juventus"
     },
     {
+      "id": 194072,
+      "name": "Abner",
+      "teamId": 111,
+      "position": "M",
+      "age": 30,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": null,
+      "team": "Juventus"
+    },
+    {
       "id": 421472,
       "name": "Albert Navarro",
       "teamId": 105,
@@ -8209,6 +8196,19 @@
       "team": "Venezia"
     },
     {
+      "id": 409662,
+      "name": "André",
+      "teamId": 114,
+      "position": "M",
+      "age": 20,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Brazil",
+      "flag": "flags/br.png",
+      "jersey": null,
+      "team": "Napoli"
+    },
+    {
       "id": 3131322,
       "name": "Andrea Ballanti",
       "teamId": 239,
@@ -8220,19 +8220,6 @@
       "flag": null,
       "jersey": 94,
       "team": "Torino"
-    },
-    {
-      "id": 378197,
-      "name": "Andrea Bonanomi",
-      "teamId": 105,
-      "position": "M",
-      "age": 20,
-      "goals": null,
-      "assists": null,
-      "citizenship": "Italy",
-      "flag": "flags/it.png",
-      "jersey": 48,
-      "team": "Atalanta"
     },
     {
       "id": 3129035,
@@ -8311,6 +8298,19 @@
       "flag": null,
       "jersey": 57,
       "team": "Como"
+    },
+    {
+      "id": 409605,
+      "name": "Damar Dixon",
+      "teamId": 4057,
+      "position": "F",
+      "age": 22,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Canada",
+      "flag": "flags/ca.png",
+      "jersey": 77,
+      "team": "Frosinone"
     },
     {
       "id": 307061,
@@ -8469,6 +8469,19 @@
       "team": "Parma"
     },
     {
+      "id": 309471,
+      "name": "Gino Infantino",
+      "teamId": 109,
+      "position": "M",
+      "age": 23,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": null,
+      "team": "Fiorentina"
+    },
+    {
       "id": 423015,
       "name": "Giorgio Vezzosi",
       "teamId": 3997,
@@ -8519,6 +8532,19 @@
       "flag": "flags/ca.png",
       "jersey": 90,
       "team": "Sassuolo"
+    },
+    {
+      "id": 332018,
+      "name": "Jasper Samooja",
+      "teamId": 113,
+      "position": "G",
+      "age": 23,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Finland",
+      "flag": "flags/fi.png",
+      "jersey": null,
+      "team": "Lecce"
     },
     {
       "id": 401482,
@@ -8651,6 +8677,19 @@
       "team": "Genoa"
     },
     {
+      "id": 363899,
+      "name": "Senan Mullen",
+      "teamId": 239,
+      "position": "D",
+      "age": 21,
+      "goals": null,
+      "assists": null,
+      "citizenship": null,
+      "flag": null,
+      "jersey": null,
+      "team": "Torino"
+    },
+    {
       "id": 405623,
       "name": "Stefano Turco",
       "teamId": 111,
@@ -8664,6 +8703,19 @@
       "team": "Juventus"
     },
     {
+      "id": 318238,
+      "name": "Thomas Gillier",
+      "teamId": 107,
+      "position": "G",
+      "age": 22,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Chile",
+      "flag": "flags/cl.png",
+      "jersey": null,
+      "team": "Bologna"
+    },
+    {
       "id": 334283,
       "name": "Tommaso De Nipoti",
       "teamId": 105,
@@ -8675,6 +8727,19 @@
       "flag": "flags/it.png",
       "jersey": 50,
       "team": "Atalanta"
+    },
+    {
+      "id": 337972,
+      "name": "Valentin Carboni",
+      "teamId": 110,
+      "position": "F",
+      "age": 21,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": 45,
+      "team": "Internazionale"
     },
     {
       "id": 333924,

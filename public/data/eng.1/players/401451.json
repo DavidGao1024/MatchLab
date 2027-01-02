@@ -1,6 +1,6 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-28T02:37:05.917Z",
+  "updateTime": "2027-01-02T03:03:21.614Z",
   "league": "eng.1",
   "season": "2026",
   "id": 401451,
@@ -32,7 +32,7 @@
       "recoveries": 2
     },
     "general": {
-      "appearances": 7,
+      "appearances": 8,
       "avgRatingFromCorrespondent": 0,
       "avgRatingFromDataFeed": 0,
       "avgRatingFromEditor": 0,
@@ -41,16 +41,16 @@
       "draws": 0,
       "foulsCommitted": 1,
       "foulsSuffered": 8,
-      "goalDifference": 0,
+      "goalDifference": -2,
       "handBalls": 0,
       "losses": 0,
       "lostCorners": 0,
-      "minutes": 95,
+      "minutes": 104,
       "ownGoals": 0,
-      "passPct": 0.708,
+      "passPct": 0.759,
       "redCards": 0,
       "starts": 0,
-      "subIns": 7,
+      "subIns": 8,
       "subOuts": 0,
       "suspensions": 0,
       "timeEnded": 0,
@@ -63,12 +63,12 @@
       "duelsWon": 12,
       "duels": 21,
       "secondYellow": 0,
-      "touches": 49
+      "touches": 54
     },
     "goalKeeping": {
       "cleanSheet": 0,
       "crossesCaught": 0,
-      "goalsConceded": 2,
+      "goalsConceded": 4,
       "partialCleenSheet": 0,
       "penaltyKickConceded": 0,
       "penaltyKickSavePct": 0,
@@ -87,9 +87,9 @@
     "offensive": {
       "accurateCrosses": 0,
       "accurateLongBalls": 1,
-      "accuratePasses": 17,
+      "accuratePasses": 22,
       "accurateThroughBalls": 1,
-      "attemptsInBox": 15,
+      "attemptsInBox": 18,
       "attemptsOutBox": 4,
       "crossPct": 0,
       "freeKickGoals": 0,
@@ -125,13 +125,13 @@
       "totalCrosses": 0,
       "totalGoals": 2,
       "totalLongBalls": 1,
-      "totalPasses": 24,
+      "totalPasses": 29,
       "totalShots": 3,
       "totalThroughBalls": 1,
       "bigChanceCreated": 0,
       "bigChanceMissed": 0,
       "progressiveCarries": 0,
-      "touchesInOppBox": 7
+      "touchesInOppBox": 8
     }
   }
 }

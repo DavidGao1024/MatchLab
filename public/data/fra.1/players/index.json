@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-31T03:41:47.109Z",
+  "updateTime": "2027-01-02T03:25:53.270Z",
   "league": "fra.1",
   "season": "2026",
-  "count": 559,
+  "count": 563,
   "players": [
     {
       "id": 323850,
@@ -1622,7 +1622,7 @@
       "name": "Mamadou Coulibaly",
       "teamId": 174,
       "position": "M",
-      "age": 22,
+      "age": 23,
       "goals": 1,
       "assists": 0,
       "citizenship": "France",
@@ -3362,15 +3362,15 @@
     {
       "id": 137397,
       "name": "Formose Mendy",
-      "teamId": 273,
+      "teamId": 7868,
       "position": "D",
       "age": 25,
       "goals": 0,
       "assists": 0,
       "citizenship": "Senegal",
       "flag": "flags/sn.png",
-      "jersey": 5,
-      "team": "Lorient"
+      "jersey": null,
+      "team": "Angers"
     },
     {
       "id": 310134,
@@ -4222,7 +4222,7 @@
       "name": "Lamine Camara",
       "teamId": 174,
       "position": "M",
-      "age": 22,
+      "age": 23,
       "goals": 0,
       "assists": 1,
       "citizenship": "Senegal",
@@ -4391,7 +4391,7 @@
       "name": "Ludovic Blas",
       "teamId": 169,
       "position": "F",
-      "age": 28,
+      "age": 29,
       "goals": 0,
       "assists": 1,
       "citizenship": "France",
@@ -4897,7 +4897,7 @@
       "id": 213535,
       "name": "Moussa Diarra",
       "teamId": 175,
-      "position": "D",
+      "position": "F",
       "age": 26,
       "goals": 0,
       "assists": 0,
@@ -6159,7 +6159,7 @@
       "name": "Yasser Larouci",
       "teamId": 2697,
       "position": "D",
-      "age": 25,
+      "age": 26,
       "goals": 0,
       "assists": 0,
       "citizenship": "Algeria",
@@ -6597,6 +6597,19 @@
       "team": "Le Mans"
     },
     {
+      "id": 223557,
+      "name": "Faitout Maouassa",
+      "teamId": 7868,
+      "position": "D",
+      "age": 28,
+      "goals": null,
+      "assists": null,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": null,
+      "team": "Angers"
+    },
+    {
       "id": 285975,
       "name": "Félix Mambimbi",
       "teamId": 3236,
@@ -6701,6 +6714,19 @@
       "team": "Troyes"
     },
     {
+      "id": 310476,
+      "name": "Ignacio Miramon",
+      "teamId": 166,
+      "position": "M",
+      "age": 23,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Argentina",
+      "flag": "flags/ar.png",
+      "jersey": null,
+      "team": "Lille"
+    },
+    {
       "id": 403417,
       "name": "Ilan Jourdren",
       "teamId": 175,
@@ -6712,6 +6738,19 @@
       "flag": "flags/fr.png",
       "jersey": 60,
       "team": "Lens"
+    },
+    {
+      "id": 416177,
+      "name": "Jean-Baptiste Bosey",
+      "teamId": 3236,
+      "position": "F",
+      "age": 18,
+      "goals": null,
+      "assists": null,
+      "citizenship": "France",
+      "flag": "flags/fr.png",
+      "jersey": null,
+      "team": "Le Havre AC"
     },
     {
       "id": 330271,
@@ -6881,6 +6920,19 @@
       "flag": null,
       "jersey": 2,
       "team": "Le Mans"
+    },
+    {
+      "id": 303794,
+      "name": "Matt Turner",
+      "teamId": 167,
+      "position": "G",
+      "age": 32,
+      "goals": null,
+      "assists": null,
+      "citizenship": "USA",
+      "flag": "flags/us.png",
+      "jersey": null,
+      "team": "Lyon"
     },
     {
       "id": 403421,

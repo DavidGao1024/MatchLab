@@ -1,9 +1,9 @@
 {
   "source": "本地从 ESPN site.api 比分计算（computeStandings）",
-  "updateTime": "2026-12-31T03:55:34.709Z",
+  "updateTime": "2027-01-02T03:39:14.247Z",
   "league": "eng.1",
   "season": "2026",
-  "matchesCounted": 180,
+  "matchesCounted": 181,
   "count": 20,
   "standings": [
     {
@@ -47,6 +47,19 @@
     },
     {
       "rank": 4,
+      "teamId": 357,
+      "team": "Leeds United",
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "goalDiff": 15,
+      "points": 33
+    },
+    {
+      "rank": 5,
       "teamId": 364,
       "team": "Liverpool",
       "played": 18,
@@ -57,19 +70,6 @@
       "goalsAgainst": 19,
       "goalDiff": 10,
       "points": 33
-    },
-    {
-      "rank": 5,
-      "teamId": 357,
-      "team": "Leeds United",
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "goalsFor": 27,
-      "goalsAgainst": 14,
-      "goalDiff": 13,
-      "points": 30
     },
     {
       "rank": 6,
@@ -179,13 +179,13 @@
       "rank": 14,
       "teamId": 368,
       "team": "Everton",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 7,
-      "lost": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDiff": -7,
+      "lost": 8,
+      "goalsFor": 19,
+      "goalsAgainst": 28,
+      "goalDiff": -9,
       "points": 19
     },
     {

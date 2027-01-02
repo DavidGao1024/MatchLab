@@ -1,9 +1,9 @@
 {
   "source": "sports.core.api.espn.com",
-  "updateTime": "2026-12-31T03:37:18.577Z",
+  "updateTime": "2027-01-02T03:20:52.392Z",
   "league": "ger.1",
   "season": "2026",
-  "count": 549,
+  "count": 552,
   "players": [
     {
       "id": 212330,
@@ -452,7 +452,7 @@
       "name": "Wael Mohya",
       "teamId": 268,
       "position": "M",
-      "age": 17,
+      "age": 18,
       "goals": 4,
       "assists": 2,
       "citizenship": "Germany",
@@ -543,7 +543,7 @@
       "name": "Joe Scally",
       "teamId": 268,
       "position": "D",
-      "age": 23,
+      "age": 24,
       "goals": 3,
       "assists": 2,
       "citizenship": "USA",
@@ -1466,7 +1466,7 @@
       "name": "Emmanuel Latte Lath",
       "teamId": 598,
       "position": "F",
-      "age": 27,
+      "age": 28,
       "goals": 1,
       "assists": 1,
       "citizenship": null,
@@ -1804,7 +1804,7 @@
       "name": "Malik Pimpong",
       "teamId": 125,
       "position": "F",
-      "age": 18,
+      "age": 19,
       "goals": 1,
       "assists": 0,
       "citizenship": "Denmark",
@@ -2636,7 +2636,7 @@
       "name": "Bara Sapoko Ndiaye",
       "teamId": 132,
       "position": "M",
-      "age": 18,
+      "age": 19,
       "goals": 0,
       "assists": 0,
       "citizenship": "Senegal",
@@ -3377,7 +3377,7 @@
       "name": "Gideon Mensah",
       "teamId": 122,
       "position": "D",
-      "age": 26,
+      "age": 28,
       "goals": 0,
       "assists": 0,
       "citizenship": "Ghana",
@@ -3672,19 +3672,6 @@
       "team": "Schalke 04"
     },
     {
-      "id": 140624,
-      "name": "Jeffrey Gouweleeuw",
-      "teamId": 3841,
-      "position": "D",
-      "age": 35,
-      "goals": 0,
-      "assists": 0,
-      "citizenship": "Netherlands",
-      "flag": "flags/nl.png",
-      "jersey": 6,
-      "team": "FC Augsburg"
-    },
-    {
       "id": 304793,
       "name": "Jens Castrop",
       "teamId": 268,
@@ -3904,19 +3891,6 @@
       "flag": null,
       "jersey": 35,
       "team": "Borussia Mönchengladbach"
-    },
-    {
-      "id": 222567,
-      "name": "Josip Juranovic",
-      "teamId": 598,
-      "position": "D",
-      "age": 31,
-      "goals": 0,
-      "assists": 2,
-      "citizenship": "Croatia",
-      "flag": "flags/hr.png",
-      "jersey": 18,
-      "team": "1. FC Union Berlin"
     },
     {
       "id": 276329,
@@ -4742,7 +4716,7 @@
       "name": "Marius Funk",
       "teamId": 134,
       "position": "G",
-      "age": 30,
+      "age": 31,
       "goals": 0,
       "assists": 0,
       "citizenship": "Germany",
@@ -5223,7 +5197,7 @@
       "name": "Nicolas Kühn",
       "teamId": 268,
       "position": "F",
-      "age": 26,
+      "age": 27,
       "goals": 0,
       "assists": 0,
       "citizenship": "Germany",
@@ -6380,7 +6354,7 @@
       "name": "Zakaria El Ouahdi",
       "teamId": 127,
       "position": "D",
-      "age": 24,
+      "age": 25,
       "goals": 0,
       "assists": 2,
       "citizenship": "Morocco",
@@ -6493,6 +6467,19 @@
       "team": "RB Leipzig"
     },
     {
+      "id": 196032,
+      "name": "Davie Selke",
+      "teamId": 598,
+      "position": "F",
+      "age": 31,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": null,
+      "team": "1. FC Union Berlin"
+    },
+    {
       "id": 3113346,
       "name": "Elias Etringer",
       "teamId": 10388,
@@ -6504,6 +6491,19 @@
       "flag": null,
       "jersey": 12,
       "team": "SV Elversberg"
+    },
+    {
+      "id": 357685,
+      "name": "Elias-Geoffrey Bakatukanda",
+      "teamId": 122,
+      "position": "D",
+      "age": 22,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": null,
+      "team": "FC Cologne"
     },
     {
       "id": 332429,
@@ -6649,6 +6649,19 @@
       "team": "Werder Bremen"
     },
     {
+      "id": 367725,
+      "name": "Jeremy Arévalo",
+      "teamId": 134,
+      "position": "F",
+      "age": 21,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Ecuador",
+      "flag": "flags/ec.png",
+      "jersey": null,
+      "team": "VfB Stuttgart"
+    },
+    {
       "id": 266659,
       "name": "Jessic Ngankam",
       "teamId": 125,
@@ -6792,6 +6805,19 @@
       "team": "TSG Hoffenheim"
     },
     {
+      "id": 381471,
+      "name": "Louey Farhat",
+      "teamId": 126,
+      "position": "M",
+      "age": 20,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Tunisia",
+      "flag": "flags/tn.png",
+      "jersey": null,
+      "team": "SC Freiburg"
+    },
+    {
       "id": 279959,
       "name": "Luca Pfeiffer",
       "teamId": 10388,
@@ -6803,6 +6829,19 @@
       "flag": "flags/de.png",
       "jersey": 16,
       "team": "SV Elversberg"
+    },
+    {
+      "id": 387473,
+      "name": "Luca Podlech",
+      "teamId": 133,
+      "position": "G",
+      "age": 21,
+      "goals": null,
+      "assists": null,
+      "citizenship": "Germany",
+      "flag": "flags/de.png",
+      "jersey": null,
+      "team": "Schalke 04"
     },
     {
       "id": 377481,
